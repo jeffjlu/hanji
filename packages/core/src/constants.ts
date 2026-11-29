@@ -6,3 +6,9 @@
  * See docs/simulations/review-load.md for details.
  * */
 export const DEFAULT_NEW_PER_DAY = 20;
+
+/**
+ * Target retention for scheduling. A constant until Phase 4 adds the Settings
+ * screen; each review event records the value in force when it happened.
+ */
+export const DEFAULT_RETENTION = 0.9;

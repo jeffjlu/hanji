@@ -82,3 +82,24 @@ export function unitOf(n: number, cards: CardDto[]): UnitContent {
     cards,
   };
 }
+
+const KANA = 'あいうえおかきくけこ';
+
+/**
+ * A word with a recognition card and a production card. Glosses and readings
+ * are all different, so every other word is a valid distractor.
+ */
+export function wordCards(n: number): { recognition: CardDto; production: CardDto } {
+  const entry = {
+    id: uuid(6000 + n),
+    script: `語${n}`,
+    reading: `${KANA[n]}${KANA[n]}`,
+    gloss: [`word ${n}`],
+    pos: 'noun',
+    freqRank: n,
+  };
+  return {
+    recognition: { id: uuid(2000 + n), kind: 'recognition', position: n, entry, kanji: null },
+    production: { id: uuid(3000 + n), kind: 'production', position: n, entry, kanji: null },
+  };
+}
