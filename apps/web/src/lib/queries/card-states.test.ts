@@ -13,10 +13,12 @@ import { kanjiCard, userCardState } from '@/test/fixtures';
 const NOW = new Date('2026-03-08T12:00:00.000Z');
 const [a, b, c] = [kanjiCard(1), kanjiCard(2), kanjiCard(3)];
 
-const response = (
-  cardStates: SyncResponse['cardStates'],
-  serverSeq: number
-): SyncResponse => ({ accepted: [], rejected: [], cardStates, serverSeq });
+const response = (cardStates: SyncResponse['cardStates'], serverSeq: number): SyncResponse => ({
+  accepted: [],
+  rejected: [],
+  cardStates,
+  serverSeq,
+});
 
 const start: CardStateCache = toCardStateCache(
   response([userCardState(a!, NOW, { lastSeq: 1 }), userCardState(b!, NOW, { lastSeq: 2 })], 2)

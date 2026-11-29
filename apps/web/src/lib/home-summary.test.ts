@@ -22,7 +22,7 @@ describe('summarizeHome', () => {
     expect(summary.emptyReason).toBeNull();
   });
 
-  it('reports exactly the counts core\'s session builder returns', () => {
+  it("reports exactly the counts core's session builder returns", () => {
     const content = kanjiCards(30);
     const userCards = [
       ...overdueStates(kanjiCards(3), NOW),
@@ -33,13 +33,22 @@ describe('summarizeHome', () => {
   });
 
   it('limits new cards to the daily cap', () => {
-    const summary = summarizeHome({ ...base, newPerDay: 5, content: kanjiCards(30), userCards: [] });
+    const summary = summarizeHome({
+      ...base,
+      newPerDay: 5,
+      content: kanjiCards(30),
+      userCards: [],
+    });
     expect(summary.counts.newCards).toBe(5);
   });
 
   it('counts due reviews', () => {
     const cards = kanjiCards(3);
-    const summary = summarizeHome({ ...base, content: cards, userCards: overdueStates(cards, NOW) });
+    const summary = summarizeHome({
+      ...base,
+      content: cards,
+      userCards: overdueStates(cards, NOW),
+    });
     expect(summary.counts.due).toBe(3);
   });
 
