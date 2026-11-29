@@ -5,6 +5,7 @@ import HomePage from '@/pages/Home';
 import LoginPage from '@/pages/Login';
 import RegisterPage from '@/pages/Register';
 import AppPage from '@/pages/App';
+import SessionPage from '@/pages/Session';
 import NotFoundPage from '@/pages/NotFound';
 import { RequireAuth } from './components/auth/RequireAuth';
 
@@ -18,6 +19,7 @@ export default function App() {
         <Route path="/register" element={<RegisterPage />} />
         <Route element={<RequireAuth />}>
           <Route path="/app" element={<AppPage />} />
+          <Route path="/app/session" element={<SessionPage />} />
         </Route>
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

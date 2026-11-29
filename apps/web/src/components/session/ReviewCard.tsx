@@ -1,0 +1,361 @@
+import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Check, X } from 'lucide-react';
+import { checkReading, type RunnerState } from '@hanji/core';
+import { Rating, type CardDto } from '@hanji/schemas';
+import { Button } from '@/components/ui/Button';
+import { Input } from '@/components/ui/Input';
+import { Label } from '@/components/ui/Label';
+import { hintEliminated, type ChoiceSet } from '@/lib/session/choices';
+
+type Runner = Extract<RunnerState, { state: 'answering' | 'feedback' }>;
+
+export type ReviewCardProps = {
+  card: CardDto;
+  runner: Runner;
+  /** Null when the card is answered by typing. */
+  choices: ChoiceSet | null;
+  onAnswer: (correct: boolean) => void;
+  onHint: () => void;
+  onEasy: () => void;
+  onContinue: () => void;
+};
+
+const OPTION_CLASS = 'h-auto min-h-14 w-full justify-start gap-3 py-3 text-left whitespace-normal';
+
+/**
+ * One card: the prompt, the answer controls, then feedback.
+ *
+ * The parent gives each presentation its own `key`, so what the learner picked
+ * or typed is local here and starts empty for every card.
+ */
+export function ReviewCard({
+  card,
+  runner,
+  choices,
+  onAnswer,
+  onHint,
+  onEasy,
+  onContinue,
+}: ReviewCardProps) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const [typed, setTyped] = useState('');
+  const answerRef = useRef<HTMLElement | null>(null);
+  const continueRef = useRef<HTMLButtonElement>(null);
+
+  const feedback = runner.state === 'feedback';
+  const hintUsed = feedback ? runner.event.hintUsed : runner.hintUsed;
+  const rating = feedback ? runner.event.rating : null;
+  const eliminated = choices && hintUsed ? hintEliminated(choices) : null;
+
+  // New card: focus the input or the first option. After an answer: focus Continue.
+  useEffect(() => {
+    if (feedback) continueRef.current?.focus();
+    else answerRef.current?.focus();
+  }, [feedback]);
+
+  // The Hint button disappears once used, so keep focus on the answer controls.
+  useEffect(() => {
+    if (hintUsed && !feedback) answerRef.current?.focus();
+  }, [hintUsed, feedback]);
+
+  // Easy removes the button that had focus, so hand focus back to Continue.
+  useEffect(() => {
+    if (rating === Rating.Easy) continueRef.current?.focus();
+  }, [rating]);
+
+  // Desktop extra: number keys pick an option.
+  useEffect(() => {
+    if (feedback || !choices) return;
+    const options = choices.options;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) {
+        return;
+      }
+      const option = options[Number(event.key) - 1];
+      if (!option || eliminated?.has(option.id)) return;
+      setPicked(option.id);
+      onAnswer(option.id === choices.correctId);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [feedback, choices, eliminated, onAnswer]);
+
+  const easyAllowed =
+    feedback && runner.event.correct && !runner.event.hintUsed && rating !== Rating.Easy;
+
+  function choose(id: string) {
+    if (!choices) return;
+    setPicked(id);
+    onAnswer(id === choices.correctId);
+  }
+
+  function submitTyped(event: FormEvent) {
+    event.preventDefault();
+    if (!card.entry || typed.trim() === '') return;
+    onAnswer(checkReading(typed, card.entry.reading));
+  }
+
+  return (
+    <div>
+      <section aria-labelledby="question" className="border-t py-8">
+        <p id="question" className="text-sm text-muted-foreground">
+          {questionFor(card, choices !== null)}
+        </p>
+        <Prompt card={card} />
+      </section>
+
+      {!feedback && choices && (
+        <div role="group" aria-labelledby="question" className="flex flex-col gap-3">
+          {choices.options.map((option, index) => {
+            const removed = eliminated?.has(option.id) ?? false;
+            const firstOpen = choices.options.findIndex((o) => !eliminated?.has(o.id)) === index;
+            return (
+              <Button
+                key={option.id}
+                ref={
+                  firstOpen
+                    ? (node: HTMLButtonElement | null) => {
+                        answerRef.current = node;
+                      }
+                    : undefined
+                }
+                variant="outline"
+                size="xl"
+                className={OPTION_CLASS}
+                disabled={removed}
+                lang={card.kind === 'production' ? 'ja' : undefined}
+                onClick={() => choose(option.id)}
+              >
+                <span
+                  aria-hidden="true"
+                  className="w-4 text-sm text-muted-foreground tabular-nums pointer-coarse:hidden"
+                >
+                  {index + 1}
+                </span>
+                <span className={removed ? 'line-through' : undefined}>{option.label}</span>
+              </Button>
+            );
+          })}
+        </div>
+      )}
+
+      {!feedback && !choices && (
+        <form onSubmit={submitTyped} className="flex flex-col gap-3">
+          <Label htmlFor="reading" className="text-muted-foreground">
+            Reading in kana or romaji
+          </Label>
+          <Input
+            id="reading"
+            ref={(node: HTMLInputElement | null) => {
+              answerRef.current = node;
+            }}
+            value={typed}
+            onChange={(event) => setTyped(event.target.value)}
+            className="h-12 text-lg md:text-lg"
+            autoComplete="off"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="done"
+          />
+          <Button
+            type="submit"
+            size="xl"
+            className="min-h-12 w-full"
+            disabled={typed.trim() === ''}
+          >
+            Check
+          </Button>
+          <Button
+            type="button"
+            variant="ghost"
+            size="xl"
+            className="min-h-12 w-full"
+            onClick={() => onAnswer(false)}
+          >
+            I don't know
+          </Button>
+        </form>
+      )}
+
+      {!feedback && (
+        <div className="mt-2">
+          {hintUsed && !choices && card.entry ? (
+            <p role="status" className="py-3 text-sm text-muted-foreground">
+              Starts with{' '}
+              <span lang="ja" className="text-base text-foreground">
+                {Array.from(card.entry.reading)[0]}
+              </span>
+              . This card will count as Hard.
+            </p>
+          ) : hintUsed ? (
+            <p role="status" className="py-3 text-sm text-muted-foreground">
+              Two wrong options removed. This card will count as Hard.
+            </p>
+          ) : (
+            <Button
+              variant="ghost"
+              className="min-h-11 px-3 text-muted-foreground"
+              onClick={onHint}
+            >
+              Hint
+              <span className="font-normal"> (counts as Hard)</span>
+            </Button>
+          )}
+        </div>
+      )}
+
+      {/* Always mounted, so a screen reader announces the result when it appears. */}
+      <div role="status" aria-live="polite">
+        {feedback && (
+          <FeedbackBody
+            card={card}
+            runner={runner}
+            choices={choices}
+            picked={picked}
+            typed={typed}
+          />
+        )}
+      </div>
+
+      {feedback && (
+        <div className="mt-6 flex flex-col gap-3">
+          <Button ref={continueRef} size="xl" className="min-h-12 w-full" onClick={onContinue}>
+            Continue
+          </Button>
+          {easyAllowed && (
+            <Button variant="outline" size="xl" className="min-h-12 w-full" onClick={onEasy}>
+              Easy
+              <span className="font-normal text-muted-foreground"> (see it less often)</span>
+            </Button>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function questionFor(card: CardDto, hasChoices: boolean): string {
+  if (card.kind === 'kanji') return 'What does this kanji mean?';
+  if (card.kind === 'production') return hasChoices ? 'Pick the reading' : 'Type the reading';
+  return 'What does this mean?';
+}
+
+function Prompt({ card }: { card: CardDto }) {
+  if (card.kind === 'kanji' && card.kanji) {
+    return (
+      <p lang="ja" className="mt-4 text-7xl leading-tight font-light">
+        {card.kanji.glyph}
+      </p>
+    );
+  }
+  if (card.kind === 'production' && card.entry) {
+    return (
+      <p className="mt-4 text-3xl leading-tight font-light">
+        {card.entry.gloss.join(', ')}
+        <span className="ml-3 text-sm text-muted-foreground">{card.entry.pos}</span>
+      </p>
+    );
+  }
+  return (
+    <p lang="ja" className="mt-4 text-5xl leading-tight font-light">
+      {card.entry?.script}
+    </p>
+  );
+}
+
+function FeedbackBody({
+  card,
+  runner,
+  choices,
+  picked,
+  typed,
+}: {
+  card: CardDto;
+  runner: Extract<RunnerState, { state: 'feedback' }>;
+  choices: ChoiceSet | null;
+  picked: string | null;
+  typed: string;
+}) {
+  const correct = runner.event.correct;
+  return (
+    <div className="mt-6 border-t pt-6">
+      <p className={correct ? 'text-lg font-medium' : 'text-lg font-medium text-destructive'}>
+        {correct ? 'Correct' : 'Not quite'}
+      </p>
+
+      {choices && (
+        <ul aria-label="Options" className="mt-4 flex flex-col gap-2">
+          {choices.options.map((option) => {
+            const isAnswer = option.id === choices.correctId;
+            const isPicked = option.id === picked;
+            return (
+              <li
+                key={option.id}
+                lang={card.kind === 'production' ? 'ja' : undefined}
+                className={`flex min-h-12 items-center gap-3 rounded-lg border px-3 py-2 text-base ${
+                  isAnswer ? 'border-foreground' : 'text-muted-foreground'
+                }`}
+              >
+                {isAnswer ? (
+                  <Check aria-hidden="true" className="size-4 shrink-0" />
+                ) : isPicked ? (
+                  <X aria-hidden="true" className="size-4 shrink-0" />
+                ) : (
+                  <span aria-hidden="true" className="size-4 shrink-0" />
+                )}
+                <span className="min-w-0 flex-1">{option.label}</span>
+                {isAnswer && <span className="sr-only">Correct answer</span>}
+                {isPicked && !isAnswer && <span className="sr-only">Your answer</span>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
+      {!choices && typed.trim() !== '' && !correct && (
+        <p className="mt-3 text-sm text-muted-foreground">
+          You typed <span lang="ja">{typed.trim()}</span>
+        </p>
+      )}
+
+      <Answer card={card} hasChoices={choices !== null} />
+    </div>
+  );
+}
+
+/**
+ * What the learner has not already seen on screen. The prompt shows the card's
+ * own question, and the options list shows the meaning or reading, so this
+ * adds only the remaining facts.
+ */
+function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
+  const rows: [string, string, boolean][] = [];
+
+  if (card.kind === 'recognition' && card.entry) {
+    rows.push(['Reading', card.entry.reading, true]);
+  } else if (card.kind === 'production' && card.entry) {
+    rows.push(['Word', card.entry.script, true]);
+    if (!hasChoices) rows.push(['Reading', card.entry.reading, true]);
+  } else if (card.kanji) {
+    const { onReadings, kunReadings } = card.kanji;
+    if (onReadings.length) rows.push(['On reading', onReadings.join('、'), true]);
+    if (kunReadings.length) rows.push(['Kun reading', kunReadings.join('、'), true]);
+  }
+
+  if (rows.length === 0) return null;
+
+  return (
+    <dl className="mt-4 border-t">
+      {rows.map(([term, value, japanese]) => (
+        <div key={term} className="flex items-baseline justify-between gap-4 border-b py-3">
+          <dt className="text-sm text-muted-foreground">{term}</dt>
+          <dd lang={japanese ? 'ja' : undefined} className="text-right text-base">
+            {value}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
