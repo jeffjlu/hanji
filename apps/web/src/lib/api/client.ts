@@ -1,14 +1,23 @@
 import {
   currentUserResponseSchema,
+  manifestSchema,
   problemDetailsSchema,
+  syncResponseSchema,
+  unitContentSchema,
+  type CurrentUserResponse,
   type LoginRequest,
   type RegisterRequest,
-  type CurrentUserResponse,
+  type SyncRequest,
+  type SyncResponse,
 } from '@hanji/schemas';
+import type { z } from 'zod';
 
 import { ApiError, ApiResponseError, NetworkError, problemToFieldErrors } from './errors';
 
 const API_BASE = '/api/v1';
+
+export type Manifest = z.infer<typeof manifestSchema>;
+export type UnitContent = z.infer<typeof unitContentSchema>;
 
 type RequestOptions = {
   method: 'GET' | 'POST';
@@ -58,6 +67,34 @@ async function request(path: string, options: RequestOptions): Promise<Response>
   }
 
   return response;
+}
+
+/**
+ * Requests an endpoint and validates the JSON body against a schema.
+ * A body that is not JSON, or does not match, is an ApiResponseError.
+ */
+async function requestParsed<S extends z.ZodType>(
+  path: string,
+  options: RequestOptions,
+  schema: S
+): Promise<z.output<S>> {
+  const response = await request(path, options);
+
+  let body: unknown;
+
+  try {
+    body = await response.json();
+  } catch {
+    throw new ApiResponseError();
+  }
+
+  const parsed = schema.safeParse(body);
+
+  if (!parsed.success) {
+    throw new ApiResponseError();
+  }
+
+  return parsed.data;
 }
 
 /**
@@ -111,4 +148,26 @@ export async function logout(): Promise<void> {
   await request('/auth/logout', {
     method: 'POST',
   });
+}
+
+/** GET /content/manifest: content version and the unit list with card counts. */
+export function getManifest(): Promise<Manifest> {
+  return requestParsed('/content/manifest', { method: 'GET' }, manifestSchema);
+}
+
+/** GET /content/units/:id: one unit with every card and its entry or kanji. */
+export function getUnit(unitId: string): Promise<UnitContent> {
+  return requestParsed(
+    `/content/units/${encodeURIComponent(unitId)}`,
+    { method: 'GET' },
+    unitContentSchema
+  );
+}
+
+/**
+ * POST /sync. With `sinceSeq: 0` and no events this is the full card-state pull.
+ * The server stays authoritative: callers merge the response, never recompute it.
+ */
+export function sync(input: SyncRequest): Promise<SyncResponse> {
+  return requestParsed('/sync', { method: 'POST', body: input }, syncResponseSchema);
 }
