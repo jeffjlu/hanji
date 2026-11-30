@@ -34,3 +34,9 @@ execFileSync('pnpm', ['db:migrate'], {
   stdio: 'inherit',
   env: { ...process.env, DATABASE_URL: E2E_DATABASE_URL },
 });
+
+// The session test needs real cards, so load the seed into the fresh database.
+execFileSync('pnpm', ['db:seed'], {
+  stdio: 'inherit',
+  env: { ...process.env, DATABASE_URL: E2E_DATABASE_URL },
+});
