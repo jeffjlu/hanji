@@ -2,7 +2,7 @@
 
 Architecture and product decision records for Hanji, written in the team's own words.
 
-Each record is numbered `NNNN-slug.md` and explains one choice, the alternatives considered, and why the option was taken. Decision records are added as the project progresses (see `plan-revised.md`, section "Portfolio polish").
+Each record is numbered `NNNN-slug.md` and explains one choice, the alternatives considered, and why the option was taken. Decision records are added as the project progresses.
 
 ## Records
 
@@ -10,3 +10,6 @@ Each record is numbered `NNNN-slug.md` and explains one choice, the alternatives
 - `0002-auth-and-single-origin.md` — session design, invite-only registration, Origin check, single-origin deployment (accepted)
 - `0003-postgres-18.md` — PostgreSQL 18 for the local database (accepted)
 - `0004-fsrs.md` — FSRS v6 (ts-fsrs 6.0.0) (accepted)
+- `0005-event-sourced-review-log.md` — append-only review log as the source of truth (accepted)
+- `0006-fsrs-determinism.md` — exact pin, no fuzz, per-event retention and time zone, sort order, golden fixture (accepted)
+- `0007-per-user-sync-sequence.md` — per-user sequence under a row lock (accepted)
