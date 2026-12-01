@@ -12,6 +12,12 @@ pnpm install
 pnpm test
 ```
 
+### Run tests with the core coverage gate
+```bash
+pnpm test:coverage
+```
+`packages/core` must stay at or above 90% line coverage.
+
 ### Run linting
 ```bash
 pnpm lint
@@ -60,6 +66,7 @@ pnpm dev
 ```bash
 pnpm e2e
 ```
+`e2e/prepare-db.ts` drops and recreates `hanji_e2e`, migrates it and runs `pnpm db:seed`. In CI, set `CI` and `E2E_DATABASE_URL` and the script skips Docker.
 
 ### Formatting
 ```bash
@@ -88,3 +95,11 @@ pnpm format:check
 
 - Commit messages follow Conventional Commits
 - Branch protection requires CI to pass before merge
+
+## Phase 1 conventions
+
+- All scheduling and progression logic lives in `packages/core`. Apps call it; they never compute due dates, caps or ratings.
+- Core must not read the clock or randomness. Pass an instant, an id generator or a seeded RNG in.
+- `review_event` is append-only; derived state is replayed from it. The server never trusts client-computed card state. See `docs/decisions/0005`, `0006` and `0007`.
+- The review outbox (`apps/web/src/lib/session`) is in memory in Phase 1. Easy amends the event of a card still in feedback, so a flusher must never send that event.
+- Decision records are numbered in order; check `docs/decisions/README.md` for the next number.

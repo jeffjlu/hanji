@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/jeffjlu/hanji/actions/workflows/ci.yml/badge.svg)](https://github.com/jeffjlu/hanji/actions/workflows/ci.yml)
 
-Hanji is an evidence-based Chinese and Japanese learning app for English-speaking adults preparing for a trip. It combines spaced retrieval practice (FSRS), frequency-ordered vocabulary, graded reading and listening input, and tone/pitch-accent ear training, with a game layer (XP, levels, a skill map) computed from measured memory strength. It's a work in progress — Phase 0 (foundations: monorepo, CI, local database, auth, health check, web shell) is in progress and none of the plan's features are deployed yet.
+Hanji is an evidence-based Chinese and Japanese learning app for English-speaking adults preparing for a trip. It combines spaced retrieval practice (FSRS), frequency-ordered vocabulary, graded reading and listening input, and tone/pitch-accent ear training, with a game layer (XP, levels, a skill map) computed from measured memory strength. It's a work in progress. Phase 1 (the online core loop) is built and nothing is deployed yet.
 
 ## Status
 
-Phase 0 in progress. Not deployed.
+Phase 1 (core loop, online) is complete: a learner can sign in, start a review session on the seeded cards, and have the card states saved. Offline use, audio, XP, levels, streaks and the reader are later phases. Not deployed.
 
 ## Architecture
 
@@ -28,8 +28,11 @@ pnpm install
 cp .env.example .env
 pnpm db:up
 pnpm db:migrate
+pnpm db:seed
 pnpm dev
 ```
+
+`pnpm db:seed` loads the hand-written starter set (about 30 cards). It is safe to run again: ids and the content version only change when the seed changes.
 
 ### What to expect
 
@@ -42,7 +45,8 @@ Registration is invite-only: you need the `REGISTRATION_CODE` from `.env` to cre
 ## Testing
 
 ```bash
-pnpm test          # unit tests (vitest)
+pnpm test          # unit and web component tests (vitest)
+pnpm test:coverage # same, with the 90% line-coverage gate on packages/core
 ```
 
 Unit tests run without Docker. Integration tests (`**/*.int.test.ts`) spin up a throwaway PostgreSQL database per run using Testcontainers (`postgres:18-alpine`), so they need Docker. `pnpm test` runs unit and integration tests together.
@@ -52,6 +56,8 @@ End-to-end tests use Playwright:
 ```bash
 pnpm e2e           # Playwright end-to-end tests
 ```
+
+`pnpm e2e` recreates the `hanji_e2e` database, applies migrations and loads the seed, then starts the API and web servers. The session test registers a user, completes a session (answering one card wrong to see it return), checks the Home counts after a reload, and pulls the card states from `/sync`.
 
 ## Local database
 
@@ -147,6 +153,6 @@ pnpm db:generate
 # Apply pending migrations
 pnpm db:migrate
 
-# Seed database (placeholder in Phase 0)
+# Validate and load the starter content (idempotent)
 pnpm db:seed
 ```
