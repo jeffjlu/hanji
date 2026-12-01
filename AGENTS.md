@@ -103,3 +103,7 @@ pnpm format:check
 - `review_event` is append-only; derived state is replayed from it. The server never trusts client-computed card state. See `docs/decisions/0005`, `0006` and `0007`.
 - The review outbox (`apps/web/src/lib/session`) is in memory in Phase 1. Easy amends the event of a card still in feedback, so a flusher must never send that event.
 - Decision records are numbered in order; check `docs/decisions/README.md` for the next number.
+
+## Phase 2 conventions
+
+- Components use @/lib/store, never Dexie tables
