@@ -24,6 +24,7 @@ export default defineConfig({
           name: 'web',
           include: ['apps/web/**/*.test.{ts,tsx}'],
           environment: 'jsdom',
+          setupFiles: ['./apps/web/src/lib/testing/setup-indexeddb.ts'],
         },
         resolve: {
           alias: {
