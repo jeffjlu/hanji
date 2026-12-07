@@ -56,14 +56,15 @@ export type SessionSummary = {
 
 export function createSession(
   queue: readonly QueueItem[],
-  initialStates: ReadonlyMap<string, CardState>
+  initialStates: ReadonlyMap<string, CardState>,
+  responseHistory: SessionState['responseMs'] = {}
 ): SessionState {
   return {
     queue,
     cardStates: new Map(initialStates),
     runner: null,
     events: [],
-    responseMs: {},
+    responseMs: { ...responseHistory },
     stats: { presented: 0, correct: 0, newIntroduced: 0 },
     status: 'idle',
   };
