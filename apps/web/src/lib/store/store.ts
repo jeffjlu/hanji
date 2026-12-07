@@ -1,5 +1,7 @@
 import { type ContentDownload, contentRepo, type ContentSnapshot } from './content-repo';
+import { type UserCardState } from '@hanji/schemas';
 import { HanjiDb, type MetaKey, type MetaValues } from './db';
+import { userCardsRepo, type MergeResult, type ServerStates } from './user-cards-repo';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const LEGACY_DEVICE_KEY = 'hanji.deviceId'; // Phase 1's localStorage key
@@ -14,6 +16,9 @@ export type Store = {
   setMeta<K extends MetaKey>(key: K, value: MetaValues[K]): Promise<void>;
   replaceContent(download: ContentDownload): Promise<void>;
   readContent(): Promise<ContentSnapshot | undefined>;
+  readUserCards(): Promise<UserCardState[]>;
+  dirtyCardsWithoutPending(): Promise<string[]>;
+  applyServerStates(response: ServerStates, options?: { fullPull?: boolean }): Promise<MergeResult>;
   close(): void;
 };
 
@@ -40,6 +45,7 @@ export async function openStore(userId: string): Promise<Store> {
     userId,
     durable,
     ...contentRepo(db),
+    ...userCardsRepo(db),
     async deviceId() {
       return (await db.meta.get('deviceId'))!.value as string;
     },

@@ -7,3 +7,4 @@ export * from './distractors/choices.js';
 export * from './runner/index.js';
 export * from './session/build-session.js';
 export * from './constants.js';
+export * from './sync/merge.js';
