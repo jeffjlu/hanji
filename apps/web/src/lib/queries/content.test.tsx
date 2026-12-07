@@ -13,12 +13,17 @@ const mocked = vi.mocked(api);
 const unit = unitOf(1, kanjiCards(3));
 
 const serve = () => {
-  mocked.getManifest.mockResolvedValue({ contentVersion: 'v1', units: [{ ...unit.unit, cardCount: 3 }] });
+  mocked.getManifest.mockResolvedValue({
+    contentVersion: 'v1',
+    units: [{ ...unit.unit, cardCount: 3 }],
+  });
   mocked.getUnit.mockResolvedValue(unit);
 };
-const wrapperFor = (userId: string) => ({ children }: { children: ReactNode }) => (
-  <StoreProvider userId={userId}>{children}</StoreProvider>
-);
+const wrapperFor =
+  (userId: string) =>
+  ({ children }: { children: ReactNode }) => (
+    <StoreProvider userId={userId}>{children}</StoreProvider>
+  );
 
 beforeEach(() => vi.resetAllMocks());
 afterEach(cleanup);
