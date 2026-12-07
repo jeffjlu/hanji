@@ -5,6 +5,7 @@ import { MemoryRouter, Route, Routes } from 'react-router';
 import type { CardDto, SyncRequest, SyncResponse, UserCardState } from '@hanji/schemas';
 import * as api from '@/lib/api/client';
 import { cardStatesQueryKey, type CardStateCache } from '@/lib/queries/card-states';
+import { StoreProvider } from '@/lib/store/store-context';
 import { DAY, kanjiCards, unitOf, userCardState, wordCards } from '@/test/fixtures';
 import SessionPage from './Session';
 
@@ -49,12 +50,14 @@ function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
   const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   render(
     <QueryClientProvider client={queryClient}>
-      <MemoryRouter initialEntries={['/app/session']}>
-        <Routes>
-          <Route path="/app/session" element={<SessionPage />} />
-          <Route path="/app" element={<p>Home screen</p>} />
-        </Routes>
-      </MemoryRouter>
+      <StoreProvider userId={crypto.randomUUID()}>
+        <MemoryRouter initialEntries={['/app/session']}>
+          <Routes>
+            <Route path="/app/session" element={<SessionPage />} />
+            <Route path="/app" element={<p>Home screen</p>} />
+          </Routes>
+        </MemoryRouter>
+      </StoreProvider>
     </QueryClientProvider>
   );
   return { queryClient };
@@ -453,9 +456,11 @@ describe('review session screen', () => {
       const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
       render(
         <QueryClientProvider client={queryClient}>
-          <MemoryRouter>
-            <SessionPage />
-          </MemoryRouter>
+          <StoreProvider userId={crypto.randomUUID()}>
+            <MemoryRouter>
+              <SessionPage />
+            </MemoryRouter>
+          </StoreProvider>
         </QueryClientProvider>
       );
 
@@ -464,18 +469,20 @@ describe('review session screen', () => {
       expect(within(alert).getByRole('button', { name: 'Try again' })).toBeTruthy();
     });
 
-    it('shows a loading state first', () => {
+    it('shows a loading state first', async () => {
       mocked.getManifest.mockReturnValue(new Promise(() => {}));
       mocked.sync.mockReturnValue(new Promise(() => {}));
       const queryClient = new QueryClient();
       render(
         <QueryClientProvider client={queryClient}>
-          <MemoryRouter>
-            <SessionPage />
-          </MemoryRouter>
+          <StoreProvider userId={crypto.randomUUID()}>
+            <MemoryRouter>
+              <SessionPage />
+            </MemoryRouter>
+          </StoreProvider>
         </QueryClientProvider>
       );
-      expect(screen.getByText('Loading your session')).toBeTruthy();
+      await screen.findByText('Loading your session');
     });
   });
 });
