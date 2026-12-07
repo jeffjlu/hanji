@@ -1,3 +1,4 @@
+import { type ContentDownload, contentRepo, type ContentSnapshot } from './content-repo';
 import { HanjiDb, type MetaKey, type MetaValues } from './db';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -11,6 +12,8 @@ export type Store = {
   deviceId(): Promise<string>;
   getMeta<K extends MetaKey>(key: K): Promise<MetaValues[K] | undefined>;
   setMeta<K extends MetaKey>(key: K, value: MetaValues[K]): Promise<void>;
+  replaceContent(download: ContentDownload): Promise<void>;
+  readContent(): Promise<ContentSnapshot | undefined>;
   close(): void;
 };
 
@@ -36,6 +39,7 @@ export async function openStore(userId: string): Promise<Store> {
   return {
     userId,
     durable,
+    ...contentRepo(db),
     async deviceId() {
       return (await db.meta.get('deviceId'))!.value as string;
     },

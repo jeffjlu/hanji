@@ -1,5 +1,6 @@
 import { Navigate, Outlet } from 'react-router';
 import { useCurrentUser } from '@/lib/queries/auth';
+import { StoreProvider } from '@/lib/store/store-context';
 
 export function RequireAuth() {
   const { data: user, isPending, isError } = useCurrentUser();
@@ -12,5 +13,9 @@ export function RequireAuth() {
     return <Navigate to="/login" replace />;
   }
 
-  return <Outlet />;
+  return (
+    <StoreProvider key={user.id} userId={user.id}>
+      <Outlet />
+    </StoreProvider>
+  );
 }
