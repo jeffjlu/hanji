@@ -75,6 +75,11 @@ function setCoarsePointer(coarse: boolean) {
   );
 }
 
+async function continueToNext() {
+  fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+  await waitFor(() => expect(screen.queryByRole('button', { name: 'Continue' })).toBeNull());
+}
+
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
@@ -294,7 +299,7 @@ describe('review session screen', () => {
       fireEvent.click(screen.getByRole('button', { name: /Hint/ }));
       clickOption(kanjiGloss());
       await screen.findByText('Correct');
-      fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+      await continueToNext();
       // One card, but a Hard answer is due again soon, so it comes back.
       await waitForCard();
       fireEvent.click(screen.getByRole('button', { name: 'End session' }));
@@ -313,12 +318,14 @@ describe('review session screen', () => {
         await waitForCard();
         clickOption(kanjiGloss());
         fireEvent.click(await screen.findByRole('button', { name: /Easy/ }));
+        await waitFor(() => expect(screen.queryByRole('button', { name: /Easy/ })).toBeNull());
+        expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continue' }));
         // Focus goes back to Continue once Easy has removed its own button.
         await waitFor(() =>
           expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continue' }))
         );
         expect(screen.queryByRole('button', { name: /Easy/ })).toBeNull();
-        fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+        await continueToNext();
       }
 
       await screen.findByText('Session complete');
@@ -340,7 +347,7 @@ describe('review session screen', () => {
         const wrong = failed === null;
         if (wrong) failed = glyph;
         await answerChoice(kanjiGloss, !wrong);
-        fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+        await continueToNext();
       }
 
       await screen.findByText('Session complete');
@@ -356,7 +363,7 @@ describe('review session screen', () => {
         await Promise.race([waitForCard(), screen.findByText('Session complete')]);
         if (screen.queryByText('Session complete')) break;
         await answerChoice(kanjiGloss, true);
-        fireEvent.click(screen.getByRole('button', { name: 'Continue' }));
+        await continueToNext();
       }
       await screen.findByText('Session complete');
     }

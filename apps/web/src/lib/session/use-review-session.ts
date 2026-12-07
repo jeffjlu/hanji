@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   advance,
-  draftEvent,
   summarize,
   type SessionAction,
   type SessionDeps,
@@ -9,8 +8,8 @@ import {
   type SessionSummary,
 } from '@hanji/core';
 import type { SyncRequest, SyncResponse } from '@hanji/schemas';
+import type { Outbox } from '@/lib/store';
 import { flushOutbox } from './flush-outbox';
-import { createOutbox } from './outbox';
 
 export type SyncState =
   | { status: 'idle' }
@@ -21,6 +20,7 @@ export type SyncState =
 export type ReviewSessionOptions = {
   initial: SessionState;
   deps: SessionDeps;
+  outbox: Outbox;
   deviceId: string;
   send: (request: SyncRequest) => Promise<SyncResponse>;
   getSinceSeq: () => number;
@@ -34,29 +34,36 @@ export type ReviewSession = {
   done: boolean;
   summary: SessionSummary;
   sync: SyncState;
-  /** Reviews written but not yet acknowledged by the server. */
+  /** Reviews the server has not answered for yet, drafts included. */
   pending: number;
+  /** Why the last review could not be stored on this device. The card has not advanced. */
+  saveError: string | null;
   act: (action: SessionAction) => void;
   endEarly: () => void;
+  retrySave: () => void;
   retrySync: () => void;
 };
 
+const feedbackOf = (session: SessionState) =>
+  session.runner?.state === 'feedback' ? session.runner : null;
+
 /**
- * Drives a review session: runs core's session state machine, keeps every
- * review event in an in-memory outbox, and syncs once the session is over.
+ * Drives a review session: runs core's session state machine, stores every
+ * review in the durable outbox, and syncs once the session is over.
  *
- * Actions are applied in the event handler, not in a reducer, because the
- * clock and the event-id generator are not pure and React may call reducers
- * twice. The outbox follows the state machine:
- * - entering feedback adds the card's event (exactly one per card shown),
- * - Easy amends that event instead of adding a second one,
- * - nothing is sent until the session is over, so a card still in feedback is never flushed.
+ * Actions are applied in an event handler, not a reducer, because the clock and
+ * the event-id generator are not pure. A review is written before the card moves
+ * on, so the learner never sees feedback for an answer that was not saved:
+ * - entering feedback commits the event as a draft, with the card's new state,
+ * - Easy amends that draft instead of adding a second event,
+ * - Continue (or End session) finalizes it, and only then can it be sent.
+ * While a write is in flight, further taps are ignored, so a double tap cannot
+ * become a second review. A failed write leaves the card where it was.
  */
 export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
   const latest = useRef(options);
   latest.current = options;
 
-  const [outbox] = useState(createOutbox);
   const [session, setSession] = useState(() =>
     advance(options.initial, { type: 'begin' }, options.deps)
   );
@@ -64,14 +71,33 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
   const [ended, setEnded] = useState(false);
   const [sync, setSync] = useState<SyncState>({ status: 'idle' });
   const [pending, setPending] = useState(0);
+  const [saveFailure, setSaveFailure] = useState<{
+    message: string;
+    action: SessionAction;
+  } | null>(null);
   const flushing = useRef(false);
+  const inFlight = useRef<Promise<unknown> | null>(null);
+
+  // Reviews left unsent by an earlier session count too.
+  useEffect(() => {
+    let cancelled = false;
+    latest.current.outbox.pendingCount().then(
+      (count) => {
+        if (!cancelled) setPending(count);
+      },
+      () => {}
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const runSync = useCallback(async () => {
     if (flushing.current) return;
     flushing.current = true;
     setSync({ status: 'syncing' });
     try {
-      const { deviceId, send, getSinceSeq, onResponse } = latest.current;
+      const { outbox, deviceId, send, getSinceSeq, onResponse } = latest.current;
       const { rejected } = await flushOutbox({ outbox, deviceId, send, getSinceSeq, onResponse });
       setSync({ status: 'synced', rejected: rejected.length });
     } catch (error) {
@@ -81,36 +107,85 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
       });
     } finally {
       flushing.current = false;
-      setPending(outbox.pending().length);
+      try {
+        setPending(await latest.current.outbox.pendingCount());
+      } catch {
+        /* keep the last known count */
+      }
     }
-  }, [outbox]);
+  }, []);
 
-  const act = useCallback(
-    (action: SessionAction) => {
+  /** Returns false when the review could not be stored. */
+  const apply = useCallback(
+    async (action: SessionAction): Promise<boolean> => {
       const previous = current.current;
       const next = advance(previous, action, latest.current.deps);
-      if (next === previous) return;
+      if (next === previous) return true;
+
+      const { outbox } = latest.current;
+      const before = feedbackOf(previous);
+      const after = feedbackOf(next);
+      const write =
+        after && (!before || after.event !== before.event)
+          ? () => outbox.commit(after.event, after.next)
+          : before && !after
+            ? () => outbox.finalize(before.event.id, before.card.kind)
+            : null; // a hint changes nothing worth storing
+
+      let count: number | undefined;
+      if (write) {
+        try {
+          await write();
+          count = await outbox.pendingCount();
+        } catch (error) {
+          setSaveFailure({
+            message: error instanceof Error ? error.message : 'Storage failed.',
+            action,
+          });
+          return false;
+        }
+      }
 
       current.current = next;
       setSession(next);
-
-      const before = draftEvent(previous);
-      const draft = draftEvent(next);
-      if (draft && !before) outbox.add(draft);
-      else if (draft && before && draft !== before) outbox.amend(draft);
-      setPending(outbox.pending().length);
-
+      if (count !== undefined) setPending(count);
+      setSaveFailure(null);
       if (next.status === 'finished') void runSync();
+      return true;
     },
-    [outbox, runSync]
+    [runSync]
+  );
+
+  const act = useCallback(
+    (action: SessionAction) => {
+      if (inFlight.current) return;
+      const p: Promise<unknown> = apply(action).finally(() => {
+        if (inFlight.current === p) inFlight.current = null;
+      });
+      inFlight.current = p;
+    },
+    [apply]
   );
 
   const endEarly = useCallback(() => {
-    // A card in feedback already has its event: let it settle first.
-    if (current.current.runner?.state === 'feedback') act({ type: 'continue' });
-    setEnded(true);
-    void runSync();
-  }, [act, runSync]);
+    const finish = async () => {
+      await inFlight.current; // let a write in progress settle first
+      // A card in feedback already has a draft: finalize it before ending.
+      if (feedbackOf(current.current) && !(await apply({ type: 'continue' }))) return;
+      setEnded(true);
+      void runSync();
+    };
+    const p: Promise<unknown> = finish().finally(() => {
+      if (inFlight.current === p) inFlight.current = null;
+    });
+    inFlight.current = p;
+  }, [apply, runSync]);
+
+  const retrySave = useCallback(() => {
+    if (!saveFailure) return;
+    setSaveFailure(null);
+    act(saveFailure.action);
+  }, [saveFailure, act]);
 
   // Reviews that have not reached the server would be lost on reload or close.
   useEffect(() => {
@@ -129,8 +204,10 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     summary: summarize(session),
     sync,
     pending,
+    saveError: saveFailure?.message ?? null,
     act,
     endEarly,
+    retrySave,
     retrySync: () => void runSync(),
   };
 }
