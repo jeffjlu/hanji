@@ -553,6 +553,39 @@ describe('draftEvent', () => {
   });
 });
 
+describe('createSession: response history', () => {
+  const history = { recognition: [1000, 1000, 1000, 1000, 1000] };
+
+  /** Rating of a correct answer that takes `ms`, on a session seeded with `initial`. */
+  function ratingAfter(initial: Record<string, number[]>, ms: number) {
+    const clock = makeClock(NOW);
+    const d = { ...deps, now: clock.now };
+    let s = createSession([queueItem(cardA)], new Map(), initial);
+    s = advance(s, { type: 'begin' }, d);
+    clock.tick(ms);
+    s = advance(s, { type: 'submit', correct: true }, d);
+    return draftEvent(s)!.rating;
+  }
+
+  it('uses samples from earlier sessions for the slowness rule', () => {
+    expect(ratingAfter(history, 2001)).toBe(2); // median 1000, five samples: Hard
+    expect(ratingAfter({}, 2001)).toBe(3); // no samples: Good
+  });
+
+  it('keeps card kinds apart', () => {
+    expect(ratingAfter({ production: history.recognition }, 2001)).toBe(3);
+  });
+
+  it('does not mutate the history it is given', () => {
+    const copy = structuredClone(history);
+    let s = createSession([queueItem(cardA)], new Map(), history);
+    s = advance(s, { type: 'begin' }, deps);
+    s = advance(s, { type: 'submit', correct: true }, deps);
+    advance(s, { type: 'continue' }, deps);
+    expect(history).toEqual(copy);
+  });
+});
+
 function reviewCard(
   session: ReturnType<typeof createSession>,
   correct = true,

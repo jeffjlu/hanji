@@ -71,6 +71,13 @@ async function captureCounts(page: Page) {
   return { due, newCards, introducedToday: introduced };
 }
 
+/** Continue saves the review before the card moves on, so wait for that to finish. */
+async function continueToNext(page: Page) {
+  const next = page.getByRole('button', { name: 'Continue' });
+  await next.click();
+  await expect(next).toBeHidden();
+}
+
 test('a learner completes a session and the card state persists', async ({ page }) => {
   test.setTimeout(120_000);
   const email = `e2e-${crypto.randomUUID()}@example.com`;
@@ -99,17 +106,14 @@ test('a learner completes a session and the card state persists', async ({ page 
   let wrongCardReturned = false;
 
   for (let round = 0; round < 300; round++) {
-    if (await page.locator('h1:has-text("Session complete")').isVisible()) break;
+    const answerable = page
+      .getByRole('group') // choice cards
+      .or(page.getByLabel('Reading in kana or romaji')) // typed production cards
+      .or(page.getByText('Session complete'))
+      .first();
+    await expect(answerable).toBeVisible();
 
-    const continueButton = page.getByRole('button', { name: 'Continue' });
-    if (await continueButton.isVisible()) {
-      await continueButton.click();
-      await page
-        .locator('section[aria-labelledby="question"], h1:has-text("Session complete")')
-        .first()
-        .waitFor({ timeout: 5_000 });
-      continue;
-    }
+    if (await page.locator('h1:has-text("Session complete")').isVisible()) break;
 
     const section = page.locator('section[aria-labelledby="question"]');
     await expect(section).toBeVisible({ timeout: 5_000 });
@@ -147,6 +151,9 @@ test('a learner completes a session and the card state persists', async ({ page 
         );
       await page.getByRole('button', { name: target, exact: true }).click();
     }
+    const continueButton = page.getByRole('button', { name: 'Continue' });
+    await expect(continueButton).toBeVisible();
+    await continueToNext(page);
   }
 
   expect(await page.locator('h1:has-text("Session complete")').isVisible()).toBeTruthy();

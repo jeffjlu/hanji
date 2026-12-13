@@ -28,6 +28,7 @@ import { useReviewSession } from '@/lib/session/use-review-session';
 import { uuidv7 } from '@/lib/session/uuid7';
 import { useCoarsePointer } from '@/lib/useCoarsePointer';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { useStore } from '@/lib/store/store-context';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -40,13 +41,22 @@ export default function SessionPage() {
     queryFn: () => buildSchedulers([DEFAULT_RETENTION]),
     staleTime: Infinity,
   });
+  const store = useStore();
+  const history = useQuery({
+    queryKey: ['responseHistory', store.userId],
+    queryFn: () => store.outbox.responseHistory(),
+    staleTime: 0,
+    gcTime: 0, // always read fresh: a stale median would grade against old data
+    retry: false,
+  });
 
-  if (content.data && cardStates.data && schedulers.data) {
+  if (content.data && cardStates.data && schedulers.data && !history.isPending) {
     return (
       <SessionLoaded
         content={content.data}
         cardStates={cardStates.data}
         getScheduler={schedulers.data}
+        responseHistory={history.data ?? {}}
       />
     );
   }
@@ -103,10 +113,12 @@ function SessionLoaded({
   content,
   cardStates,
   getScheduler,
+  responseHistory,
 }: {
   content: ContentMap;
   cardStates: CardStateCache;
   getScheduler: SessionDeps['getScheduler'];
+  responseHistory: Readonly<Record<string, readonly number[]>>;
 }) {
   const [start] = useState(() => {
     const now = new Date();
@@ -120,6 +132,7 @@ function SessionLoaded({
       cards: content.cards,
       userCards,
       newPerDay: DEFAULT_NEW_PER_DAY,
+      responseHistory,
     });
     const empty =
       session.queue.length === 0
@@ -187,10 +200,12 @@ function ActiveSession({
     }),
     [tz, getScheduler]
   );
+  const { outbox } = useStore();
 
   const review = useReviewSession({
     initial,
     deps,
+    outbox,
     deviceId: getDeviceId(),
     send: sync,
     getSinceSeq: () => queryClient.getQueryData<CardStateCache>(cardStatesQueryKey)?.serverSeq ?? 0,
@@ -241,6 +256,15 @@ function ActiveSession({
           onEasy={() => review.act({ type: 'easy' })}
           onContinue={() => review.act({ type: 'continue' })}
         />
+      )}
+      {review.saveError && (
+        <div role="alert" className="mt-6 border-t pt-6">
+          <p className="text-base">We couldn't save this review on this device.</p>
+          <p className="mt-1 text-sm text-muted-foreground">{review.saveError}</p>
+          <Button variant="outline" size="xl" className="mt-4 min-h-12" onClick={review.retrySave}>
+            Try again
+          </Button>
+        </div>
       )}
     </Shell>
   );

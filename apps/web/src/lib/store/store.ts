@@ -2,6 +2,7 @@ import { type ContentDownload, contentRepo, type ContentSnapshot } from './conte
 import { type UserCardState } from '@hanji/schemas';
 import { HanjiDb, type MetaKey, type MetaValues } from './db';
 import { userCardsRepo, type MergeResult, type ServerStates } from './user-cards-repo';
+import { outboxRepo, type Outbox } from './outbox-repo';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const LEGACY_DEVICE_KEY = 'hanji.deviceId'; // Phase 1's localStorage key
@@ -20,6 +21,7 @@ export type Store = {
   dirtyCardsWithoutPending(): Promise<string[]>;
   applyServerStates(response: ServerStates, options?: { fullPull?: boolean }): Promise<MergeResult>;
   close(): void;
+  outbox: Outbox;
 };
 
 export async function openStore(userId: string): Promise<Store> {
@@ -39,13 +41,16 @@ export async function openStore(userId: string): Promise<Store> {
     durable = false;
   }
 
+  const outbox = outboxRepo(db);
   await ensureDeviceId(db);
+  await outbox.recoverDrafts(); // a draft left from a page load that no longer exists
 
   return {
     userId,
     durable,
     ...contentRepo(db),
     ...userCardsRepo(db),
+    outbox,
     async deviceId() {
       return (await db.meta.get('deviceId'))!.value as string;
     },

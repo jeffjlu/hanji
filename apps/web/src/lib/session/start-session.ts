@@ -14,6 +14,7 @@ export type StartSessionInput = {
   cards: readonly CardDto[];
   userCards: readonly UserCardState[];
   newPerDay: number;
+  responseHistory?: Readonly<Record<string, readonly number[]>>;
 };
 
 /** Drops the sync cursor: core's card state has no use for it. */
@@ -44,5 +45,9 @@ export function startSession(input: StartSessionInput): SessionState {
     if (card) queue.push({ card, isNew: item.isNew });
   }
 
-  return createSession(queue, new Map(userCards.map((state) => [state.cardId, state])));
+  return createSession(
+    queue,
+    new Map(userCards.map((state) => [state.cardId, state])),
+    input.responseHistory
+  );
 }
