@@ -261,12 +261,7 @@ function ActiveSession({
         <div role="alert" className="mt-6 border-t pt-6">
           <p className="text-base">We couldn't save this review on this device.</p>
           <p className="mt-1 text-sm text-muted-foreground">{review.saveError}</p>
-          <Button
-            variant="outline"
-            size="xl"
-            className="mt-4 min-h-12"
-            onClick={review.retrySave}
-          >
+          <Button variant="outline" size="xl" className="mt-4 min-h-12" onClick={review.retrySave}>
             Try again
           </Button>
         </div>

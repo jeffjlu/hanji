@@ -115,4 +115,23 @@ describe('useReviewSession', () => {
     await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
     expect(send.mock.calls[0]![0].events).toHaveLength(1);
   });
+
+  it('ending early right after an answer waits for the write, so the review is saved and sent', async () => {
+    const { store, result, send } = await setup();
+    const realCommit = store.outbox.commit;
+    let release!: () => void;
+    vi.spyOn(store.outbox, 'commit').mockImplementation(async (event, state) => {
+      await new Promise<void>((resolve) => (release = resolve));
+      return realCommit(event, state);
+    });
+
+    act(() => result.current.act({ type: 'submit', correct: true }));
+    act(() => result.current.endEarly()); // tapped while the write is still pending
+    release();
+
+    await waitFor(() => expect(result.current.done).toBe(true));
+    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+    expect(send.mock.calls[0]![0].events).toHaveLength(1);
+    expect(result.current.summary.cardsReviewed).toBe(1);
+  });
 });

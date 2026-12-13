@@ -76,7 +76,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     action: SessionAction;
   } | null>(null);
   const flushing = useRef(false);
-  const inFlight = useRef<Promise<unknown> | null>(null);
+  const writeInFlight = useRef(false);
 
   // Reviews left unsent by an earlier session count too.
   useEffect(() => {
@@ -134,6 +134,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
 
       let count: number | undefined;
       if (write) {
+        writeInFlight.current = true;
         try {
           await write();
           count = await outbox.pendingCount();
@@ -143,6 +144,8 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
             action,
           });
           return false;
+        } finally {
+          writeInFlight.current = false;
         }
       }
 
@@ -156,29 +159,26 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     [runSync]
   );
 
+  const lastWrite = useRef<Promise<boolean> | null>(null);
+
   const act = useCallback(
     (action: SessionAction) => {
-      if (inFlight.current) return;
-      const p: Promise<unknown> = apply(action).finally(() => {
-        if (inFlight.current === p) inFlight.current = null;
-      });
-      inFlight.current = p;
+      if (writeInFlight.current) return;
+      const p = apply(action);
+      // apply sets the flag synchronously when it starts a write, and not for a hint
+      if (writeInFlight.current) lastWrite.current = p;
     },
     [apply]
   );
 
   const endEarly = useCallback(() => {
-    const finish = async () => {
-      await inFlight.current; // let a write in progress settle first
+    void (async () => {
+      await lastWrite.current; // an answer tapped just before: let its write settle
       // A card in feedback already has a draft: finalize it before ending.
       if (feedbackOf(current.current) && !(await apply({ type: 'continue' }))) return;
       setEnded(true);
       void runSync();
-    };
-    const p: Promise<unknown> = finish().finally(() => {
-      if (inFlight.current === p) inFlight.current = null;
-    });
-    inFlight.current = p;
+    })();
   }, [apply, runSync]);
 
   const retrySave = useCallback(() => {

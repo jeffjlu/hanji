@@ -245,9 +245,8 @@ describe('review session screen', () => {
 
       clickOption(kanjiGloss());
 
-      const status = (await screen.findAllByRole('status')).find((el) =>
-        el.textContent!.includes('Correct')
-      )!;
+      const statusText = await screen.findByText('Correct');
+      const status = statusText.closest('[role="status"]') as HTMLElement;
       expect(status.getAttribute('aria-live')).toBe('polite');
       expect(within(status).getByText('Correct answer').closest('li')!.textContent).toContain(
         kanjiGloss()
