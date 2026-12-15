@@ -7,6 +7,7 @@ import * as api from '@/lib/api/client';
 import { cardStatesQueryKey, type CardStateCache } from '@/lib/queries/card-states';
 import { StoreProvider } from '@/lib/store/store-context';
 import { DAY, kanjiCards, unitOf, userCardState, wordCards } from '@/test/fixtures';
+import { SyncProvider } from '@/lib/sync/sync-context';
 import SessionPage from './Session';
 
 vi.mock('@/lib/api/client', () => ({ getManifest: vi.fn(), getUnit: vi.fn(), sync: vi.fn() }));
@@ -51,12 +52,14 @@ function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
   render(
     <QueryClientProvider client={queryClient}>
       <StoreProvider userId={crypto.randomUUID()}>
-        <MemoryRouter initialEntries={['/app/session']}>
-          <Routes>
-            <Route path="/app/session" element={<SessionPage />} />
-            <Route path="/app" element={<p>Home screen</p>} />
-          </Routes>
-        </MemoryRouter>
+        <SyncProvider>
+          <MemoryRouter initialEntries={['/app/session']}>
+            <Routes>
+              <Route path="/app/session" element={<SessionPage />} />
+              <Route path="/app" element={<p>Home screen</p>} />
+            </Routes>
+          </MemoryRouter>
+        </SyncProvider>
       </StoreProvider>
     </QueryClientProvider>
   );
@@ -463,9 +466,11 @@ describe('review session screen', () => {
       render(
         <QueryClientProvider client={queryClient}>
           <StoreProvider userId={crypto.randomUUID()}>
-            <MemoryRouter>
-              <SessionPage />
-            </MemoryRouter>
+            <SyncProvider>
+              <MemoryRouter>
+                <SessionPage />
+              </MemoryRouter>
+            </SyncProvider>
           </StoreProvider>
         </QueryClientProvider>
       );
@@ -482,9 +487,11 @@ describe('review session screen', () => {
       render(
         <QueryClientProvider client={queryClient}>
           <StoreProvider userId={crypto.randomUUID()}>
-            <MemoryRouter>
-              <SessionPage />
-            </MemoryRouter>
+            <SyncProvider>
+              <MemoryRouter>
+                <SessionPage />
+              </MemoryRouter>
+            </SyncProvider>
           </StoreProvider>
         </QueryClientProvider>
       );

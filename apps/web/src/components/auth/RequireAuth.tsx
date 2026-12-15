@@ -1,5 +1,6 @@
 import { Navigate, Outlet } from 'react-router';
 import { useCurrentUser } from '@/lib/queries/auth';
+import { SyncProvider } from '@/lib/sync/sync-context';
 import { StoreProvider } from '@/lib/store/store-context';
 
 export function RequireAuth() {
@@ -15,7 +16,9 @@ export function RequireAuth() {
 
   return (
     <StoreProvider key={user.id} userId={user.id}>
-      <Outlet />
+      <SyncProvider>
+        <Outlet />
+      </SyncProvider>
     </StoreProvider>
   );
 }

@@ -1,7 +1,8 @@
 import Dexie from 'dexie';
 import type { CardState } from '@hanji/core';
 import type { Rejected, ReviewEventIn } from '@hanji/schemas';
-import type { HanjiDb } from './db';
+import type { HanjiDb, RejectedRow } from './db';
+import { holdDrafts, recoverUnheldDrafts } from './draft-guard';
 
 /** Response times kept per card kind, for the median the grading rule uses. */
 export const RESPONSE_SAMPLES_KEPT = 50;
@@ -22,12 +23,25 @@ export type Outbox = {
   acknowledge(ack: Acknowledgement, at: string): Promise<void>;
   /** Every event the server has not answered for, drafts included. */
   pendingCount(): Promise<number>;
-  /** Promotes drafts left by a page load that no longer exists. Returns how many. */
+  /** Keeps drafts from being recovered while a session is running. Returns the release. */
+  holdDrafts(): () => void;
+  /** Promotes drafts that no running session owns. Returns how many. */
   recoverDrafts(): Promise<number>;
   responseHistory(): Promise<Record<string, number[]>>;
+  /** Refused events with their reasons, oldest rejection first. */
+  listRejected(): Promise<RejectedRow[]>;
+  rejectedCount(): Promise<number>;
+  /** Moves refused events back to the outbox, ready to send again. */
+  retryRejected(ids: readonly string[]): Promise<void>;
+  /** JSON array of the refused events, each with `reason` and `rejectedAt`. */
+  exportRejected(): Promise<string>;
+  /** Permanently deletes refused events from this device. */
+  dismissRejected(ids: readonly string[]): Promise<void>;
 };
 
 export function outboxRepo(db: HanjiDb): Outbox {
+  const listRejected = () => db.rejected.orderBy('rejectedAt').toArray();
+
   return {
     async commit(event, nextState) {
       if (nextState.cardId !== event.cardId) {
@@ -91,11 +105,51 @@ export function outboxRepo(db: HanjiDb): Outbox {
 
     pendingCount: () => db.outbox.count(),
 
-    recoverDrafts: () => db.outbox.where('status').equals('draft').modify({ status: 'ready' }),
+    holdDrafts: () => holdDrafts(db.name),
+
+    recoverDrafts: () =>
+      recoverUnheldDrafts(db.name, () =>
+        db.outbox.where('status').equals('draft').modify({ status: 'ready' })
+      ),
 
     async responseHistory() {
       const rows = await db.responseTimes.toArray();
       return Object.fromEntries(rows.map((row) => [row.kind, row.values]));
+    },
+
+    listRejected,
+
+    rejectedCount: () => db.rejected.count(),
+
+    async retryRejected(ids) {
+      await db.transaction('rw', db.outbox, db.rejected, async () => {
+        const rows = (await db.rejected.bulkGet([...ids]))
+          .filter((row) => row !== undefined)
+          .sort((a, b) => Date.parse(a.event.reviewedAt) - Date.parse(b.event.reviewedAt));
+        await db.outbox.bulkAdd(
+          rows.map(({ id, event }) => ({
+            id,
+            status: 'ready' as const,
+            cardId: event.cardId,
+            event,
+            createdAt: event.reviewedAt,
+          }))
+        );
+        await db.rejected.bulkDelete(rows.map((row) => row.id));
+      });
+    },
+
+    async exportRejected() {
+      const rows = await listRejected();
+      return JSON.stringify(
+        rows.map(({ event, reason, rejectedAt }) => ({ ...event, reason, rejectedAt })),
+        null,
+        2
+      );
+    },
+
+    async dismissRejected(ids) {
+      await db.rejected.bulkDelete([...ids]);
     },
   };
 }
