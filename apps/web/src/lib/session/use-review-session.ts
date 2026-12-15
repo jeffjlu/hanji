@@ -7,9 +7,8 @@ import {
   type SessionState,
   type SessionSummary,
 } from '@hanji/core';
-import type { SyncRequest, SyncResponse } from '@hanji/schemas';
 import type { Outbox } from '@/lib/store';
-import { flushOutbox } from './flush-outbox';
+import type { SyncReason, SyncResult, SyncStatus } from '@/lib/sync/sync-manager';
 
 export type SyncState =
   | { status: 'idle' }
@@ -21,11 +20,10 @@ export type ReviewSessionOptions = {
   initial: SessionState;
   deps: SessionDeps;
   outbox: Outbox;
-  deviceId: string;
-  send: (request: SyncRequest) => Promise<SyncResponse>;
-  getSinceSeq: () => number;
-  /** Called with every sync response, so card states reach the cache. */
-  onResponse: (response: SyncResponse) => void;
+  /** The sync manager's `syncNow`. Never rejects. */
+  sync: (reason: SyncReason) => Promise<SyncResult>;
+  /** So a background sync that succeeds later also updates the summary. */
+  subscribeStatus: (listener: (status: SyncStatus) => void) => () => void;
 };
 
 export type ReviewSession = {
@@ -49,7 +47,7 @@ const feedbackOf = (session: SessionState) =>
 
 /**
  * Drives a review session: runs core's session state machine, stores every
- * review in the durable outbox, and syncs once the session is over.
+ * review in the durable outbox, and asks for a sync once the session is over.
  *
  * Actions are applied in an event handler, not a reducer, because the clock and
  * the event-id generator are not pure. A review is written before the card moves
@@ -75,8 +73,13 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     message: string;
     action: SessionAction;
   } | null>(null);
-  const flushing = useRef(false);
+  const syncing = useRef(false);
+  const syncFailed = useRef(false);
   const writeInFlight = useRef(false);
+  const done = ended || session.status === 'finished';
+
+  // While the session runs, its draft must not be promoted and sent by a sync.
+  useEffect(() => (done ? undefined : latest.current.outbox.holdDrafts()), [done]);
 
   // Reviews left unsent by an earlier session count too.
   useEffect(() => {
@@ -92,28 +95,52 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     };
   }, []);
 
-  const runSync = useCallback(async () => {
-    if (flushing.current) return;
-    flushing.current = true;
-    setSync({ status: 'syncing' });
-    try {
-      const { outbox, deviceId, send, getSinceSeq, onResponse } = latest.current;
-      const { rejected } = await flushOutbox({ outbox, deviceId, send, getSinceSeq, onResponse });
-      setSync({ status: 'synced', rejected: rejected.length });
-    } catch (error) {
-      setSync({
-        status: 'failed',
-        message: error instanceof Error ? error.message : 'Something went wrong.',
-      });
-    } finally {
-      flushing.current = false;
-      try {
-        setPending(await latest.current.outbox.pendingCount());
-      } catch {
-        /* keep the last known count */
-      }
-    }
+  /** Reports this session's refused reviews only, whichever run sent them. */
+  const settle = useCallback(async () => {
+    const mine = new Set(current.current.events.map((event) => event.id));
+    const refused = await latest.current.outbox.listRejected();
+    syncFailed.current = false;
+    setSync({ status: 'synced', rejected: refused.filter((row) => mine.has(row.id)).length });
   }, []);
+
+  const runSync = useCallback(
+    async (reason: SyncReason) => {
+      if (syncing.current) return;
+      syncing.current = true;
+      setSync({ status: 'syncing' });
+      try {
+        const result = await latest.current.sync(reason);
+        if (result.state === 'idle') {
+          await settle();
+        } else {
+          syncFailed.current = true;
+          setSync({ status: 'failed', message: result.message ?? 'Something went wrong.' });
+        }
+        setPending(await latest.current.outbox.pendingCount());
+      } catch (error) {
+        syncFailed.current = true;
+        setSync({
+          status: 'failed',
+          message: error instanceof Error ? error.message : 'Something went wrong.',
+        });
+      } finally {
+        syncing.current = false;
+      }
+    },
+    [settle]
+  );
+
+  useEffect(
+    () =>
+      latest.current.subscribeStatus((status) => {
+        if (status.state === 'syncing') return;
+        setPending(status.pending);
+        if (syncFailed.current && status.state === 'idle' && status.pending === 0) {
+          void settle().catch(() => {});
+        }
+      }),
+    [settle]
+  );
 
   /** Returns false when the review could not be stored. */
   const apply = useCallback(
@@ -153,7 +180,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
       setSession(next);
       if (count !== undefined) setPending(count);
       setSaveFailure(null);
-      if (next.status === 'finished') void runSync();
+      if (next.status === 'finished') void runSync('session-end');
       return true;
     },
     [runSync]
@@ -177,7 +204,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
       // A card in feedback already has a draft: finalize it before ending.
       if (feedbackOf(current.current) && !(await apply({ type: 'continue' }))) return;
       setEnded(true);
-      void runSync();
+      void runSync('session-end');
     })();
   }, [apply, runSync]);
 
@@ -187,7 +214,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     act(saveFailure.action);
   }, [saveFailure, act]);
 
-  // Reviews that have not reached the server would be lost on reload or close.
+  // Reviews that have not reached the server: warn before the tab closes.
   useEffect(() => {
     if (pending === 0) return;
     const warn = (event: BeforeUnloadEvent) => {
@@ -200,7 +227,7 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
 
   return {
     session,
-    done: ended || session.status === 'finished',
+    done,
     summary: summarize(session),
     sync,
     pending,
@@ -208,6 +235,6 @@ export function useReviewSession(options: ReviewSessionOptions): ReviewSession {
     act,
     endEarly,
     retrySave,
-    retrySync: () => void runSync(),
+    retrySync: () => void runSync('manual'),
   };
 }

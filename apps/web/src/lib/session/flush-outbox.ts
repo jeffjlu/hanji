@@ -12,7 +12,7 @@ export type FlushDeps = {
   /** Read before every request, so each one continues from the previous response. */
   getSinceSeq: () => number | Promise<number>;
   send: (request: SyncRequest) => Promise<SyncResponse>;
-  /** Called with every response, so card states reach the cache as they arrive. */
+  /** Called with every response, after its events have left the outbox. */
   onResponse: (response: SyncResponse) => void | Promise<void>;
   now?: () => Date;
 };
@@ -25,6 +25,10 @@ export type FlushDeps = {
  * move to the `rejected` table with their reason. If a request fails,
  * everything not yet answered stays pending, and calling this again resends
  * exactly those events: the server drops duplicate ids.
+ *
+ * The batch is acknowledged before `onResponse`, so a merge sees those events
+ * as no longer pending and can take the server's state for their cards. If the
+ * merge then fails, the cards stay dirty and the repair pull settles them.
  *
  * @returns The events the server rejected, so the caller can tell the learner.
  * @throws If a request fails, or if the server answers without naming any event of a batch.
@@ -42,7 +46,6 @@ export async function flushOutbox(deps: FlushDeps): Promise<{ rejected: Rejected
       sinceSeq: await deps.getSinceSeq(),
       events,
     });
-    await deps.onResponse(response);
 
     const answered = new Set([...response.accepted, ...response.rejected.map((r) => r.id)]);
     if (!events.some((event) => answered.has(event.id))) {
@@ -54,5 +57,6 @@ export async function flushOutbox(deps: FlushDeps): Promise<{ rejected: Rejected
       now().toISOString()
     );
     rejected.push(...response.rejected);
+    await deps.onResponse(response);
   }
 }

@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
-import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { useQuery } from '@tanstack/react-query';
 import {
   buildSchedulers,
   DEFAULT_NEW_PER_DAY,
@@ -11,16 +11,10 @@ import {
 import { ReviewCard } from '@/components/session/ReviewCard';
 import { SessionSummary } from '@/components/session/SessionSummary';
 import { Button } from '@/components/ui/Button';
-import { sync } from '@/lib/api/client';
-import { getDeviceId } from '@/lib/device';
+import { useSyncManager } from '@/lib/sync/sync-context';
 import { startNote } from '@/lib/home-message';
 import { summarizeHome } from '@/lib/home-summary';
-import {
-  applySyncResponse,
-  cardStatesQueryKey,
-  useCardStates,
-  type CardStateCache,
-} from '@/lib/queries/card-states';
+import { useCardStates, type CardStateCache } from '@/lib/queries/card-states';
 import { useContent, type ContentMap } from '@/lib/queries/content';
 import { buildChoicePools, choicesFor } from '@/lib/session/choices';
 import { startSession, toCardState } from '@/lib/session/start-session';
@@ -187,7 +181,7 @@ function ActiveSession({
   content: ContentMap;
   getScheduler: SessionDeps['getScheduler'];
 }) {
-  const queryClient = useQueryClient();
+  const manager = useSyncManager();
   const coarse = useCoarsePointer();
   const pools = useMemo(() => buildChoicePools(content.cards), [content.cards]);
   const deps = useMemo<SessionDeps>(
@@ -206,10 +200,8 @@ function ActiveSession({
     initial,
     deps,
     outbox,
-    deviceId: getDeviceId(),
-    send: sync,
-    getSinceSeq: () => queryClient.getQueryData<CardStateCache>(cardStatesQueryKey)?.serverSeq ?? 0,
-    onResponse: (response) => applySyncResponse(queryClient, response),
+    sync: manager.syncNow,
+    subscribeStatus: manager.subscribeStatus,
   });
 
   const { session } = review;

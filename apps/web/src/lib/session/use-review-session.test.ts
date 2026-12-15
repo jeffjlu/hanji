@@ -2,10 +2,15 @@ import { describe, expect, it, vi } from 'vitest';
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { buildSchedulers, createSession, type SessionDeps } from '@hanji/core';
 import type { SyncRequest, SyncResponse } from '@hanji/schemas';
+import { createSyncManager } from '@/lib/sync/sync-manager';
 import { openStore } from '@/lib/store';
 import { kanjiCards } from '@/test/fixtures';
 import { uuidv7 } from './uuid7';
 import { useReviewSession } from './use-review-session';
+
+/** The events of every request that carried any. */
+const flushed = (send: { mock: { calls: [SyncRequest][] } }) =>
+  send.mock.calls.map(([request]) => request.events).filter((events) => events.length > 0);
 
 async function setup() {
   const store = await openStore(crypto.randomUUID());
@@ -26,19 +31,18 @@ async function setup() {
     kanjiCards(2).map((card) => ({ card, isNew: true })),
     new Map()
   );
+  const manager = createSyncManager({ store, send });
   const { result } = renderHook(() =>
     useReviewSession({
       initial,
       deps,
       outbox: store.outbox,
-      deviceId: crypto.randomUUID(),
-      send,
-      getSinceSeq: () => 0,
-      onResponse: vi.fn(),
+      sync: manager.syncNow,
+      subscribeStatus: manager.subscribeStatus,
     })
   );
   const state = () => result.current.session.runner?.state;
-  return { store, result, send, state };
+  return { store, result, send, state, manager };
 }
 
 describe('useReviewSession', () => {
@@ -112,8 +116,8 @@ describe('useReviewSession', () => {
     act(() => result.current.endEarly());
 
     await waitFor(() => expect(result.current.done).toBe(true));
-    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
-    expect(send.mock.calls[0]![0].events).toHaveLength(1);
+    await waitFor(() => expect(flushed(send)).toHaveLength(1));
+    expect(flushed(send)[0]).toHaveLength(1);
   });
 
   it('ending early right after an answer waits for the write, so the review is saved and sent', async () => {
@@ -130,8 +134,22 @@ describe('useReviewSession', () => {
     release();
 
     await waitFor(() => expect(result.current.done).toBe(true));
-    await waitFor(() => expect(send).toHaveBeenCalledTimes(1));
-    expect(send.mock.calls[0]![0].events).toHaveLength(1);
+    await waitFor(() => expect(flushed(send)).toHaveLength(1));
+    expect(flushed(send)[0]).toHaveLength(1);
     expect(result.current.summary.cardsReviewed).toBe(1);
+  });
+
+  it('keeps the unsent count when the connection drops', async () => {
+    const { result, state, manager } = await setup();
+    manager.start();
+    await manager.syncNow('manual');
+    act(() => result.current.act({ type: 'submit', correct: true }));
+    await waitFor(() => expect(state()).toBe('feedback'));
+
+    act(() => void window.dispatchEvent(new Event('offline')));
+    await waitFor(() => expect(manager.getStatus().state).toBe('offline'));
+
+    expect(result.current.pending).toBe(1);
+    manager.stop();
   });
 });
