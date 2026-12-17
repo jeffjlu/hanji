@@ -18,6 +18,7 @@ export type Store = {
   replaceContent(download: ContentDownload): Promise<void>;
   readContent(): Promise<ContentSnapshot | undefined>;
   readUserCards(): Promise<UserCardState[]>;
+  readSyncedUserCards(): Promise<UserCardState[] | undefined>;
   dirtyCardsWithoutPending(): Promise<string[]>;
   applyServerStates(response: ServerStates, options?: { fullPull?: boolean }): Promise<MergeResult>;
   close(): void;

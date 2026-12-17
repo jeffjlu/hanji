@@ -60,6 +60,13 @@ export function StoreProvider({ userId, children }: { userId: string; children: 
       <div role="alert" className="mx-auto mt-10 max-w-xl border-t px-6 pt-8">
         <p className="text-base">We couldn't open your study data on this device.</p>
         <p className="mt-1 text-sm text-muted-foreground">{openError.message}</p>
+        <button
+          type="button"
+          className="mt-6 min-h-11 rounded-lg border px-4 text-sm font-medium focus-visible:ring-3 focus-visible:ring-ring/50"
+          onClick={() => window.location.reload()}
+        >
+          Try again
+        </button>
       </div>
     );
   }

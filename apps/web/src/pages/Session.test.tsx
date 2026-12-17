@@ -4,11 +4,11 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes } from 'react-router';
 import type { CardDto, SyncRequest, SyncResponse, UserCardState } from '@hanji/schemas';
 import * as api from '@/lib/api/client';
-import { cardStatesQueryKey, type CardStateCache } from '@/lib/queries/card-states';
 import { StoreProvider } from '@/lib/store/store-context';
 import { DAY, kanjiCards, unitOf, userCardState, wordCards } from '@/test/fixtures';
 import { SyncProvider } from '@/lib/sync/sync-context';
 import SessionPage from './Session';
+import { openStore } from '@/lib/store';
 
 vi.mock('@/lib/api/client', () => ({ getManifest: vi.fn(), getUnit: vi.fn(), sync: vi.fn() }));
 
@@ -33,6 +33,7 @@ const ackAll = (request: SyncRequest): SyncResponse => ({
 let batches: SyncRequest['events'][] = [];
 
 function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
+  const userId = crypto.randomUUID();
   batches = [];
   const unit = unitOf(1, cards);
   mocked.getManifest.mockResolvedValue({
@@ -51,7 +52,7 @@ function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
   const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   render(
     <QueryClientProvider client={queryClient}>
-      <StoreProvider userId={crypto.randomUUID()}>
+      <StoreProvider userId={userId}>
         <SyncProvider>
           <MemoryRouter initialEntries={['/app/session']}>
             <Routes>
@@ -63,7 +64,7 @@ function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
       </StoreProvider>
     </QueryClientProvider>
   );
-  return { queryClient };
+  return { userId };
 }
 
 function setCoarsePointer(coarse: boolean) {
@@ -371,7 +372,7 @@ describe('review session screen', () => {
     }
 
     it('shows reviewed, accuracy and new cards, and saves the reviews', async () => {
-      const { queryClient } = renderSession({
+      const { userId } = renderSession({
         cards: kanjiCards(3),
         onSync: (request) => ({ ...ackAll(request), serverSeq: 99 }),
       });
@@ -383,7 +384,9 @@ describe('review session screen', () => {
       fireEvent.click(screen.getByRole('button', { name: 'Back to Today' }));
       expect(await screen.findByText('Home screen')).toBeTruthy();
       // The cache moved on to the server's cursor, so Home sees the new state.
-      expect(queryClient.getQueryData<CardStateCache>(cardStatesQueryKey)?.serverSeq).toBe(99);
+      const store = await openStore(userId);
+      expect(await store.getMeta('sinceSeq')).toBe(99);
+      store.close();
     });
 
     it('keeps the events when saving fails, and a retry sends the same ones once', async () => {

@@ -2,48 +2,35 @@ import { useNavigate } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { type HomeSummary } from '@/lib/home-summary';
 import { startNote } from '@/lib/home-message';
-import { useCurrentUser, useLogout } from '@/lib/queries/auth';
+import { useCurrentUser } from '@/lib/queries/auth';
 import { useHomeData } from '@/lib/queries/home';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { SignOut } from '@/components/auth/SignOut';
+import { StorageNotice } from '@/components/StorageNotice';
+import { readIdentity } from '@/lib/auth/identity';
 
 const SESSION_PATH = '/app/session';
 
 export default function AppPage() {
   useDocumentTitle('Today | Hanji');
   const { data: user } = useCurrentUser();
-  const logout = useLogout();
+  const email = user?.email ?? readIdentity()?.email;
   const home = useHomeData();
-
-  async function handleLogout() {
-    try {
-      await logout.mutateAsync();
-    } catch (error) {
-      console.error(error);
-    }
-  }
 
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-xl items-center justify-between gap-4 px-6 py-4">
-        <span className="text-base font-medium">Hanji</span>
-        <div className="flex min-w-0 items-center gap-2">
-          {user && (
-            <span className="hidden truncate text-sm text-muted-foreground sm:block">
-              {user.email}
-            </span>
-          )}
-          <Button
-            variant="ghost"
-            className="min-h-11 px-3"
-            onClick={handleLogout}
-            disabled={logout.isPending}
-          >
-            Sign out
-          </Button>
-        </div>
+      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center gap-x-2 gap-y-2 px-6 py-4">
+        <span className="mr-auto text-base font-medium">Hanji</span>
+        {email && (
+          <span className="hidden max-w-60 truncate text-sm text-muted-foreground sm:block">
+            {email}
+          </span>
+        )}
+        <SignOut />
       </header>
 
       <main className="mx-auto w-full max-w-xl px-6 pt-8 pb-16 sm:pt-16">
+        <StorageNotice />
         <h1 className="flex items-baseline gap-3">
           <span lang="ja" className="text-3xl font-light">
             今日
