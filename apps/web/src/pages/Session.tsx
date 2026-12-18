@@ -14,8 +14,7 @@ import { Button } from '@/components/ui/Button';
 import { useSyncManager } from '@/lib/sync/sync-context';
 import { startNote } from '@/lib/home-message';
 import { summarizeHome } from '@/lib/home-summary';
-import { useCardStates, type CardStateCache } from '@/lib/queries/card-states';
-import { useContent, type ContentMap } from '@/lib/queries/content';
+import { type ContentMap } from '@/lib/queries/content';
 import { buildChoicePools, choicesFor } from '@/lib/session/choices';
 import { startSession, toCardState } from '@/lib/session/start-session';
 import { useReviewSession } from '@/lib/session/use-review-session';
@@ -23,17 +22,20 @@ import { uuidv7 } from '@/lib/session/uuid7';
 import { useCoarsePointer } from '@/lib/useCoarsePointer';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useStore } from '@/lib/store/store-context';
+import type { UserCardState } from '@hanji/schemas';
+import { StorageNotice } from '@/components/StorageNotice';
+import { useStudyData } from '@/lib/queries/study-data';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 export default function SessionPage() {
   useDocumentTitle('Session | Hanji');
-  const content = useContent();
-  const cardStates = useCardStates();
+  const study = useStudyData();
   const schedulers = useQuery({
     queryKey: ['schedulers', DEFAULT_RETENTION],
     queryFn: () => buildSchedulers([DEFAULT_RETENTION]),
     staleTime: Infinity,
+    networkMode: 'always',
   });
   const store = useStore();
   const history = useQuery({
@@ -42,27 +44,29 @@ export default function SessionPage() {
     staleTime: 0,
     gcTime: 0, // always read fresh: a stale median would grade against old data
     retry: false,
+    networkMode: 'always',
   });
 
-  if (content.data && cardStates.data && schedulers.data && !history.isPending) {
+  if (study.status === 'ready' && schedulers.data && !history.isPending) {
     return (
       <SessionLoaded
-        content={content.data}
-        cardStates={cardStates.data}
+        content={study.content}
+        userCards={study.userCards}
         getScheduler={schedulers.data}
         responseHistory={history.data ?? {}}
       />
     );
   }
 
-  const failed = [content, cardStates, schedulers].find((query) => query.isError);
-  if (failed) {
+  if (study.status === 'error' || schedulers.isError) {
     return (
       <Shell>
         <div role="alert" className="mt-10 border-t pt-8">
           <p className="text-base">We couldn't load your session.</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            {failed.error instanceof Error ? failed.error.message : 'Something went wrong.'}
+            {study.status === 'error'
+              ? study.message
+              : (schedulers.error?.message ?? 'Something went wrong.')}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Button
@@ -70,8 +74,7 @@ export default function SessionPage() {
               size="xl"
               className="min-h-12"
               onClick={() => {
-                if (content.isError) void content.refetch();
-                if (cardStates.isError) void cardStates.refetch();
+                if (study.status === 'error') study.retry();
                 if (schedulers.isError) void schedulers.refetch();
               }}
             >
@@ -105,19 +108,18 @@ const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
 /** Takes its inputs once. Background refetches never rebuild a session in progress. */
 function SessionLoaded({
   content,
-  cardStates,
+  userCards,
   getScheduler,
   responseHistory,
 }: {
   content: ContentMap;
-  cardStates: CardStateCache;
+  userCards: UserCardState[];
   getScheduler: SessionDeps['getScheduler'];
   responseHistory: Readonly<Record<string, readonly number[]>>;
 }) {
   const [start] = useState(() => {
     const now = new Date();
     const tz = deviceTimeZone();
-    const userCards = Object.values(cardStates.byCardId);
     const seed = Math.floor(Math.random() * 2 ** 31);
     const session = startSession({
       now,
@@ -293,7 +295,10 @@ function Shell({ header, children }: { header?: ReactNode; children: ReactNode }
           </>
         )}
       </header>
-      <main className="mx-auto w-full max-w-xl px-6 pt-4 pb-16 sm:pt-8">{children}</main>
+      <main className="mx-auto w-full max-w-xl px-6 pt-4 pb-16 sm:pt-8">
+        {' '}
+        <StorageNotice /> {children}
+      </main>
     </div>
   );
 }

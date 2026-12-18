@@ -26,6 +26,14 @@ export function userCardsRepo(db: HanjiDb) {
       return (await db.userCards.toArray()).map(toState);
     },
 
+    /** Undefined until a server response has been merged: "no cards" is not yet known. */
+    async readSyncedUserCards(): Promise<UserCardState[] | undefined> {
+      return db.transaction('r', db.userCards, db.meta, async () => {
+        if ((await db.meta.get('sinceSeq')) === undefined) return undefined;
+        return (await db.userCards.toArray()).map(toState);
+      });
+    },
+
     /** Dirty cards whose events have all been acknowledged: they wait for the server's state. */
     async dirtyCardsWithoutPending(): Promise<string[]> {
       return db.transaction('r', db.userCards, db.outbox, async () => {

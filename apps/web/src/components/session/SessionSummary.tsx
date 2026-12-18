@@ -54,8 +54,7 @@ function SyncNote({ sync, onRetry }: { sync: SyncState; onRetry: () => void }) {
       <div role="alert" className="mt-6">
         <p className="text-base">We couldn't save your reviews.</p>
         <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-          {sync.message} They are still in this tab. Keep it open and try again; leaving now
-          discards them.
+          {sync.message} Your reviews stay on this device and will be sent on a later sync.
         </p>
         <Button variant="outline" size="xl" className="mt-4 min-h-12" onClick={onRetry}>
           Try again
