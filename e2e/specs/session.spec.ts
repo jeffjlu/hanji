@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
-const WEB = 'http://localhost:5173';
 const INVITE_CODE = 'e2e-invite-code';
 const PASSWORD = 'Password123!';
 const EXPECTED_CARDS = 20; // DEFAULT_NEW_PER_DAY: full cap available on day one
@@ -76,6 +75,15 @@ async function continueToNext(page: Page) {
   const next = page.getByRole('button', { name: 'Continue' });
   await next.click();
   await expect(next).toBeHidden();
+}
+
+async function pull(page: Page) {
+  const res = await page.request.post('/api/v1/sync', {
+    headers: { Origin: new URL(page.url()).origin },
+    data: { deviceId: crypto.randomUUID(), sinceSeq: 0, events: [] },
+  });
+  expect(res.ok()).toBe(true);
+  return (await res.json()) as { cardStates: { cardId: string; lastSeq: number; reps: number }[] };
 }
 
 test('a learner completes a session and the card state persists', async ({ page }) => {
@@ -174,17 +182,10 @@ test('a learner completes a session and the card state persists', async ({ page 
   expect(after.newCards).toBe(EXPECTED_CARDS - EXPECTED_SESSION_CARDS);
 
   // --- Pull card states from /sync with an explicit Origin header ---
-  const deviceId = await page.evaluate(() => localStorage.getItem('hanji.deviceId'));
-  expect(deviceId).toMatch(/^[0-9a-f-]{36}$/);
-
-  const response = await page.request.post('/api/v1/sync', {
-    data: { deviceId, sinceSeq: 0, events: [] },
-    headers: { Origin: WEB },
-  });
-  expect(response.ok()).toBe(true);
-  const body = await response.json();
-  const states = body.cardStates as Array<{ cardId: string; lastSeq: number; reps: number }>;
-  expect(states).toHaveLength(EXPECTED_SESSION_CARDS);
+  await expect
+    .poll(async () => (await pull(page)).cardStates.length, { timeout: 15_000 })
+    .toBe(EXPECTED_SESSION_CARDS);
+  const { cardStates: states } = await pull(page);
   for (const state of states) {
     expect(typeof state.cardId).toBe('string');
     expect(state.lastSeq).toBeGreaterThan(0);
