@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
 import {
@@ -26,6 +26,7 @@ import type { UserCardState } from '@hanji/schemas';
 import { StorageNotice } from '@/components/StorageNotice';
 import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
+import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -197,7 +198,8 @@ function ActiveSession({
     }),
     [tz, getScheduler]
   );
-  const { outbox } = useStore();
+  const store = useStore();
+  const { outbox } = store;
 
   const review = useReviewSession({
     initial,
@@ -206,6 +208,10 @@ function ActiveSession({
     sync: manager.syncNow,
     subscribeStatus: manager.subscribeStatus,
   });
+
+  useEffect(() => {
+    if (review.done && review.summary.cardsReviewed > 0) void requestPersistenceOnce(store);
+  }, [review.done, review.summary.cardsReviewed, store]);
 
   const { session } = review;
   const runner = session.runner;
