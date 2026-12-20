@@ -8,6 +8,9 @@ import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { SignOut } from '@/components/auth/SignOut';
 import { StorageNotice } from '@/components/StorageNotice';
 import { readIdentity } from '@/lib/auth/identity';
+import { RejectedBanner } from '@/components/sync/RejectedBanner';
+import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
+import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 
 const SESSION_PATH = '/app/session';
 
@@ -19,8 +22,13 @@ export default function AppPage() {
 
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center gap-x-2 gap-y-2 px-6 py-4">
-        <span className="mr-auto text-base font-medium">Hanji</span>
+      {' '}
+      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+        {' '}
+        <div className="flex min-w-0 items-center gap-3">
+          <span className="text-base font-medium">Hanji</span>
+          <SyncStatusChip />{' '}
+        </div>
         {email && (
           <span className="hidden max-w-60 truncate text-sm text-muted-foreground sm:block">
             {email}
@@ -28,7 +36,6 @@ export default function AppPage() {
         )}
         <SignOut />
       </header>
-
       <main className="mx-auto w-full max-w-xl px-6 pt-8 pb-16 sm:pt-16">
         <StorageNotice />
         <h1 className="flex items-baseline gap-3">
@@ -37,6 +44,9 @@ export default function AppPage() {
           </span>
           <span className="text-sm text-muted-foreground">Today</span>
         </h1>
+
+        <UnsyncedWarning />
+        <RejectedBanner />
 
         {home.status === 'pending' && <HomeSkeleton />}
         {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}

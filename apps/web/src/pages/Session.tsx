@@ -25,6 +25,7 @@ import { useStore } from '@/lib/store/store-context';
 import type { UserCardState } from '@hanji/schemas';
 import { StorageNotice } from '@/components/StorageNotice';
 import { useStudyData } from '@/lib/queries/study-data';
+import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -288,12 +289,11 @@ function BackLink({
 function Shell({ header, children }: { header?: ReactNode; children: ReactNode }) {
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-xl items-center justify-between gap-4 px-6 py-4">
-        {header ?? (
-          <>
-            <span className="text-base font-medium">Hanji</span>
-          </>
-        )}
+      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+        <div className="flex min-w-0 items-center gap-3">
+          {header ?? <span className="text-base font-medium">Hanji</span>}
+        </div>
+        <SyncStatusChip />
       </header>
       <main className="mx-auto w-full max-w-xl px-6 pt-4 pb-16 sm:pt-8">
         {' '}

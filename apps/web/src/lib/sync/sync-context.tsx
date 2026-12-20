@@ -3,7 +3,7 @@ import { sync } from '@/lib/api/client';
 import { useStore } from '@/lib/store/store-context';
 import { createSyncManager, type SyncManager } from './sync-manager';
 
-const SyncContext = createContext<SyncManager | null>(null);
+export const SyncContext = createContext<SyncManager | null>(null);
 export const useSyncManager = () => useContext(SyncContext)!;
 
 export function SyncProvider({ children }: { children: ReactNode }) {
