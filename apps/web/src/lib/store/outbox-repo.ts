@@ -23,6 +23,8 @@ export type Outbox = {
   acknowledge(ack: Acknowledgement, at: string): Promise<void>;
   /** Every event the server has not answered for, drafts included. */
   pendingCount(): Promise<number>;
+  /** The earliest `reviewedAt` among unsent events (drafts included), or null when none are waiting. */
+  oldestPendingAt(): Promise<string | null>;
   /** Keeps drafts from being recovered while a session is running. Returns the release. */
   holdDrafts(): () => void;
   /** Promotes drafts that no running session owns. Returns how many. */
@@ -104,6 +106,16 @@ export function outboxRepo(db: HanjiDb): Outbox {
     },
 
     pendingCount: () => db.outbox.count(),
+
+    async oldestPendingAt() {
+      let oldest: string | null = null;
+      await db.outbox.each((row) => {
+        if (oldest === null || Date.parse(row.createdAt) < Date.parse(oldest)) {
+          oldest = row.createdAt;
+        }
+      });
+      return oldest;
+    },
 
     holdDrafts: () => holdDrafts(db.name),
 

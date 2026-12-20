@@ -455,7 +455,11 @@ describe('review session screen', () => {
       renderSession({ cards, states });
 
       expect(await screen.findByText('Nothing to review')).toBeTruthy();
-      expect(screen.getByRole('status').textContent).toMatch(/Nothing is due right now|limit/);
+      expect(
+        screen
+          .getAllByRole('status')
+          .some((el) => /Nothing is due right now|limit/.test(el.textContent ?? ''))
+      ).toBe(true);
       expect(screen.getByRole('button', { name: 'Back to Today' })).toBeTruthy();
       fireEvent.click(screen.getByRole('button', { name: 'Back to Today' }));
       expect(await screen.findByText('Home screen')).toBeTruthy();

@@ -176,3 +176,20 @@ describe('recoverDrafts', () => {
     expect(await outbox.recoverDrafts()).toBe(0);
   });
 });
+
+describe('oldestPendingAt', () => {
+  it('is null when nothing is waiting', async () => {
+    const { outbox } = await setup();
+    expect(await outbox.oldestPendingAt()).toBeNull();
+  });
+
+  it('returns the earliest reviewedAt among drafts and ready events', async () => {
+    const { outbox } = await setup();
+    const newer = ev(1, { reviewedAt: '2026-03-08T12:00:00.000Z' });
+    const older = ev(2, { reviewedAt: '2026-03-07T09:00:00.000Z' });
+    await outbox.commit(newer, stateFor());
+    await outbox.commit(older, stateFor());
+    await outbox.finalize(newer.id, 'kanji');
+    expect(await outbox.oldestPendingAt()).toBe('2026-03-07T09:00:00.000Z');
+  });
+});
