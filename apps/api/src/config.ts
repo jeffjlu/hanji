@@ -11,6 +11,9 @@ function isOrigin(value: string): boolean {
   }
 }
 
+/** Treats `NAME=` in an env file the same as not setting it. */
+const emptyAsUnset = (value: unknown) => (value === '' ? undefined : value);
+
 export const configSchema = dbConfigSchema
   .extend({
     NODE_ENV: z
@@ -40,6 +43,17 @@ export const configSchema = dbConfigSchema
       .int('must be a whole number')
       .positive('must be positive')
       .default(60),
+    /** Directory of the built web app. Unset in development, where Vite serves it. */
+    WEB_DIST: z.preprocess(emptyAsUnset, z.string().optional()),
+    /** Number of proxy hops whose X-Forwarded-For is trusted. 0 is off. */
+    TRUST_PROXY: z.preprocess(
+      emptyAsUnset,
+      z.coerce
+        .number({ error: 'must be a number of proxy hops' })
+        .int('must be a whole number')
+        .min(0, 'must be 0 or more')
+        .default(0)
+    ),
   })
   .refine(
     (c) => !(c.NODE_ENV === 'production' && c.SESSION_SECRET.startsWith(PLACEHOLDER_PREFIX)),
@@ -69,5 +83,7 @@ export function redactConfig(config: Config): Record<string, string> {
     PORT: String(config.PORT),
     RATE_LIMIT_MAX: String(config.RATE_LIMIT_MAX),
     RATE_LIMIT_WINDOW_SECONDS: String(config.RATE_LIMIT_WINDOW_SECONDS),
+    WEB_DIST: config.WEB_DIST ?? '(not serving the web app)',
+    TRUST_PROXY: String(config.TRUST_PROXY),
   };
 }

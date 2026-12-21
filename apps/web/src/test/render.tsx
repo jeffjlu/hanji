@@ -11,16 +11,14 @@ export function renderHome(page: ReactElement, userId: string = crypto.randomUUI
   render(
     <QueryClientProvider client={queryClient}>
       <StoreProvider userId={userId}>
+        {' '}
         <SyncProvider>
-          +{' '}
-          <SyncProvider>
-            <MemoryRouter initialEntries={['/app']}>
-              <Routes>
-                <Route path="/app" element={page} />
-                <Route path="/app/session" element={<p>Session screen</p>} />
-              </Routes>
-            </MemoryRouter>
-          </SyncProvider>
+          <MemoryRouter initialEntries={['/app']}>
+            <Routes>
+              <Route path="/app" element={page} />
+              <Route path="/app/session" element={<p>Session screen</p>} />
+            </Routes>
+          </MemoryRouter>
         </SyncProvider>
       </StoreProvider>
     </QueryClientProvider>

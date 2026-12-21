@@ -19,5 +19,28 @@ services:
       retries: 10
       start_period: 5s
 
+  release:
+    profiles: [app]
+    build: .
+    image: hanji:local
+    command: ['release']
+    environment: &app-env
+      DATABASE_URL: postgres://${POSTGRES_USER:-hanji}:${POSTGRES_PASSWORD:-hanji_local_dev}@postgres:5432/${POSTGRES_DB:-hanji}
+      SESSION_SECRET: local-compose-only-secret-0123456789abcdef
+      WEB_ORIGIN: http://localhost:3000
+      REGISTRATION_CODE: local-invite-code
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  app:
+    profiles: [app]
+    image: hanji:local
+    environment: *app-env
+    ports: ['127.0.0.1:3000:3000']
+    depends_on:
+      release:
+        condition: service_completed_successfully
+
 volumes:
   postgres_data:
