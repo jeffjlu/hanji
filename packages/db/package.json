@@ -20,16 +20,16 @@
   },
   "dependencies": {
     "@hanji/core": "workspace:*",
-    "@testcontainers/postgresql": "^12.2.1",
     "drizzle-orm": "^0.45.4",
     "postgres": "^3.4.9",
-    "zod": "^4.6.7"
+    "zod": "^4.6.7",
+    "tsx": "^4.23.15"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "drizzle-kit": "^0.31.11",
-    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.0.5",
+    "@testcontainers/postgresql": "^12.2.1"
   }
 }
