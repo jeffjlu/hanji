@@ -11,6 +11,8 @@ import { readIdentity } from '@/lib/auth/identity';
 import { RejectedBanner } from '@/components/sync/RejectedBanner';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
+import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
+import { unlockAudio } from '@/lib/audio/unlock-audio';
 
 const SESSION_PATH = '/app/session';
 
@@ -47,6 +49,7 @@ export default function AppPage() {
 
         <UnsyncedWarning />
         <RejectedBanner />
+        <UpdatePrompt />
 
         {home.status === 'pending' && <HomeSkeleton />}
         {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}
@@ -86,7 +89,10 @@ function HomeContent({ summary }: { summary: HomeSummary }) {
         className="mt-10 w-full"
         disabled={!summary.canStart}
         aria-describedby={message ? 'start-note' : undefined}
-        onClick={() => navigate(SESSION_PATH)}
+        onClick={() => {
+          unlockAudio(); // must run inside the tap, before navigating
+          navigate(SESSION_PATH);
+        }}
       >
         Start session
       </Button>
