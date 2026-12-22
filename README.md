@@ -2,7 +2,9 @@
 
 [![CI](https://github.com/jeffjlu/hanji/actions/workflows/ci.yml/badge.svg)](https://github.com/jeffjlu/hanji/actions/workflows/ci.yml)
 
-Hanji is an evidence-based Chinese and Japanese learning app for English-speaking adults preparing for a trip. It combines spaced retrieval practice (FSRS), frequency-ordered vocabulary, graded reading and listening input, and tone/pitch-accent ear training, with a game layer (XP, levels, a skill map) computed from measured memory strength. It's a work in progress. Phase 1 (the online core loop) is built and nothing is deployed yet.
+Hanji is an evidence-based Chinese and Japanese learning app for English-speaking adults preparing for a trip. It combines spaced retrieval practice (FSRS), frequency-ordered vocabulary, graded reading and listening input, and tone/pitch-accent ear training, with a game layer (XP, levels, a skill map) computed from measured memory strength. It's currently in early access; contact the owner for the invite code.
+
+**Live app:** https://hanji-555109962021.us-west1.run.app/
 
 ## Status
 
