@@ -19,6 +19,7 @@ export type SessionState = {
   responseMs: Readonly<Record<string, readonly number[]>>;
   stats: { presented: number; correct: number; newIntroduced: number };
   status: 'idle' | 'running' | 'finished';
+  introSeenIds: ReadonlySet<string>;
 };
 
 export type SessionAction = RunnerAction | { type: 'begin' };
@@ -37,13 +38,14 @@ function present(
   card: CardDto,
   cardStates: ReadonlyMap<string, CardState>,
   responseMs: SessionState['responseMs'],
+  introSeenIds: ReadonlySet<string>,
   deps: SessionDeps
 ): RunnerState {
-  const prompt: RunnerState = {
-    state: 'prompt',
-    card,
-    current: cardStates.get(card.id) ?? null,
-  };
+  const current = cardStates.get(card.id) ?? null;
+  if (!current && !introSeenIds.has(card.id)) {
+    return { state: 'intro', card, current };
+  }
+  const prompt: RunnerState = { state: 'prompt', card, current };
   return step(prompt, { type: 'start' }, runnerDeps(responseMs, card.kind, deps));
 }
 
@@ -67,6 +69,7 @@ export function createSession(
     responseMs: { ...responseHistory },
     stats: { presented: 0, correct: 0, newIntroduced: 0 },
     status: 'idle',
+    introSeenIds: new Set(),
   };
 }
 
@@ -83,7 +86,7 @@ export function advance(
       return {
         ...session,
         status: 'running',
-        runner: present(card, session.cardStates, session.responseMs, deps),
+        runner: present(card, session.cardStates, session.responseMs, session.introSeenIds, deps),
       };
     }
     case 'running': {
@@ -94,7 +97,12 @@ export function advance(
         runnerDeps(session.responseMs, session.runner.card.kind, deps)
       );
       if (runner.state === 'next') return finalizeCard(session, runner, deps);
-      return runner === session.runner ? session : { ...session, runner };
+      if (runner === session.runner) return session;
+      const introSeenIds =
+        action.type === 'acknowledge_intro'
+          ? new Set(session.introSeenIds).add(session.runner.card.id)
+          : session.introSeenIds;
+      return { ...session, runner, introSeenIds };
     }
     case 'finished':
       return session;
@@ -150,7 +158,8 @@ function finalizeCard(
       events,
       responseMs,
       stats,
-      runner: present(nextCard, cardStates, responseMs, deps),
+      introSeenIds: session.introSeenIds,
+      runner: present(nextCard, cardStates, responseMs, session.introSeenIds, deps),
     };
   }
   return {

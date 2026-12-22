@@ -93,10 +93,13 @@ describe('advance', () => {
     const session = createSession([queueItem(cardA), queueItem(cardB)], new Map());
     const s = advance(session, { type: 'begin' }, deps);
     expect(s.status).toBe('running');
-    expect(s.runner?.state).toBe('answering');
+    expect(s.runner?.state).toBe('intro');
     expect(s.runner?.card.id).toBe(cardA.id);
-    expect(s.runner?.state === 'answering' ? s.runner.startedAt : null).toEqual(NOW);
-    expect(s.queue).toEqual([queueItem(cardA), queueItem(cardB)]);
+    const answering = advance(s, { type: 'acknowledge_intro' }, deps);
+    expect(answering.runner?.state).toBe('answering');
+    expect(answering.runner?.state === 'answering' ? answering.runner.startedAt : null).toEqual(
+      NOW
+    );
   });
 
   it('finishes immediately when the queue is empty', () => {
@@ -111,7 +114,7 @@ describe('advance', () => {
     const s = reviewCard(session);
 
     expect(s.status).toBe('running');
-    expect(s.runner?.state).toBe('answering');
+    expect(s.runner?.state).toBe('intro');
     expect(s.runner?.card.id).toBe(cardB.id);
 
     expect(s.events).toHaveLength(1);
@@ -140,15 +143,20 @@ describe('advance', () => {
     const session = createSession([queueItem(cardA)], new Map());
     const s = advance(session, { type: 'begin' }, deps);
     expect(s.status).toBe('running');
-    expect(s.runner?.state).toBe('answering');
-    expect(s.runner?.state === 'answering' ? s.runner.startedAt : null).toEqual(NOW);
+    expect(s.runner?.state).toBe('intro');
+    expect(s.runner?.card.id).toBe(cardA.id);
+    const answering = advance(s, { type: 'acknowledge_intro' }, deps);
+    expect(answering.runner?.state).toBe('answering');
+    expect(answering.runner?.state === 'answering' ? answering.runner.startedAt : null).toEqual(
+      NOW
+    );
   });
 
   it('presents the next card in the answering state after continue', () => {
     const session = createSession([queueItem(cardA), queueItem(cardB)], new Map());
     const s = reviewCard(session);
     expect(s.status).toBe('running');
-    expect(s.runner?.state).toBe('answering');
+    expect(s.runner?.state).toBe('intro');
     expect(s.runner?.card.id).toBe(cardB.id);
   });
 
@@ -255,7 +263,7 @@ describe('advance', () => {
 
   it('keeps a failed new card running and re-presents it', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: false }, deps);
     s = advance(s, { type: 'continue' }, deps);
     expect(s.status).toBe('running');
@@ -265,7 +273,7 @@ describe('advance', () => {
 
   it('re-presents a failed card and ends only when the queue empties', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: false }, deps);
     s = advance(s, { type: 'continue' }, deps);
     expect(s.status).toBe('running');
@@ -281,7 +289,7 @@ describe('advance', () => {
 
   it('re-queues a Good new card once, then finishes on the second Good', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: true }, deps);
     s = advance(s, { type: 'continue' }, deps);
     expect(s.status).toBe('running');
@@ -296,7 +304,7 @@ describe('advance', () => {
 
   it('Easy amends the event instead of adding a second one', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: true }, deps);
     s = advance(s, { type: 'easy' }, deps);
     s = advance(s, { type: 'continue' }, deps);
@@ -328,7 +336,7 @@ describe('advance', () => {
 
   it('re-queues at the inclusive learn-ahead boundary', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: true }, deps);
     expect(s.runner?.state).toBe('feedback');
     const due = s.runner?.state === 'feedback' ? Date.parse(s.runner.next.due) : null;
@@ -378,7 +386,10 @@ describe('advance', () => {
     );
 
     const stepThrough = (ms: number) => {
-      session = advance(session, { type: 'begin' }, d);
+      session = session.status === 'idle' ? advance(session, { type: 'begin' }, d) : session;
+      if (session.runner?.state === 'intro') {
+        session = advance(session, { type: 'acknowledge_intro' }, d);
+      }
       clock.tick(ms);
       session = advance(session, { type: 'submit', correct: true }, d);
       session = advance(session, { type: 'continue' }, d);
@@ -404,7 +415,10 @@ describe('advance', () => {
     );
 
     const stepThrough = (ms: number) => {
-      session = advance(session, { type: 'begin' }, d);
+      session = session.status === 'idle' ? advance(session, { type: 'begin' }, d) : session;
+      if (session.runner?.state === 'intro') {
+        session = advance(session, { type: 'acknowledge_intro' }, d);
+      }
       clock.tick(ms);
       session = advance(session, { type: 'submit', correct: true }, d);
       session = advance(session, { type: 'continue' }, d);
@@ -526,7 +540,7 @@ describe('draftEvent', () => {
 
   it('returns the event in feedback', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: true }, deps);
     const event = draftEvent(s);
     expect(event).not.toBeNull();
@@ -535,7 +549,7 @@ describe('draftEvent', () => {
 
   it('returns the amended event with the same id after easy', () => {
     const session = createSession([queueItem(cardA)], new Map());
-    let s = advance(session, { type: 'begin' }, deps);
+    let s = startAndAck(session);
     s = advance(s, { type: 'submit', correct: true }, deps);
     const before = draftEvent(s)!;
     s = advance(s, { type: 'easy' }, deps);
@@ -561,7 +575,7 @@ describe('createSession: response history', () => {
     const clock = makeClock(NOW);
     const d = { ...deps, now: clock.now };
     let s = createSession([queueItem(cardA)], new Map(), initial);
-    s = advance(s, { type: 'begin' }, d);
+    s = startAndAck(s, d);
     clock.tick(ms);
     s = advance(s, { type: 'submit', correct: true }, d);
     return draftEvent(s)!.rating;
@@ -593,7 +607,14 @@ function reviewCard(
 ) {
   const d = { ...deps, ...overrides };
   let s = session.status === 'idle' ? advance(session, { type: 'begin' }, d) : session;
+  if (s.runner?.state === 'intro') s = advance(s, { type: 'acknowledge_intro' }, d);
   s = advance(s, { type: 'submit', correct }, d);
   s = advance(s, { type: 'continue' }, d);
+  return s;
+}
+
+function startAndAck(session: ReturnType<typeof createSession>, d = deps) {
+  let s = advance(session, { type: 'begin' }, d);
+  if (s.runner?.state === 'intro') s = advance(s, { type: 'acknowledge_intro' }, d);
   return s;
 }

@@ -27,6 +27,7 @@ import { StorageNotice } from '@/components/StorageNotice';
 import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
+import { CardIntro } from '@/components/session/CardIntro';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -231,7 +232,9 @@ function ActiveSession({
     );
   }
 
-  const live = runner && (runner.state === 'answering' || runner.state === 'feedback');
+  const live =
+    runner &&
+    (runner.state === 'intro' || runner.state === 'answering' || runner.state === 'feedback');
 
   return (
     <Shell
@@ -246,18 +249,25 @@ function ActiveSession({
         </>
       }
     >
-      {live && (
-        <ReviewCard
-          key={presented}
-          card={runner.card}
-          runner={runner}
-          choices={choices}
-          onAnswer={(correct) => review.act({ type: 'submit', correct })}
-          onHint={() => review.act({ type: 'hint' })}
-          onEasy={() => review.act({ type: 'easy' })}
-          onContinue={() => review.act({ type: 'continue' })}
-        />
-      )}
+      {live &&
+        (runner.state === 'intro' ? (
+          <CardIntro
+            key={presented}
+            card={runner.card}
+            onContinue={() => review.act({ type: 'acknowledge_intro' })}
+          />
+        ) : (
+          <ReviewCard
+            key={presented}
+            card={runner.card}
+            runner={runner}
+            choices={choices}
+            onAnswer={(correct) => review.act({ type: 'submit', correct })}
+            onHint={() => review.act({ type: 'hint' })}
+            onEasy={() => review.act({ type: 'easy' })}
+            onContinue={() => review.act({ type: 'continue' })}
+          />
+        ))}
       {review.saveError && (
         <div role="alert" className="mt-6 border-t pt-6">
           <p className="text-base">We couldn't save this review on this device.</p>

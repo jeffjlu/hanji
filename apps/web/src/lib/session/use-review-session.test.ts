@@ -41,6 +41,9 @@ async function setup() {
       subscribeStatus: manager.subscribeStatus,
     })
   );
+  await act(async () => {
+    result.current.act({ type: 'acknowledge_intro' });
+  });
   const state = () => result.current.session.runner?.state;
   return { store, result, send, state, manager };
 }
