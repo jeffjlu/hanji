@@ -37,6 +37,15 @@ import type { RunnerAction, RunnerDeps, RunnerState } from './types.js';
  */
 export function step(state: RunnerState, action: RunnerAction, deps: RunnerDeps): RunnerState {
   switch (state.state) {
+    case 'intro':
+      if (action.type !== 'acknowledge_intro') return state;
+      return {
+        state: 'answering',
+        card: state.card,
+        current: state.current,
+        startedAt: deps.now(),
+        hintUsed: false,
+      };
     case 'prompt':
       if (action.type !== 'start') return state;
       return {

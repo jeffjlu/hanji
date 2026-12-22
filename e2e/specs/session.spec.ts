@@ -114,14 +114,20 @@ test('a learner completes a session and the card state persists', async ({ page 
   let wrongCardReturned = false;
 
   for (let round = 0; round < 300; round++) {
-    const answerable = page
-      .getByRole('group') // choice cards
+    const introButton = page.getByRole('button', { name: 'Got it' });
+    const answerable = introButton
+      .or(page.getByRole('group')) // choice cards
       .or(page.getByLabel('Reading in kana or romaji')) // typed production cards
       .or(page.getByText('Session complete'))
       .first();
     await expect(answerable).toBeVisible();
 
     if (await page.locator('h1:has-text("Session complete")').isVisible()) break;
+
+    if (await introButton.isVisible()) {
+      await introButton.click();
+      continue;
+    }
 
     const section = page.locator('section[aria-labelledby="question"]');
     await expect(section).toBeVisible({ timeout: 5_000 });

@@ -3,6 +3,7 @@ import { type CardState } from '../fsrs/card-state.js';
 import { type Scheduler } from '../fsrs/scheduler.js';
 
 export type RunnerState =
+  | { state: 'intro'; card: CardDto; current: CardState | null }
   | { state: 'prompt'; card: CardDto; current: CardState | null }
   | {
       state: 'answering';
@@ -21,6 +22,7 @@ export type RunnerState =
   | { state: 'next'; card: CardDto; event: ReviewEventIn; next: CardState };
 
 export type RunnerAction =
+  | { type: 'acknowledge_intro' }
   | { type: 'start' }
   | { type: 'hint' }
   | { type: 'submit'; correct: boolean }
