@@ -98,7 +98,7 @@ export function ReviewCard({
 
   return (
     <div>
-      <section aria-labelledby="question" className="border-t py-8">
+      <section aria-labelledby="question" className="border-t py-8 sm:py-10 sm:text-center">
         <p id="question" className="text-sm text-muted-foreground">
           {questionFor(card, choices !== null)}
         </p>
@@ -106,7 +106,11 @@ export function ReviewCard({
       </section>
 
       {!feedback && choices && (
-        <div role="group" aria-labelledby="question" className="flex flex-col gap-3">
+        <div
+          role="group"
+          aria-labelledby="question"
+          className="grid grid-cols-1 gap-3 sm:grid-cols-2"
+        >
           {choices.options.map((option, index) => {
             const removed = eliminated?.has(option.id) ?? false;
             const firstOpen = choices.options.findIndex((o) => !eliminated?.has(o.id)) === index;
@@ -141,7 +145,7 @@ export function ReviewCard({
       )}
 
       {!feedback && !choices && (
-        <form onSubmit={submitTyped} className="flex flex-col gap-3">
+        <form onSubmit={submitTyped} className="flex flex-col gap-3 sm:mx-auto sm:max-w-md">
           <Label htmlFor="reading" className="text-muted-foreground">
             Reading in kana or romaji
           </Label>
@@ -180,7 +184,7 @@ export function ReviewCard({
       )}
 
       {!feedback && (
-        <div className="mt-2">
+        <div className={`mt-2 ${!choices ? 'sm:mx-auto sm:max-w-md' : ''}`}>
           {hintUsed && !choices && card.entry ? (
             <p role="status" className="py-3 text-sm text-muted-foreground">
               Starts with{' '}
@@ -220,12 +224,22 @@ export function ReviewCard({
       </div>
 
       {feedback && (
-        <div className="mt-6 flex flex-col gap-3">
-          <Button ref={continueRef} size="xl" className="min-h-12 w-full" onClick={onContinue}>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <Button
+            ref={continueRef}
+            size="xl"
+            className="min-h-12 w-full sm:w-auto sm:min-w-48"
+            onClick={onContinue}
+          >
             Continue
           </Button>
           {easyAllowed && (
-            <Button variant="outline" size="xl" className="min-h-12 w-full" onClick={onEasy}>
+            <Button
+              variant="outline"
+              size="xl"
+              className="min-h-12 w-full sm:w-auto"
+              onClick={onEasy}
+            >
               Easy
               <span className="font-normal text-muted-foreground"> (see it less often)</span>
             </Button>
@@ -286,7 +300,7 @@ function FeedbackBody({
       </p>
 
       {choices && (
-        <ul aria-label="Options" className="mt-4 flex flex-col gap-2">
+        <ul aria-label="Options" className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
           {choices.options.map((option) => {
             const isAnswer = option.id === choices.correctId;
             const isPicked = option.id === picked;

@@ -43,10 +43,11 @@ function makeReply() {
   } as unknown as FastifyReply;
 }
 
-const baseSession = (overrides: { expiresAt?: Date } = {}) => ({
+const baseSession = (overrides: { expiresAt?: Date; rememberMe?: boolean } = {}) => ({
   id: 'session-1',
   userId: 'user-1',
   tokenHash: 'hashed-token',
+  rememberMe: true,
   createdAt: new Date('2026-01-01T00:00:00Z'),
   expiresAt: new Date('2026-01-31T00:00:00Z'),
   user: { id: 'user-1', email: 'user@example.com' },
@@ -148,5 +149,23 @@ describe('requireAuth', () => {
         maxAge: SESSION_LIFETIME_DAYS * 24 * 60 * 60,
       },
     });
+  });
+
+  it('does not extend or persist a non-remembered session', async () => {
+    vi.mocked(findSessionByTokenHash).mockResolvedValue(
+      baseSession({
+        rememberMe: false,
+        expiresAt: new Date('2026-01-02T00:00:00Z'),
+      })
+    );
+    const request = makeRequest('some-token');
+    const reply = makeReply();
+    const hook = requireAuth(deps);
+
+    await hook(request, reply);
+
+    expect(request.user).toEqual({ id: 'user-1', email: 'user@example.com' });
+    expect(extendSession).not.toHaveBeenCalled();
+    expect(reply.cookies).toHaveLength(0);
   });
 });

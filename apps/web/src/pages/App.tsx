@@ -24,12 +24,10 @@ export default function AppPage() {
 
   return (
     <div className="min-h-screen">
-      {' '}
-      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
-        {' '}
+      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
           <span className="text-base font-medium">Hanji</span>
-          <SyncStatusChip />{' '}
+          <SyncStatusChip />
         </div>
         {email && (
           <span className="hidden max-w-60 truncate text-sm text-muted-foreground sm:block">
@@ -38,7 +36,7 @@ export default function AppPage() {
         )}
         <SignOut />
       </header>
-      <main className="mx-auto w-full max-w-xl px-6 pt-8 pb-16 sm:pt-16">
+      <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
         <StorageNotice />
         <h1 className="flex items-baseline gap-3">
           <span lang="ja" className="text-3xl font-light">
@@ -66,46 +64,50 @@ function HomeContent({ summary }: { summary: HomeSummary }) {
 
   return (
     <>
-      <dl className="mt-10">
-        <div className="border-t py-8">
+      <dl className="mt-10 border-y md:grid md:grid-cols-3">
+        <div className="py-8 md:border-r md:pr-8">
           <dt className="text-sm text-muted-foreground">Reviews due</dt>
           <dd className="mt-2 text-7xl leading-none font-extralight tabular-nums">{counts.due}</dd>
         </div>
-        <div className="flex items-baseline justify-between border-t py-4">
+        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
           <dt className="text-sm text-muted-foreground">New cards available</dt>
-          <dd className="text-lg tabular-nums">{counts.newCards}</dd>
+          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
+            {counts.newCards}
+          </dd>
         </div>
-        <div className="flex items-baseline justify-between border-y py-4">
+        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
           <dt className="text-sm text-muted-foreground">Introduced today</dt>
-          <dd className="text-lg tabular-nums">
+          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
             {counts.introducedToday}
-            <span className="text-muted-foreground"> / {newPerDay}</span>
+            <span className="text-muted-foreground md:text-2xl"> / {newPerDay}</span>
           </dd>
         </div>
       </dl>
 
-      <Button
-        size="xl"
-        className="mt-10 w-full"
-        disabled={!summary.canStart}
-        aria-describedby={message ? 'start-note' : undefined}
-        onClick={() => {
-          unlockAudio(); // must run inside the tap, before navigating
-          navigate(SESSION_PATH);
-        }}
-      >
-        Start session
-      </Button>
-
-      {message && (
-        <p
-          id="start-note"
-          role="status"
-          className="mt-4 text-sm leading-relaxed text-muted-foreground"
+      <div className="mt-10 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <Button
+          size="xl"
+          className="w-full md:w-auto md:min-w-56"
+          disabled={!summary.canStart}
+          aria-describedby={message ? 'start-note' : undefined}
+          onClick={() => {
+            unlockAudio(); // must run inside the tap, before navigating
+            navigate(SESSION_PATH);
+          }}
         >
-          {message}
-        </p>
-      )}
+          Start session
+        </Button>
+
+        {message && (
+          <p
+            id="start-note"
+            role="status"
+            className="text-sm leading-relaxed text-muted-foreground md:text-right"
+          >
+            {message}
+          </p>
+        )}
+      </div>
     </>
   );
 }
@@ -115,19 +117,21 @@ function HomeSkeleton() {
   return (
     <div role="status" aria-busy="true" className="mt-10">
       <span className="sr-only">Loading your study data</span>
-      <div aria-hidden="true" className="border-t py-8">
-        <div className={`${bar} h-4 w-24`} />
-        <div className={`${bar} mt-3 h-[4.5rem] w-28`} />
+      <div aria-hidden="true" className="border-y md:grid md:grid-cols-3">
+        <div className="py-8 md:border-r md:pr-8">
+          <div className={`${bar} h-4 w-24`} />
+          <div className={`${bar} mt-3 h-[4.5rem] w-28`} />
+        </div>
+        <div className="flex justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
+          <div className={`${bar} h-5 w-36`} />
+          <div className={`${bar} h-5 w-8 md:mt-3 md:h-12 md:w-16`} />
+        </div>
+        <div className="flex justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
+          <div className={`${bar} h-5 w-32`} />
+          <div className={`${bar} h-5 w-14 md:mt-3 md:h-12 md:w-24`} />
+        </div>
       </div>
-      <div aria-hidden="true" className="flex justify-between border-t py-4">
-        <div className={`${bar} h-5 w-36`} />
-        <div className={`${bar} h-5 w-8`} />
-      </div>
-      <div aria-hidden="true" className="flex justify-between border-y py-4">
-        <div className={`${bar} h-5 w-32`} />
-        <div className={`${bar} h-5 w-14`} />
-      </div>
-      <div aria-hidden="true" className={`${bar} mt-10 h-12 w-full`} />
+      <div aria-hidden="true" className={`${bar} mt-10 h-12 w-full md:w-56`} />
     </div>
   );
 }

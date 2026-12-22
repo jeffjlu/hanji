@@ -3,6 +3,7 @@ import { type Config } from '../config.js';
 
 export const SESSION_EXTENSION_THRESHOLD_DAYS = 15;
 export const SESSION_LIFETIME_DAYS = 30;
+export const UNREMEMBERED_SESSION_LIFETIME_HOURS = 24;
 export const SESSION_COOKIE_NAME = 'token';
 
 type SessionCookieOptions = {
@@ -12,8 +13,12 @@ type SessionCookieOptions = {
   secure: boolean;
 };
 
+function hoursToMs(hours: number) {
+  return hours * 60 * 60 * 1000;
+}
+
 function daysToMs(days: number) {
-  return days * 24 * 60 * 60 * 1000;
+  return hoursToMs(days * 24);
 }
 
 export function generateToken() {
@@ -24,8 +29,11 @@ export function hashToken(token: string): string {
   return createHash('sha256').update(token).digest('hex');
 }
 
-export function getSessionExpiry(now: Date): Date {
-  return new Date(now.getTime() + daysToMs(SESSION_LIFETIME_DAYS));
+export function getSessionExpiry(now: Date, rememberMe = true): Date {
+  const lifetimeMs = rememberMe
+    ? daysToMs(SESSION_LIFETIME_DAYS)
+    : hoursToMs(UNREMEMBERED_SESSION_LIFETIME_HOURS);
+  return new Date(now.getTime() + lifetimeMs);
 }
 
 export function shouldExtendSession(expiresAt: Date, now: Date): boolean {
@@ -44,9 +52,14 @@ export function getSessionCookieBaseOptions(nodeEnv: string): SessionCookieOptio
   };
 }
 
-export function getSessionCookieOptions(nodeEnv: Config['NODE_ENV']) {
+export function getSessionCookieOptions(
+  nodeEnv: Config['NODE_ENV'],
+  rememberMe = true
+): SessionCookieOptions & { maxAge?: number } {
+  const base = getSessionCookieBaseOptions(nodeEnv);
+  if (!rememberMe) return base;
   return {
-    ...getSessionCookieBaseOptions(nodeEnv),
+    ...base,
     maxAge: SESSION_LIFETIME_DAYS * 60 * 60 * 24,
   };
 }

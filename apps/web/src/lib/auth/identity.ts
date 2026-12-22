@@ -3,20 +3,35 @@ import { currentUserResponseSchema, type CurrentUserResponse } from '@hanji/sche
 /** Outside the per-user database, which needs the id to open. Not a credential. */
 const KEY = 'hanji.identity';
 
-export function readIdentity(): CurrentUserResponse | null {
+function readFrom(storage: Storage): CurrentUserResponse | null {
   try {
-    const parsed = currentUserResponseSchema.safeParse(
-      JSON.parse(localStorage.getItem(KEY) ?? 'null')
-    );
+    const parsed = currentUserResponseSchema.safeParse(JSON.parse(storage.getItem(KEY) ?? 'null'));
     return parsed.success ? parsed.data : null;
   } catch {
     return null;
   }
 }
 
-export function writeIdentity({ id, email }: CurrentUserResponse): void {
+export function readIdentity(): CurrentUserResponse | null {
+  return readFrom(localStorage) ?? readFrom(sessionStorage);
+}
+
+/**
+ * When `persistent` is omitted, keeps the current storage location so a
+ * background `/me` refresh never upgrades a non-remembered session to localStorage.
+ */
+export function writeIdentity({ id, email }: CurrentUserResponse, persistent?: boolean): void {
+  const usePersistent =
+    persistent ?? (readFrom(sessionStorage) === null || readFrom(localStorage) !== null);
+  const value = JSON.stringify({ id, email });
   try {
-    localStorage.setItem(KEY, JSON.stringify({ id, email }));
+    if (usePersistent) {
+      localStorage.setItem(KEY, value);
+      sessionStorage.removeItem(KEY);
+    } else {
+      sessionStorage.setItem(KEY, value);
+      localStorage.removeItem(KEY);
+    }
   } catch {
     /* storage blocked: offline sign-in is unavailable */
   }
@@ -25,6 +40,11 @@ export function writeIdentity({ id, email }: CurrentUserResponse): void {
 export function clearIdentity(): void {
   try {
     localStorage.removeItem(KEY);
+  } catch {
+    /* storage blocked */
+  }
+  try {
+    sessionStorage.removeItem(KEY);
   } catch {
     /* storage blocked */
   }

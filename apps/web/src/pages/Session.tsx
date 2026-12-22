@@ -291,19 +291,19 @@ function BackLink({
   );
 }
 
-/** Same frame as Home: a slim header, then one centred column. */
+/** Wide header matching Today, with a calmer focus column for reviewing. */
 function Shell({ header, children }: { header?: ReactNode; children: ReactNode }) {
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
           {header ?? <span className="text-base font-medium">Hanji</span>}
         </div>
         <SyncStatusChip />
       </header>
-      <main className="mx-auto w-full max-w-xl px-6 pt-4 pb-16 sm:pt-8">
-        {' '}
-        <StorageNotice /> {children}
+      <main className="mx-auto w-full max-w-3xl px-6 pt-4 pb-16 sm:pt-8">
+        <StorageNotice />
+        {children}
       </main>
     </div>
   );

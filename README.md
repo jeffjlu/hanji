@@ -122,11 +122,20 @@ pnpm install
 # Type-check every workspace project
 pnpm typecheck
 
-# Run the unit test suite
+# Run all tests (unit, web, and integration)
 pnpm test
+
+# Run all tests with the 90% line-coverage gate on packages/core
+pnpm test:coverage
 
 # Lint the repository
 pnpm lint
+
+# Format all files with Prettier
+pnpm format
+
+# Check formatting without writing
+pnpm format:check
 
 # Build all packages
 pnpm build
@@ -136,6 +145,12 @@ pnpm dev
 
 # Run Playwright end-to-end tests
 pnpm e2e
+
+# Run the review-load simulation (writes docs/simulations/review-load.md)
+pnpm sim:review-load
+
+# Regenerate PWA icons from apps/web/public/favicon.svg
+pnpm --filter @hanji/web generate-pwa-assets
 
 # Database
 # Start local PostgreSQL
@@ -153,6 +168,16 @@ pnpm db:generate
 # Apply pending migrations
 pnpm db:migrate
 
-# Validate and load the starter content (idempotent)
+# Validate and load the starter content (idempotent; packages/db/seed/seed.json by default)
 pnpm db:seed
+
+# Validate and load a custom seed file (path relative to where you run pnpm)
+pnpm db:seed -- path/to/seed.json
+
+# Verification scripts
+# Fail if any migration existing on <base-ref> was changed, renamed, or deleted
+node scripts/check-migrations.ts <base-ref>
+
+# Run read-only smoke checks against a running deployment (set SMOKE_PWA=true to also check /sw.js and /manifest.webmanifest)
+node scripts/smoke.ts <base-url>
 ```

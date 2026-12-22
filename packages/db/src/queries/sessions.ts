@@ -5,6 +5,7 @@ import { eq, lt } from 'drizzle-orm';
 export type CreateSessionInput = {
   userId: string;
   tokenHash: string;
+  rememberMe?: boolean;
   expiresAt: Date;
 };
 
@@ -16,6 +17,7 @@ export type CreateSessionInput = {
 export type SessionWithUser = {
   id: Session['id'];
   userId: Session['userId'];
+  rememberMe: Session['rememberMe'];
   createdAt: Session['createdAt'];
   expiresAt: Session['expiresAt'];
   user: Pick<User, 'id' | 'email'>;
@@ -56,6 +58,7 @@ export async function findSessionByTokenHash(
     .select({
       id: session.id,
       userId: session.userId,
+      rememberMe: session.rememberMe,
       createdAt: session.createdAt,
       expiresAt: session.expiresAt,
       user: {

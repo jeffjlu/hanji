@@ -22,26 +22,34 @@ export function SessionSummary({ summary, sync, onRetry }: SessionSummaryProps) 
         <span className="text-sm text-muted-foreground">Session complete</span>
       </h1>
 
-      <dl className="mt-10">
-        <div className="border-t py-8">
+      <dl className="mt-10 border-y md:grid md:grid-cols-3">
+        <div className="py-8 md:border-r md:pr-8">
           <dt className="text-sm text-muted-foreground">Cards reviewed</dt>
           <dd className="mt-2 text-7xl leading-none font-extralight tabular-nums">
             {summary.cardsReviewed}
           </dd>
         </div>
-        <div className="flex items-baseline justify-between border-t py-4">
+        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
           <dt className="text-sm text-muted-foreground">Accuracy</dt>
-          <dd className="text-lg tabular-nums">{percent(summary.accuracy)}</dd>
+          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
+            {percent(summary.accuracy)}
+          </dd>
         </div>
-        <div className="flex items-baseline justify-between border-y py-4">
+        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
           <dt className="text-sm text-muted-foreground">New cards introduced</dt>
-          <dd className="text-lg tabular-nums">{summary.newCardsIntroduced}</dd>
+          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
+            {summary.newCardsIntroduced}
+          </dd>
         </div>
       </dl>
 
       <SyncNote sync={sync} onRetry={onRetry} />
 
-      <Button size="xl" className="mt-10 min-h-12 w-full" onClick={() => navigate('/app')}>
+      <Button
+        size="xl"
+        className="mt-10 min-h-12 w-full md:w-auto md:min-w-56"
+        onClick={() => navigate('/app')}
+      >
         Back to Today
       </Button>
     </>

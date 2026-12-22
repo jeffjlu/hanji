@@ -2,7 +2,6 @@ name: CI
 
 permissions:
   contents: read
-  actions: read
 
 on:
   push:
@@ -26,6 +25,8 @@ jobs:
       TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: pnpm/setup@v1
         with:
@@ -35,6 +36,11 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+
+      - name: Check that existing migrations are unchanged
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: node scripts/check-migrations.ts "$BASE"
 
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
@@ -58,6 +64,7 @@ jobs:
     env:
       DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+      E2E_DATABASE_URL: postgres://postgres:postgres@localhost:5432/hanji_e2e
     steps:
       - uses: actions/checkout@v5
 
@@ -78,9 +85,14 @@ jobs:
       - name: Run the schema test from P0-06
         run: pnpm exec vitest run --project integration packages/db/test/migrate.int.test.ts
 
+      - name: Create and migrate the e2e database
+        run: |
+          PGPASSWORD=postgres psql -h localhost -U postgres -c 'CREATE DATABASE hanji_e2e'
+          DATABASE_URL=$E2E_DATABASE_URL pnpm db:migrate
+
   e2e:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     services:
       postgres:
         image: postgres:18-alpine
@@ -117,9 +129,7 @@ jobs:
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
-          path: |
-            playwright-report/
-            test-results/
+          path: playwright-report/ test-results/
           retention-days: 30
 
   audit:
@@ -143,6 +153,116 @@ jobs:
 
   image:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres -d postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      SMOKE_PWA: 'true'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
       - run: docker build -t hanji:ci .
+
+      - name: Release, start and smoke-test the image
+        run: |
+          cat > ci.env <<'ENV'
+          DATABASE_URL=postgres://postgres:postgres@localhost:5432/postgres
+          SESSION_SECRET=ci-only-session-secret-at-least-32-characters
+          REGISTRATION_CODE=ci-invite-code
+          WEB_ORIGIN=http://localhost:8080
+          ENV
+          docker run --rm --network host --env-file ci.env hanji:ci sh -c \
+            'node --import tsx ../../packages/db/src/migrate-cli.ts && node --import tsx ../../packages/db/src/seed.ts'
+          docker run -d --name hanji --network host --env-file ci.env hanji:ci
+          node scripts/smoke.ts http://localhost:8080 || { docker logs hanji; exit 1; }
+
+  deploy:
+    needs: [ci, schema, e2e, audit, image]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.GCP_PROJECT_ID != ''
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: ${{ vars.WEB_ORIGIN }}
+    concurrency:
+      group: production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      PROJECT: ${{ vars.GCP_PROJECT_ID }}
+      REGION: us-west1
+      SERVICE: hanji
+      IMAGE: us-west1-docker.pkg.dev/${{ vars.GCP_PROJECT_ID }}/hanji/app:${{ github.sha }}
+      RUNTIME_SA: hanji-run@${{ vars.GCP_PROJECT_ID }}.iam.gserviceaccount.com
+      SMOKE_PWA: 'true'
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+
+      - uses: google-github-actions/setup-gcloud@v3
+
+      - name: Build and push the image
+        run: |
+          gcloud auth configure-docker us-west1-docker.pkg.dev --quiet
+          docker build --provenance=false -t "$IMAGE" .
+          docker push "$IMAGE"
+
+      - name: Release (migrate, then seed)
+        run: |
+          gcloud run jobs deploy hanji-release \
+            --project "$PROJECT" --region "$REGION" --image "$IMAGE" \
+            --service-account "$RUNTIME_SA" --max-retries 0 --task-timeout 5m \
+            --set-secrets DATABASE_URL=hanji-database-url:latest \
+            --command sh \
+            --args=-c,'node --import tsx ../../packages/db/src/migrate-cli.ts && node --import tsx ../../packages/db/src/seed.ts' \
+            --execute-now --wait
+
+      - name: Deploy a candidate revision
+        id: candidate
+        run: |
+          traffic=()
+          # The very first deploy has no earlier revision to keep serving.
+          if gcloud run services describe "$SERVICE" --project "$PROJECT" --region "$REGION" >/dev/null 2>&1; then
+            traffic=(--no-traffic)
+          fi
+          gcloud run deploy "$SERVICE" \
+            --project "$PROJECT" --region "$REGION" --image "$IMAGE" \
+            --service-account "$RUNTIME_SA" --allow-unauthenticated \
+            --min-instances 0 --max-instances 1 --cpu 1 --memory 512Mi --cpu-boost \
+            --set-env-vars "WEB_ORIGIN=${{ vars.WEB_ORIGIN }},TRUST_PROXY=1" \
+            --set-secrets DATABASE_URL=hanji-database-url:latest,SESSION_SECRET=hanji-session-secret:latest,REGISTRATION_CODE=hanji-registration-code:latest \
+            --tag candidate "${traffic[@]}"
+          service=$(gcloud run services describe "$SERVICE" --project "$PROJECT" --region "$REGION" --format json)
+          echo "url=$(jq -r '.status.traffic[] | select(.tag == "candidate") | .url' <<<"$service")" >> "$GITHUB_OUTPUT"
+          echo "revision=$(jq -r '.status.latestCreatedRevisionName' <<<"$service")" >> "$GITHUB_OUTPUT"
+
+      - name: Smoke-test the candidate
+        run: node scripts/smoke.ts "${{ steps.candidate.outputs.url }}"
+
+      - name: Send traffic to the candidate
+        run: |
+          gcloud run services update-traffic "$SERVICE" --project "$PROJECT" --region "$REGION" \
+            --to-revisions "${{ steps.candidate.outputs.revision }}=100"
+
+      - name: Smoke-test production
+        run: node scripts/smoke.ts "${{ vars.WEB_ORIGIN }}"

@@ -9,19 +9,21 @@ test('registration and authentication flow', async ({ page }) => {
 
   await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
 
-  await expect(page.getByLabel('Email')).toBeVisible();
-  await expect(page.getByLabel('Password')).toBeVisible();
-  await expect(page.getByLabel('Invite code')).toBeVisible();
+  await expect(page.getByRole('textbox', { name: 'Email' })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: 'Invite code' })).toBeVisible();
 
   await test.step('enter credentials and register', async () => {
-    await page.getByLabel('Email').fill(email);
-    await expect(page.getByLabel('Email')).toHaveValue(email);
+    await page.getByRole('textbox', { name: 'Email' }).fill(email);
+    await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
 
-    await page.getByLabel('Password').fill(password);
-    await expect(page.getByLabel('Password')).toHaveValue(password);
+    await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
+    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
+      password
+    );
 
-    await page.getByLabel('Invite code').fill(inviteCode);
-    await expect(page.getByLabel('Invite code')).toHaveValue(inviteCode);
+    await page.getByRole('textbox', { name: 'Invite code' }).fill(inviteCode);
+    await expect(page.getByRole('textbox', { name: 'Invite code' })).toHaveValue(inviteCode);
 
     await expect(page.getByRole('button', { name: 'Register' })).toBeVisible();
     await page.getByRole('button', { name: 'Register' }).click();
@@ -40,15 +42,28 @@ test('registration and authentication flow', async ({ page }) => {
   await expect(page).toHaveURL(/\/login$/);
 
   // Requirement 4: should be able to sign in again with same credentials
+  await test.step('show forgot password help', async () => {
+    const forgot = page.getByRole('button', { name: 'Forgot password?' });
+    await expect(forgot).toBeVisible();
+    await forgot.click();
+    await expect(page.getByRole('region', { name: 'Password reset help' })).toBeVisible();
+  });
+
   await test.step('enter credentials and sign in', async () => {
-    await expect(page.getByLabel('Email')).toBeVisible();
-    await expect(page.getByLabel('Password')).toBeVisible();
+    await expect(page.getByRole('textbox', { name: 'Email' })).toBeVisible();
+    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toBeVisible();
+    await expect(page.getByRole('checkbox', { name: 'Remember me' })).toBeChecked();
 
-    await page.getByLabel('Email').fill(email);
-    await expect(page.getByLabel('Email')).toHaveValue(email);
+    await page.getByRole('textbox', { name: 'Email' }).fill(email);
+    await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
 
-    await page.getByLabel('Password').fill(password);
-    await expect(page.getByLabel('Password')).toHaveValue(password);
+    await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
+    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
+      password
+    );
+
+    await page.getByRole('checkbox', { name: 'Remember me' }).uncheck();
+    await expect(page.getByRole('checkbox', { name: 'Remember me' })).not.toBeChecked();
 
     await expect(page.getByRole('button', { name: 'Sign in' })).toBeVisible();
     await page.getByRole('button', { name: 'Sign in' }).click();

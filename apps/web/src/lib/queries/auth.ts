@@ -32,20 +32,23 @@ export function useCurrentUser() {
   });
 }
 
-function useSignIn<T>(mutationFn: (input: T) => Promise<CurrentUserResponse>) {
+function useSignIn<T>(
+  mutationFn: (input: T) => Promise<CurrentUserResponse>,
+  isPersistent: (input: T) => boolean = () => true
+) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: (input: T) => mutationFn(input),
     networkMode: 'always',
-    onSuccess: (user) => {
-      writeIdentity(user);
+    onSuccess: (user, input) => {
+      writeIdentity(user, isPersistent(input));
       queryClient.setQueryData(currentUserQueryKey, user);
     },
   });
 }
 
 export const useRegister = () => useSignIn(register);
-export const useLogin = () => useSignIn(login);
+export const useLogin = () => useSignIn(login, (input) => input.rememberMe ?? true);
 
 export function useLogout() {
   const queryClient = useQueryClient();

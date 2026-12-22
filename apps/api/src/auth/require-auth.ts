@@ -26,10 +26,14 @@ export function requireAuth(deps: Deps) {
     const tokenHash = hashToken(token);
     const session = await findSessionByTokenHash(deps.db, tokenHash);
     if (!session || session.expiresAt <= now) throw new HttpError(401, 'Unauthorized');
-    if (shouldExtendSession(session.expiresAt, now)) {
-      const extendedSession = await extendSession(deps.db, session.id, getSessionExpiry(now));
+    if (session.rememberMe && shouldExtendSession(session.expiresAt, now)) {
+      const extendedSession = await extendSession(deps.db, session.id, getSessionExpiry(now, true));
       if (!extendedSession) throw new Error('Failed to extend session: session no longer exists');
-      reply.setCookie(SESSION_COOKIE_NAME, token, getSessionCookieOptions(deps.config.NODE_ENV));
+      reply.setCookie(
+        SESSION_COOKIE_NAME,
+        token,
+        getSessionCookieOptions(deps.config.NODE_ENV, true)
+      );
     }
     request.user = session.user;
   };
