@@ -163,6 +163,8 @@ jobs:
         options: >-
           --health-cmd "pg_isready -U postgres -d postgres"
           --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      SMOKE_PWA: 'true'
     steps:
       - uses: actions/checkout@v5
 

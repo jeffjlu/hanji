@@ -9,7 +9,7 @@ const checks: Check[] = [
   { path: '/', status: 200, type: 'text/html', body: 'id="root"' },
   { path: '/app/session', status: 200, type: 'text/html', body: 'id="root"' },
   { path: '/api/v1/nope', status: 404, type: 'application/problem+json' },
-  { path: '/assets/missing.js', status: 404, type: 'application/problem+json' },
+  { path: '/assets/missing.js', status: 404, type: 'text/plain' },
 ];
 
 if (process.env['SMOKE_PWA'] === 'true') {
