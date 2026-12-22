@@ -84,6 +84,11 @@ async function continueToNext() {
   await waitFor(() => expect(screen.queryByRole('button', { name: 'Continue' })).toBeNull());
 }
 
+async function dismissIntroIfPresent() {
+  const introButton = screen.queryByRole('button', { name: 'Got it' });
+  if (introButton) fireEvent.click(introButton);
+}
+
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
@@ -96,7 +101,11 @@ afterEach(() => {
 // ---- helpers that read what is on screen ----
 
 const prompt = () => document.querySelector<HTMLElement>('#question + p')!;
-const waitForCard = () => screen.findByText(/What does this|Type the reading|Pick the reading/);
+const waitForCard = async () => {
+  await screen.findByText(/What does this|Type the reading|Pick the reading|Got it/);
+  await dismissIntroIfPresent();
+  return screen.findByText(/What does this|Type the reading|Pick the reading/);
+};
 const optionButtons = () =>
   within(screen.getByRole('group')).getAllByRole('button') as HTMLButtonElement[];
 const kanjiGloss = () => `kanji ${prompt().textContent!.codePointAt(0)! - 0x4e00}`;
