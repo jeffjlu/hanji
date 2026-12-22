@@ -18,7 +18,9 @@ test('registration and authentication flow', async ({ page }) => {
     await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
 
     await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
-    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(password);
+    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
+      password
+    );
 
     await page.getByRole('textbox', { name: 'Invite code' }).fill(inviteCode);
     await expect(page.getByRole('textbox', { name: 'Invite code' })).toHaveValue(inviteCode);
@@ -56,7 +58,9 @@ test('registration and authentication flow', async ({ page }) => {
     await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
 
     await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
-    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(password);
+    await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
+      password
+    );
 
     await page.getByRole('checkbox', { name: 'Remember me' }).uncheck();
     await expect(page.getByRole('checkbox', { name: 'Remember me' })).not.toBeChecked();
