@@ -31,6 +31,8 @@ export type RegisterRequest = z.infer<typeof registerRequestSchema>;
 export const loginRequestSchema = z.object({
   email: emailSchema,
   password: loginPasswordSchema,
+  /** Defaults to true so omitted values keep the persistent 30-day session. */
+  rememberMe: z.boolean().optional(),
 });
 export type LoginRequest = z.infer<typeof loginRequestSchema>;
 

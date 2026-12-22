@@ -32,9 +32,24 @@ describe('create session', () => {
 
     const createdSession = await createSession(db, input);
 
-    expect(createdSession).toMatchObject(input);
+    expect(createdSession).toMatchObject({ ...input, rememberMe: true });
     expect(createdSession.id).toBeDefined();
     expect(createdSession.createdAt).toBeInstanceOf(Date);
+  });
+
+  it('should persist rememberMe=false when specified', async () => {
+    const user = await createTestUser(db);
+    const tokenHash = 'session-only-token-hash';
+    const createdSession = await createSession(db, {
+      userId: user.id,
+      tokenHash,
+      rememberMe: false,
+      expiresAt: new Date(Date.now() + 60_000),
+    });
+
+    expect(createdSession.rememberMe).toBe(false);
+    const found = await findSessionByTokenHash(db, tokenHash);
+    expect(found?.rememberMe).toBe(false);
   });
 
   it('should reject duplicate token hashes', async () => {

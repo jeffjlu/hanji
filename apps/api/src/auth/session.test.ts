@@ -2,11 +2,13 @@ import { describe, expect, it } from 'vitest';
 import {
   generateToken,
   getSessionCookieBaseOptions,
+  getSessionCookieOptions,
   getSessionExpiry,
   hashToken,
   SESSION_EXTENSION_THRESHOLD_DAYS,
   SESSION_LIFETIME_DAYS,
   shouldExtendSession,
+  UNREMEMBERED_SESSION_LIFETIME_HOURS,
 } from './session.js';
 
 function daysToMs(days: number) {
@@ -73,6 +75,14 @@ describe('getSessionExpiry', () => {
     const expiry = getSessionExpiry(now);
     expect(expiry.getTime()).toBe(now.getTime() + daysToMs(SESSION_LIFETIME_DAYS));
   });
+
+  it('adds UNREMEMBERED_SESSION_LIFETIME_HOURS when rememberMe is false', () => {
+    const now = new Date('2026-01-01T00:00:00Z');
+    const expiry = getSessionExpiry(now, false);
+    expect(expiry.getTime()).toBe(
+      now.getTime() + UNREMEMBERED_SESSION_LIFETIME_HOURS * 60 * 60 * 1000
+    );
+  });
 });
 
 describe('shouldExtendSession', () => {
@@ -124,5 +134,11 @@ describe('getSessionCookieOptions', () => {
   it('sets secure=false in non-production environments', () => {
     expect(getSessionCookieBaseOptions('development').secure).toBe(false);
     expect(getSessionCookieBaseOptions('test').secure).toBe(false);
+  });
+
+  it('sets maxAge when rememberMe is true (default) and omits it when false', () => {
+    expect(getSessionCookieOptions('test').maxAge).toBe(SESSION_LIFETIME_DAYS * 60 * 60 * 24);
+    expect(getSessionCookieOptions('test', true).maxAge).toBe(SESSION_LIFETIME_DAYS * 60 * 60 * 24);
+    expect(getSessionCookieOptions('test', false)).not.toHaveProperty('maxAge');
   });
 });

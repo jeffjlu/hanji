@@ -38,6 +38,7 @@ function renderGuard() {
 beforeEach(() => {
   vi.resetAllMocks();
   localStorage.clear();
+  sessionStorage.clear();
   mocked.getManifest.mockRejectedValue(new NetworkError());
   mocked.sync.mockRejectedValue(new NetworkError());
 });
@@ -69,5 +70,16 @@ describe('offline sign-in', () => {
     const button = (await screen.findByRole('button', { name: 'Sign out' })) as HTMLButtonElement;
     expect(button.disabled).toBe(true);
     expect(screen.getByText(/Connect to sign out/)).toBeTruthy();
+  });
+
+  it('keeps non-remembered identity in sessionStorage only', () => {
+    writeIdentity(user, false);
+    expect(localStorage.getItem('hanji.identity')).toBeNull();
+    expect(readIdentity()).toEqual(user);
+
+    // A refresh calling writeIdentity without a preference does not promote it.
+    writeIdentity(user);
+    expect(localStorage.getItem('hanji.identity')).toBeNull();
+    expect(sessionStorage.getItem('hanji.identity')).not.toBeNull();
   });
 });

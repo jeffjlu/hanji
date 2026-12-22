@@ -1,4 +1,4 @@
-import { bigint, check, index, pgTable, text, timestamp, uuid } from 'drizzle-orm/pg-core';
+import { bigint, boolean, check, index, pgTable, text, timestamp, uuid } from 'drizzle-orm/pg-core';
 import { sql } from 'drizzle-orm';
 
 export const appUser = pgTable(
@@ -21,6 +21,7 @@ export const session = pgTable(
       .notNull()
       .references(() => appUser.id, { onDelete: 'cascade' }),
     tokenHash: text('token_hash').notNull().unique(),
+    rememberMe: boolean('remember_me').default(true).notNull(),
     createdAt: timestamp('created_at', { withTimezone: true }).defaultNow().notNull(),
     expiresAt: timestamp('expires_at', { withTimezone: true }).notNull(),
   },

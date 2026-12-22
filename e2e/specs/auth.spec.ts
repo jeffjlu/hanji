@@ -40,15 +40,26 @@ test('registration and authentication flow', async ({ page }) => {
   await expect(page).toHaveURL(/\/login$/);
 
   // Requirement 4: should be able to sign in again with same credentials
+  await test.step('show forgot password help', async () => {
+    const forgot = page.getByRole('button', { name: 'Forgot password?' });
+    await expect(forgot).toBeVisible();
+    await forgot.click();
+    await expect(page.getByRole('region', { name: 'Password reset help' })).toBeVisible();
+  });
+
   await test.step('enter credentials and sign in', async () => {
     await expect(page.getByLabel('Email')).toBeVisible();
     await expect(page.getByLabel('Password')).toBeVisible();
+    await expect(page.getByLabel('Remember me')).toBeChecked();
 
     await page.getByLabel('Email').fill(email);
     await expect(page.getByLabel('Email')).toHaveValue(email);
 
     await page.getByLabel('Password').fill(password);
     await expect(page.getByLabel('Password')).toHaveValue(password);
+
+    await page.getByLabel('Remember me').uncheck();
+    await expect(page.getByLabel('Remember me')).not.toBeChecked();
 
     await expect(page.getByRole('button', { name: 'Sign in' })).toBeVisible();
     await page.getByRole('button', { name: 'Sign in' }).click();

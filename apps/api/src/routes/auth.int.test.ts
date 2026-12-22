@@ -3,7 +3,11 @@ import { createTestApp, type TestApp } from '../../test/app.js';
 import { hashPassword } from '../auth/password.js';
 import { getSessionExpiry, hashToken } from '../auth/session.js';
 import { createSession, createUser, findUserByEmail } from '@hanji/db';
-import { SESSION_COOKIE_NAME, SESSION_LIFETIME_DAYS } from '../auth/session.js';
+import {
+  SESSION_COOKIE_NAME,
+  SESSION_LIFETIME_DAYS,
+  UNREMEMBERED_SESSION_LIFETIME_HOURS,
+} from '../auth/session.js';
 import { findSessionCount, findSessionsByUserId } from '@hanji/db/testing';
 import { TestClient } from '../../test/test-client.js';
 
@@ -29,7 +33,9 @@ function registerPayload(
   };
 }
 
-function loginPayload(overrides: Partial<{ email: string; password: string }> = {}) {
+function loginPayload(
+  overrides: Partial<{ email: string; password: string; rememberMe: boolean }> = {}
+) {
   return {
     email: LOGIN_EMAIL,
     password: TEST_PASSWORD,
@@ -255,6 +261,32 @@ describe('POST /api/v1/auth/login', () => {
 
     const sessionsAfter = await findSessionsByUserId(testApp.db, userId);
     expect(sessionsAfter).toHaveLength(sessionsBefore.length + 1);
+  });
+
+  it('creates a non-persistent session when rememberMe is false', async () => {
+    const before = Date.now();
+    const res = await testClient.request({
+      method: 'POST',
+      url: LOGIN_URL,
+      payload: loginPayload({ rememberMe: false }),
+    });
+    const after = Date.now();
+
+    expect(res.statusCode).toBe(200);
+    const setCookie = res.headers['set-cookie'];
+    expect(setCookie).toBeDefined();
+    expect(setCookie).toContain(SESSION_COOKIE_NAME);
+    expect(setCookie).not.toContain('Max-Age=');
+    expect(setCookie).not.toContain('Expires=');
+    expect(setCookie).toContain('HttpOnly');
+    expect(setCookie).toContain('SameSite=Lax');
+
+    const sessions = await findSessionsByUserId(testApp.db, userId);
+    const latest = sessions.reduce((a, b) => (a.createdAt > b.createdAt ? a : b));
+    const expectedMs = UNREMEMBERED_SESSION_LIFETIME_HOURS * 60 * 60 * 1000;
+    expect(latest.rememberMe).toBe(false);
+    expect(latest.expiresAt.getTime()).toBeGreaterThanOrEqual(before + expectedMs - 1000);
+    expect(latest.expiresAt.getTime()).toBeLessThanOrEqual(after + expectedMs + 1000);
   });
 
   it('invalid email: returns 400 for a malformed email address', async () => {

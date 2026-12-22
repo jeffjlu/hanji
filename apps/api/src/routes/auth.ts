@@ -52,11 +52,16 @@ export function authRoutes(deps: Deps): FastifyPluginAsync {
           await createSession(tx, {
             userId: newUser.id,
             tokenHash: hashToken(token),
-            expiresAt: getSessionExpiry(deps.now()),
+            rememberMe: true,
+            expiresAt: getSessionExpiry(deps.now(), true),
           });
           return { user: newUser, token };
         });
-        reply.setCookie(SESSION_COOKIE_NAME, token, getSessionCookieOptions(deps.config.NODE_ENV));
+        reply.setCookie(
+          SESSION_COOKIE_NAME,
+          token,
+          getSessionCookieOptions(deps.config.NODE_ENV, true)
+        );
         return reply.code(201).send({
           user: {
             id: user.id,
@@ -74,7 +79,7 @@ export function authRoutes(deps: Deps): FastifyPluginAsync {
         },
       },
       async (request, reply) => {
-        const { email, password } = loginRequestSchema.parse(request.body);
+        const { email, password, rememberMe = true } = loginRequestSchema.parse(request.body);
 
         const user = await findUserByEmail(deps.db, email);
         if (!user) {
@@ -89,9 +94,14 @@ export function authRoutes(deps: Deps): FastifyPluginAsync {
         await createSession(deps.db, {
           userId: user.id,
           tokenHash: hashToken(token),
-          expiresAt: getSessionExpiry(deps.now()),
+          rememberMe,
+          expiresAt: getSessionExpiry(deps.now(), rememberMe),
         });
-        reply.setCookie(SESSION_COOKIE_NAME, token, getSessionCookieOptions(deps.config.NODE_ENV));
+        reply.setCookie(
+          SESSION_COOKIE_NAME,
+          token,
+          getSessionCookieOptions(deps.config.NODE_ENV, rememberMe)
+        );
         return reply.code(200).send({
           user: {
             id: user.id,
