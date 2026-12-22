@@ -23,7 +23,7 @@ export function RequireAuth() {
   const user = data ?? readIdentity();
   if (!user) {
     return (
-      <div role="alert" className="mx-auto mt-10 max-w-xl border-t px-6 pt-8">
+      <div role="alert" className="mx-auto mt-10 max-w-4xl border-t px-6 pt-8">
         <p className="text-base">We couldn't check your sign-in.</p>
         <p className="mt-1 text-sm text-muted-foreground">Check your connection, then try again.</p>
         <Button variant="outline" size="xl" className="mt-6" onClick={() => void refetch()}>
