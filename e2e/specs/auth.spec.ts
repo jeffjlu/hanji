@@ -9,24 +9,26 @@ test('registration and authentication flow', async ({ page }) => {
 
   await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
 
-  await expect(page.getByRole('textbox', { name: 'Email' })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: 'Email', exact: true })).toBeVisible();
   await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toBeVisible();
-  await expect(page.getByRole('textbox', { name: 'Invite code' })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: 'Invite code', exact: true })).toBeVisible();
 
   await test.step('enter credentials and register', async () => {
-    await page.getByRole('textbox', { name: 'Email' }).fill(email);
-    await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
+    await page.getByRole('textbox', { name: 'Email', exact: true }).fill(email);
+    await expect(page.getByRole('textbox', { name: 'Email', exact: true })).toHaveValue(email);
 
     await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
     await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
       password
     );
 
-    await page.getByRole('textbox', { name: 'Invite code' }).fill(inviteCode);
-    await expect(page.getByRole('textbox', { name: 'Invite code' })).toHaveValue(inviteCode);
+    await page.getByRole('textbox', { name: 'Invite code', exact: true }).fill(inviteCode);
+    await expect(page.getByRole('textbox', { name: 'Invite code', exact: true })).toHaveValue(
+      inviteCode
+    );
 
-    await expect(page.getByRole('button', { name: 'Register' })).toBeVisible();
-    await page.getByRole('button', { name: 'Register' }).click();
+    await expect(page.getByRole('button', { name: 'Register', exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Register', exact: true }).click();
   });
 
   // Requirement 1: should redirect to /app after successful registration
@@ -37,36 +39,38 @@ test('registration and authentication flow', async ({ page }) => {
   await expect(page).toHaveURL(/\/app$/);
 
   // Requirement 3: should redirect to /login after signing out
-  await expect(page.getByRole('button', { name: 'Sign out' })).toBeVisible();
-  await page.getByRole('button', { name: 'Sign out' }).click();
+  await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Sign out', exact: true }).click();
   await expect(page).toHaveURL(/\/login$/);
 
   // Requirement 4: should be able to sign in again with same credentials
   await test.step('show forgot password help', async () => {
-    const forgot = page.getByRole('button', { name: 'Forgot password?' });
+    const forgot = page.getByRole('button', { name: 'Forgot password?', exact: true });
     await expect(forgot).toBeVisible();
     await forgot.click();
     await expect(page.getByRole('region', { name: 'Password reset help' })).toBeVisible();
   });
 
   await test.step('enter credentials and sign in', async () => {
-    await expect(page.getByRole('textbox', { name: 'Email' })).toBeVisible();
+    await expect(page.getByRole('textbox', { name: 'Email', exact: true })).toBeVisible();
     await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toBeVisible();
-    await expect(page.getByRole('checkbox', { name: 'Remember me' })).toBeChecked();
+    await expect(page.getByRole('checkbox', { name: 'Remember me', exact: true })).toBeChecked();
 
-    await page.getByRole('textbox', { name: 'Email' }).fill(email);
-    await expect(page.getByRole('textbox', { name: 'Email' })).toHaveValue(email);
+    await page.getByRole('textbox', { name: 'Email', exact: true }).fill(email);
+    await expect(page.getByRole('textbox', { name: 'Email', exact: true })).toHaveValue(email);
 
     await page.getByRole('textbox', { name: 'Password', exact: true }).fill(password);
     await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toHaveValue(
       password
     );
 
-    await page.getByRole('checkbox', { name: 'Remember me' }).uncheck();
-    await expect(page.getByRole('checkbox', { name: 'Remember me' })).not.toBeChecked();
+    await page.getByRole('checkbox', { name: 'Remember me', exact: true }).uncheck();
+    await expect(
+      page.getByRole('checkbox', { name: 'Remember me', exact: true })
+    ).not.toBeChecked();
 
-    await expect(page.getByRole('button', { name: 'Sign in' })).toBeVisible();
-    await page.getByRole('button', { name: 'Sign in' }).click();
+    await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Sign in', exact: true }).click();
   });
   await expect(page).toHaveURL(/\/app$/);
 });
