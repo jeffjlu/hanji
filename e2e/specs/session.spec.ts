@@ -54,9 +54,10 @@ const uniqueKeys = new Set(
   [...keyCounts.entries()].filter(([, count]) => count === 1).map(([key]) => key)
 );
 
-const EXPECTED_SESSION_CARDS = seed.cards.filter(
-  (c) => c.kind === 'recognition' || c.kind === 'kanji'
-).length; // 18: production cards stay locked until their recognition is correct once
+const EXPECTED_SESSION_CARDS = Math.min(
+  EXPECTED_CARDS,
+  seed.cards.filter((c) => c.kind === 'recognition' || c.kind === 'kanji').length
+);
 
 function countsLocator(page: Page, label: string) {
   return page.locator(`xpath=//dt[normalize-space()="${label}"]/following-sibling::dd`);
@@ -93,9 +94,9 @@ test('a learner completes a session and the card state persists', async ({ page 
   // --- Register and land on Home ---
   await page.goto('/register');
   await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
-  await page.getByLabel('Email').fill(email);
-  await page.getByLabel('Password').fill(PASSWORD);
-  await page.getByLabel('Invite code').fill(INVITE_CODE);
+  await page.getByRole('textbox', { name: 'Email' }).fill(email);
+  await page.getByRole('textbox', { name: 'Password' }).fill(PASSWORD);
+  await page.getByRole('textbox', { name: 'Invite code' }).fill(INVITE_CODE);
   await page.getByRole('button', { name: 'Register' }).click();
   await expect(page).toHaveURL(/\/app$/);
 

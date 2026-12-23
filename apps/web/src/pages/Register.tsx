@@ -27,6 +27,7 @@ export default function RegisterPage() {
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [inviteCode, setInviteCode] = useState('');
 
   const [fieldErrors, setFieldErrors] = useState<Partial<Record<RegisterField, string>>>({});
@@ -136,23 +137,34 @@ export default function RegisterPage() {
 
         <div className="flex flex-col gap-2">
           <Label htmlFor="password">Password</Label>
-          <Input
-            ref={passwordRef}
-            id="password"
-            type="password"
-            value={password}
-            autoComplete="new-password"
-            className="h-11"
-            onChange={(event) => {
-              setPassword(event.target.value);
-              setFieldErrors((prev) => ({ ...prev, password: undefined }));
-              setFormError(null);
-            }}
-            aria-invalid={!!fieldErrors.password}
-            aria-describedby={
-              fieldErrors.password ? 'password-hint password-error' : 'password-hint'
-            }
-          />
+          <div className="relative">
+            <Input
+              ref={passwordRef}
+              id="password"
+              type={showPassword ? 'text' : 'password'}
+              value={password}
+              autoComplete="new-password"
+              className="h-11 pr-16"
+              onChange={(event) => {
+                setPassword(event.target.value);
+                setFieldErrors((prev) => ({ ...prev, password: undefined }));
+                setFormError(null);
+              }}
+              aria-invalid={!!fieldErrors.password}
+              aria-describedby={
+                fieldErrors.password ? 'password-hint password-error' : 'password-hint'
+              }
+            />
+            <button
+              type="button"
+              aria-label={showPassword ? 'Hide password' : 'Show password'}
+              aria-pressed={showPassword}
+              onClick={() => setShowPassword((visible) => !visible)}
+              className="absolute inset-y-0 right-0 flex items-center rounded-sm px-3 text-xs font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+            >
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
           <p id="password-hint" className="text-xs text-muted-foreground">
             At least {PASSWORD_MIN_LENGTH} characters.
           </p>

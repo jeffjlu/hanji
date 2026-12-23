@@ -26,6 +26,7 @@ export default function LoginPage() {
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
   const [showForgotHelp, setShowForgotHelp] = useState(false);
   const [fieldErrors, setFieldErrors] = useState<Partial<Record<LoginField, string>>>({});
@@ -132,21 +133,32 @@ export default function LoginPage() {
               Forgot password?
             </button>
           </div>
-          <Input
-            ref={passwordRef}
-            id="password"
-            type="password"
-            value={password}
-            autoComplete="current-password"
-            className="h-11"
-            onChange={(event) => {
-              setPassword(event.target.value);
-              setFieldErrors((prev) => ({ ...prev, password: undefined }));
-              setFormError(null);
-            }}
-            aria-invalid={!!fieldErrors.password}
-            aria-describedby={fieldErrors.password ? 'password-error' : undefined}
-          />
+          <div className="relative">
+            <Input
+              ref={passwordRef}
+              id="password"
+              type={showPassword ? 'text' : 'password'}
+              value={password}
+              autoComplete="current-password"
+              className="h-11 pr-16"
+              onChange={(event) => {
+                setPassword(event.target.value);
+                setFieldErrors((prev) => ({ ...prev, password: undefined }));
+                setFormError(null);
+              }}
+              aria-invalid={!!fieldErrors.password}
+              aria-describedby={fieldErrors.password ? 'password-error' : undefined}
+            />
+            <button
+              type="button"
+              aria-label={showPassword ? 'Hide password' : 'Show password'}
+              aria-pressed={showPassword}
+              onClick={() => setShowPassword((visible) => !visible)}
+              className="absolute inset-y-0 right-0 flex items-center rounded-sm px-3 text-xs font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+            >
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
           {fieldErrors.password && (
             <p id="password-error" role="alert" className="text-sm text-destructive">
               {fieldErrors.password}

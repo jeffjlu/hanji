@@ -7,6 +7,12 @@ type CardIntroProps = {
   onContinue: () => void;
 };
 
+function formatReading(readings: string[]): { kana: string; romaji: string } | null {
+  if (readings.length === 0) return null;
+  const kana = readings.join('、').replaceAll('.', '');
+  return { kana, romaji: toRomaji(kana) };
+}
+
 export function CardIntro({ card, onContinue }: CardIntroProps) {
   const continueBtnRef = useRef<HTMLButtonElement>(null);
 
@@ -19,11 +25,13 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
 
   const mainText = entry ? entry.script : (kanji?.glyph ?? '');
   const gloss = entry ? entry.gloss : (kanji?.gloss ?? []);
-  const rawReading = entry
-    ? entry.reading
-    : [kanji?.onReadings.join('、'), kanji?.kunReadings.join('、')].filter(Boolean).join(' · ');
-  const reading = rawReading.replaceAll('.', '');
-  const romaji = reading ? toRomaji(reading.replaceAll('・', ' · ')) : null;
+
+  const wordReading = entry ? entry.reading.replaceAll('.', '') : null;
+  const wordRomaji = wordReading ? toRomaji(wordReading.replaceAll('・', ' · ')) : null;
+
+  const onReading = kanji ? formatReading(kanji.onReadings) : null;
+  const kunReading = kanji ? formatReading(kanji.kunReadings) : null;
+  const hasKanjiReadings = Boolean(onReading || kunReading);
 
   return (
     <section
@@ -35,16 +43,51 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
         {entry?.pos && <span>{entry.pos}</span>}
       </div>
 
-      <div className="flex flex-col items-center gap-2 py-4 text-center">
+      <div className="flex flex-col items-center gap-3 py-4 text-center">
         <div lang="ja" className="text-5xl font-semibold leading-tight tracking-wide">
           {mainText}
         </div>
-        {reading && (
+
+        {entry && wordReading && (
           <div className="flex flex-col items-center gap-0.5">
             <div lang="ja" className="text-xl text-muted-foreground">
-              {reading}
+              {wordReading}
             </div>
-            {romaji && <div className="text-sm text-muted-foreground/80">{romaji}</div>}
+            {wordRomaji && <div className="text-sm text-muted-foreground/80">{wordRomaji}</div>}
+          </div>
+        )}
+
+        {kanji && hasKanjiReadings && (
+          <div className="mt-1 flex w-full flex-col gap-2">
+            {onReading && (
+              <div className="flex items-center justify-between gap-3 rounded-lg bg-muted/40 px-3 py-2 text-left">
+                <span className="shrink-0 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  On (onyomi)
+                </span>
+                <div className="flex flex-col items-end">
+                  <span lang="ja" className="text-base text-foreground">
+                    {onReading.kana}
+                  </span>
+                  <span className="text-xs text-muted-foreground/80">{onReading.romaji}</span>
+                </div>
+              </div>
+            )}
+            {kunReading && (
+              <div className="flex items-center justify-between gap-3 rounded-lg bg-muted/40 px-3 py-2 text-left">
+                <span className="shrink-0 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  Kun (kunyomi)
+                </span>
+                <div className="flex flex-col items-end">
+                  <span lang="ja" className="text-base text-foreground">
+                    {kunReading.kana}
+                  </span>
+                  <span className="text-xs text-muted-foreground/80">{kunReading.romaji}</span>
+                </div>
+              </div>
+            )}
+            <p className="px-1 text-xs leading-relaxed text-muted-foreground">
+              Onyomi is usually used in compound words; kunyomi is usually standalone or conjugated.
+            </p>
           </div>
         )}
       </div>
