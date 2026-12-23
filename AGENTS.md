@@ -54,6 +54,9 @@ pnpm db:migrate
 pnpm db:seed
 # Load another seed file (path relative to where you run pnpm)
 pnpm db:seed -- path/to/seed.json
+
+# Replay review_event and verify user_card matches (pass -- --rebuild to repair drift)
+pnpm db:verify-cards
 ```
 
 ### Development
@@ -106,4 +109,9 @@ pnpm format:check
 
 ## Phase 2 conventions
 
-- Components use @/lib/store, never Dexie tables
+- Components use `@/lib/store`, never Dexie tables.
+- Local storage is one Dexie database per user (`hanji-<userId>`) with `meta` and `responseTimes` tables; sign-out keeps the database.
+- Outbox events have `draft` and `ready` states; only `ready` events are sent to `/api/v1/sync`.
+- Server states win on pull except for cards with unsent local reviews (`packages/core/src/sync/merge.ts`).
+- `apps/api` and `packages/*` run from TypeScript `src/` via `tsx` in production; only `apps/web` is compiled (`apps/web/dist`).
+- Existing migrations are frozen; `node scripts/check-migrations.ts <base-ref>` rejects edits/renames/deletes.
