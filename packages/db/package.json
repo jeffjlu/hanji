@@ -16,10 +16,12 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:seed": "tsx src/seed.ts"
+    "db:seed": "tsx src/seed.ts",
+    "db:verify-cards": "tsx src/verify-cards-cli.ts"
   },
   "dependencies": {
     "@hanji/core": "workspace:*",
+    "@hanji/schemas": "workspace:*",
     "drizzle-orm": "^0.45.4",
     "postgres": "^3.4.9",
     "zod": "^4.6.7",
