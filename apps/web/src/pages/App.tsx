@@ -13,6 +13,8 @@ import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
 import { unlockAudio } from '@/lib/audio/unlock-audio';
+import { Link } from 'react-router';
+import { buttonVariants } from '@/components/ui/Button';
 
 const SESSION_PATH = '/app/session';
 
@@ -34,6 +36,12 @@ export default function AppPage() {
             {email}
           </span>
         )}
+        <Link
+          to="/app/seen"
+          className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+        >
+          Seen cards
+        </Link>
         <SignOut />
       </header>
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
