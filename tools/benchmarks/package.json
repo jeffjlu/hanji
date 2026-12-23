@@ -1,0 +1,23 @@
+{
+  "name": "@hanji/benchmarks",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts",
+    "replay": "tsx replay.ts"
+  },
+  "dependencies": {
+    "@hanji/core": "workspace:*",
+    "@hanji/db": "workspace:*",
+    "@hanji/schemas": "workspace:*",
+    "drizzle-orm": "^0.45.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}

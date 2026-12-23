@@ -14,6 +14,10 @@ Phase 1 (core loop, online) is complete: a learner can sign in, start a review s
 
 Hanji is a TypeScript monorepo (`apps/*`, `packages/*`) served from one origin. In production the Fastify API serves the built web app, so there's no CORS and no cross-site cookie problem. In development Vite runs the web app on `localhost:5173` and proxies `/api` to the API on `localhost:3000`, which is why `WEB_ORIGIN` is `http://localhost:5173` locally.
 
+## Benchmarks
+
+- **FSRS replay:** 100,000 events across 2,000 cards replay in `2526.8 ms` (`2.247 ms` per card p95); see [`docs/benchmarks/replay.md`](docs/benchmarks/replay.md).
+
 ## Quickstart
 
 ### Prerequisites
