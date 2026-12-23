@@ -8,7 +8,7 @@ Hanji is an evidence-based Chinese and Japanese learning app for English-speakin
 
 ## Status
 
-Phase 1 (core loop, online) is complete: a learner can sign in, start a review session on the seeded cards, and have the card states saved. Offline use, audio, XP, levels, streaks and the reader are later phases. Not deployed.
+Phase 2 (offline-first PWA, sync, and live deployment) is complete: learners can review offline with a per-user IndexedDB store, sync across devices when back online, and use the live single-origin deployment. Audio, per-unit offline downloads, XP, levels, streaks, and the reader are later phases.
 
 ## Architecture
 
@@ -44,6 +44,12 @@ pnpm dev
 
 Open `http://localhost:5173` in your browser. The web app runs there and proxies API calls to `http://localhost:3000`. Register with the invite code from `.env` (`REGISTRATION_CODE`, default `local-invite-code`). The API health endpoint is at `http://localhost:3000/api/v1/health`.
 
+## Known limits
+
+- **No password reset or email verification:** Registration is invite-only via `REGISTRATION_CODE`.
+- **Safari storage eviction:** On iOS/Safari, IndexedDB data may be evicted under storage pressure or inactivity.
+- **No offline sign-out:** Signing in offline uses a cached identity; signing out requires a network connection.
+
 ## Auth notes
 
 Registration is invite-only: you need the `REGISTRATION_CODE` from `.env` to create an account. There is no password reset and no email verification — both are out of scope for Phase 0.
@@ -63,7 +69,21 @@ End-to-end tests use Playwright:
 pnpm e2e           # Playwright end-to-end tests
 ```
 
-`pnpm e2e` recreates the `hanji_e2e` database, applies migrations and loads the seed, then starts the API and web servers. The session test registers a user, completes a session (answering one card wrong to see it return), checks the Home counts after a reload, and pulls the card states from `/sync`.
+`e2e/prepare-db.ts` drops and recreates `hanji_e2e`, migrates it and runs `pnpm db:seed`. Playwright builds `apps/web/dist` and serves it from the API on `http://localhost:3000` (`NODE_ENV=test`, `WEB_DIST` set to the absolute path of `apps/web/dist`) so the service worker and `/api/v1/sync` share one origin. In CI, set `CI` and `E2E_DATABASE_URL` and the script skips Docker.
+
+## Running the production image locally
+
+```bash
+docker build -t hanji:local .
+docker run -d --name hanji-smoke --network host \
+  -e DATABASE_URL=postgres://hanji:hanji_local_dev@localhost:5432/hanji \
+  -e SESSION_SECRET=local-only-session-secret-at-least-32-characters \
+  -e REGISTRATION_CODE=local-invite-code \
+  -e WEB_ORIGIN=http://localhost:8080 \
+  hanji:local
+SMOKE_PWA=true node scripts/smoke.ts http://localhost:8080
+docker rm -f hanji-smoke
+```
 
 ## Local database
 

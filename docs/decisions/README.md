@@ -13,3 +13,5 @@ Each record is numbered `NNNN-slug.md` and explains one choice, the alternatives
 - `0005-event-sourced-review-log.md` — append-only review log as the source of truth (accepted)
 - `0006-fsrs-determinism.md` — exact pin, no fuzz, per-event retention and time zone, sort order, golden fixture (accepted)
 - `0007-per-user-sync-sequence.md` — per-user sequence under a row lock (accepted)
+- `0008-local-first-store-and-merge-rule.md` — per-user Dexie store, draft/ready outbox, server-wins merge with dirty-card exception (accepted)
+- `0009-single-origin-hosting-and-release.md` — Cloud Run + Neon Postgres 18, tsx runtime, idempotent release job (accepted)
