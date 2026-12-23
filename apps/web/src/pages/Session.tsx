@@ -10,6 +10,7 @@ import {
 } from '@hanji/core';
 import { ReviewCard } from '@/components/session/ReviewCard';
 import { SessionSummary } from '@/components/session/SessionSummary';
+import { InlineHint } from '@/components/session/InlineHint';
 import { Button } from '@/components/ui/Button';
 import { useSyncManager } from '@/lib/sync/sync-context';
 import { startNote } from '@/lib/home-message';
@@ -251,22 +252,49 @@ function ActiveSession({
     >
       {live &&
         (runner.state === 'intro' ? (
-          <CardIntro
-            key={presented}
-            card={runner.card}
-            onContinue={() => review.act({ type: 'acknowledge_intro' })}
-          />
+          <>
+            <InlineHint
+              userId={store.userId}
+              hintKey="intro"
+              text="Brand-new cards open with a preview first. Read it, then tap Got it to start the quiz."
+            />
+            <CardIntro
+              key={presented}
+              card={runner.card}
+              onContinue={() => review.act({ type: 'acknowledge_intro' })}
+            />
+          </>
         ) : (
-          <ReviewCard
-            key={presented}
-            card={runner.card}
-            runner={runner}
-            choices={choices}
-            onAnswer={(correct) => review.act({ type: 'submit', correct })}
-            onHint={() => review.act({ type: 'hint' })}
-            onEasy={() => review.act({ type: 'easy' })}
-            onContinue={() => review.act({ type: 'continue' })}
-          />
+          <>
+            {runner.state === 'answering' && (
+              <InlineHint
+                userId={store.userId}
+                hintKey={choices ? 'answering-choice' : 'answering-typed'}
+                text={
+                  choices
+                    ? 'Using a hint caps your rating at Hard.'
+                    : 'Kana or romaji are both accepted. Using a hint caps your rating at Hard.'
+                }
+              />
+            )}
+            {runner.state === 'feedback' && (
+              <InlineHint
+                userId={store.userId}
+                hintKey="feedback"
+                text="Saved on this device and scheduled with FSRS. Missed cards return sooner; easy ones get spaced further out."
+              />
+            )}
+            <ReviewCard
+              key={presented}
+              card={runner.card}
+              runner={runner}
+              choices={choices}
+              onAnswer={(correct) => review.act({ type: 'submit', correct })}
+              onHint={() => review.act({ type: 'hint' })}
+              onEasy={() => review.act({ type: 'easy' })}
+              onContinue={() => review.act({ type: 'continue' })}
+            />
+          </>
         ))}
       {review.saveError && (
         <div role="alert" className="mt-6 border-t pt-6">

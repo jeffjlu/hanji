@@ -85,7 +85,11 @@ async function continueToNext() {
 }
 
 async function dismissIntroIfPresent() {
-  const introButton = screen.queryByRole('button', { name: 'Got it' });
+  // Matches either an aria-labeled region or the button directly when InlineHint uses "Dismiss".
+  const intro = screen.queryByRole('region', { name: 'New item introduction' });
+  const introButton = intro
+    ? within(intro).queryByRole('button', { name: /Got it/ })
+    : screen.queryByRole('button', { name: /Got it/ });
   if (introButton) fireEvent.click(introButton);
 }
 
@@ -102,7 +106,11 @@ afterEach(() => {
 
 const prompt = () => document.querySelector<HTMLElement>('#question + p')!;
 const waitForCard = async () => {
-  await screen.findByText(/What does this|Type the reading|Pick the reading|Got it/);
+  await waitFor(() => {
+    const hasIntro = screen.queryByRole('button', { name: /Got it/ });
+    const hasPrompt = screen.queryByText(/What does this|Type the reading|Pick the reading/);
+    expect(hasIntro || hasPrompt).toBeTruthy();
+  });
   await dismissIntroIfPresent();
   return screen.findByText(/What does this|Type the reading|Pick the reading/);
 };
