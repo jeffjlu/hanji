@@ -19,13 +19,14 @@ const seed = readSeedFile(DEFAULT_SEED_FILE);
 const rows = seedToRows(seed);
 
 describe('hand-written seed', () => {
-  it('has about 30 cards: 12 words with recognition and production, and 6 kanji', () => {
-    expect(seed.cards).toHaveLength(30);
-    expect(seed.entries).toHaveLength(12);
+  it('has 76 cards: 46 hiragana, 12 words with recognition and production, and 6 kanji', () => {
+    expect(seed.cards).toHaveLength(76);
+    expect(seed.entries).toHaveLength(58);
+    expect(seed.entries.filter((e) => e.pos === 'kana')).toHaveLength(46);
     expect(seed.entries.filter((e) => e.pos === 'noun')).toHaveLength(8);
     expect(seed.entries.filter((e) => e.pos === 'verb')).toHaveLength(4);
     expect(seed.kanji).toHaveLength(6);
-    for (const e of seed.entries) {
+    for (const e of seed.entries.filter((e) => e.pos !== 'kana')) {
       const kinds = seed.cards
         .filter((c) => c.entry === `${e.script}|${e.reading}`)
         .map((c) => c.kind);

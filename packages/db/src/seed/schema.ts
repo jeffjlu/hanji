@@ -18,6 +18,7 @@ export const PARTS_OF_SPEECH = [
   'na-adjective',
   'adverb',
   'expression',
+  'kana',
 ] as const;
 
 const CARD_KINDS = card.kind.enumValues;

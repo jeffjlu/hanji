@@ -87,9 +87,13 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
       const body = manifestSchema.parse(res.json());
       expect(body.contentVersion).toBe(contentVersionHash(readSeedFile(DEFAULT_SEED_FILE)));
 
-      expect(body.units.map((u) => u.slug)).toEqual(['food-and-drink', 'food-kanji']);
-      expect(body.units.map((u) => u.position)).toEqual([1, 2]);
-      expect(body.units.map((u) => u.cardCount)).toEqual([24, 6]);
+      expect(body.units.map((u) => u.slug)).toEqual([
+        'hiragana-basics',
+        'food-and-drink',
+        'food-kanji',
+      ]);
+      expect(body.units.map((u) => u.position)).toEqual([0, 1, 2]);
+      expect(body.units.map((u) => u.cardCount)).toEqual([46, 24, 6]);
     });
   });
 

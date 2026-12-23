@@ -50,18 +50,18 @@ describe('loadSeed', () => {
     await resetTables(testDatabase.sql);
   });
 
-  it('loads about 30 cards into an empty database', async () => {
+  it('loads 76 cards into an empty database', async () => {
     const result = await loadSeed(db, seed);
 
-    expect(result.counts).toEqual({ units: 2, entries: 12, kanji: 6, cards: 30 });
+    expect(result.counts).toEqual({ units: 3, entries: 58, kanji: 6, cards: 76 });
     expect(result.written).toEqual(result.counts);
     expect(result.versionChanged).toBe(true);
     expect(result.versionHash).toBe(contentVersionHash(seed));
     expect(await getCurrentContentVersion(db)).toBe(result.versionHash);
 
     const rows = await snapshot();
-    expect(rows.cards).toHaveLength(30);
-    expect(rows.units.map((u) => u.language)).toEqual(['ja', 'ja']);
+    expect(rows.cards).toHaveLength(76);
+    expect(rows.units.map((u) => u.language)).toEqual(['ja', 'ja', 'ja']);
     expect(rows.versions).toHaveLength(1);
   });
 
@@ -121,7 +121,8 @@ describe('loadSeed', () => {
   it('handles two cards swapping positions', async () => {
     await loadSeed(db, seed);
     const swapped = structuredClone(seed);
-    const [a, b] = [swapped.cards[0]!, swapped.cards[1]!];
+    const a = swapped.cards.find((c) => c.entry === '水|みず' && c.kind === 'recognition')!;
+    const b = swapped.cards.find((c) => c.entry === '水|みず' && c.kind === 'production')!;
     [a.position, b.position] = [b.position, a.position];
 
     const result = await loadSeed(db, swapped);
@@ -141,7 +142,7 @@ describe('loadSeed', () => {
     const removedId = contentId(contentKeys.card('kanji', contentKeys.kanji('ja', removed.kanji!)));
     expect(result.orphans).toEqual({ units: [], entries: [], kanji: [], cards: [removedId] });
     expect(await db.select().from(card).where(eq(card.id, removedId))).toHaveLength(1);
-    expect((await snapshot()).cards).toHaveLength(30);
+    expect((await snapshot()).cards).toHaveLength(76);
   });
 
   it('stops with a clear message, writing nothing, when an orphan holds a wanted position', async () => {
@@ -156,7 +157,8 @@ describe('loadSeed', () => {
       freqRank: 260,
       source: 'hand-written',
     });
-    conflicting.cards[29] = { kind: 'kanji', kanji: '茶', unit: 'food-kanji', position: 6 };
+    const lastIdx = conflicting.cards.length - 1;
+    conflicting.cards[lastIdx] = { kind: 'kanji', kanji: '茶', unit: 'food-kanji', position: 6 };
     const before = await snapshot();
 
     const error = await loadSeed(db, conflicting).catch((e: unknown) => e);
