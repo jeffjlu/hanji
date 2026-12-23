@@ -176,6 +176,9 @@ pnpm db:seed
 # Validate and load a custom seed file (path relative to where you run pnpm)
 pnpm db:seed -- path/to/seed.json
 
+# Replay `review_event` rows and verify `user_card` matches (pass `-- --rebuild` to repair drift from `review_event`)
+pnpm db:verify-cards
+
 # Verification scripts
 # Fail if any migration existing on <base-ref> was changed, renamed, or deleted
 node scripts/check-migrations.ts <base-ref>

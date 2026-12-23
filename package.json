@@ -16,6 +16,7 @@
     "db:generate": "pnpm --filter @hanji/db run db:generate",
     "db:migrate": "pnpm --filter @hanji/db run db:migrate",
     "db:seed": "pnpm --filter @hanji/db run db:seed",
+    "db:verify-cards": "pnpm --filter @hanji/db run db:verify-cards",
     "dev": "pnpm --filter @hanji/api run dev & pnpm --filter @hanji/web run dev",
     "e2e": "node e2e/prepare-db.ts && playwright test",
     "format": "prettier --write .",
