@@ -5636,7 +5636,7 @@
         "half"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
-      "pos": "verb",
+      "pos": "noun",
       "reading": "はんぶん",
       "scenarioTags": [
         "numbers-prices-time"
@@ -5901,14 +5901,8 @@
       "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
-        "(place) near by",
-        "(place) close by",
-        "(place) right next to",
-        "the side (of something)",
-        "beside",
-        "vicinity",
-        "proximity",
-        "neighbourhood (neighborhood)"
+        "soba",
+        "buckwheat noodles"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -6565,7 +6559,8 @@
       "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
-        "heat"
+        "fever",
+        "temperature"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -6603,7 +6598,7 @@
       "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
-        "flesh"
+        "meat"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -8084,9 +8079,7 @@
       "audioUrls": {},
       "freqRank": 9501,
       "gloss": [
-        "hurrying (to somewhere)",
-        "rushing",
-        "hastening"
+        "express train"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -9156,7 +9149,8 @@
       "audioUrls": {},
       "freqRank": 53178,
       "gloss": [
-        "card (information, filing, etc.)"
+        "card",
+        "payment card"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -9609,7 +9603,8 @@
       "audioUrls": {},
       "freqRank": 60026,
       "gloss": [
-        "front (aspect, weather, war-front, etc.)"
+        "front desk",
+        "reception"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
@@ -9804,7 +9799,7 @@
         "slightly"
       ],
       "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
-      "pos": "verb",
+      "pos": "expression",
       "reading": "ちょっと",
       "scenarioTags": [
         "basics-and-greetings"

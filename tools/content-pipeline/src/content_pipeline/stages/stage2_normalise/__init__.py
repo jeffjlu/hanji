@@ -29,6 +29,38 @@ READING_OVERRIDES: dict[str, str] = {
     "四": "よん",
     "七": "なな",
 }
+ENTRY_OVERRIDES: dict[tuple[str, str], dict[str, Any]] = {
+    ("そば", "そば"): {
+        "gloss": ["soba", "buckwheat noodles"],
+        "pos": "noun",
+    },
+    ("急行", "きゅうこう"): {
+        "gloss": ["express train"],
+        "pos": "noun",
+    },
+    ("フロント", "フロント"): {
+        "gloss": ["front desk", "reception"],
+        "pos": "noun",
+    },
+    ("カード", "カード"): {
+        "gloss": ["card", "payment card"],
+        "pos": "noun",
+    },
+    ("肉", "にく"): {
+        "gloss": ["meat"],
+        "pos": "noun",
+    },
+    ("熱", "ねつ"): {
+        "gloss": ["fever", "temperature"],
+        "pos": "noun",
+    },
+    ("半分", "はんぶん"): {
+        "pos": "noun",
+    },
+    ("ちょっと", "ちょっと"): {
+        "pos": "expression",
+    },
+}
 
 JMDICT_POS_MAP: dict[str, str] = {
     "n": "noun",
@@ -257,6 +289,9 @@ def parse_jmdict_xml(
             "source": source_id,
         }
         try:
+            override = ENTRY_OVERRIDES.get(key)
+            if override:
+                candidate.update(override)
             by_key[key] = validate_entry(candidate, allowed_sources)
         except ValidationError as exc:
             raise NormaliseError(f"Invalid JMdict entry {script}|{reading}: {exc}") from exc
