@@ -1,0 +1,736 @@
+{
+  "format": "hanji-seed/1",
+  "sources": [
+    {
+      "id": "jmdict-e",
+      "kind": "dataset",
+      "name": "JMdict_e (EDRDG)",
+      "version": "2026-12-23",
+      "date": "2026-12-23",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "attribution": "This project uses the JMdict_e dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html)."
+    },
+    {
+      "id": "kanjidic2",
+      "kind": "dataset",
+      "name": "KANJIDIC2 (EDRDG)",
+      "version": "2026-12-23",
+      "date": "2026-12-23",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "attribution": "This project uses the KANJIDIC2 dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html)."
+    }
+  ],
+  "units": [
+    {
+      "slug": "food-and-drink",
+      "title": "Food and Drink",
+      "position": 1
+    }
+  ],
+  "entries": [
+    {
+      "script": "水",
+      "reading": "みず",
+      "gloss": ["water"],
+      "pos": "noun",
+      "freqRank": 10,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "お茶",
+      "reading": "おちゃ",
+      "gloss": ["green tea", "tea"],
+      "pos": "noun",
+      "freqRank": 20,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "ご飯",
+      "reading": "ごはん",
+      "gloss": ["cooked rice", "meal"],
+      "pos": "noun",
+      "freqRank": 30,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "パン",
+      "reading": "パン",
+      "gloss": ["bread"],
+      "pos": "noun",
+      "freqRank": 40,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "肉",
+      "reading": "にく",
+      "gloss": ["meat"],
+      "pos": "noun",
+      "freqRank": 50,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "魚",
+      "reading": "さかな",
+      "gloss": ["fish"],
+      "pos": "noun",
+      "freqRank": 60,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "野菜",
+      "reading": "やさい",
+      "gloss": ["vegetable"],
+      "pos": "noun",
+      "freqRank": 70,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "卵",
+      "reading": "たまご",
+      "gloss": ["egg"],
+      "pos": "noun",
+      "freqRank": 80,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "牛肉",
+      "reading": "ぎゅうにく",
+      "gloss": ["beef"],
+      "pos": "noun",
+      "freqRank": 90,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "豚肉",
+      "reading": "ぶたにく",
+      "gloss": ["pork"],
+      "pos": "noun",
+      "freqRank": 100,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "鶏肉",
+      "reading": "とりにく",
+      "gloss": ["chicken meat"],
+      "pos": "noun",
+      "freqRank": 110,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "gloss": ["milk"],
+      "pos": "noun",
+      "freqRank": 120,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "コーヒー",
+      "reading": "コーヒー",
+      "gloss": ["coffee"],
+      "pos": "noun",
+      "freqRank": 130,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "ビール",
+      "reading": "ビール",
+      "gloss": ["beer"],
+      "pos": "noun",
+      "freqRank": 140,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "お酒",
+      "reading": "おさけ",
+      "gloss": ["alcohol", "sake"],
+      "pos": "noun",
+      "freqRank": 150,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "果物",
+      "reading": "くだもの",
+      "gloss": ["fruit"],
+      "pos": "noun",
+      "freqRank": 160,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "麺",
+      "reading": "めん",
+      "gloss": ["noodles"],
+      "pos": "noun",
+      "freqRank": 170,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "塩",
+      "reading": "しお",
+      "gloss": ["salt"],
+      "pos": "noun",
+      "freqRank": 180,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "砂糖",
+      "reading": "さとう",
+      "gloss": ["sugar"],
+      "pos": "noun",
+      "freqRank": 190,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "醤油",
+      "reading": "しょうゆ",
+      "gloss": ["soy sauce"],
+      "pos": "noun",
+      "freqRank": 200,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "箸",
+      "reading": "はし",
+      "gloss": ["chopsticks"],
+      "pos": "noun",
+      "freqRank": 210,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "menu",
+      "reading": "メニュー",
+      "gloss": ["menu"],
+      "pos": "noun",
+      "freqRank": 220,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "会計",
+      "reading": "かいけい",
+      "gloss": ["bill", "check"],
+      "pos": "noun",
+      "freqRank": 230,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "予約",
+      "reading": "よやく",
+      "gloss": ["reservation"],
+      "pos": "noun",
+      "freqRank": 240,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "朝ご飯",
+      "reading": "あさごはん",
+      "gloss": ["breakfast"],
+      "pos": "noun",
+      "freqRank": 250,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "昼ご飯",
+      "reading": "ひるごはん",
+      "gloss": ["lunch"],
+      "pos": "noun",
+      "freqRank": 260,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "晩ご飯",
+      "reading": "ばんごはん",
+      "gloss": ["dinner"],
+      "pos": "noun",
+      "freqRank": 270,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "店",
+      "reading": "みせ",
+      "gloss": ["shop", "restaurant"],
+      "pos": "noun",
+      "freqRank": 280,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "食べる",
+      "reading": "たべる",
+      "gloss": ["to eat"],
+      "pos": "verb",
+      "freqRank": 290,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "飲む",
+      "reading": "のむ",
+      "gloss": ["to drink"],
+      "pos": "verb",
+      "freqRank": 300,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "作る",
+      "reading": "つくる",
+      "gloss": ["to make", "to cook"],
+      "pos": "verb",
+      "freqRank": 310,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "買う",
+      "reading": "かう",
+      "gloss": ["to buy"],
+      "pos": "verb",
+      "freqRank": 320,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "頼む",
+      "reading": "たのむ",
+      "gloss": ["to order", "to request"],
+      "pos": "verb",
+      "freqRank": 330,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "払う",
+      "reading": "はらう",
+      "gloss": ["to pay"],
+      "pos": "verb",
+      "freqRank": 340,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "待つ",
+      "reading": "まつ",
+      "gloss": ["to wait"],
+      "pos": "verb",
+      "freqRank": 350,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "座る",
+      "reading": "すわる",
+      "gloss": ["to sit down"],
+      "pos": "verb",
+      "freqRank": 360,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "入る",
+      "reading": "はいる",
+      "gloss": ["to enter"],
+      "pos": "verb",
+      "freqRank": 370,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "出る",
+      "reading": "でる",
+      "gloss": ["to leave", "to exit"],
+      "pos": "verb",
+      "freqRank": 380,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "焼く",
+      "reading": "やく",
+      "gloss": ["to grill", "to bake"],
+      "pos": "verb",
+      "freqRank": 390,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "切る",
+      "reading": "きる",
+      "gloss": ["to cut"],
+      "pos": "verb",
+      "freqRank": 400,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "美味しい",
+      "reading": "おいしい",
+      "gloss": ["delicious"],
+      "pos": "i-adjective",
+      "freqRank": 410,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "甘い",
+      "reading": "あまい",
+      "gloss": ["sweet"],
+      "pos": "i-adjective",
+      "freqRank": 420,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "辛い",
+      "reading": "からい",
+      "gloss": ["spicy", "hot"],
+      "pos": "i-adjective",
+      "freqRank": 430,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "熱い",
+      "reading": "あつい",
+      "gloss": ["hot to the touch"],
+      "pos": "i-adjective",
+      "freqRank": 440,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "冷たい",
+      "reading": "つめたい",
+      "gloss": ["cold to the touch"],
+      "pos": "i-adjective",
+      "freqRank": 450,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "安い",
+      "reading": "やすい",
+      "gloss": ["cheap", "inexpensive"],
+      "pos": "i-adjective",
+      "freqRank": 460,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "好き",
+      "reading": "すき",
+      "gloss": ["liked", "favorite"],
+      "pos": "na-adjective",
+      "freqRank": 470,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "嫌い",
+      "reading": "きらい",
+      "gloss": ["disliked"],
+      "pos": "na-adjective",
+      "freqRank": 480,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "新鮮",
+      "reading": "しんせん",
+      "gloss": ["fresh"],
+      "pos": "na-adjective",
+      "freqRank": 490,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "有名",
+      "reading": "ゆうめい",
+      "gloss": ["famous"],
+      "pos": "na-adjective",
+      "freqRank": 500,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "少し",
+      "reading": "すこし",
+      "gloss": ["a little"],
+      "pos": "adverb",
+      "freqRank": 510,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "たくさん",
+      "reading": "たくさん",
+      "gloss": ["a lot", "many"],
+      "pos": "adverb",
+      "freqRank": 520,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "とても",
+      "reading": "とても",
+      "gloss": ["very"],
+      "pos": "adverb",
+      "freqRank": 530,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "もう",
+      "reading": "もう",
+      "gloss": ["already", "more"],
+      "pos": "adverb",
+      "freqRank": 540,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "まだ",
+      "reading": "まだ",
+      "gloss": ["still", "not yet"],
+      "pos": "adverb",
+      "freqRank": 550,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "いただきます",
+      "reading": "いただきます",
+      "gloss": ["thanks for the meal"],
+      "pos": "expression",
+      "freqRank": 560,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "ごちそうさま",
+      "reading": "ごちそうさま",
+      "gloss": ["thank you for the meal"],
+      "pos": "expression",
+      "freqRank": 570,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "乾杯",
+      "reading": "かんぱい",
+      "gloss": ["cheers"],
+      "pos": "expression",
+      "freqRank": 580,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "お会計お願いします",
+      "reading": "おかいけいおねがいします",
+      "gloss": ["check please"],
+      "pos": "expression",
+      "freqRank": 590,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    },
+    {
+      "script": "すみません",
+      "reading": "すみません",
+      "gloss": ["excuse me"],
+      "pos": "expression",
+      "freqRank": 600,
+      "unit": "food-and-drink",
+      "source": "jmdict-e"
+    }
+  ],
+  "kanji": [
+    {
+      "glyph": "水",
+      "onReadings": ["スイ"],
+      "kunReadings": ["みず"],
+      "gloss": ["water"],
+      "freqRank": 10,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "茶",
+      "onReadings": ["チャ", "サ"],
+      "kunReadings": [],
+      "gloss": ["tea"],
+      "freqRank": 20,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "飯",
+      "onReadings": ["ハン"],
+      "kunReadings": ["めし"],
+      "gloss": ["meal", "cooked rice"],
+      "freqRank": 30,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "肉",
+      "onReadings": ["ニク"],
+      "kunReadings": [],
+      "gloss": ["meat"],
+      "freqRank": 40,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "魚",
+      "onReadings": ["ギョ"],
+      "kunReadings": ["さかな", "うお"],
+      "gloss": ["fish"],
+      "freqRank": 50,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "食",
+      "onReadings": ["ショク"],
+      "kunReadings": ["た.べる", "く.う"],
+      "gloss": ["eat", "food"],
+      "freqRank": 60,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "飲",
+      "onReadings": ["イン"],
+      "kunReadings": ["の.む"],
+      "gloss": ["drink"],
+      "freqRank": 70,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "野",
+      "onReadings": ["ヤ"],
+      "kunReadings": ["の"],
+      "gloss": ["field"],
+      "freqRank": 80,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "菜",
+      "onReadings": ["サイ"],
+      "kunReadings": ["な"],
+      "gloss": ["vegetable"],
+      "freqRank": 90,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "卵",
+      "onReadings": ["ラン"],
+      "kunReadings": ["たまご"],
+      "gloss": ["egg"],
+      "freqRank": 100,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "牛",
+      "onReadings": ["ギュウ"],
+      "kunReadings": ["うし"],
+      "gloss": ["cow"],
+      "freqRank": 110,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "豚",
+      "onReadings": ["トン"],
+      "kunReadings": ["ぶた"],
+      "gloss": ["pig"],
+      "freqRank": 120,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "鶏",
+      "onReadings": ["ケイ"],
+      "kunReadings": ["にわとり"],
+      "gloss": ["chicken"],
+      "freqRank": 130,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "酒",
+      "onReadings": ["シュ"],
+      "kunReadings": ["さけ"],
+      "gloss": ["alcohol", "sake"],
+      "freqRank": 140,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "塩",
+      "onReadings": ["エン"],
+      "kunReadings": ["しお"],
+      "gloss": ["salt"],
+      "freqRank": 150,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "店",
+      "onReadings": ["テン"],
+      "kunReadings": ["みせ"],
+      "gloss": ["shop", "store"],
+      "freqRank": 160,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "買",
+      "onReadings": ["バイ"],
+      "kunReadings": ["か.う"],
+      "gloss": ["buy"],
+      "freqRank": 170,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "作",
+      "onReadings": ["サク", "サ"],
+      "kunReadings": ["つく.る"],
+      "gloss": ["make"],
+      "freqRank": 180,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "甘",
+      "onReadings": ["カン"],
+      "kunReadings": ["あま.い"],
+      "gloss": ["sweet"],
+      "freqRank": 190,
+      "source": "kanjidic2"
+    },
+    {
+      "glyph": "安",
+      "onReadings": ["アン"],
+      "kunReadings": ["やす.い"],
+      "gloss": ["cheap", "peace"],
+      "freqRank": 200,
+      "source": "kanjidic2"
+    }
+  ]
+}
