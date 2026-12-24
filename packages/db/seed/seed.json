@@ -2437,6 +2437,282 @@
       "unit": "health-and-emergencies"
     },
     {
+      "entry": "あ|あ",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "い|い",
+      "kind": "recognition",
+      "position": 2,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "う|う",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "え|え",
+      "kind": "recognition",
+      "position": 4,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "お|お",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "か|か",
+      "kind": "recognition",
+      "position": 6,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "き|き",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "く|く",
+      "kind": "recognition",
+      "position": 8,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "け|け",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "こ|こ",
+      "kind": "recognition",
+      "position": 10,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "さ|さ",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "し|し",
+      "kind": "recognition",
+      "position": 12,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "す|す",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "せ|せ",
+      "kind": "recognition",
+      "position": 14,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "そ|そ",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "た|た",
+      "kind": "recognition",
+      "position": 16,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ち|ち",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "つ|つ",
+      "kind": "recognition",
+      "position": 18,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "て|て",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "と|と",
+      "kind": "recognition",
+      "position": 20,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "な|な",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "に|に",
+      "kind": "recognition",
+      "position": 22,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ぬ|ぬ",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ね|ね",
+      "kind": "recognition",
+      "position": 24,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "の|の",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "は|は",
+      "kind": "recognition",
+      "position": 26,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひ|ひ",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ふ|ふ",
+      "kind": "recognition",
+      "position": 28,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "へ|へ",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほ|ほ",
+      "kind": "recognition",
+      "position": 30,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ま|ま",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "み|み",
+      "kind": "recognition",
+      "position": 32,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "む|む",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "め|め",
+      "kind": "recognition",
+      "position": 34,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "も|も",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "や|や",
+      "kind": "recognition",
+      "position": 36,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ゆ|ゆ",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "よ|よ",
+      "kind": "recognition",
+      "position": 38,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ら|ら",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "り|り",
+      "kind": "recognition",
+      "position": 40,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "る|る",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "れ|れ",
+      "kind": "recognition",
+      "position": 42,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ろ|ろ",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "わ|わ",
+      "kind": "recognition",
+      "position": 44,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "を|を",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ん|ん",
+      "kind": "recognition",
+      "position": 46,
+      "unit": "hiragana-basics"
+    },
+    {
       "entry": "部屋|へや",
       "kind": "recognition",
       "position": 1,
@@ -5044,6 +5320,15 @@
   "entries": [
     {
       "freqRank": 1,
+      "gloss": ["a"],
+      "pos": "kana",
+      "reading": "あ",
+      "script": "あ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 1,
       "gloss": ["one"],
       "pos": "noun",
       "reading": "ひとつ",
@@ -5329,6 +5614,411 @@
       "script": "電話",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
+    },
+    {
+      "freqRank": 2,
+      "gloss": ["i"],
+      "pos": "kana",
+      "reading": "い",
+      "script": "い",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 3,
+      "gloss": ["u"],
+      "pos": "kana",
+      "reading": "う",
+      "script": "う",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 4,
+      "gloss": ["e"],
+      "pos": "kana",
+      "reading": "え",
+      "script": "え",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 5,
+      "gloss": ["o"],
+      "pos": "kana",
+      "reading": "お",
+      "script": "お",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 6,
+      "gloss": ["ka"],
+      "pos": "kana",
+      "reading": "か",
+      "script": "か",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 7,
+      "gloss": ["ki"],
+      "pos": "kana",
+      "reading": "き",
+      "script": "き",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 8,
+      "gloss": ["ku"],
+      "pos": "kana",
+      "reading": "く",
+      "script": "く",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 9,
+      "gloss": ["ke"],
+      "pos": "kana",
+      "reading": "け",
+      "script": "け",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 10,
+      "gloss": ["ko"],
+      "pos": "kana",
+      "reading": "こ",
+      "script": "こ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 11,
+      "gloss": ["sa"],
+      "pos": "kana",
+      "reading": "さ",
+      "script": "さ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 12,
+      "gloss": ["shi"],
+      "pos": "kana",
+      "reading": "し",
+      "script": "し",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 13,
+      "gloss": ["su"],
+      "pos": "kana",
+      "reading": "す",
+      "script": "す",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 14,
+      "gloss": ["se"],
+      "pos": "kana",
+      "reading": "せ",
+      "script": "せ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 15,
+      "gloss": ["so"],
+      "pos": "kana",
+      "reading": "そ",
+      "script": "そ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 16,
+      "gloss": ["ta"],
+      "pos": "kana",
+      "reading": "た",
+      "script": "た",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 17,
+      "gloss": ["chi"],
+      "pos": "kana",
+      "reading": "ち",
+      "script": "ち",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 18,
+      "gloss": ["tsu"],
+      "pos": "kana",
+      "reading": "つ",
+      "script": "つ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 19,
+      "gloss": ["te"],
+      "pos": "kana",
+      "reading": "て",
+      "script": "て",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 20,
+      "gloss": ["to"],
+      "pos": "kana",
+      "reading": "と",
+      "script": "と",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 21,
+      "gloss": ["na"],
+      "pos": "kana",
+      "reading": "な",
+      "script": "な",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 22,
+      "gloss": ["ni"],
+      "pos": "kana",
+      "reading": "に",
+      "script": "に",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 23,
+      "gloss": ["nu"],
+      "pos": "kana",
+      "reading": "ぬ",
+      "script": "ぬ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 24,
+      "gloss": ["ne"],
+      "pos": "kana",
+      "reading": "ね",
+      "script": "ね",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 25,
+      "gloss": ["no"],
+      "pos": "kana",
+      "reading": "の",
+      "script": "の",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 26,
+      "gloss": ["ha"],
+      "pos": "kana",
+      "reading": "は",
+      "script": "は",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 27,
+      "gloss": ["hi"],
+      "pos": "kana",
+      "reading": "ひ",
+      "script": "ひ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 28,
+      "gloss": ["fu"],
+      "pos": "kana",
+      "reading": "ふ",
+      "script": "ふ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 29,
+      "gloss": ["he"],
+      "pos": "kana",
+      "reading": "へ",
+      "script": "へ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 30,
+      "gloss": ["ho"],
+      "pos": "kana",
+      "reading": "ほ",
+      "script": "ほ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 31,
+      "gloss": ["ma"],
+      "pos": "kana",
+      "reading": "ま",
+      "script": "ま",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 32,
+      "gloss": ["mi"],
+      "pos": "kana",
+      "reading": "み",
+      "script": "み",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 33,
+      "gloss": ["mu"],
+      "pos": "kana",
+      "reading": "む",
+      "script": "む",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 34,
+      "gloss": ["me"],
+      "pos": "kana",
+      "reading": "め",
+      "script": "め",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 35,
+      "gloss": ["mo"],
+      "pos": "kana",
+      "reading": "も",
+      "script": "も",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 36,
+      "gloss": ["ya"],
+      "pos": "kana",
+      "reading": "や",
+      "script": "や",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 37,
+      "gloss": ["yu"],
+      "pos": "kana",
+      "reading": "ゆ",
+      "script": "ゆ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 38,
+      "gloss": ["yo"],
+      "pos": "kana",
+      "reading": "よ",
+      "script": "よ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 39,
+      "gloss": ["ra"],
+      "pos": "kana",
+      "reading": "ら",
+      "script": "ら",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 40,
+      "gloss": ["ri"],
+      "pos": "kana",
+      "reading": "り",
+      "script": "り",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 41,
+      "gloss": ["ru"],
+      "pos": "kana",
+      "reading": "る",
+      "script": "る",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 42,
+      "gloss": ["re"],
+      "pos": "kana",
+      "reading": "れ",
+      "script": "れ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 43,
+      "gloss": ["ro"],
+      "pos": "kana",
+      "reading": "ろ",
+      "script": "ろ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 44,
+      "gloss": ["wa"],
+      "pos": "kana",
+      "reading": "わ",
+      "script": "わ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 45,
+      "gloss": ["wo"],
+      "pos": "kana",
+      "reading": "を",
+      "script": "を",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
+    },
+    {
+      "freqRank": 46,
+      "gloss": ["n"],
+      "pos": "kana",
+      "reading": "ん",
+      "script": "ん",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics"
     },
     {
       "freqRank": 501,
@@ -9878,6 +10568,11 @@
     }
   ],
   "units": [
+    {
+      "position": 0,
+      "slug": "hiragana-basics",
+      "title": "Hiragana Basics"
+    },
     {
       "position": 1,
       "slug": "basics-and-greetings",

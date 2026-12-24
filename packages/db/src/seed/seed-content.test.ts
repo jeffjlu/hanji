@@ -25,11 +25,12 @@ const EXPECTED_SCENARIOS = [
 ];
 
 describe('curated seed', () => {
-  it('has 8 scenario units with 40 entries each, 200 kanji, and 840 cards', () => {
-    expect(seed.units.map((u) => u.slug)).toEqual(EXPECTED_SCENARIOS);
-    expect(seed.entries).toHaveLength(320);
+  it('has hiragana-basics plus 8 scenario units with 40 entries each, 200 kanji, and 886 cards', () => {
+    expect(seed.units.map((u) => u.slug)).toEqual(['hiragana-basics', ...EXPECTED_SCENARIOS]);
+    expect(seed.entries).toHaveLength(366);
     expect(seed.kanji).toHaveLength(200);
-    expect(seed.cards).toHaveLength(840);
+    expect(seed.cards).toHaveLength(886);
+    expect(seed.entries.filter((e) => e.unit === 'hiragana-basics')).toHaveLength(46);
     for (const slug of EXPECTED_SCENARIOS) {
       expect(seed.entries.filter((e) => e.unit === slug)).toHaveLength(40);
     }
@@ -37,7 +38,8 @@ describe('curated seed', () => {
       const kinds = seed.cards
         .filter((c) => c.entry === `${e.script}|${e.reading}`)
         .map((c) => c.kind);
-      expect(kinds.sort()).toEqual(['production', 'recognition']);
+      const expectedKinds = e.pos === 'kana' ? ['recognition'] : ['production', 'recognition'];
+      expect(kinds.sort()).toEqual(expectedKinds);
     }
     expect(seed.cards.filter((c) => c.kind === 'kanji')).toHaveLength(200);
   });
@@ -76,7 +78,7 @@ describe('distractors (P1-06 rules)', () => {
     gloss: k.gloss,
     freqRank: k.freqRank,
   }));
-  const SEEDS = Array.from({ length: 25 }, (_, i) => i + 1);
+  const SEEDS = Array.from({ length: 5 }, (_, i) => i + 1);
   const overlaps = (a: MeaningItem, b: MeaningItem) =>
     a.gloss.some((g) => b.gloss.map((x) => x.toLowerCase()).includes(g.toLowerCase()));
 

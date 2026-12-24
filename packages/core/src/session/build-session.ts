@@ -26,8 +26,8 @@ export type BuildSessionOutput = {
  *
  * Due reviews are user cards not in the `New` state whose `due` is at or
  * before `now`. New cards come from `content` (cards without user state),
- * ordered by `newCardOrder` (default: global frequency rank, then card
- * position, with an optional override for Phase 4's Travel mode), and are
+ * kept in incoming `content` order by default (unit position, then card
+ * position), with an optional `newCardOrder` comparator override, and are
  * capped at `newPerDay` minus cards already introduced today. When more than
  * `MAX_OVERDUE_CARDS` reviews are due strictly before `now`, the backlog
  * guard trips and no new cards are offered. Production cards are eligible
@@ -54,8 +54,11 @@ export function buildSession(input: BuildSessionInput): BuildSessionOutput {
   const cap = Math.max(0, input.newPerDay - introducedToday);
 
   const candidates = newCandidates(input.content, input.userCards);
-  const order = input.newCardOrder ?? byFrequency;
-  const newCards = backlog ? [] : candidates.toSorted(order).slice(0, cap);
+  const newCards = backlog
+    ? []
+    : input.newCardOrder
+      ? candidates.toSorted(input.newCardOrder).slice(0, cap)
+      : candidates.slice(0, cap);
 
   let blockedReason: BuildSessionOutput['blockedReason'] = null;
   if (backlog) blockedReason = 'backlog';
@@ -93,24 +96,3 @@ function newCandidates(content: CardDto[], userCards: CardState[]): CardDto[] {
     return recId !== undefined && (byCardId.get(recId)?.correctReps ?? 0) > 0;
   });
 }
-
-/**
- * Returns a card's global frequency rank from its entry or kanji, throwing
- * if neither carries one.
- */
-function freqRank(card: CardDto): number {
-  const rank = card.entry?.freqRank ?? card.kanji?.freqRank;
-  if (rank === undefined) throw new Error(`Card ${card.id} has neither entry nor kanji`);
-  return rank;
-}
-
-/**
- * Orders new cards by global frequency rank, then card position, then id as
- * a final tiebreak. Pass a custom `newCardOrder` to replace this (Travel
- * mode uses unit order, then frequency within a unit).
- */
-function byFrequency(a: CardDto, b: CardDto): number {
-  return freqRank(a) - freqRank(b) || a.position - b.position || compareIds(a.id, b.id);
-}
-
-const compareIds = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);

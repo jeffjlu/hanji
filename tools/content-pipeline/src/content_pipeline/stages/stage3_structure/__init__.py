@@ -17,6 +17,54 @@ CARD_KIND_ORDER: dict[str, int] = {
     "listening": 2,
     "kanji": 3,
 }
+HIRAGANA_BASICS: tuple[tuple[str, str], ...] = (
+    ("あ", "a"),
+    ("い", "i"),
+    ("う", "u"),
+    ("え", "e"),
+    ("お", "o"),
+    ("か", "ka"),
+    ("き", "ki"),
+    ("く", "ku"),
+    ("け", "ke"),
+    ("こ", "ko"),
+    ("さ", "sa"),
+    ("し", "shi"),
+    ("す", "su"),
+    ("せ", "se"),
+    ("そ", "so"),
+    ("た", "ta"),
+    ("ち", "chi"),
+    ("つ", "tsu"),
+    ("て", "te"),
+    ("と", "to"),
+    ("な", "na"),
+    ("に", "ni"),
+    ("ぬ", "nu"),
+    ("ね", "ne"),
+    ("の", "no"),
+    ("は", "ha"),
+    ("ひ", "hi"),
+    ("ふ", "fu"),
+    ("へ", "he"),
+    ("ほ", "ho"),
+    ("ま", "ma"),
+    ("み", "mi"),
+    ("む", "mu"),
+    ("め", "me"),
+    ("も", "mo"),
+    ("や", "ya"),
+    ("ゆ", "yu"),
+    ("よ", "yo"),
+    ("ら", "ra"),
+    ("り", "ri"),
+    ("る", "ru"),
+    ("れ", "re"),
+    ("ろ", "ro"),
+    ("わ", "wa"),
+    ("を", "wo"),
+    ("ん", "n"),
+)
 
 
 def _normalise_gloss(value: str) -> str:
@@ -47,6 +95,21 @@ def order_entries(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def order_kanji(kanji_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(kanji_items, key=_kanji_key)
+
+
+def build_hiragana_basics_entries(source_id: str) -> list[dict[str, Any]]:
+    return [
+        {
+            "script": kana,
+            "reading": kana,
+            "gloss": [romaji],
+            "pos": "kana",
+            "freqRank": rank,
+            "unit": UNIT_ZERO_SLUG,
+            "source": source_id,
+        }
+        for rank, (kana, romaji) in enumerate(HIRAGANA_BASICS, start=1)
+    ]
 
 
 def apply_curated_scenarios(
@@ -233,7 +296,7 @@ def build_cards(
 
     for entry in order_entries(entries):
         unit_slug = str(entry["unit"])
-        kinds = ["recognition", "production"]
+        kinds = ["recognition"] if entry.get("pos") == "kana" else ["recognition", "production"]
         if entry.get("audio"):
             kinds.append("listening")
         entry_ref = f"{entry['script']}|{entry['reading']}"
@@ -296,6 +359,15 @@ def run(ctx: PipelineContext) -> PipelineContext:
             {"slug": slug, "title": slug.replace("-", " ").title(), "position": idx}
             for idx, slug in enumerate(unit_slugs, start=1)
         ]
+        if not any(entry.get("unit") == UNIT_ZERO_SLUG for entry in entries):
+            source_id = (
+                str(entries[0]["source"]) if entries and entries[0].get("source") else "jmdict-e"
+            )
+            entries = build_hiragana_basics_entries(source_id) + entries
+            units = [
+                {"slug": UNIT_ZERO_SLUG, "title": "Hiragana Basics", "position": 0},
+                *units,
+            ]
 
     ordered_entries = order_entries(entries)
     ordered_kanji = order_kanji(kanji_items)

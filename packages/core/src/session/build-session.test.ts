@@ -165,18 +165,19 @@ describe('new cards', () => {
     expect(result.counts.newCards).toBe(2);
   });
 
-  it('picks the lowest frequency ranks when the cap is smaller than the supply', () => {
-    // freqRanks: 50, 10, 40, 20, 30, 60 -> the three lowest are cards 2, 4, 5
+  it('preserves incoming content order when the cap is smaller than the supply', () => {
     const ranks = [50, 10, 40, 20, 30, 60];
     const content = ranks.map((r, i) => kanjiCard(i + 1, r));
     const result = build({ content, newPerDay: 3 });
-    expect(sorted(newIds(result))).toEqual(sorted([2, 4, 5].map((n) => kanjiCard(n).id)));
+    expect(sorted(newIds(result))).toEqual(sorted([1, 2, 3].map((n) => kanjiCard(n).id)));
   });
 
-  it('breaks frequency ties by card position, not input order', () => {
-    // cards 5 and 2 share rank 7; card 2 has the lower position (1002 < 1005)
+  it('lets a custom frequency comparator pick lowest rank and break ties by position', () => {
     const content = [kanjiCard(5, 7), kanjiCard(2, 7), kanjiCard(9, 8)];
-    const result = build({ content, newPerDay: 1 });
+    const byFreq = (a: CardDto, b: CardDto) =>
+      (a.entry?.freqRank ?? a.kanji!.freqRank) - (b.entry?.freqRank ?? b.kanji!.freqRank) ||
+      a.position - b.position;
+    const result = build({ content, newPerDay: 1, newCardOrder: byFreq });
     expect(newIds(result)).toEqual([kanjiCard(2).id]);
   });
 
