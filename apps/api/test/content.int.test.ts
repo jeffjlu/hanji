@@ -80,20 +80,21 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
   });
 
   describe('manifest', () => {
-    it('validates against manifestSchema, lists both units in position order, and pins the content version to the seed', async () => {
+    it('validates against manifestSchema, lists all units in position order, and pins the content version to the seed', async () => {
       const res = await client.request({ method: 'GET', url: MANIFEST_URL });
       expect(res.statusCode).toBe(200);
 
       const body = manifestSchema.parse(res.json());
-      expect(body.contentVersion).toBe(contentVersionHash(readSeedFile(DEFAULT_SEED_FILE)));
+      const seed = readSeedFile(DEFAULT_SEED_FILE);
+      const rows = seedToRows(seed);
+      expect(body.contentVersion).toBe(contentVersionHash(seed));
 
-      expect(body.units.map((u) => u.slug)).toEqual([
-        'hiragana-basics',
-        'food-and-drink',
-        'food-kanji',
-      ]);
-      expect(body.units.map((u) => u.position)).toEqual([0, 1, 2]);
-      expect(body.units.map((u) => u.cardCount)).toEqual([46, 24, 6]);
+      const expectedUnits = [...rows.units].sort((a, b) => a.position - b.position);
+      expect(body.units.map((u) => u.slug)).toEqual(expectedUnits.map((u) => u.slug));
+      expect(body.units.map((u) => u.position)).toEqual(expectedUnits.map((u) => u.position));
+      expect(body.units.map((u) => u.cardCount)).toEqual(
+        expectedUnits.map((u) => rows.cards.filter((c) => c.unitId === u.id).length)
+      );
     });
   });
 
@@ -101,20 +102,20 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
     it('validates against unitContentSchema and returns every card in position order with the right entry/kanji', async () => {
       const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
 
-      const foodAndDrinkRow = rows.units.find((u) => u.slug === 'food-and-drink')!;
+      const unitRow = rows.units.find((u) => u.slug === 'food-and-ordering')!;
       const res = await client.request({
         method: 'GET',
-        url: `/api/v1/content/units/${foodAndDrinkRow.id}`,
+        url: `/api/v1/content/units/${unitRow.id}`,
       });
       expect(res.statusCode).toBe(200);
 
       const body = unitContentSchema.parse(res.json());
-      expect(body.unit.id).toBe(foodAndDrinkRow.id);
-      expect(body.unit.slug).toBe('food-and-drink');
-      expect(body.unit.position).toBe(1);
+      expect(body.unit.id).toBe(unitRow.id);
+      expect(body.unit.slug).toBe(unitRow.slug);
+      expect(body.unit.position).toBe(unitRow.position);
 
       const expectedCards = rows.cards.filter((c) => c.unitId === body.unit.id);
-      expect(body.cards.map((c) => c.position)).toEqual(positions(24));
+      expect(body.cards.map((c) => c.position)).toEqual(positions(expectedCards.length));
       expect(body.cards.map((c) => c.id).sort()).toEqual(expectedCards.map((c) => c.id).sort());
       for (const card of body.cards) {
         const expected = expectedCards.find((c) => c.id === card.id)!;
@@ -124,31 +125,11 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
         expect(card.kanji?.id ?? null).toBe(expected.kanjiId);
         expect((card.entry === null) !== (card.kanji === null)).toBe(true);
       }
-
-      const foodKanjiRow = rows.units.find((u) => u.slug === 'food-kanji')!;
-      const res2 = await client.request({
-        method: 'GET',
-        url: `/api/v1/content/units/${foodKanjiRow.id}`,
-      });
-      expect(res2.statusCode).toBe(200);
-
-      const body2 = unitContentSchema.parse(res2.json());
-      const expectedKanjiCards = rows.cards.filter((c) => c.unitId === body2.unit.id);
-      expect(body2.cards).toHaveLength(6);
-      expect(body2.cards.map((c) => c.position)).toEqual(positions(6));
-      expect(body2.cards.map((c) => c.id).sort()).toEqual(
-        expectedKanjiCards.map((c) => c.id).sort()
-      );
-      for (const card of body2.cards) {
-        const expected = expectedKanjiCards.find((c) => c.id === card.id)!;
-        expect(card.kanji?.id).toBe(expected.kanjiId);
-        expect(card.entry).toBeNull();
-      }
     });
 
     it('returns 304 for a matching If-None-Match', async () => {
       const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
-      const unitRow = rows.units.find((u) => u.slug === 'food-and-drink')!;
+      const unitRow = rows.units.find((u) => u.slug === 'food-and-ordering')!;
 
       const first = await client.request({
         method: 'GET',
@@ -170,7 +151,7 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
 
     it('returns 200 with a new ETag after the seed is reloaded with a change', async () => {
       const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
-      const unitRow = rows.units.find((u) => u.slug === 'food-and-drink')!;
+      const unitRow = rows.units.find((u) => u.slug === 'food-and-ordering')!;
 
       const first = await client.request({
         method: 'GET',
