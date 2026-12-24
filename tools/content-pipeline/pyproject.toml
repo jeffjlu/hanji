@@ -32,6 +32,9 @@ addopts = "-q --strict-markers"
 target-version = "py312"
 line-length = 100
 src = ["src", "test"]
+extend-exclude = [
+    "data"
+]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
