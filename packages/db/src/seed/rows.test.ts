@@ -11,7 +11,7 @@ describe('seedToRows', () => {
   it('derives every id from its natural key', () => {
     const water = rows.entries.find((e) => e.script === '水')!;
     expect(water.id).toBe(contentId(contentKeys.entry('ja', '水', 'みず')));
-    expect(water.unitId).toBe(contentId(contentKeys.unit('food-and-drink')));
+    expect(water.unitId).toBe(contentId(contentKeys.unit('food-and-ordering')));
 
     const recognition = rows.cards.find((c) => c.kind === 'recognition' && c.entryId === water.id)!;
     expect(recognition.id).toBe(
@@ -67,8 +67,8 @@ describe('contentVersionHash', () => {
     expect(contentVersionHash(edited)).not.toBe(hash);
 
     const reordered = structuredClone(seed);
-    const tea = reordered.entries.find((e) => e.script === 'お茶')!;
-    tea.gloss.reverse();
+    const multiGloss = reordered.entries.find((e) => e.gloss.length > 1)!;
+    multiGloss.gloss.reverse();
     expect(contentVersionHash(reordered)).not.toBe(hash);
   });
 });
