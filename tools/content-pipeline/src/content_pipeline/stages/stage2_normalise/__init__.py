@@ -25,6 +25,10 @@ KANA_SCRIPT_OVERRIDES: frozenset[str] = frozenset(
         "またね",
     }
 )
+READING_OVERRIDES: dict[str, str] = {
+    "四": "よん",
+    "七": "なな",
+}
 
 JMDICT_POS_MAP: dict[str, str] = {
     "n": "noun",
@@ -67,6 +71,57 @@ JMDICT_POS_MAP: dict[str, str] = {
 
 SKIP_KE_INF = {"&ateji;", "&iK;", "&oK;", "&rK;", "&sK;"}
 SKIP_RE_INF = {"&ik;", "&ok;", "&sk;", "&rk;"}
+
+CUSTOM_ENTRIES: list[dict[str, Any]] = [
+    {
+        "script": "分かります",
+        "reading": "わかります",
+        "gloss": ["to understand (polite)"],
+        "pos": "verb",
+        "freqRank": 9001,
+        "unit": "unassigned",
+    },
+    {
+        "script": "分かりません",
+        "reading": "わかりません",
+        "gloss": ["do not understand (polite)"],
+        "pos": "verb",
+        "freqRank": 9002,
+        "unit": "unassigned",
+    },
+    {
+        "script": "大丈夫じゃない",
+        "reading": "だいじょうぶじゃない",
+        "gloss": ["not okay", "not alright"],
+        "pos": "expression",
+        "freqRank": 9003,
+        "unit": "unassigned",
+    },
+    {
+        "script": "歯ブラシ",
+        "reading": "はぶらし",
+        "gloss": ["toothbrush"],
+        "pos": "noun",
+        "freqRank": 9004,
+        "unit": "unassigned",
+    },
+    {
+        "script": "ATM",
+        "reading": "えーてぃーえむ",
+        "gloss": ["ATM", "cash machine"],
+        "pos": "noun",
+        "freqRank": 9005,
+        "unit": "unassigned",
+    },
+    {
+        "script": "電子マネー",
+        "reading": "でんしまねー",
+        "gloss": ["electronic money", "e-money"],
+        "pos": "noun",
+        "freqRank": 9006,
+        "unit": "unassigned",
+    },
+]
 
 
 class NormaliseError(ValueError):
@@ -126,7 +181,14 @@ def parse_jmdict_xml(
         if not r_eles:
             continue
 
+        keb_first = normalise_text(k_eles[0].findtext("keb") or "") if k_eles else ""
+        preferred_reading = READING_OVERRIDES.get(keb_first)
         r_ele = r_eles[0]
+        if preferred_reading is not None:
+            for candidate_r in r_eles:
+                if normalise_text(candidate_r.findtext("reb") or "") == preferred_reading:
+                    r_ele = candidate_r
+                    break
         if _has_skip_inf(r_ele, "re_inf", SKIP_RE_INF):
             continue
 
@@ -282,6 +344,20 @@ def normalise_ingested_sources(
                 )
             )
 
+    jmdict_source_id = next((sid for sid in sorted(ingested) if sid.startswith("jmdict")), None)
+    if jmdict_source_id is not None:
+        existing_keys = {(e["script"], e["reading"]) for e in entries}
+        for raw in CUSTOM_ENTRIES:
+            key = (raw["script"], raw["reading"])
+            if key in existing_keys:
+                continue
+            candidate = {**raw, "source": jmdict_source_id}
+            try:
+                entries.append(validate_entry(candidate, valid_source_ids))
+            except ValidationError as exc:
+                raise NormaliseError(
+                    f"Invalid custom entry {raw['script']}|{raw['reading']}: {exc}"
+                ) from exc
     entries.sort(key=lambda e: (e["freqRank"], e["script"], e["reading"]))
     kanji_items.sort(key=lambda k: (k["freqRank"], k["glyph"]))
     return entries, kanji_items

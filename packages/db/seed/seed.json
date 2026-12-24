@@ -481,4551 +481,4527 @@
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "日",
+      "kanji": "本",
       "kind": "kanji",
       "position": 81,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "一",
+      "kanji": "今",
       "kind": "kanji",
       "position": 82,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "会",
+      "kanji": "問",
       "kind": "kanji",
       "position": 83,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "年",
+      "kanji": "明",
       "kind": "kanji",
       "position": 84,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "大",
+      "kanji": "理",
       "kind": "kanji",
       "position": 85,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "十",
+      "kanji": "気",
       "kind": "kanji",
       "position": 86,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "二",
+      "kanji": "解",
       "kind": "kanji",
       "position": 87,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "本",
+      "kanji": "名",
       "kind": "kanji",
       "position": 88,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "中",
+      "kanji": "元",
       "kind": "kanji",
       "position": 89,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "出",
+      "kanji": "昨",
       "kind": "kanji",
       "position": 90,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "三",
+      "kanji": "私",
       "kind": "kanji",
       "position": 91,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "時",
+      "kanji": "語",
       "kind": "kanji",
       "position": 92,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "事",
+      "kanji": "何",
       "kind": "kanji",
       "position": 93,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "自",
+      "kanji": "質",
       "kind": "kanji",
       "position": 94,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "行",
+      "kanji": "英",
       "kind": "kanji",
       "position": 95,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "月",
+      "kanji": "失",
       "kind": "kanji",
       "position": 96,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "分",
+      "kanji": "返",
       "kind": "kanji",
       "position": 97,
       "unit": "basics-and-greetings"
     },
     {
-      "kanji": "後",
-      "kind": "kanji",
-      "position": 98,
-      "unit": "basics-and-greetings"
+      "entry": "北|きた",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "directions"
     },
     {
-      "kanji": "前",
-      "kind": "kanji",
-      "position": 99,
-      "unit": "basics-and-greetings"
+      "entry": "北|きた",
+      "kind": "production",
+      "position": 2,
+      "unit": "directions"
     },
     {
-      "kanji": "五",
-      "kind": "kanji",
-      "position": 100,
-      "unit": "basics-and-greetings"
+      "entry": "場所|ばしょ",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "directions"
     },
     {
-      "kanji": "発",
-      "kind": "kanji",
-      "position": 101,
-      "unit": "basics-and-greetings"
+      "entry": "場所|ばしょ",
+      "kind": "production",
+      "position": 4,
+      "unit": "directions"
     },
     {
-      "kanji": "間",
-      "kind": "kanji",
-      "position": 102,
-      "unit": "basics-and-greetings"
+      "entry": "東|ひがし",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "directions"
+    },
+    {
+      "entry": "東|ひがし",
+      "kind": "production",
+      "position": 6,
+      "unit": "directions"
+    },
+    {
+      "entry": "左|ひだり",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "directions"
+    },
+    {
+      "entry": "左|ひだり",
+      "kind": "production",
+      "position": 8,
+      "unit": "directions"
+    },
+    {
+      "entry": "右|みぎ",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "directions"
+    },
+    {
+      "entry": "右|みぎ",
+      "kind": "production",
+      "position": 10,
+      "unit": "directions"
+    },
+    {
+      "entry": "南|みなみ",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "directions"
+    },
+    {
+      "entry": "南|みなみ",
+      "kind": "production",
+      "position": 12,
+      "unit": "directions"
+    },
+    {
+      "entry": "外|そと",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "directions"
+    },
+    {
+      "entry": "外|そと",
+      "kind": "production",
+      "position": 14,
+      "unit": "directions"
+    },
+    {
+      "entry": "西|にし",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "directions"
+    },
+    {
+      "entry": "西|にし",
+      "kind": "production",
+      "position": 16,
+      "unit": "directions"
+    },
+    {
+      "entry": "住所|じゅうしょ",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "directions"
+    },
+    {
+      "entry": "住所|じゅうしょ",
+      "kind": "production",
+      "position": 18,
+      "unit": "directions"
+    },
+    {
+      "entry": "地下|ちか",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "directions"
+    },
+    {
+      "entry": "地下|ちか",
+      "kind": "production",
+      "position": 20,
+      "unit": "directions"
+    },
+    {
+      "entry": "隣|となり",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "directions"
+    },
+    {
+      "entry": "隣|となり",
+      "kind": "production",
+      "position": 22,
+      "unit": "directions"
+    },
+    {
+      "entry": "一階|いっかい",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "directions"
+    },
+    {
+      "entry": "一階|いっかい",
+      "kind": "production",
+      "position": 24,
+      "unit": "directions"
+    },
+    {
+      "entry": "地図|ちず",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "directions"
+    },
+    {
+      "entry": "地図|ちず",
+      "kind": "production",
+      "position": 26,
+      "unit": "directions"
+    },
+    {
+      "entry": "二階|にかい",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "directions"
+    },
+    {
+      "entry": "二階|にかい",
+      "kind": "production",
+      "position": 28,
+      "unit": "directions"
+    },
+    {
+      "entry": "橋|はし",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "directions"
+    },
+    {
+      "entry": "橋|はし",
+      "kind": "production",
+      "position": 30,
+      "unit": "directions"
+    },
+    {
+      "entry": "後ろ|うしろ",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "directions"
+    },
+    {
+      "entry": "後ろ|うしろ",
+      "kind": "production",
+      "position": 32,
+      "unit": "directions"
+    },
+    {
+      "entry": "角|かど",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "directions"
+    },
+    {
+      "entry": "角|かど",
+      "kind": "production",
+      "position": 34,
+      "unit": "directions"
+    },
+    {
+      "entry": "信号|しんごう",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "directions"
+    },
+    {
+      "entry": "信号|しんごう",
+      "kind": "production",
+      "position": 36,
+      "unit": "directions"
+    },
+    {
+      "entry": "案内|あんない",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "directions"
+    },
+    {
+      "entry": "案内|あんない",
+      "kind": "production",
+      "position": 38,
+      "unit": "directions"
+    },
+    {
+      "entry": "横断|おうだん",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "directions"
+    },
+    {
+      "entry": "横断|おうだん",
+      "kind": "production",
+      "position": 40,
+      "unit": "directions"
+    },
+    {
+      "entry": "交差点|こうさてん",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "directions"
+    },
+    {
+      "entry": "交差点|こうさてん",
+      "kind": "production",
+      "position": 42,
+      "unit": "directions"
+    },
+    {
+      "entry": "止まる|とまる",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "directions"
+    },
+    {
+      "entry": "止まる|とまる",
+      "kind": "production",
+      "position": 44,
+      "unit": "directions"
+    },
+    {
+      "entry": "進む|すすむ",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "directions"
+    },
+    {
+      "entry": "進む|すすむ",
+      "kind": "production",
+      "position": 46,
+      "unit": "directions"
+    },
+    {
+      "entry": "迷う|まよう",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "directions"
+    },
+    {
+      "entry": "迷う|まよう",
+      "kind": "production",
+      "position": 48,
+      "unit": "directions"
+    },
+    {
+      "entry": "あちら|あちら",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "directions"
+    },
+    {
+      "entry": "あちら|あちら",
+      "kind": "production",
+      "position": 50,
+      "unit": "directions"
+    },
+    {
+      "entry": "曲がる|まがる",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "directions"
+    },
+    {
+      "entry": "曲がる|まがる",
+      "kind": "production",
+      "position": 52,
+      "unit": "directions"
+    },
+    {
+      "entry": "遠い|とおい",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "directions"
+    },
+    {
+      "entry": "遠い|とおい",
+      "kind": "production",
+      "position": 54,
+      "unit": "directions"
+    },
+    {
+      "entry": "戻る|もどる",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "directions"
+    },
+    {
+      "entry": "戻る|もどる",
+      "kind": "production",
+      "position": 56,
+      "unit": "directions"
+    },
+    {
+      "entry": "あそこ|あそこ",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "directions"
+    },
+    {
+      "entry": "あそこ|あそこ",
+      "kind": "production",
+      "position": 58,
+      "unit": "directions"
+    },
+    {
+      "entry": "こちら|こちら",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "directions"
+    },
+    {
+      "entry": "こちら|こちら",
+      "kind": "production",
+      "position": 60,
+      "unit": "directions"
+    },
+    {
+      "entry": "そこ|そこ",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "directions"
+    },
+    {
+      "entry": "そこ|そこ",
+      "kind": "production",
+      "position": 62,
+      "unit": "directions"
+    },
+    {
+      "entry": "そちら|そちら",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "directions"
+    },
+    {
+      "entry": "そちら|そちら",
+      "kind": "production",
+      "position": 64,
+      "unit": "directions"
+    },
+    {
+      "entry": "下|した",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "directions"
+    },
+    {
+      "entry": "下|した",
+      "kind": "production",
+      "position": 66,
+      "unit": "directions"
+    },
+    {
+      "entry": "近く|ちかく",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "directions"
+    },
+    {
+      "entry": "近く|ちかく",
+      "kind": "production",
+      "position": 68,
+      "unit": "directions"
+    },
+    {
+      "entry": "ここ|ここ",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "directions"
+    },
+    {
+      "entry": "ここ|ここ",
+      "kind": "production",
+      "position": 70,
+      "unit": "directions"
+    },
+    {
+      "entry": "上|うえ",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "directions"
+    },
+    {
+      "entry": "上|うえ",
+      "kind": "production",
+      "position": 72,
+      "unit": "directions"
+    },
+    {
+      "entry": "前|まえ",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "directions"
+    },
+    {
+      "entry": "前|まえ",
+      "kind": "production",
+      "position": 74,
+      "unit": "directions"
+    },
+    {
+      "entry": "中|なか",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "directions"
+    },
+    {
+      "entry": "中|なか",
+      "kind": "production",
+      "position": 76,
+      "unit": "directions"
+    },
+    {
+      "entry": "通り|とおり",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "directions"
+    },
+    {
+      "entry": "通り|とおり",
+      "kind": "production",
+      "position": 78,
+      "unit": "directions"
+    },
+    {
+      "entry": "まっすぐ|まっすぐ",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "directions"
+    },
+    {
+      "entry": "まっすぐ|まっすぐ",
+      "kind": "production",
+      "position": 80,
+      "unit": "directions"
     },
     {
       "kanji": "上",
       "kind": "kanji",
-      "position": 103,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "部",
-      "kind": "kanji",
-      "position": 104,
-      "unit": "basics-and-greetings"
+      "position": 81,
+      "unit": "directions"
     },
     {
       "kanji": "東",
       "kind": "kanji",
-      "position": 105,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "者",
-      "kind": "kanji",
-      "position": 106,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "地",
-      "kind": "kanji",
-      "position": 107,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "業",
-      "kind": "kanji",
-      "position": 108,
-      "unit": "basics-and-greetings"
+      "position": 82,
+      "unit": "directions"
     },
     {
       "kanji": "内",
       "kind": "kanji",
-      "position": 109,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "方",
-      "kind": "kanji",
-      "position": 110,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "四",
-      "kind": "kanji",
-      "position": 111,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "定",
-      "kind": "kanji",
-      "position": 112,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "今",
-      "kind": "kanji",
-      "position": 113,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "新",
-      "kind": "kanji",
-      "position": 114,
-      "unit": "basics-and-greetings"
+      "position": 83,
+      "unit": "directions"
     },
     {
       "kanji": "場",
       "kind": "kanji",
-      "position": 115,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "金",
-      "kind": "kanji",
-      "position": 116,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "九",
-      "kind": "kanji",
-      "position": 117,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "入",
-      "kind": "kanji",
-      "position": 118,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "問",
-      "kind": "kanji",
-      "position": 119,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "高",
-      "kind": "kanji",
-      "position": 120,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "明",
-      "kind": "kanji",
-      "position": 121,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "円",
-      "kind": "kanji",
-      "position": 122,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "全",
-      "kind": "kanji",
-      "position": 123,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "表",
-      "kind": "kanji",
-      "position": 124,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "通",
-      "kind": "kanji",
-      "position": 125,
-      "unit": "basics-and-greetings"
+      "position": 84,
+      "unit": "directions"
     },
     {
       "kanji": "外",
       "kind": "kanji",
-      "position": 126,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "現",
-      "kind": "kanji",
-      "position": 127,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "理",
-      "kind": "kanji",
-      "position": 128,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "調",
-      "kind": "kanji",
-      "position": 129,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "体",
-      "kind": "kanji",
-      "position": 130,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "当",
-      "kind": "kanji",
-      "position": 131,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "八",
-      "kind": "kanji",
-      "position": 132,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "六",
-      "kind": "kanji",
-      "position": 133,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "約",
-      "kind": "kanji",
-      "position": 134,
-      "unit": "basics-and-greetings"
+      "position": 85,
+      "unit": "directions"
     },
     {
       "kanji": "下",
       "kind": "kanji",
-      "position": 135,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "来",
-      "kind": "kanji",
-      "position": 136,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "気",
-      "kind": "kanji",
-      "position": 137,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "小",
-      "kind": "kanji",
-      "position": 138,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "七",
-      "kind": "kanji",
-      "position": 139,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "期",
-      "kind": "kanji",
-      "position": 140,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "野",
-      "kind": "kanji",
-      "position": 141,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "機",
-      "kind": "kanji",
-      "position": 142,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "話",
-      "kind": "kanji",
-      "position": 143,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "領",
-      "kind": "kanji",
-      "position": 144,
-      "unit": "basics-and-greetings"
+      "position": 86,
+      "unit": "directions"
     },
     {
       "kanji": "進",
       "kind": "kanji",
-      "position": 145,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "安",
-      "kind": "kanji",
-      "position": 146,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "保",
-      "kind": "kanji",
-      "position": 147,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "改",
-      "kind": "kanji",
-      "position": 148,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "院",
-      "kind": "kanji",
-      "position": 149,
-      "unit": "basics-and-greetings"
+      "position": 87,
+      "unit": "directions"
     },
     {
       "kanji": "北",
       "kind": "kanji",
-      "position": 150,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "午",
-      "kind": "kanji",
-      "position": 151,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "指",
-      "kind": "kanji",
-      "position": 152,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "支",
-      "kind": "kanji",
-      "position": 153,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "産",
-      "kind": "kanji",
-      "position": 154,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "百",
-      "kind": "kanji",
-      "position": 155,
-      "unit": "basics-and-greetings"
+      "position": 88,
+      "unit": "directions"
     },
     {
       "kanji": "点",
       "kind": "kanji",
-      "position": 156,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "書",
-      "kind": "kanji",
-      "position": 157,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "先",
-      "kind": "kanji",
-      "position": 158,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "解",
-      "kind": "kanji",
-      "position": 159,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "名",
-      "kind": "kanji",
-      "position": 160,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "交",
-      "kind": "kanji",
-      "position": 161,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "予",
-      "kind": "kanji",
-      "position": 162,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "文",
-      "kind": "kanji",
-      "position": 163,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "元",
-      "kind": "kanji",
-      "position": 164,
-      "unit": "basics-and-greetings"
+      "position": 89,
+      "unit": "directions"
     },
     {
       "kanji": "近",
       "kind": "kanji",
-      "position": 165,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "千",
-      "kind": "kanji",
-      "position": 166,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "売",
-      "kind": "kanji",
-      "position": 167,
-      "unit": "basics-and-greetings"
+      "position": 90,
+      "unit": "directions"
     },
     {
       "kanji": "案",
       "kind": "kanji",
-      "position": 168,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "道",
-      "kind": "kanji",
-      "position": 169,
-      "unit": "basics-and-greetings"
+      "position": 91,
+      "unit": "directions"
     },
     {
       "kanji": "信",
       "kind": "kanji",
-      "position": 170,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "団",
-      "kind": "kanji",
-      "position": 171,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "物",
-      "kind": "kanji",
-      "position": 172,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "引",
-      "kind": "kanji",
-      "position": 173,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "使",
-      "kind": "kanji",
-      "position": 174,
-      "unit": "basics-and-greetings"
+      "position": 92,
+      "unit": "directions"
     },
     {
       "kanji": "所",
       "kind": "kanji",
-      "position": 175,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "水",
-      "kind": "kanji",
-      "position": 176,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "半",
-      "kind": "kanji",
-      "position": 177,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "品",
-      "kind": "kanji",
-      "position": 178,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "昨",
-      "kind": "kanji",
-      "position": 179,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "計",
-      "kind": "kanji",
-      "position": 180,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "特",
-      "kind": "kanji",
-      "position": 181,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "私",
-      "kind": "kanji",
-      "position": 182,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "各",
-      "kind": "kanji",
-      "position": 183,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "始",
-      "kind": "kanji",
-      "position": 184,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "両",
-      "kind": "kanji",
-      "position": 185,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "朝",
-      "kind": "kanji",
-      "position": 186,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "運",
-      "kind": "kanji",
-      "position": 187,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "終",
-      "kind": "kanji",
-      "position": 188,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "果",
-      "kind": "kanji",
-      "position": 189,
-      "unit": "basics-and-greetings"
+      "position": 93,
+      "unit": "directions"
     },
     {
       "kanji": "西",
       "kind": "kanji",
-      "position": 190,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "電",
-      "kind": "kanji",
-      "position": 191,
-      "unit": "basics-and-greetings"
+      "position": 94,
+      "unit": "directions"
     },
     {
       "kanji": "住",
       "kind": "kanji",
-      "position": 192,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "口",
-      "kind": "kanji",
-      "position": 193,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "局",
-      "kind": "kanji",
-      "position": 194,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "税",
-      "kind": "kanji",
-      "position": 195,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "常",
-      "kind": "kanji",
-      "position": 196,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "語",
-      "kind": "kanji",
-      "position": 197,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "営",
-      "kind": "kanji",
-      "position": 198,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "空",
-      "kind": "kanji",
-      "position": 199,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "土",
-      "kind": "kanji",
-      "position": 200,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "急",
-      "kind": "kanji",
-      "position": 201,
-      "unit": "basics-and-greetings"
+      "position": 95,
+      "unit": "directions"
     },
     {
       "kanji": "止",
       "kind": "kanji",
-      "position": 202,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "割",
-      "kind": "kanji",
-      "position": 203,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "費",
-      "kind": "kanji",
-      "position": 204,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "切",
-      "kind": "kanji",
-      "position": 205,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "由",
-      "kind": "kanji",
-      "position": 206,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "食",
-      "kind": "kanji",
-      "position": 207,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "難",
-      "kind": "kanji",
-      "position": 208,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "車",
-      "kind": "kanji",
-      "position": 209,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "夫",
-      "kind": "kanji",
-      "position": 210,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "収",
-      "kind": "kanji",
-      "position": 211,
-      "unit": "basics-and-greetings"
+      "position": 96,
+      "unit": "directions"
     },
     {
       "kanji": "断",
       "kind": "kanji",
-      "position": 212,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "何",
-      "kind": "kanji",
-      "position": 213,
-      "unit": "basics-and-greetings"
+      "position": 97,
+      "unit": "directions"
     },
     {
       "kanji": "南",
       "kind": "kanji",
-      "position": 214,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "石",
-      "kind": "kanji",
-      "position": 215,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "消",
-      "kind": "kanji",
-      "position": 216,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "番",
-      "kind": "kanji",
-      "position": 217,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "幹",
-      "kind": "kanji",
-      "position": 218,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "警",
-      "kind": "kanji",
-      "position": 219,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "席",
-      "kind": "kanji",
-      "position": 220,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "万",
-      "kind": "kanji",
-      "position": 221,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "着",
-      "kind": "kanji",
-      "position": 222,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "乗",
-      "kind": "kanji",
-      "position": 223,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "店",
-      "kind": "kanji",
-      "position": 224,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "線",
-      "kind": "kanji",
-      "position": 225,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "病",
-      "kind": "kanji",
-      "position": 226,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "質",
-      "kind": "kanji",
-      "position": 227,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "試",
-      "kind": "kanji",
-      "position": 228,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "銀",
-      "kind": "kanji",
-      "position": 229,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "助",
-      "kind": "kanji",
-      "position": 230,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "早",
-      "kind": "kanji",
-      "position": 231,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "落",
-      "kind": "kanji",
-      "position": 232,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "英",
-      "kind": "kanji",
-      "position": 233,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "頭",
-      "kind": "kanji",
-      "position": 234,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "毎",
-      "kind": "kanji",
-      "position": 235,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "医",
-      "kind": "kanji",
-      "position": 236,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "失",
-      "kind": "kanji",
-      "position": 237,
-      "unit": "basics-and-greetings"
+      "position": 98,
+      "unit": "directions"
     },
     {
       "kanji": "差",
       "kind": "kanji",
-      "position": 238,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "非",
-      "kind": "kanji",
-      "position": 239,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "察",
-      "kind": "kanji",
-      "position": 240,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "段",
-      "kind": "kanji",
-      "position": 241,
-      "unit": "basics-and-greetings"
+      "position": 99,
+      "unit": "directions"
     },
     {
       "kanji": "横",
       "kind": "kanji",
-      "position": 242,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "夜",
-      "kind": "kanji",
-      "position": 243,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "財",
-      "kind": "kanji",
-      "position": 244,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "港",
-      "kind": "kanji",
-      "position": 245,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "注",
-      "kind": "kanji",
-      "position": 246,
-      "unit": "basics-and-greetings"
+      "position": 100,
+      "unit": "directions"
     },
     {
       "kanji": "階",
       "kind": "kanji",
-      "position": 247,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "値",
-      "kind": "kanji",
-      "position": 248,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "買",
-      "kind": "kanji",
-      "position": 249,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "路",
-      "kind": "kanji",
-      "position": 250,
-      "unit": "basics-and-greetings"
+      "position": 101,
+      "unit": "directions"
     },
     {
       "kanji": "図",
       "kind": "kanji",
-      "position": 251,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "週",
-      "kind": "kanji",
-      "position": 252,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "処",
-      "kind": "kanji",
-      "position": 253,
-      "unit": "basics-and-greetings"
+      "position": 102,
+      "unit": "directions"
     },
     {
       "kanji": "橋",
       "kind": "kanji",
-      "position": 254,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "歩",
-      "kind": "kanji",
-      "position": 255,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "風",
-      "kind": "kanji",
-      "position": 256,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "火",
-      "kind": "kanji",
-      "position": 257,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "飛",
-      "kind": "kanji",
-      "position": 258,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "券",
-      "kind": "kanji",
-      "position": 259,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "号",
-      "kind": "kanji",
-      "position": 260,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "除",
-      "kind": "kanji",
-      "position": 261,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "降",
-      "kind": "kanji",
-      "position": 262,
-      "unit": "basics-and-greetings"
+      "position": 103,
+      "unit": "directions"
     },
     {
       "kanji": "右",
       "kind": "kanji",
-      "position": 263,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "危",
-      "kind": "kanji",
-      "position": 264,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "故",
-      "kind": "kanji",
-      "position": 265,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "館",
-      "kind": "kanji",
-      "position": 266,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "屋",
-      "kind": "kanji",
-      "position": 267,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "弁",
-      "kind": "kanji",
-      "position": 268,
-      "unit": "basics-and-greetings"
+      "position": 104,
+      "unit": "directions"
     },
     {
       "kanji": "左",
       "kind": "kanji",
-      "position": 269,
-      "unit": "basics-and-greetings"
+      "position": 105,
+      "unit": "directions"
+    },
+    {
+      "entry": "水|みず",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "水|みず",
+      "kind": "production",
+      "position": 2,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "魚|さかな",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "魚|さかな",
+      "kind": "production",
+      "position": 4,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "そば|そば",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "そば|そば",
+      "kind": "production",
+      "position": 6,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "野菜|やさい",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "野菜|やさい",
+      "kind": "production",
+      "position": 8,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "注文|ちゅうもん",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "注文|ちゅうもん",
+      "kind": "production",
+      "position": 10,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "卵|たまご",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "卵|たまご",
+      "kind": "production",
+      "position": 12,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "肉|にく",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "肉|にく",
+      "kind": "production",
+      "position": 14,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お茶|おちゃ",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お茶|おちゃ",
+      "kind": "production",
+      "position": 16,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "弁当|べんとう",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "弁当|べんとう",
+      "kind": "production",
+      "position": 18,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "果物|くだもの",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "果物|くだもの",
+      "kind": "production",
+      "position": 20,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "紅茶|こうちゃ",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "紅茶|こうちゃ",
+      "kind": "production",
+      "position": 22,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "熱い|あつい",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "熱い|あつい",
+      "kind": "production",
+      "position": 24,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "居酒屋|いざかや",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "居酒屋|いざかや",
+      "kind": "production",
+      "position": 26,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "甘い|あまい",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "甘い|あまい",
+      "kind": "production",
+      "position": 28,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "箸|はし",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "箸|はし",
+      "kind": "production",
+      "position": 30,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "辛い|からい",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "辛い|からい",
+      "kind": "production",
+      "position": 32,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "食べる|たべる",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "食べる|たべる",
+      "kind": "production",
+      "position": 34,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "冷たい|つめたい",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "冷たい|つめたい",
+      "kind": "production",
+      "position": 36,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "寿司|すし",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "寿司|すし",
+      "kind": "production",
+      "position": 38,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "飲む|のむ",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "飲む|のむ",
+      "kind": "production",
+      "position": 40,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ご飯|ごはん",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ご飯|ごはん",
+      "kind": "production",
+      "position": 42,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "おすすめ|おすすめ",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "おすすめ|おすすめ",
+      "kind": "production",
+      "position": 44,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "アレルギー|アレルギー",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "アレルギー|アレルギー",
+      "kind": "production",
+      "position": 46,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "カフェ|カフェ",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "カフェ|カフェ",
+      "kind": "production",
+      "position": 48,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "コーヒー|コーヒー",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "コーヒー|コーヒー",
+      "kind": "production",
+      "position": 50,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ジュース|ジュース",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ジュース|ジュース",
+      "kind": "production",
+      "position": 52,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "スプーン|スプーン",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "スプーン|スプーン",
+      "kind": "production",
+      "position": 54,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "パン|パン",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "パン|パン",
+      "kind": "production",
+      "position": 56,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "フォーク|フォーク",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "フォーク|フォーク",
+      "kind": "production",
+      "position": 58,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "メニュー|メニュー",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "メニュー|メニュー",
+      "kind": "production",
+      "position": 60,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ラーメン|ラーメン",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ラーメン|ラーメン",
+      "kind": "production",
+      "position": 62,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "レストラン|レストラン",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "レストラン|レストラン",
+      "kind": "production",
+      "position": 64,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お酒|おさけ",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お酒|おさけ",
+      "kind": "production",
+      "position": 66,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "おいしい|おいしい",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "おいしい|おいしい",
+      "kind": "production",
+      "position": 68,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "うどん|うどん",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "うどん|うどん",
+      "kind": "production",
+      "position": 70,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "朝ごはん|あさごはん",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "朝ごはん|あさごはん",
+      "kind": "production",
+      "position": 72,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "昼ご飯|ひるごはん",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "昼ご飯|ひるごはん",
+      "kind": "production",
+      "position": 74,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お会計|おかいけい",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "お会計|おかいけい",
+      "kind": "production",
+      "position": 76,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ビール|ビール",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "food-and-ordering"
+    },
+    {
+      "entry": "ビール|ビール",
+      "kind": "production",
+      "position": 78,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "会",
+      "kind": "kanji",
+      "position": 79,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "当",
+      "kind": "kanji",
+      "position": 80,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "野",
+      "kind": "kanji",
+      "position": 81,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "文",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "物",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "水",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "果",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "注",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "弁",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "food-and-ordering"
     },
     {
       "kanji": "冷",
       "kind": "kanji",
-      "position": 270,
-      "unit": "basics-and-greetings"
+      "position": 88,
+      "unit": "food-and-ordering"
     },
     {
-      "kanji": "鉄",
+      "entry": "警察|けいさつ",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "警察|けいさつ",
+      "kind": "production",
+      "position": 2,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "事故|じこ",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "事故|じこ",
+      "kind": "production",
+      "position": 4,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "病院|びょういん",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "病院|びょういん",
+      "kind": "production",
+      "position": 6,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "危険|きけん",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "危険|きけん",
+      "kind": "production",
+      "position": 8,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "緊急|きんきゅう",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "緊急|きんきゅう",
+      "kind": "production",
+      "position": 10,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "地震|じしん",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "地震|じしん",
+      "kind": "production",
+      "position": 12,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "保険|ほけん",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "保険|ほけん",
+      "kind": "production",
+      "position": 14,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "大使館|たいしかん",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "大使館|たいしかん",
+      "kind": "production",
+      "position": 16,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "血|ち",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "血|ち",
+      "kind": "production",
+      "position": 18,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "薬|くすり",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "薬|くすり",
+      "kind": "production",
+      "position": 20,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "痛み|いたみ",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "痛み|いたみ",
+      "kind": "production",
+      "position": 22,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "熱|ねつ",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "熱|ねつ",
+      "kind": "production",
+      "position": 24,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "避難|ひなん",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "避難|ひなん",
+      "kind": "production",
+      "position": 26,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "医者|いしゃ",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "医者|いしゃ",
+      "kind": "production",
+      "position": 28,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "体調|たいちょう",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "体調|たいちょう",
+      "kind": "production",
+      "position": 30,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "大丈夫|だいじょうぶ",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "大丈夫|だいじょうぶ",
+      "kind": "production",
+      "position": 32,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "風邪|かぜ",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "風邪|かぜ",
+      "kind": "production",
+      "position": 34,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "火事|かじ",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "火事|かじ",
+      "kind": "production",
+      "position": 36,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "救急車|きゅうきゅうしゃ",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "救急車|きゅうきゅうしゃ",
+      "kind": "production",
+      "position": 38,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "診察|しんさつ",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "診察|しんさつ",
+      "kind": "production",
+      "position": 40,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "盗難|とうなん",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "盗難|とうなん",
+      "kind": "production",
+      "position": 42,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "泥棒|どろぼう",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "泥棒|どろぼう",
+      "kind": "production",
+      "position": 44,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "痛い|いたい",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "痛い|いたい",
+      "kind": "production",
+      "position": 46,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "薬局|やっきょく",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "薬局|やっきょく",
+      "kind": "production",
+      "position": 48,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "吐き気|はきけ",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "吐き気|はきけ",
+      "kind": "production",
+      "position": 50,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "交番|こうばん",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "交番|こうばん",
+      "kind": "production",
+      "position": 52,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "のど|のど",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "のど|のど",
+      "kind": "production",
+      "position": 54,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "体温計|たいおんけい",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "体温計|たいおんけい",
+      "kind": "production",
+      "position": 56,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "非常口|ひじょうぐち",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "非常口|ひじょうぐち",
+      "kind": "production",
+      "position": 58,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "処方箋|しょほうせん",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "処方箋|しょほうせん",
+      "kind": "production",
+      "position": 60,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "落し物|おとしもの",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "落し物|おとしもの",
+      "kind": "production",
+      "position": 62,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "咳|せき",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "咳|せき",
+      "kind": "production",
+      "position": 64,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "お腹|おなか",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "お腹|おなか",
+      "kind": "production",
+      "position": 66,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "パスポート|パスポート",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "パスポート|パスポート",
+      "kind": "production",
+      "position": 68,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "マスク|マスク",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "マスク|マスク",
+      "kind": "production",
+      "position": 70,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "怪我|けが",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "怪我|けが",
+      "kind": "production",
+      "position": 72,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "助けて|たすけて",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "助けて|たすけて",
+      "kind": "production",
+      "position": 74,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "めまい|めまい",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "めまい|めまい",
+      "kind": "production",
+      "position": 76,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "絆創膏|ばんそうこう",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "絆創膏|ばんそうこう",
+      "kind": "production",
+      "position": 78,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "頭|あたま",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "頭|あたま",
+      "kind": "production",
+      "position": 80,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "大",
       "kind": "kanji",
-      "position": 271,
-      "unit": "basics-and-greetings"
+      "position": 81,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "事",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "者",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "地",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "方",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "調",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "体",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "保",
+      "kind": "kanji",
+      "position": 88,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "院",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "使",
+      "kind": "kanji",
+      "position": 90,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "計",
+      "kind": "kanji",
+      "position": 91,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "局",
+      "kind": "kanji",
+      "position": 92,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "常",
+      "kind": "kanji",
+      "position": 93,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "急",
+      "kind": "kanji",
+      "position": 94,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "難",
+      "kind": "kanji",
+      "position": 95,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "夫",
+      "kind": "kanji",
+      "position": 96,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "警",
+      "kind": "kanji",
+      "position": 97,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "病",
+      "kind": "kanji",
+      "position": 98,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "助",
+      "kind": "kanji",
+      "position": 99,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "落",
+      "kind": "kanji",
+      "position": 100,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "頭",
+      "kind": "kanji",
+      "position": 101,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "医",
+      "kind": "kanji",
+      "position": 102,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "非",
+      "kind": "kanji",
+      "position": 103,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "察",
+      "kind": "kanji",
+      "position": 104,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "処",
+      "kind": "kanji",
+      "position": 105,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "風",
+      "kind": "kanji",
+      "position": 106,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "火",
+      "kind": "kanji",
+      "position": 107,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "危",
+      "kind": "kanji",
+      "position": 108,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "故",
+      "kind": "kanji",
+      "position": 109,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "館",
+      "kind": "kanji",
+      "position": 110,
+      "unit": "health-and-emergencies"
     },
     {
       "kanji": "緊",
       "kind": "kanji",
-      "position": 272,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "禁",
-      "kind": "kanji",
-      "position": 273,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "返",
-      "kind": "kanji",
-      "position": 274,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "kanji": "換",
-      "kind": "kanji",
-      "position": 275,
-      "unit": "basics-and-greetings"
+      "position": 111,
+      "unit": "health-and-emergencies"
     },
     {
       "kanji": "熱",
       "kind": "kanji",
-      "position": 276,
-      "unit": "basics-and-greetings"
+      "position": 112,
+      "unit": "health-and-emergencies"
     },
     {
       "kanji": "薬",
       "kind": "kanji",
-      "position": 277,
-      "unit": "basics-and-greetings"
+      "position": 113,
+      "unit": "health-and-emergencies"
     },
     {
       "kanji": "険",
       "kind": "kanji",
-      "position": 278,
-      "unit": "basics-and-greetings"
+      "position": 114,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "kanji": "創",
+      "kind": "kanji",
+      "position": 115,
+      "unit": "health-and-emergencies"
+    },
+    {
+      "entry": "部屋|へや",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "lodging"
+    },
+    {
+      "entry": "部屋|へや",
+      "kind": "production",
+      "position": 2,
+      "unit": "lodging"
+    },
+    {
+      "entry": "電波|でんぱ",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "lodging"
+    },
+    {
+      "entry": "電波|でんぱ",
+      "kind": "production",
+      "position": 4,
+      "unit": "lodging"
+    },
+    {
+      "entry": "温泉|おんせん",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "lodging"
+    },
+    {
+      "entry": "温泉|おんせん",
+      "kind": "production",
+      "position": 6,
+      "unit": "lodging"
+    },
+    {
+      "entry": "階段|かいだん",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "lodging"
+    },
+    {
+      "entry": "階段|かいだん",
+      "kind": "production",
+      "position": 8,
+      "unit": "lodging"
+    },
+    {
+      "entry": "喫煙|きつえん",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "lodging"
+    },
+    {
+      "entry": "喫煙|きつえん",
+      "kind": "production",
+      "position": 10,
+      "unit": "lodging"
+    },
+    {
+      "entry": "禁煙|きんえん",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "lodging"
+    },
+    {
+      "entry": "禁煙|きんえん",
+      "kind": "production",
+      "position": 12,
+      "unit": "lodging"
+    },
+    {
+      "entry": "朝食|ちょうしょく",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "lodging"
+    },
+    {
+      "entry": "朝食|ちょうしょく",
+      "kind": "production",
+      "position": 14,
+      "unit": "lodging"
+    },
+    {
+      "entry": "洗濯|せんたく",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "lodging"
+    },
+    {
+      "entry": "洗濯|せんたく",
+      "kind": "production",
+      "position": 16,
+      "unit": "lodging"
+    },
+    {
+      "entry": "掃除|そうじ",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "lodging"
+    },
+    {
+      "entry": "掃除|そうじ",
+      "kind": "production",
+      "position": 18,
+      "unit": "lodging"
+    },
+    {
+      "entry": "荷物|にもつ",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "lodging"
+    },
+    {
+      "entry": "荷物|にもつ",
+      "kind": "production",
+      "position": 20,
+      "unit": "lodging"
+    },
+    {
+      "entry": "旅館|りょかん",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "lodging"
+    },
+    {
+      "entry": "旅館|りょかん",
+      "kind": "production",
+      "position": 22,
+      "unit": "lodging"
+    },
+    {
+      "entry": "布団|ふとん",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "lodging"
+    },
+    {
+      "entry": "布団|ふとん",
+      "kind": "production",
+      "position": 24,
+      "unit": "lodging"
+    },
+    {
+      "entry": "毛布|もうふ",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "lodging"
+    },
+    {
+      "entry": "毛布|もうふ",
+      "kind": "production",
+      "position": 26,
+      "unit": "lodging"
+    },
+    {
+      "entry": "充電|じゅうでん",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "lodging"
+    },
+    {
+      "entry": "充電|じゅうでん",
+      "kind": "production",
+      "position": 28,
+      "unit": "lodging"
+    },
+    {
+      "entry": "浴衣|ゆかた",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "lodging"
+    },
+    {
+      "entry": "浴衣|ゆかた",
+      "kind": "production",
+      "position": 30,
+      "unit": "lodging"
+    },
+    {
+      "entry": "鍵|かぎ",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "lodging"
+    },
+    {
+      "entry": "鍵|かぎ",
+      "kind": "production",
+      "position": 32,
+      "unit": "lodging"
+    },
+    {
+      "entry": "預ける|あずける",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "lodging"
+    },
+    {
+      "entry": "預ける|あずける",
+      "kind": "production",
+      "position": 34,
+      "unit": "lodging"
+    },
+    {
+      "entry": "一泊|いっぱく",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "lodging"
+    },
+    {
+      "entry": "一泊|いっぱく",
+      "kind": "production",
+      "position": 36,
+      "unit": "lodging"
+    },
+    {
+      "entry": "風呂|ふろ",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "lodging"
+    },
+    {
+      "entry": "風呂|ふろ",
+      "kind": "production",
+      "position": 38,
+      "unit": "lodging"
+    },
+    {
+      "entry": "枕|まくら",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "lodging"
+    },
+    {
+      "entry": "枕|まくら",
+      "kind": "production",
+      "position": 40,
+      "unit": "lodging"
+    },
+    {
+      "entry": "歯磨き|はみがき",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "lodging"
+    },
+    {
+      "entry": "歯磨き|はみがき",
+      "kind": "production",
+      "position": 42,
+      "unit": "lodging"
+    },
+    {
+      "entry": "泊まる|とまる",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "lodging"
+    },
+    {
+      "entry": "泊まる|とまる",
+      "kind": "production",
+      "position": 44,
+      "unit": "lodging"
+    },
+    {
+      "entry": "石鹸|せっけん",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "lodging"
+    },
+    {
+      "entry": "石鹸|せっけん",
+      "kind": "production",
+      "position": 46,
+      "unit": "lodging"
+    },
+    {
+      "entry": "エアコン|エアコン",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "lodging"
+    },
+    {
+      "entry": "エアコン|エアコン",
+      "kind": "production",
+      "position": 48,
+      "unit": "lodging"
+    },
+    {
+      "entry": "エレベーター|エレベーター",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "lodging"
+    },
+    {
+      "entry": "エレベーター|エレベーター",
+      "kind": "production",
+      "position": 50,
+      "unit": "lodging"
+    },
+    {
+      "entry": "コンセント|コンセント",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "lodging"
+    },
+    {
+      "entry": "コンセント|コンセント",
+      "kind": "production",
+      "position": 52,
+      "unit": "lodging"
+    },
+    {
+      "entry": "シャワー|シャワー",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "lodging"
+    },
+    {
+      "entry": "シャワー|シャワー",
+      "kind": "production",
+      "position": 54,
+      "unit": "lodging"
+    },
+    {
+      "entry": "シャンプー|シャンプー",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "lodging"
+    },
+    {
+      "entry": "シャンプー|シャンプー",
+      "kind": "production",
+      "position": 56,
+      "unit": "lodging"
+    },
+    {
+      "entry": "スーツケース|スーツケース",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "lodging"
+    },
+    {
+      "entry": "スーツケース|スーツケース",
+      "kind": "production",
+      "position": 58,
+      "unit": "lodging"
+    },
+    {
+      "entry": "タオル|タオル",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "lodging"
+    },
+    {
+      "entry": "タオル|タオル",
+      "kind": "production",
+      "position": 60,
+      "unit": "lodging"
+    },
+    {
+      "entry": "チェックアウト|チェックアウト",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "lodging"
+    },
+    {
+      "entry": "チェックアウト|チェックアウト",
+      "kind": "production",
+      "position": 62,
+      "unit": "lodging"
+    },
+    {
+      "entry": "チェックイン|チェックイン",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "lodging"
+    },
+    {
+      "entry": "チェックイン|チェックイン",
+      "kind": "production",
+      "position": 64,
+      "unit": "lodging"
+    },
+    {
+      "entry": "テレビ|テレビ",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "lodging"
+    },
+    {
+      "entry": "テレビ|テレビ",
+      "kind": "production",
+      "position": 66,
+      "unit": "lodging"
+    },
+    {
+      "entry": "トイレ|トイレ",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "lodging"
+    },
+    {
+      "entry": "トイレ|トイレ",
+      "kind": "production",
+      "position": 68,
+      "unit": "lodging"
+    },
+    {
+      "entry": "パスワード|パスワード",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "lodging"
+    },
+    {
+      "entry": "パスワード|パスワード",
+      "kind": "production",
+      "position": 70,
+      "unit": "lodging"
+    },
+    {
+      "entry": "フロント|フロント",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "lodging"
+    },
+    {
+      "entry": "フロント|フロント",
+      "kind": "production",
+      "position": 72,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ベッド|ベッド",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ベッド|ベッド",
+      "kind": "production",
+      "position": 74,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ホテル|ホテル",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ホテル|ホテル",
+      "kind": "production",
+      "position": 76,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ロビー|ロビー",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "lodging"
+    },
+    {
+      "entry": "ロビー|ロビー",
+      "kind": "production",
+      "position": 78,
+      "unit": "lodging"
+    },
+    {
+      "entry": "カードキー|カードキー",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "lodging"
+    },
+    {
+      "entry": "カードキー|カードキー",
+      "kind": "production",
+      "position": 80,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "部",
+      "kind": "kanji",
+      "position": 81,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "団",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "朝",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "食",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "石",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "除",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "屋",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "禁",
+      "kind": "kanji",
+      "position": 88,
+      "unit": "lodging"
+    },
+    {
+      "kanji": "波",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "lodging"
+    },
+    {
+      "entry": "九|きゅう",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "九|きゅう",
+      "kind": "production",
+      "position": 2,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "五|ご",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "五|ご",
+      "kind": "production",
+      "position": 4,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "午後|ごご",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "午後|ごご",
+      "kind": "production",
+      "position": 6,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "午前|ごぜん",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "午前|ごぜん",
+      "kind": "production",
+      "position": 8,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "三|さん",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "三|さん",
+      "kind": "production",
+      "position": 10,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "時間|じかん",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "時間|じかん",
+      "kind": "production",
+      "position": 12,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "十|じゅう",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "十|じゅう",
+      "kind": "production",
+      "position": 14,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "千|せん",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "千|せん",
+      "kind": "production",
+      "position": 16,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "電話|でんわ",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "電話|でんわ",
+      "kind": "production",
+      "position": 18,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "二|に",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "二|に",
+      "kind": "production",
+      "position": 20,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "八|はち",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "八|はち",
+      "kind": "production",
+      "position": 22,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "一つ|ひとつ",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "一つ|ひとつ",
+      "kind": "production",
+      "position": 24,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "百|ひゃく",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "百|ひゃく",
+      "kind": "production",
+      "position": 26,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "毎日|まいにち",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "毎日|まいにち",
+      "kind": "production",
+      "position": 28,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "六|ろく",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "六|ろく",
+      "kind": "production",
+      "position": 30,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "年|とし",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "年|とし",
+      "kind": "production",
+      "position": 32,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "半分|はんぶん",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "半分|はんぶん",
+      "kind": "production",
+      "position": 34,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "二つ|ふたつ",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "二つ|ふたつ",
+      "kind": "production",
+      "position": 36,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "夜|よる",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "夜|よる",
+      "kind": "production",
+      "position": 38,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "全部|ぜんぶ",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "全部|ぜんぶ",
+      "kind": "production",
+      "position": 40,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "番号|ばんごう",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "番号|ばんごう",
+      "kind": "production",
+      "position": 42,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "日|ひ",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "日|ひ",
+      "kind": "production",
+      "position": 44,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "三つ|みっつ",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "三つ|みっつ",
+      "kind": "production",
+      "position": 46,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "昼|ひる",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "昼|ひる",
+      "kind": "production",
+      "position": 48,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "曜日|ようび",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "曜日|ようび",
+      "kind": "production",
+      "position": 50,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "円|えん",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "円|えん",
+      "kind": "production",
+      "position": 52,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "今週|こんしゅう",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "今週|こんしゅう",
+      "kind": "production",
+      "position": 54,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "先週|せんしゅう",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "先週|せんしゅう",
+      "kind": "production",
+      "position": 56,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "来週|らいしゅう",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "来週|らいしゅう",
+      "kind": "production",
+      "position": 58,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "朝|あさ",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "朝|あさ",
+      "kind": "production",
+      "position": 60,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "早い|はやい",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "早い|はやい",
+      "kind": "production",
+      "position": 62,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "遅い|おそい",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "遅い|おそい",
+      "kind": "production",
+      "position": 64,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "一|いち",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "一|いち",
+      "kind": "production",
+      "position": 66,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "秒|びょう",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "秒|びょう",
+      "kind": "production",
+      "position": 68,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "月|つき",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "月|つき",
+      "kind": "production",
+      "position": 70,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "分|ふん",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "分|ふん",
+      "kind": "production",
+      "position": 72,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "万|まん",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "万|まん",
+      "kind": "production",
+      "position": 74,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "ゼロ|ゼロ",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "ゼロ|ゼロ",
+      "kind": "production",
+      "position": 76,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "日",
+      "kind": "kanji",
+      "position": 77,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "一",
+      "kind": "kanji",
+      "position": 78,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "年",
+      "kind": "kanji",
+      "position": 79,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "十",
+      "kind": "kanji",
+      "position": 80,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "二",
+      "kind": "kanji",
+      "position": 81,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "三",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "時",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "月",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "分",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "後",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "前",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "五",
+      "kind": "kanji",
+      "position": 88,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "間",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "九",
+      "kind": "kanji",
+      "position": 90,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "円",
+      "kind": "kanji",
+      "position": 91,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "全",
+      "kind": "kanji",
+      "position": 92,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "八",
+      "kind": "kanji",
+      "position": 93,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "六",
+      "kind": "kanji",
+      "position": 94,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "来",
+      "kind": "kanji",
+      "position": 95,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "話",
+      "kind": "kanji",
+      "position": 96,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "午",
+      "kind": "kanji",
+      "position": 97,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "百",
+      "kind": "kanji",
+      "position": 98,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "先",
+      "kind": "kanji",
+      "position": 99,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "千",
+      "kind": "kanji",
+      "position": 100,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "半",
+      "kind": "kanji",
+      "position": 101,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "電",
+      "kind": "kanji",
+      "position": 102,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "番",
+      "kind": "kanji",
+      "position": 103,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "万",
+      "kind": "kanji",
+      "position": 104,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "早",
+      "kind": "kanji",
+      "position": 105,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "毎",
+      "kind": "kanji",
+      "position": 106,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "夜",
+      "kind": "kanji",
+      "position": 107,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "週",
+      "kind": "kanji",
+      "position": 108,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "号",
+      "kind": "kanji",
+      "position": 109,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "entry": "銀行|ぎんこう",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "銀行|ぎんこう",
+      "kind": "production",
+      "position": 2,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "交換|こうかん",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "交換|こうかん",
+      "kind": "production",
+      "position": 4,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "消費税|しょうひぜい",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "消費税|しょうひぜい",
+      "kind": "production",
+      "position": 6,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "現金|げんきん",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "現金|げんきん",
+      "kind": "production",
+      "position": 8,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "支払い|しはらい",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "支払い|しはらい",
+      "kind": "production",
+      "position": 10,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "預金|よきん",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "預金|よきん",
+      "kind": "production",
+      "position": 12,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お金|おかね",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お金|おかね",
+      "kind": "production",
+      "position": 14,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "値段|ねだん",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "値段|ねだん",
+      "kind": "production",
+      "position": 16,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "大きい|おおきい",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "大きい|おおきい",
+      "kind": "production",
+      "position": 18,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "売る|うる",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "売る|うる",
+      "kind": "production",
+      "position": 20,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "高い|たかい",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "高い|たかい",
+      "kind": "production",
+      "position": 22,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "袋|ふくろ",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "袋|ふくろ",
+      "kind": "production",
+      "position": 24,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "割引|わりびき",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "割引|わりびき",
+      "kind": "production",
+      "position": 26,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "買う|かう",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "買う|かう",
+      "kind": "production",
+      "position": 28,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "財布|さいふ",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "財布|さいふ",
+      "kind": "production",
+      "position": 30,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "領収書|りょうしゅうしょ",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "領収書|りょうしゅうしょ",
+      "kind": "production",
+      "position": 32,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "免税|めんぜい",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "免税|めんぜい",
+      "kind": "production",
+      "position": 34,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "両替|りょうがえ",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "両替|りょうがえ",
+      "kind": "production",
+      "position": 36,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "小さい|ちいさい",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "小さい|ちいさい",
+      "kind": "production",
+      "position": 38,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "小銭|こぜに",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "小銭|こぜに",
+      "kind": "production",
+      "position": 40,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "返品|へんぴん",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "返品|へんぴん",
+      "kind": "production",
+      "position": 42,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "いくら|いくら",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "いくら|いくら",
+      "kind": "production",
+      "position": 44,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "安い|やすい",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "安い|やすい",
+      "kind": "production",
+      "position": 46,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お土産|おみやげ",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お土産|おみやげ",
+      "kind": "production",
+      "position": 48,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "カード|カード",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "カード|カード",
+      "kind": "production",
+      "position": 50,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "クレジットカード|クレジットカード",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "クレジットカード|クレジットカード",
+      "kind": "production",
+      "position": 52,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "コンビニ|コンビニ",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "コンビニ|コンビニ",
+      "kind": "production",
+      "position": 54,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "サイズ|サイズ",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "サイズ|サイズ",
+      "kind": "production",
+      "position": 56,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "スーパー|スーパー",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "スーパー|スーパー",
+      "kind": "production",
+      "position": 58,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "セール|セール",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "セール|セール",
+      "kind": "production",
+      "position": 60,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "デパート|デパート",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "デパート|デパート",
+      "kind": "production",
+      "position": 62,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "レシート|レシート",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "レシート|レシート",
+      "kind": "production",
+      "position": 64,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "レジ|レジ",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "レジ|レジ",
+      "kind": "production",
+      "position": 66,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "営業時間|えいぎょうじかん",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "営業時間|えいぎょうじかん",
+      "kind": "production",
+      "position": 68,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "営業中|えいぎょうちゅう",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "営業中|えいぎょうちゅう",
+      "kind": "production",
+      "position": 70,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お釣り|おつり",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "お釣り|おつり",
+      "kind": "production",
+      "position": 72,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "札|さつ",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "札|さつ",
+      "kind": "production",
+      "position": 74,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "試着|しちゃく",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "試着|しちゃく",
+      "kind": "production",
+      "position": 76,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "売り切れ|うりきれ",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "売り切れ|うりきれ",
+      "kind": "production",
+      "position": 78,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "店|みせ",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "店|みせ",
+      "kind": "production",
+      "position": 80,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "中",
+      "kind": "kanji",
+      "position": 81,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "行",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "業",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "金",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "高",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "現",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "小",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "領",
+      "kind": "kanji",
+      "position": 88,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "安",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "支",
+      "kind": "kanji",
+      "position": 90,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "産",
+      "kind": "kanji",
+      "position": 91,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "書",
+      "kind": "kanji",
+      "position": 92,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "交",
+      "kind": "kanji",
+      "position": 93,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "売",
+      "kind": "kanji",
+      "position": 94,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "引",
+      "kind": "kanji",
+      "position": 95,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "品",
+      "kind": "kanji",
+      "position": 96,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "両",
+      "kind": "kanji",
+      "position": 97,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "税",
+      "kind": "kanji",
+      "position": 98,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "営",
+      "kind": "kanji",
+      "position": 99,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "土",
+      "kind": "kanji",
+      "position": 100,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "割",
+      "kind": "kanji",
+      "position": 101,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "費",
+      "kind": "kanji",
+      "position": 102,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "収",
+      "kind": "kanji",
+      "position": 103,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "消",
+      "kind": "kanji",
+      "position": 104,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "店",
+      "kind": "kanji",
+      "position": 105,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "試",
+      "kind": "kanji",
+      "position": 106,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "銀",
+      "kind": "kanji",
+      "position": 107,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "段",
+      "kind": "kanji",
+      "position": 108,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "財",
+      "kind": "kanji",
+      "position": 109,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "値",
+      "kind": "kanji",
+      "position": 110,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "買",
+      "kind": "kanji",
+      "position": 111,
+      "unit": "shopping-and-money"
+    },
+    {
+      "kanji": "換",
+      "kind": "kanji",
+      "position": 112,
+      "unit": "shopping-and-money"
+    },
+    {
+      "entry": "空港|くうこう",
+      "kind": "recognition",
+      "position": 1,
+      "unit": "transit"
+    },
+    {
+      "entry": "空港|くうこう",
+      "kind": "production",
+      "position": 2,
+      "unit": "transit"
+    },
+    {
+      "entry": "道|みち",
+      "kind": "recognition",
+      "position": 3,
+      "unit": "transit"
+    },
+    {
+      "entry": "道|みち",
+      "kind": "production",
+      "position": 4,
+      "unit": "transit"
+    },
+    {
+      "entry": "普通|ふつう",
+      "kind": "recognition",
+      "position": 5,
+      "unit": "transit"
+    },
+    {
+      "entry": "普通|ふつう",
+      "kind": "production",
+      "position": 6,
+      "unit": "transit"
+    },
+    {
+      "entry": "新幹線|しんかんせん",
+      "kind": "recognition",
+      "position": 7,
+      "unit": "transit"
+    },
+    {
+      "entry": "新幹線|しんかんせん",
+      "kind": "production",
+      "position": 8,
+      "unit": "transit"
+    },
+    {
+      "entry": "席|せき",
+      "kind": "recognition",
+      "position": 9,
+      "unit": "transit"
+    },
+    {
+      "entry": "席|せき",
+      "kind": "production",
+      "position": 10,
+      "unit": "transit"
+    },
+    {
+      "entry": "電車|でんしゃ",
+      "kind": "recognition",
+      "position": 11,
+      "unit": "transit"
+    },
+    {
+      "entry": "電車|でんしゃ",
+      "kind": "production",
+      "position": 12,
+      "unit": "transit"
+    },
+    {
+      "entry": "入り口|いりぐち",
+      "kind": "recognition",
+      "position": 13,
+      "unit": "transit"
+    },
+    {
+      "entry": "入り口|いりぐち",
+      "kind": "production",
+      "position": 14,
+      "unit": "transit"
+    },
+    {
+      "entry": "駅|えき",
+      "kind": "recognition",
+      "position": 15,
+      "unit": "transit"
+    },
+    {
+      "entry": "駅|えき",
+      "kind": "production",
+      "position": 16,
+      "unit": "transit"
+    },
+    {
+      "entry": "出発|しゅっぱつ",
+      "kind": "recognition",
+      "position": 17,
+      "unit": "transit"
+    },
+    {
+      "entry": "出発|しゅっぱつ",
+      "kind": "production",
+      "position": 18,
+      "unit": "transit"
+    },
+    {
+      "entry": "地下鉄|ちかてつ",
+      "kind": "recognition",
+      "position": 19,
+      "unit": "transit"
+    },
+    {
+      "entry": "地下鉄|ちかてつ",
+      "kind": "production",
+      "position": 20,
+      "unit": "transit"
+    },
+    {
+      "entry": "飛行機|ひこうき",
+      "kind": "recognition",
+      "position": 21,
+      "unit": "transit"
+    },
+    {
+      "entry": "飛行機|ひこうき",
+      "kind": "production",
+      "position": 22,
+      "unit": "transit"
+    },
+    {
+      "entry": "運賃|うんちん",
+      "kind": "recognition",
+      "position": 23,
+      "unit": "transit"
+    },
+    {
+      "entry": "運賃|うんちん",
+      "kind": "production",
+      "position": 24,
+      "unit": "transit"
+    },
+    {
+      "entry": "予約|よやく",
+      "kind": "recognition",
+      "position": 25,
+      "unit": "transit"
+    },
+    {
+      "entry": "予約|よやく",
+      "kind": "production",
+      "position": 26,
+      "unit": "transit"
+    },
+    {
+      "entry": "出口|でぐち",
+      "kind": "recognition",
+      "position": 27,
+      "unit": "transit"
+    },
+    {
+      "entry": "出口|でぐち",
+      "kind": "production",
+      "position": 28,
+      "unit": "transit"
+    },
+    {
+      "entry": "到着|とうちゃく",
+      "kind": "recognition",
+      "position": 29,
+      "unit": "transit"
+    },
+    {
+      "entry": "到着|とうちゃく",
+      "kind": "production",
+      "position": 30,
+      "unit": "transit"
+    },
+    {
+      "entry": "降りる|おりる",
+      "kind": "recognition",
+      "position": 31,
+      "unit": "transit"
+    },
+    {
+      "entry": "降りる|おりる",
+      "kind": "production",
+      "position": 32,
+      "unit": "transit"
+    },
+    {
+      "entry": "切符|きっぷ",
+      "kind": "recognition",
+      "position": 33,
+      "unit": "transit"
+    },
+    {
+      "entry": "切符|きっぷ",
+      "kind": "production",
+      "position": 34,
+      "unit": "transit"
+    },
+    {
+      "entry": "特急|とっきゅう",
+      "kind": "recognition",
+      "position": 35,
+      "unit": "transit"
+    },
+    {
+      "entry": "特急|とっきゅう",
+      "kind": "production",
+      "position": 36,
+      "unit": "transit"
+    },
+    {
+      "entry": "西口|にしぐち",
+      "kind": "recognition",
+      "position": 37,
+      "unit": "transit"
+    },
+    {
+      "entry": "西口|にしぐち",
+      "kind": "production",
+      "position": 38,
+      "unit": "transit"
+    },
+    {
+      "entry": "改札|かいさつ",
+      "kind": "recognition",
+      "position": 39,
+      "unit": "transit"
+    },
+    {
+      "entry": "改札|かいさつ",
+      "kind": "production",
+      "position": 40,
+      "unit": "transit"
+    },
+    {
+      "entry": "遅延|ちえん",
+      "kind": "recognition",
+      "position": 41,
+      "unit": "transit"
+    },
+    {
+      "entry": "遅延|ちえん",
+      "kind": "production",
+      "position": 42,
+      "unit": "transit"
+    },
+    {
+      "entry": "始発|しはつ",
+      "kind": "recognition",
+      "position": 43,
+      "unit": "transit"
+    },
+    {
+      "entry": "始発|しはつ",
+      "kind": "production",
+      "position": 44,
+      "unit": "transit"
+    },
+    {
+      "entry": "東口|ひがしぐち",
+      "kind": "recognition",
+      "position": 45,
+      "unit": "transit"
+    },
+    {
+      "entry": "東口|ひがしぐち",
+      "kind": "production",
+      "position": 46,
+      "unit": "transit"
+    },
+    {
+      "entry": "定期券|ていきけん",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "transit"
+    },
+    {
+      "entry": "定期券|ていきけん",
+      "kind": "production",
+      "position": 48,
+      "unit": "transit"
+    },
+    {
+      "entry": "急行|きゅうこう",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "transit"
+    },
+    {
+      "entry": "急行|きゅうこう",
+      "kind": "production",
+      "position": 50,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗り換え|のりかえ",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗り換え|のりかえ",
+      "kind": "production",
+      "position": 52,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗る|のる",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗る|のる",
+      "kind": "production",
+      "position": 54,
+      "unit": "transit"
+    },
+    {
+      "entry": "南口|みなみぐち",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "transit"
+    },
+    {
+      "entry": "南口|みなみぐち",
+      "kind": "production",
+      "position": 56,
+      "unit": "transit"
+    },
+    {
+      "entry": "北口|きたぐち",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "transit"
+    },
+    {
+      "entry": "北口|きたぐち",
+      "kind": "production",
+      "position": 58,
+      "unit": "transit"
+    },
+    {
+      "entry": "時刻表|じこくひょう",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "transit"
+    },
+    {
+      "entry": "時刻表|じこくひょう",
+      "kind": "production",
+      "position": 60,
+      "unit": "transit"
+    },
+    {
+      "entry": "終電|しゅうでん",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "transit"
+    },
+    {
+      "entry": "終電|しゅうでん",
+      "kind": "production",
+      "position": 62,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗り場|のりば",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "transit"
+    },
+    {
+      "entry": "乗り場|のりば",
+      "kind": "production",
+      "position": 64,
+      "unit": "transit"
+    },
+    {
+      "entry": "タクシー|タクシー",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "transit"
+    },
+    {
+      "entry": "タクシー|タクシー",
+      "kind": "production",
+      "position": 66,
+      "unit": "transit"
+    },
+    {
+      "entry": "バス|バス",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "transit"
+    },
+    {
+      "entry": "バス|バス",
+      "kind": "production",
+      "position": 68,
+      "unit": "transit"
+    },
+    {
+      "entry": "ホーム|ホーム",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "transit"
+    },
+    {
+      "entry": "ホーム|ホーム",
+      "kind": "production",
+      "position": 70,
+      "unit": "transit"
+    },
+    {
+      "entry": "各駅停車|かくえきていしゃ",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "transit"
+    },
+    {
+      "entry": "各駅停車|かくえきていしゃ",
+      "kind": "production",
+      "position": 72,
+      "unit": "transit"
+    },
+    {
+      "entry": "指定席|していせき",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "transit"
+    },
+    {
+      "entry": "指定席|していせき",
+      "kind": "production",
+      "position": 74,
+      "unit": "transit"
+    },
+    {
+      "entry": "自由席|じゆうせき",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "transit"
+    },
+    {
+      "entry": "自由席|じゆうせき",
+      "kind": "production",
+      "position": 76,
+      "unit": "transit"
+    },
+    {
+      "entry": "歩く|あるく",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "transit"
+    },
+    {
+      "entry": "歩く|あるく",
+      "kind": "production",
+      "position": 78,
+      "unit": "transit"
+    },
+    {
+      "entry": "路線図|ろせんず",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "transit"
+    },
+    {
+      "entry": "路線図|ろせんず",
+      "kind": "production",
+      "position": 80,
+      "unit": "transit"
+    },
+    {
+      "kanji": "出",
+      "kind": "kanji",
+      "position": 81,
+      "unit": "transit"
+    },
+    {
+      "kanji": "自",
+      "kind": "kanji",
+      "position": 82,
+      "unit": "transit"
+    },
+    {
+      "kanji": "発",
+      "kind": "kanji",
+      "position": 83,
+      "unit": "transit"
+    },
+    {
+      "kanji": "定",
+      "kind": "kanji",
+      "position": 84,
+      "unit": "transit"
+    },
+    {
+      "kanji": "新",
+      "kind": "kanji",
+      "position": 85,
+      "unit": "transit"
+    },
+    {
+      "kanji": "入",
+      "kind": "kanji",
+      "position": 86,
+      "unit": "transit"
+    },
+    {
+      "kanji": "表",
+      "kind": "kanji",
+      "position": 87,
+      "unit": "transit"
+    },
+    {
+      "kanji": "通",
+      "kind": "kanji",
+      "position": 88,
+      "unit": "transit"
+    },
+    {
+      "kanji": "約",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "transit"
+    },
+    {
+      "kanji": "期",
+      "kind": "kanji",
+      "position": 90,
+      "unit": "transit"
+    },
+    {
+      "kanji": "機",
+      "kind": "kanji",
+      "position": 91,
+      "unit": "transit"
+    },
+    {
+      "kanji": "改",
+      "kind": "kanji",
+      "position": 92,
+      "unit": "transit"
+    },
+    {
+      "kanji": "指",
+      "kind": "kanji",
+      "position": 93,
+      "unit": "transit"
+    },
+    {
+      "kanji": "予",
+      "kind": "kanji",
+      "position": 94,
+      "unit": "transit"
+    },
+    {
+      "kanji": "道",
+      "kind": "kanji",
+      "position": 95,
+      "unit": "transit"
+    },
+    {
+      "kanji": "特",
+      "kind": "kanji",
+      "position": 96,
+      "unit": "transit"
+    },
+    {
+      "kanji": "各",
+      "kind": "kanji",
+      "position": 97,
+      "unit": "transit"
+    },
+    {
+      "kanji": "始",
+      "kind": "kanji",
+      "position": 98,
+      "unit": "transit"
+    },
+    {
+      "kanji": "運",
+      "kind": "kanji",
+      "position": 99,
+      "unit": "transit"
+    },
+    {
+      "kanji": "終",
+      "kind": "kanji",
+      "position": 100,
+      "unit": "transit"
+    },
+    {
+      "kanji": "口",
+      "kind": "kanji",
+      "position": 101,
+      "unit": "transit"
+    },
+    {
+      "kanji": "空",
+      "kind": "kanji",
+      "position": 102,
+      "unit": "transit"
+    },
+    {
+      "kanji": "切",
+      "kind": "kanji",
+      "position": 103,
+      "unit": "transit"
+    },
+    {
+      "kanji": "由",
+      "kind": "kanji",
+      "position": 104,
+      "unit": "transit"
+    },
+    {
+      "kanji": "車",
+      "kind": "kanji",
+      "position": 105,
+      "unit": "transit"
+    },
+    {
+      "kanji": "幹",
+      "kind": "kanji",
+      "position": 106,
+      "unit": "transit"
+    },
+    {
+      "kanji": "席",
+      "kind": "kanji",
+      "position": 107,
+      "unit": "transit"
+    },
+    {
+      "kanji": "着",
+      "kind": "kanji",
+      "position": 108,
+      "unit": "transit"
+    },
+    {
+      "kanji": "乗",
+      "kind": "kanji",
+      "position": 109,
+      "unit": "transit"
+    },
+    {
+      "kanji": "線",
+      "kind": "kanji",
+      "position": 110,
+      "unit": "transit"
+    },
+    {
+      "kanji": "港",
+      "kind": "kanji",
+      "position": 111,
+      "unit": "transit"
+    },
+    {
+      "kanji": "路",
+      "kind": "kanji",
+      "position": 112,
+      "unit": "transit"
+    },
+    {
+      "kanji": "歩",
+      "kind": "kanji",
+      "position": 113,
+      "unit": "transit"
+    },
+    {
+      "kanji": "飛",
+      "kind": "kanji",
+      "position": 114,
+      "unit": "transit"
+    },
+    {
+      "kanji": "券",
+      "kind": "kanji",
+      "position": 115,
+      "unit": "transit"
+    },
+    {
+      "kanji": "降",
+      "kind": "kanji",
+      "position": 116,
+      "unit": "transit"
+    },
+    {
+      "kanji": "鉄",
+      "kind": "kanji",
+      "position": 117,
+      "unit": "transit"
     },
     {
       "kanji": "駅",
       "kind": "kanji",
-      "position": 279,
-      "unit": "basics-and-greetings"
+      "position": 118,
+      "unit": "transit"
     },
     {
       "kanji": "停",
       "kind": "kanji",
-      "position": 280,
-      "unit": "basics-and-greetings"
-    },
-    {
-      "entry": "北|きた",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "directions"
-    },
-    {
-      "entry": "北|きた",
-      "kind": "production",
-      "position": 2,
-      "unit": "directions"
-    },
-    {
-      "entry": "場所|ばしょ",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "directions"
-    },
-    {
-      "entry": "場所|ばしょ",
-      "kind": "production",
-      "position": 4,
-      "unit": "directions"
-    },
-    {
-      "entry": "東|ひがし",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "directions"
-    },
-    {
-      "entry": "東|ひがし",
-      "kind": "production",
-      "position": 6,
-      "unit": "directions"
-    },
-    {
-      "entry": "左|ひだり",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "directions"
-    },
-    {
-      "entry": "左|ひだり",
-      "kind": "production",
-      "position": 8,
-      "unit": "directions"
-    },
-    {
-      "entry": "右|みぎ",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "directions"
-    },
-    {
-      "entry": "右|みぎ",
-      "kind": "production",
-      "position": 10,
-      "unit": "directions"
-    },
-    {
-      "entry": "南|みなみ",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "directions"
-    },
-    {
-      "entry": "南|みなみ",
-      "kind": "production",
-      "position": 12,
-      "unit": "directions"
-    },
-    {
-      "entry": "外|そと",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "directions"
-    },
-    {
-      "entry": "外|そと",
-      "kind": "production",
-      "position": 14,
-      "unit": "directions"
-    },
-    {
-      "entry": "西|にし",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "directions"
-    },
-    {
-      "entry": "西|にし",
-      "kind": "production",
-      "position": 16,
-      "unit": "directions"
-    },
-    {
-      "entry": "住所|じゅうしょ",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "directions"
-    },
-    {
-      "entry": "住所|じゅうしょ",
-      "kind": "production",
-      "position": 18,
-      "unit": "directions"
-    },
-    {
-      "entry": "地下|ちか",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "directions"
-    },
-    {
-      "entry": "地下|ちか",
-      "kind": "production",
-      "position": 20,
-      "unit": "directions"
-    },
-    {
-      "entry": "隣|となり",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "directions"
-    },
-    {
-      "entry": "隣|となり",
-      "kind": "production",
-      "position": 22,
-      "unit": "directions"
-    },
-    {
-      "entry": "一階|いっかい",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "directions"
-    },
-    {
-      "entry": "一階|いっかい",
-      "kind": "production",
-      "position": 24,
-      "unit": "directions"
-    },
-    {
-      "entry": "地図|ちず",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "directions"
-    },
-    {
-      "entry": "地図|ちず",
-      "kind": "production",
-      "position": 26,
-      "unit": "directions"
-    },
-    {
-      "entry": "二階|にかい",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "directions"
-    },
-    {
-      "entry": "二階|にかい",
-      "kind": "production",
-      "position": 28,
-      "unit": "directions"
-    },
-    {
-      "entry": "橋|はし",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "directions"
-    },
-    {
-      "entry": "橋|はし",
-      "kind": "production",
-      "position": 30,
-      "unit": "directions"
-    },
-    {
-      "entry": "後ろ|うしろ",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "directions"
-    },
-    {
-      "entry": "後ろ|うしろ",
-      "kind": "production",
-      "position": 32,
-      "unit": "directions"
-    },
-    {
-      "entry": "角|かど",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "directions"
-    },
-    {
-      "entry": "角|かど",
-      "kind": "production",
-      "position": 34,
-      "unit": "directions"
-    },
-    {
-      "entry": "信号|しんごう",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "directions"
-    },
-    {
-      "entry": "信号|しんごう",
-      "kind": "production",
-      "position": 36,
-      "unit": "directions"
-    },
-    {
-      "entry": "案内|あんない",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "directions"
-    },
-    {
-      "entry": "案内|あんない",
-      "kind": "production",
-      "position": 38,
-      "unit": "directions"
-    },
-    {
-      "entry": "横断|おうだん",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "directions"
-    },
-    {
-      "entry": "横断|おうだん",
-      "kind": "production",
-      "position": 40,
-      "unit": "directions"
-    },
-    {
-      "entry": "交差点|こうさてん",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "directions"
-    },
-    {
-      "entry": "交差点|こうさてん",
-      "kind": "production",
-      "position": 42,
-      "unit": "directions"
-    },
-    {
-      "entry": "止まる|とまる",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "directions"
-    },
-    {
-      "entry": "止まる|とまる",
-      "kind": "production",
-      "position": 44,
-      "unit": "directions"
-    },
-    {
-      "entry": "進む|すすむ",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "directions"
-    },
-    {
-      "entry": "進む|すすむ",
-      "kind": "production",
-      "position": 46,
-      "unit": "directions"
-    },
-    {
-      "entry": "迷う|まよう",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "directions"
-    },
-    {
-      "entry": "迷う|まよう",
-      "kind": "production",
-      "position": 48,
-      "unit": "directions"
-    },
-    {
-      "entry": "あちら|あちら",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "directions"
-    },
-    {
-      "entry": "あちら|あちら",
-      "kind": "production",
-      "position": 50,
-      "unit": "directions"
-    },
-    {
-      "entry": "曲がる|まがる",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "directions"
-    },
-    {
-      "entry": "曲がる|まがる",
-      "kind": "production",
-      "position": 52,
-      "unit": "directions"
-    },
-    {
-      "entry": "遠い|とおい",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "directions"
-    },
-    {
-      "entry": "遠い|とおい",
-      "kind": "production",
-      "position": 54,
-      "unit": "directions"
-    },
-    {
-      "entry": "戻る|もどる",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "directions"
-    },
-    {
-      "entry": "戻る|もどる",
-      "kind": "production",
-      "position": 56,
-      "unit": "directions"
-    },
-    {
-      "entry": "あそこ|あそこ",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "directions"
-    },
-    {
-      "entry": "あそこ|あそこ",
-      "kind": "production",
-      "position": 58,
-      "unit": "directions"
-    },
-    {
-      "entry": "こちら|こちら",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "directions"
-    },
-    {
-      "entry": "こちら|こちら",
-      "kind": "production",
-      "position": 60,
-      "unit": "directions"
-    },
-    {
-      "entry": "そこ|そこ",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "directions"
-    },
-    {
-      "entry": "そこ|そこ",
-      "kind": "production",
-      "position": 62,
-      "unit": "directions"
-    },
-    {
-      "entry": "そちら|そちら",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "directions"
-    },
-    {
-      "entry": "そちら|そちら",
-      "kind": "production",
-      "position": 64,
-      "unit": "directions"
-    },
-    {
-      "entry": "下|した",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "directions"
-    },
-    {
-      "entry": "下|した",
-      "kind": "production",
-      "position": 66,
-      "unit": "directions"
-    },
-    {
-      "entry": "近く|ちかく",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "directions"
-    },
-    {
-      "entry": "近く|ちかく",
-      "kind": "production",
-      "position": 68,
-      "unit": "directions"
-    },
-    {
-      "entry": "ここ|ここ",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "directions"
-    },
-    {
-      "entry": "ここ|ここ",
-      "kind": "production",
-      "position": 70,
-      "unit": "directions"
-    },
-    {
-      "entry": "上|うえ",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "directions"
-    },
-    {
-      "entry": "上|うえ",
-      "kind": "production",
-      "position": 72,
-      "unit": "directions"
-    },
-    {
-      "entry": "前|まえ",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "directions"
-    },
-    {
-      "entry": "前|まえ",
-      "kind": "production",
-      "position": 74,
-      "unit": "directions"
-    },
-    {
-      "entry": "中|なか",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "directions"
-    },
-    {
-      "entry": "中|なか",
-      "kind": "production",
-      "position": 76,
-      "unit": "directions"
-    },
-    {
-      "entry": "通り|とおり",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "directions"
-    },
-    {
-      "entry": "通り|とおり",
-      "kind": "production",
-      "position": 78,
-      "unit": "directions"
-    },
-    {
-      "entry": "まっすぐ|まっすぐ",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "directions"
-    },
-    {
-      "entry": "まっすぐ|まっすぐ",
-      "kind": "production",
-      "position": 80,
-      "unit": "directions"
-    },
-    {
-      "entry": "水|みず",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "水|みず",
-      "kind": "production",
-      "position": 2,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "魚|さかな",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "魚|さかな",
-      "kind": "production",
-      "position": 4,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "そば|そば",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "そば|そば",
-      "kind": "production",
-      "position": 6,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "野菜|やさい",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "野菜|やさい",
-      "kind": "production",
-      "position": 8,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "注文|ちゅうもん",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "注文|ちゅうもん",
-      "kind": "production",
-      "position": 10,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "卵|たまご",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "卵|たまご",
-      "kind": "production",
-      "position": 12,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "肉|にく",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "肉|にく",
-      "kind": "production",
-      "position": 14,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お茶|おちゃ",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お茶|おちゃ",
-      "kind": "production",
-      "position": 16,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "弁当|べんとう",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "弁当|べんとう",
-      "kind": "production",
-      "position": 18,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "果物|くだもの",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "果物|くだもの",
-      "kind": "production",
-      "position": 20,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "紅茶|こうちゃ",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "紅茶|こうちゃ",
-      "kind": "production",
-      "position": 22,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "熱い|あつい",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "熱い|あつい",
-      "kind": "production",
-      "position": 24,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "居酒屋|いざかや",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "居酒屋|いざかや",
-      "kind": "production",
-      "position": 26,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "甘い|あまい",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "甘い|あまい",
-      "kind": "production",
-      "position": 28,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "箸|はし",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "箸|はし",
-      "kind": "production",
-      "position": 30,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "辛い|からい",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "辛い|からい",
-      "kind": "production",
-      "position": 32,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "食べる|たべる",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "食べる|たべる",
-      "kind": "production",
-      "position": 34,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "冷たい|つめたい",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "冷たい|つめたい",
-      "kind": "production",
-      "position": 36,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "寿司|すし",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "寿司|すし",
-      "kind": "production",
-      "position": 38,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "飲む|のむ",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "飲む|のむ",
-      "kind": "production",
-      "position": 40,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ご飯|ごはん",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ご飯|ごはん",
-      "kind": "production",
-      "position": 42,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "おすすめ|おすすめ",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "おすすめ|おすすめ",
-      "kind": "production",
-      "position": 44,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "アレルギー|アレルギー",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "アレルギー|アレルギー",
-      "kind": "production",
-      "position": 46,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "カフェ|カフェ",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "カフェ|カフェ",
-      "kind": "production",
-      "position": 48,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "コーヒー|コーヒー",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "コーヒー|コーヒー",
-      "kind": "production",
-      "position": 50,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ジュース|ジュース",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ジュース|ジュース",
-      "kind": "production",
-      "position": 52,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "スプーン|スプーン",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "スプーン|スプーン",
-      "kind": "production",
-      "position": 54,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "パン|パン",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "パン|パン",
-      "kind": "production",
-      "position": 56,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "フォーク|フォーク",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "フォーク|フォーク",
-      "kind": "production",
-      "position": 58,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "メニュー|メニュー",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "メニュー|メニュー",
-      "kind": "production",
-      "position": 60,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ラーメン|ラーメン",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ラーメン|ラーメン",
-      "kind": "production",
-      "position": 62,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "レストラン|レストラン",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "レストラン|レストラン",
-      "kind": "production",
-      "position": 64,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お酒|おさけ",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お酒|おさけ",
-      "kind": "production",
-      "position": 66,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "おいしい|おいしい",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "おいしい|おいしい",
-      "kind": "production",
-      "position": 68,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "うどん|うどん",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "うどん|うどん",
-      "kind": "production",
-      "position": 70,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "朝ごはん|あさごはん",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "朝ごはん|あさごはん",
-      "kind": "production",
-      "position": 72,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "昼ご飯|ひるごはん",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "昼ご飯|ひるごはん",
-      "kind": "production",
-      "position": 74,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お会計|おかいけい",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "お会計|おかいけい",
-      "kind": "production",
-      "position": 76,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ビール|ビール",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "ビール|ビール",
-      "kind": "production",
-      "position": 78,
-      "unit": "food-and-ordering"
-    },
-    {
-      "entry": "警察|けいさつ",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "警察|けいさつ",
-      "kind": "production",
-      "position": 2,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "事故|じこ",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "事故|じこ",
-      "kind": "production",
-      "position": 4,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "病院|びょういん",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "病院|びょういん",
-      "kind": "production",
-      "position": 6,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "危険|きけん",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "危険|きけん",
-      "kind": "production",
-      "position": 8,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "緊急|きんきゅう",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "緊急|きんきゅう",
-      "kind": "production",
-      "position": 10,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "地震|じしん",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "地震|じしん",
-      "kind": "production",
-      "position": 12,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "保険|ほけん",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "保険|ほけん",
-      "kind": "production",
-      "position": 14,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "大使館|たいしかん",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "大使館|たいしかん",
-      "kind": "production",
-      "position": 16,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "血|ち",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "血|ち",
-      "kind": "production",
-      "position": 18,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "薬|くすり",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "薬|くすり",
-      "kind": "production",
-      "position": 20,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "痛み|いたみ",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "痛み|いたみ",
-      "kind": "production",
-      "position": 22,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "熱|ねつ",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "熱|ねつ",
-      "kind": "production",
-      "position": 24,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "避難|ひなん",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "避難|ひなん",
-      "kind": "production",
-      "position": 26,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "医者|いしゃ",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "医者|いしゃ",
-      "kind": "production",
-      "position": 28,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "体調|たいちょう",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "体調|たいちょう",
-      "kind": "production",
-      "position": 30,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "大丈夫|だいじょうぶ",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "大丈夫|だいじょうぶ",
-      "kind": "production",
-      "position": 32,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "風邪|かぜ",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "風邪|かぜ",
-      "kind": "production",
-      "position": 34,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "火事|かじ",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "火事|かじ",
-      "kind": "production",
-      "position": 36,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "救急車|きゅうきゅうしゃ",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "救急車|きゅうきゅうしゃ",
-      "kind": "production",
-      "position": 38,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "診察|しんさつ",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "診察|しんさつ",
-      "kind": "production",
-      "position": 40,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "盗難|とうなん",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "盗難|とうなん",
-      "kind": "production",
-      "position": 42,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "泥棒|どろぼう",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "泥棒|どろぼう",
-      "kind": "production",
-      "position": 44,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "痛い|いたい",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "痛い|いたい",
-      "kind": "production",
-      "position": 46,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "薬局|やっきょく",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "薬局|やっきょく",
-      "kind": "production",
-      "position": 48,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "吐き気|はきけ",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "吐き気|はきけ",
-      "kind": "production",
-      "position": 50,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "交番|こうばん",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "交番|こうばん",
-      "kind": "production",
-      "position": 52,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "のど|のど",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "のど|のど",
-      "kind": "production",
-      "position": 54,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "体温計|たいおんけい",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "体温計|たいおんけい",
-      "kind": "production",
-      "position": 56,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "非常口|ひじょうぐち",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "非常口|ひじょうぐち",
-      "kind": "production",
-      "position": 58,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "処方箋|しょほうせん",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "処方箋|しょほうせん",
-      "kind": "production",
-      "position": 60,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "落し物|おとしもの",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "落し物|おとしもの",
-      "kind": "production",
-      "position": 62,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "咳|せき",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "咳|せき",
-      "kind": "production",
-      "position": 64,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "お腹|おなか",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "お腹|おなか",
-      "kind": "production",
-      "position": 66,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "パスポート|パスポート",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "パスポート|パスポート",
-      "kind": "production",
-      "position": 68,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "マスク|マスク",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "マスク|マスク",
-      "kind": "production",
-      "position": 70,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "怪我|けが",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "怪我|けが",
-      "kind": "production",
-      "position": 72,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "助けて|たすけて",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "助けて|たすけて",
-      "kind": "production",
-      "position": 74,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "めまい|めまい",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "めまい|めまい",
-      "kind": "production",
-      "position": 76,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "絆創膏|ばんそうこう",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "絆創膏|ばんそうこう",
-      "kind": "production",
-      "position": 78,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "頭|あたま",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "頭|あたま",
-      "kind": "production",
-      "position": 80,
-      "unit": "health-and-emergencies"
-    },
-    {
-      "entry": "部屋|へや",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "lodging"
-    },
-    {
-      "entry": "部屋|へや",
-      "kind": "production",
-      "position": 2,
-      "unit": "lodging"
-    },
-    {
-      "entry": "電波|でんぱ",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "lodging"
-    },
-    {
-      "entry": "電波|でんぱ",
-      "kind": "production",
-      "position": 4,
-      "unit": "lodging"
-    },
-    {
-      "entry": "温泉|おんせん",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "lodging"
-    },
-    {
-      "entry": "温泉|おんせん",
-      "kind": "production",
-      "position": 6,
-      "unit": "lodging"
-    },
-    {
-      "entry": "階段|かいだん",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "lodging"
-    },
-    {
-      "entry": "階段|かいだん",
-      "kind": "production",
-      "position": 8,
-      "unit": "lodging"
-    },
-    {
-      "entry": "喫煙|きつえん",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "lodging"
-    },
-    {
-      "entry": "喫煙|きつえん",
-      "kind": "production",
-      "position": 10,
-      "unit": "lodging"
-    },
-    {
-      "entry": "禁煙|きんえん",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "lodging"
-    },
-    {
-      "entry": "禁煙|きんえん",
-      "kind": "production",
-      "position": 12,
-      "unit": "lodging"
-    },
-    {
-      "entry": "朝食|ちょうしょく",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "lodging"
-    },
-    {
-      "entry": "朝食|ちょうしょく",
-      "kind": "production",
-      "position": 14,
-      "unit": "lodging"
-    },
-    {
-      "entry": "洗濯|せんたく",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "lodging"
-    },
-    {
-      "entry": "洗濯|せんたく",
-      "kind": "production",
-      "position": 16,
-      "unit": "lodging"
-    },
-    {
-      "entry": "掃除|そうじ",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "lodging"
-    },
-    {
-      "entry": "掃除|そうじ",
-      "kind": "production",
-      "position": 18,
-      "unit": "lodging"
-    },
-    {
-      "entry": "荷物|にもつ",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "lodging"
-    },
-    {
-      "entry": "荷物|にもつ",
-      "kind": "production",
-      "position": 20,
-      "unit": "lodging"
-    },
-    {
-      "entry": "旅館|りょかん",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "lodging"
-    },
-    {
-      "entry": "旅館|りょかん",
-      "kind": "production",
-      "position": 22,
-      "unit": "lodging"
-    },
-    {
-      "entry": "布団|ふとん",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "lodging"
-    },
-    {
-      "entry": "布団|ふとん",
-      "kind": "production",
-      "position": 24,
-      "unit": "lodging"
-    },
-    {
-      "entry": "毛布|もうふ",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "lodging"
-    },
-    {
-      "entry": "毛布|もうふ",
-      "kind": "production",
-      "position": 26,
-      "unit": "lodging"
-    },
-    {
-      "entry": "充電|じゅうでん",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "lodging"
-    },
-    {
-      "entry": "充電|じゅうでん",
-      "kind": "production",
-      "position": 28,
-      "unit": "lodging"
-    },
-    {
-      "entry": "浴衣|ゆかた",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "lodging"
-    },
-    {
-      "entry": "浴衣|ゆかた",
-      "kind": "production",
-      "position": 30,
-      "unit": "lodging"
-    },
-    {
-      "entry": "鍵|かぎ",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "lodging"
-    },
-    {
-      "entry": "鍵|かぎ",
-      "kind": "production",
-      "position": 32,
-      "unit": "lodging"
-    },
-    {
-      "entry": "預ける|あずける",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "lodging"
-    },
-    {
-      "entry": "預ける|あずける",
-      "kind": "production",
-      "position": 34,
-      "unit": "lodging"
-    },
-    {
-      "entry": "一泊|いっぱく",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "lodging"
-    },
-    {
-      "entry": "一泊|いっぱく",
-      "kind": "production",
-      "position": 36,
-      "unit": "lodging"
-    },
-    {
-      "entry": "風呂|ふろ",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "lodging"
-    },
-    {
-      "entry": "風呂|ふろ",
-      "kind": "production",
-      "position": 38,
-      "unit": "lodging"
-    },
-    {
-      "entry": "枕|まくら",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "lodging"
-    },
-    {
-      "entry": "枕|まくら",
-      "kind": "production",
-      "position": 40,
-      "unit": "lodging"
-    },
-    {
-      "entry": "歯磨き|はみがき",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "lodging"
-    },
-    {
-      "entry": "歯磨き|はみがき",
-      "kind": "production",
-      "position": 42,
-      "unit": "lodging"
-    },
-    {
-      "entry": "泊まる|とまる",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "lodging"
-    },
-    {
-      "entry": "泊まる|とまる",
-      "kind": "production",
-      "position": 44,
-      "unit": "lodging"
-    },
-    {
-      "entry": "石鹸|せっけん",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "lodging"
-    },
-    {
-      "entry": "石鹸|せっけん",
-      "kind": "production",
-      "position": 46,
-      "unit": "lodging"
-    },
-    {
-      "entry": "エアコン|エアコン",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "lodging"
-    },
-    {
-      "entry": "エアコン|エアコン",
-      "kind": "production",
-      "position": 48,
-      "unit": "lodging"
-    },
-    {
-      "entry": "エレベーター|エレベーター",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "lodging"
-    },
-    {
-      "entry": "エレベーター|エレベーター",
-      "kind": "production",
-      "position": 50,
-      "unit": "lodging"
-    },
-    {
-      "entry": "コンセント|コンセント",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "lodging"
-    },
-    {
-      "entry": "コンセント|コンセント",
-      "kind": "production",
-      "position": 52,
-      "unit": "lodging"
-    },
-    {
-      "entry": "シャワー|シャワー",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "lodging"
-    },
-    {
-      "entry": "シャワー|シャワー",
-      "kind": "production",
-      "position": 54,
-      "unit": "lodging"
-    },
-    {
-      "entry": "シャンプー|シャンプー",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "lodging"
-    },
-    {
-      "entry": "シャンプー|シャンプー",
-      "kind": "production",
-      "position": 56,
-      "unit": "lodging"
-    },
-    {
-      "entry": "スーツケース|スーツケース",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "lodging"
-    },
-    {
-      "entry": "スーツケース|スーツケース",
-      "kind": "production",
-      "position": 58,
-      "unit": "lodging"
-    },
-    {
-      "entry": "タオル|タオル",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "lodging"
-    },
-    {
-      "entry": "タオル|タオル",
-      "kind": "production",
-      "position": 60,
-      "unit": "lodging"
-    },
-    {
-      "entry": "チェックアウト|チェックアウト",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "lodging"
-    },
-    {
-      "entry": "チェックアウト|チェックアウト",
-      "kind": "production",
-      "position": 62,
-      "unit": "lodging"
-    },
-    {
-      "entry": "チェックイン|チェックイン",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "lodging"
-    },
-    {
-      "entry": "チェックイン|チェックイン",
-      "kind": "production",
-      "position": 64,
-      "unit": "lodging"
-    },
-    {
-      "entry": "テレビ|テレビ",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "lodging"
-    },
-    {
-      "entry": "テレビ|テレビ",
-      "kind": "production",
-      "position": 66,
-      "unit": "lodging"
-    },
-    {
-      "entry": "トイレ|トイレ",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "lodging"
-    },
-    {
-      "entry": "トイレ|トイレ",
-      "kind": "production",
-      "position": 68,
-      "unit": "lodging"
-    },
-    {
-      "entry": "パスワード|パスワード",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "lodging"
-    },
-    {
-      "entry": "パスワード|パスワード",
-      "kind": "production",
-      "position": 70,
-      "unit": "lodging"
-    },
-    {
-      "entry": "フロント|フロント",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "lodging"
-    },
-    {
-      "entry": "フロント|フロント",
-      "kind": "production",
-      "position": 72,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ベッド|ベッド",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ベッド|ベッド",
-      "kind": "production",
-      "position": 74,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ホテル|ホテル",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ホテル|ホテル",
-      "kind": "production",
-      "position": 76,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ロビー|ロビー",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "lodging"
-    },
-    {
-      "entry": "ロビー|ロビー",
-      "kind": "production",
-      "position": 78,
-      "unit": "lodging"
-    },
-    {
-      "entry": "カードキー|カードキー",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "lodging"
-    },
-    {
-      "entry": "カードキー|カードキー",
-      "kind": "production",
-      "position": 80,
-      "unit": "lodging"
-    },
-    {
-      "entry": "九|きゅう",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "九|きゅう",
-      "kind": "production",
-      "position": 2,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "五|ご",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "五|ご",
-      "kind": "production",
-      "position": 4,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "午後|ごご",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "午後|ごご",
-      "kind": "production",
-      "position": 6,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "午前|ごぜん",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "午前|ごぜん",
-      "kind": "production",
-      "position": 8,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "三|さん",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "三|さん",
-      "kind": "production",
-      "position": 10,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "四|し",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "四|し",
-      "kind": "production",
-      "position": 12,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "七|しち",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "七|しち",
-      "kind": "production",
-      "position": 14,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "時間|じかん",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "時間|じかん",
-      "kind": "production",
-      "position": 16,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "十|じゅう",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "十|じゅう",
-      "kind": "production",
-      "position": 18,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "千|せん",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "千|せん",
-      "kind": "production",
-      "position": 20,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "電話|でんわ",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "電話|でんわ",
-      "kind": "production",
-      "position": 22,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "二|に",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "二|に",
-      "kind": "production",
-      "position": 24,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "八|はち",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "八|はち",
-      "kind": "production",
-      "position": 26,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "一つ|ひとつ",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "一つ|ひとつ",
-      "kind": "production",
-      "position": 28,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "百|ひゃく",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "百|ひゃく",
-      "kind": "production",
-      "position": 30,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "毎日|まいにち",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "毎日|まいにち",
-      "kind": "production",
-      "position": 32,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "六|ろく",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "六|ろく",
-      "kind": "production",
-      "position": 34,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "年|とし",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "年|とし",
-      "kind": "production",
-      "position": 36,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "半分|はんぶん",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "半分|はんぶん",
-      "kind": "production",
-      "position": 38,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "二つ|ふたつ",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "二つ|ふたつ",
-      "kind": "production",
-      "position": 40,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "夜|よる",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "夜|よる",
-      "kind": "production",
-      "position": 42,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "全部|ぜんぶ",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "全部|ぜんぶ",
-      "kind": "production",
-      "position": 44,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "番号|ばんごう",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "番号|ばんごう",
-      "kind": "production",
-      "position": 46,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "日|ひ",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "日|ひ",
-      "kind": "production",
-      "position": 48,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "三つ|みっつ",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "三つ|みっつ",
-      "kind": "production",
-      "position": 50,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "昼|ひる",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "昼|ひる",
-      "kind": "production",
-      "position": 52,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "曜日|ようび",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "曜日|ようび",
-      "kind": "production",
-      "position": 54,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "円|えん",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "円|えん",
-      "kind": "production",
-      "position": 56,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "今週|こんしゅう",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "今週|こんしゅう",
-      "kind": "production",
-      "position": 58,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "先週|せんしゅう",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "先週|せんしゅう",
-      "kind": "production",
-      "position": 60,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "来週|らいしゅう",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "来週|らいしゅう",
-      "kind": "production",
-      "position": 62,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "朝|あさ",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "朝|あさ",
-      "kind": "production",
-      "position": 64,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "早い|はやい",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "早い|はやい",
-      "kind": "production",
-      "position": 66,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "遅い|おそい",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "遅い|おそい",
-      "kind": "production",
-      "position": 68,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "一|いち",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "一|いち",
-      "kind": "production",
-      "position": 70,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "秒|びょう",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "秒|びょう",
-      "kind": "production",
-      "position": 72,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "月|つき",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "月|つき",
-      "kind": "production",
-      "position": 74,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "分|ふん",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "分|ふん",
-      "kind": "production",
-      "position": 76,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "万|まん",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "万|まん",
-      "kind": "production",
-      "position": 78,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "ゼロ|ゼロ",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "ゼロ|ゼロ",
-      "kind": "production",
-      "position": 80,
-      "unit": "numbers-prices-time"
-    },
-    {
-      "entry": "銀行|ぎんこう",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "銀行|ぎんこう",
-      "kind": "production",
-      "position": 2,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "交換|こうかん",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "交換|こうかん",
-      "kind": "production",
-      "position": 4,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "消費税|しょうひぜい",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "消費税|しょうひぜい",
-      "kind": "production",
-      "position": 6,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "現金|げんきん",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "現金|げんきん",
-      "kind": "production",
-      "position": 8,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "支払い|しはらい",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "支払い|しはらい",
-      "kind": "production",
-      "position": 10,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "預金|よきん",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "預金|よきん",
-      "kind": "production",
-      "position": 12,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お金|おかね",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お金|おかね",
-      "kind": "production",
-      "position": 14,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "値段|ねだん",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "値段|ねだん",
-      "kind": "production",
-      "position": 16,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "大きい|おおきい",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "大きい|おおきい",
-      "kind": "production",
-      "position": 18,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "売る|うる",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "売る|うる",
-      "kind": "production",
-      "position": 20,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "高い|たかい",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "高い|たかい",
-      "kind": "production",
-      "position": 22,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "袋|ふくろ",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "袋|ふくろ",
-      "kind": "production",
-      "position": 24,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "割引|わりびき",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "割引|わりびき",
-      "kind": "production",
-      "position": 26,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "買う|かう",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "買う|かう",
-      "kind": "production",
-      "position": 28,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "財布|さいふ",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "財布|さいふ",
-      "kind": "production",
-      "position": 30,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "領収書|りょうしゅうしょ",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "領収書|りょうしゅうしょ",
-      "kind": "production",
-      "position": 32,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "免税|めんぜい",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "免税|めんぜい",
-      "kind": "production",
-      "position": 34,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "両替|りょうがえ",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "両替|りょうがえ",
-      "kind": "production",
-      "position": 36,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "小さい|ちいさい",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "小さい|ちいさい",
-      "kind": "production",
-      "position": 38,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "小銭|こぜに",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "小銭|こぜに",
-      "kind": "production",
-      "position": 40,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "返品|へんぴん",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "返品|へんぴん",
-      "kind": "production",
-      "position": 42,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "いくら|いくら",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "いくら|いくら",
-      "kind": "production",
-      "position": 44,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "安い|やすい",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "安い|やすい",
-      "kind": "production",
-      "position": 46,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お土産|おみやげ",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お土産|おみやげ",
-      "kind": "production",
-      "position": 48,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "カード|カード",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "カード|カード",
-      "kind": "production",
-      "position": 50,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "クレジットカード|クレジットカード",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "クレジットカード|クレジットカード",
-      "kind": "production",
-      "position": 52,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "コンビニ|コンビニ",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "コンビニ|コンビニ",
-      "kind": "production",
-      "position": 54,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "サイズ|サイズ",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "サイズ|サイズ",
-      "kind": "production",
-      "position": 56,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "スーパー|スーパー",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "スーパー|スーパー",
-      "kind": "production",
-      "position": 58,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "セール|セール",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "セール|セール",
-      "kind": "production",
-      "position": 60,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "デパート|デパート",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "デパート|デパート",
-      "kind": "production",
-      "position": 62,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "レシート|レシート",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "レシート|レシート",
-      "kind": "production",
-      "position": 64,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "レジ|レジ",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "レジ|レジ",
-      "kind": "production",
-      "position": 66,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "営業時間|えいぎょうじかん",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "営業時間|えいぎょうじかん",
-      "kind": "production",
-      "position": 68,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "営業中|えいぎょうちゅう",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "営業中|えいぎょうちゅう",
-      "kind": "production",
-      "position": 70,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お釣り|おつり",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "お釣り|おつり",
-      "kind": "production",
-      "position": 72,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "札|さつ",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "札|さつ",
-      "kind": "production",
-      "position": 74,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "試着|しちゃく",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "試着|しちゃく",
-      "kind": "production",
-      "position": 76,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "売り切れ|うりきれ",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "売り切れ|うりきれ",
-      "kind": "production",
-      "position": 78,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "店|みせ",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "店|みせ",
-      "kind": "production",
-      "position": 80,
-      "unit": "shopping-and-money"
-    },
-    {
-      "entry": "空港|くうこう",
-      "kind": "recognition",
-      "position": 1,
-      "unit": "transit"
-    },
-    {
-      "entry": "空港|くうこう",
-      "kind": "production",
-      "position": 2,
-      "unit": "transit"
-    },
-    {
-      "entry": "道|みち",
-      "kind": "recognition",
-      "position": 3,
-      "unit": "transit"
-    },
-    {
-      "entry": "道|みち",
-      "kind": "production",
-      "position": 4,
-      "unit": "transit"
-    },
-    {
-      "entry": "普通|ふつう",
-      "kind": "recognition",
-      "position": 5,
-      "unit": "transit"
-    },
-    {
-      "entry": "普通|ふつう",
-      "kind": "production",
-      "position": 6,
-      "unit": "transit"
-    },
-    {
-      "entry": "新幹線|しんかんせん",
-      "kind": "recognition",
-      "position": 7,
-      "unit": "transit"
-    },
-    {
-      "entry": "新幹線|しんかんせん",
-      "kind": "production",
-      "position": 8,
-      "unit": "transit"
-    },
-    {
-      "entry": "席|せき",
-      "kind": "recognition",
-      "position": 9,
-      "unit": "transit"
-    },
-    {
-      "entry": "席|せき",
-      "kind": "production",
-      "position": 10,
-      "unit": "transit"
-    },
-    {
-      "entry": "電車|でんしゃ",
-      "kind": "recognition",
-      "position": 11,
-      "unit": "transit"
-    },
-    {
-      "entry": "電車|でんしゃ",
-      "kind": "production",
-      "position": 12,
-      "unit": "transit"
-    },
-    {
-      "entry": "入り口|いりぐち",
-      "kind": "recognition",
-      "position": 13,
-      "unit": "transit"
-    },
-    {
-      "entry": "入り口|いりぐち",
-      "kind": "production",
-      "position": 14,
-      "unit": "transit"
-    },
-    {
-      "entry": "駅|えき",
-      "kind": "recognition",
-      "position": 15,
-      "unit": "transit"
-    },
-    {
-      "entry": "駅|えき",
-      "kind": "production",
-      "position": 16,
-      "unit": "transit"
-    },
-    {
-      "entry": "出発|しゅっぱつ",
-      "kind": "recognition",
-      "position": 17,
-      "unit": "transit"
-    },
-    {
-      "entry": "出発|しゅっぱつ",
-      "kind": "production",
-      "position": 18,
-      "unit": "transit"
-    },
-    {
-      "entry": "地下鉄|ちかてつ",
-      "kind": "recognition",
-      "position": 19,
-      "unit": "transit"
-    },
-    {
-      "entry": "地下鉄|ちかてつ",
-      "kind": "production",
-      "position": 20,
-      "unit": "transit"
-    },
-    {
-      "entry": "飛行機|ひこうき",
-      "kind": "recognition",
-      "position": 21,
-      "unit": "transit"
-    },
-    {
-      "entry": "飛行機|ひこうき",
-      "kind": "production",
-      "position": 22,
-      "unit": "transit"
-    },
-    {
-      "entry": "運賃|うんちん",
-      "kind": "recognition",
-      "position": 23,
-      "unit": "transit"
-    },
-    {
-      "entry": "運賃|うんちん",
-      "kind": "production",
-      "position": 24,
-      "unit": "transit"
-    },
-    {
-      "entry": "予約|よやく",
-      "kind": "recognition",
-      "position": 25,
-      "unit": "transit"
-    },
-    {
-      "entry": "予約|よやく",
-      "kind": "production",
-      "position": 26,
-      "unit": "transit"
-    },
-    {
-      "entry": "出口|でぐち",
-      "kind": "recognition",
-      "position": 27,
-      "unit": "transit"
-    },
-    {
-      "entry": "出口|でぐち",
-      "kind": "production",
-      "position": 28,
-      "unit": "transit"
-    },
-    {
-      "entry": "到着|とうちゃく",
-      "kind": "recognition",
-      "position": 29,
-      "unit": "transit"
-    },
-    {
-      "entry": "到着|とうちゃく",
-      "kind": "production",
-      "position": 30,
-      "unit": "transit"
-    },
-    {
-      "entry": "降りる|おりる",
-      "kind": "recognition",
-      "position": 31,
-      "unit": "transit"
-    },
-    {
-      "entry": "降りる|おりる",
-      "kind": "production",
-      "position": 32,
-      "unit": "transit"
-    },
-    {
-      "entry": "切符|きっぷ",
-      "kind": "recognition",
-      "position": 33,
-      "unit": "transit"
-    },
-    {
-      "entry": "切符|きっぷ",
-      "kind": "production",
-      "position": 34,
-      "unit": "transit"
-    },
-    {
-      "entry": "特急|とっきゅう",
-      "kind": "recognition",
-      "position": 35,
-      "unit": "transit"
-    },
-    {
-      "entry": "特急|とっきゅう",
-      "kind": "production",
-      "position": 36,
-      "unit": "transit"
-    },
-    {
-      "entry": "西口|にしぐち",
-      "kind": "recognition",
-      "position": 37,
-      "unit": "transit"
-    },
-    {
-      "entry": "西口|にしぐち",
-      "kind": "production",
-      "position": 38,
-      "unit": "transit"
-    },
-    {
-      "entry": "改札|かいさつ",
-      "kind": "recognition",
-      "position": 39,
-      "unit": "transit"
-    },
-    {
-      "entry": "改札|かいさつ",
-      "kind": "production",
-      "position": 40,
-      "unit": "transit"
-    },
-    {
-      "entry": "遅延|ちえん",
-      "kind": "recognition",
-      "position": 41,
-      "unit": "transit"
-    },
-    {
-      "entry": "遅延|ちえん",
-      "kind": "production",
-      "position": 42,
-      "unit": "transit"
-    },
-    {
-      "entry": "始発|しはつ",
-      "kind": "recognition",
-      "position": 43,
-      "unit": "transit"
-    },
-    {
-      "entry": "始発|しはつ",
-      "kind": "production",
-      "position": 44,
-      "unit": "transit"
-    },
-    {
-      "entry": "東口|ひがしぐち",
-      "kind": "recognition",
-      "position": 45,
-      "unit": "transit"
-    },
-    {
-      "entry": "東口|ひがしぐち",
-      "kind": "production",
-      "position": 46,
-      "unit": "transit"
-    },
-    {
-      "entry": "定期券|ていきけん",
-      "kind": "recognition",
-      "position": 47,
-      "unit": "transit"
-    },
-    {
-      "entry": "定期券|ていきけん",
-      "kind": "production",
-      "position": 48,
-      "unit": "transit"
-    },
-    {
-      "entry": "急行|きゅうこう",
-      "kind": "recognition",
-      "position": 49,
-      "unit": "transit"
-    },
-    {
-      "entry": "急行|きゅうこう",
-      "kind": "production",
-      "position": 50,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗り換え|のりかえ",
-      "kind": "recognition",
-      "position": 51,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗り換え|のりかえ",
-      "kind": "production",
-      "position": 52,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗る|のる",
-      "kind": "recognition",
-      "position": 53,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗る|のる",
-      "kind": "production",
-      "position": 54,
-      "unit": "transit"
-    },
-    {
-      "entry": "南口|みなみぐち",
-      "kind": "recognition",
-      "position": 55,
-      "unit": "transit"
-    },
-    {
-      "entry": "南口|みなみぐち",
-      "kind": "production",
-      "position": 56,
-      "unit": "transit"
-    },
-    {
-      "entry": "北口|きたぐち",
-      "kind": "recognition",
-      "position": 57,
-      "unit": "transit"
-    },
-    {
-      "entry": "北口|きたぐち",
-      "kind": "production",
-      "position": 58,
-      "unit": "transit"
-    },
-    {
-      "entry": "時刻表|じこくひょう",
-      "kind": "recognition",
-      "position": 59,
-      "unit": "transit"
-    },
-    {
-      "entry": "時刻表|じこくひょう",
-      "kind": "production",
-      "position": 60,
-      "unit": "transit"
-    },
-    {
-      "entry": "終電|しゅうでん",
-      "kind": "recognition",
-      "position": 61,
-      "unit": "transit"
-    },
-    {
-      "entry": "終電|しゅうでん",
-      "kind": "production",
-      "position": 62,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗り場|のりば",
-      "kind": "recognition",
-      "position": 63,
-      "unit": "transit"
-    },
-    {
-      "entry": "乗り場|のりば",
-      "kind": "production",
-      "position": 64,
-      "unit": "transit"
-    },
-    {
-      "entry": "タクシー|タクシー",
-      "kind": "recognition",
-      "position": 65,
-      "unit": "transit"
-    },
-    {
-      "entry": "タクシー|タクシー",
-      "kind": "production",
-      "position": 66,
-      "unit": "transit"
-    },
-    {
-      "entry": "バス|バス",
-      "kind": "recognition",
-      "position": 67,
-      "unit": "transit"
-    },
-    {
-      "entry": "バス|バス",
-      "kind": "production",
-      "position": 68,
-      "unit": "transit"
-    },
-    {
-      "entry": "ホーム|ホーム",
-      "kind": "recognition",
-      "position": 69,
-      "unit": "transit"
-    },
-    {
-      "entry": "ホーム|ホーム",
-      "kind": "production",
-      "position": 70,
-      "unit": "transit"
-    },
-    {
-      "entry": "各駅停車|かくえきていしゃ",
-      "kind": "recognition",
-      "position": 71,
-      "unit": "transit"
-    },
-    {
-      "entry": "各駅停車|かくえきていしゃ",
-      "kind": "production",
-      "position": 72,
-      "unit": "transit"
-    },
-    {
-      "entry": "指定席|していせき",
-      "kind": "recognition",
-      "position": 73,
-      "unit": "transit"
-    },
-    {
-      "entry": "指定席|していせき",
-      "kind": "production",
-      "position": 74,
-      "unit": "transit"
-    },
-    {
-      "entry": "自由席|じゆうせき",
-      "kind": "recognition",
-      "position": 75,
-      "unit": "transit"
-    },
-    {
-      "entry": "自由席|じゆうせき",
-      "kind": "production",
-      "position": 76,
-      "unit": "transit"
-    },
-    {
-      "entry": "歩く|あるく",
-      "kind": "recognition",
-      "position": 77,
-      "unit": "transit"
-    },
-    {
-      "entry": "歩く|あるく",
-      "kind": "production",
-      "position": 78,
-      "unit": "transit"
-    },
-    {
-      "entry": "路線図|ろせんず",
-      "kind": "recognition",
-      "position": 79,
-      "unit": "transit"
-    },
-    {
-      "entry": "路線図|ろせんず",
-      "kind": "production",
-      "position": 80,
+      "position": 119,
       "unit": "transit"
     }
   ],
@@ -5044,23 +5020,6 @@
         "numbers-prices-time"
       ],
       "script": "一つ",
-      "source": "jmdict-e",
-      "unit": "numbers-prices-time"
-    },
-    {
-      "audioUrl": null,
-      "audioUrls": {},
-      "freqRank": 1,
-      "gloss": [
-        "seven"
-      ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
-      "pos": "noun",
-      "reading": "しち",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
-      "script": "七",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
@@ -5314,24 +5273,6 @@
       "script": "右",
       "source": "jmdict-e",
       "unit": "directions"
-    },
-    {
-      "audioUrl": null,
-      "audioUrls": {},
-      "freqRank": 1,
-      "gloss": [
-        "four",
-        "4"
-      ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
-      "pos": "noun",
-      "reading": "し",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
-      "script": "四",
-      "source": "jmdict-e",
-      "unit": "numbers-prices-time"
     },
     {
       "audioUrl": null,
@@ -11454,23 +11395,6 @@
       "source": "kanjidic2"
     },
     {
-      "freqRank": 47,
-      "gloss": [
-        "four"
-      ],
-      "glyph": "四",
-      "kunReadings": [
-        "よ",
-        "よ.つ",
-        "よっ.つ",
-        "よん"
-      ],
-      "onReadings": [
-        "シ"
-      ],
-      "source": "kanjidic2"
-    },
-    {
       "freqRank": 48,
       "gloss": [
         "determine",
@@ -12013,22 +11937,6 @@
       ],
       "onReadings": [
         "ショウ"
-      ],
-      "source": "kanjidic2"
-    },
-    {
-      "freqRank": 115,
-      "gloss": [
-        "seven"
-      ],
-      "glyph": "七",
-      "kunReadings": [
-        "なな",
-        "なな.つ",
-        "なの"
-      ],
-      "onReadings": [
-        "シチ"
       ],
       "source": "kanjidic2"
     },
@@ -14644,6 +14552,45 @@
       ],
       "onReadings": [
         "テイ"
+      ],
+      "source": "kanjidic2"
+    },
+    {
+      "freqRank": 740,
+      "gloss": [
+        "waves",
+        "billows",
+        "Poland"
+      ],
+      "glyph": "波",
+      "kunReadings": [
+        "なみ"
+      ],
+      "onReadings": [
+        "ハ"
+      ],
+      "source": "kanjidic2"
+    },
+    {
+      "freqRank": 741,
+      "gloss": [
+        "genesis",
+        "wound",
+        "injury",
+        "hurt",
+        "start",
+        "originate"
+      ],
+      "glyph": "創",
+      "kunReadings": [
+        "つく.る",
+        "はじ.める",
+        "きず",
+        "けず.しける"
+      ],
+      "onReadings": [
+        "ソウ",
+        "ショウ"
       ],
       "source": "kanjidic2"
     }

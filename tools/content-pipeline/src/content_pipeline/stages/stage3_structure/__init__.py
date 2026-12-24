@@ -251,13 +251,24 @@ def build_cards(
         if target_unit is None:
             non_zero = sorted({str(e["unit"]) for e in entries if e["unit"] != UNIT_ZERO_SLUG})
             target_unit = non_zero[0] if non_zero else UNIT_ZERO_SLUG
+
+        first_unit_by_glyph: dict[str, str] = {}
+        for entry in order_entries(entries):
+            unit_slug = str(entry["unit"])
+            if unit_slug == UNIT_ZERO_SLUG:
+                continue
+            for ch in str(entry["script"]):
+                if ch not in first_unit_by_glyph:
+                    first_unit_by_glyph[ch] = unit_slug
+
         for item in order_kanji(kanji_items):
-            unit_slug = str(item.get("unit") or target_unit)
+            glyph = str(item["glyph"])
+            unit_slug = str(item.get("unit") or first_unit_by_glyph.get(glyph) or target_unit)
             per_unit[unit_slug].append(
                 {
                     "kind": "kanji",
                     "unit": unit_slug,
-                    "kanji": item["glyph"],
+                    "kanji": glyph,
                 }
             )
 
