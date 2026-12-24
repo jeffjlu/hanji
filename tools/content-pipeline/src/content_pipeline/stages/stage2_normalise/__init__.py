@@ -60,6 +60,57 @@ ENTRY_OVERRIDES: dict[tuple[str, str], dict[str, Any]] = {
     ("ちょっと", "ちょっと"): {
         "pos": "expression",
     },
+    ("月", "つき"): {
+        "gloss": ["month", "moon"],
+        "pos": "noun",
+    },
+    ("早い", "はやい"): {
+        "gloss": ["early", "fast", "quick"],
+        "pos": "i-adjective",
+    },
+    ("遅い", "おそい"): {
+        "gloss": ["late", "slow"],
+        "pos": "i-adjective",
+    },
+    ("高い", "たかい"): {
+        "gloss": ["expensive", "high", "tall"],
+        "pos": "i-adjective",
+    },
+    ("降りる", "おりる"): {
+        "gloss": ["to get off (a train, bus)", "to descend"],
+        "pos": "verb",
+    },
+    ("普通", "ふつう"): {
+        "gloss": ["local train", "normal", "ordinary"],
+        "pos": "noun",
+    },
+    ("曲がる", "まがる"): {
+        "gloss": ["to turn", "to bend", "to curve"],
+        "pos": "verb",
+    },
+    ("禁煙", "きんえん"): {
+        "gloss": ["non-smoking", "no smoking"],
+        "pos": "noun",
+    },
+    ("元気", "げんき"): {
+        "gloss": ["healthy", "well", "fine", "energetic"],
+        "pos": "na-adjective",
+    },
+    ("よろしく", "よろしく"): {
+        "gloss": ["nice to meet you", "please treat me well"],
+        "pos": "expression",
+    },
+    ("信号", "しんごう"): {
+        "gloss": ["traffic light", "signal"],
+        "pos": "noun",
+    },
+    ("交換", "こうかん"): {
+        "gloss": ["exchange", "replacement"],
+        "pos": "noun",
+    },
+}
+SCRIPT_OVERRIDES: dict[str, str] = {
+    "ばんごはん": "晩ごはん",
 }
 
 JMDICT_POS_MAP: dict[str, str] = {
@@ -267,6 +318,8 @@ def parse_jmdict_xml(
         else:
             script = reading
             priorities = [p.text or "" for p in k_eles[0].findall("ke_pri")] if k_eles else []
+        if reading in SCRIPT_OVERRIDES:
+            script = SCRIPT_OVERRIDES[reading]
         priorities.extend(p.text or "" for p in r_ele.findall("re_pri"))
 
         glosses = dedupe_glosses(raw_glosses)

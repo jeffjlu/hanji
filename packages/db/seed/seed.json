@@ -1645,99 +1645,111 @@
       "unit": "food-and-ordering"
     },
     {
-      "entry": "昼ご飯|ひるごはん",
+      "entry": "晩ごはん|ばんごはん",
       "kind": "recognition",
       "position": 73,
       "unit": "food-and-ordering"
     },
     {
-      "entry": "昼ご飯|ひるごはん",
+      "entry": "晩ごはん|ばんごはん",
       "kind": "production",
       "position": 74,
       "unit": "food-and-ordering"
     },
     {
-      "entry": "お会計|おかいけい",
+      "entry": "昼ご飯|ひるごはん",
       "kind": "recognition",
       "position": 75,
       "unit": "food-and-ordering"
     },
     {
-      "entry": "お会計|おかいけい",
+      "entry": "昼ご飯|ひるごはん",
       "kind": "production",
       "position": 76,
       "unit": "food-and-ordering"
     },
     {
-      "entry": "ビール|ビール",
+      "entry": "お会計|おかいけい",
       "kind": "recognition",
       "position": 77,
       "unit": "food-and-ordering"
     },
     {
-      "entry": "ビール|ビール",
+      "entry": "お会計|おかいけい",
       "kind": "production",
       "position": 78,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "会",
-      "kind": "kanji",
+      "entry": "ビール|ビール",
+      "kind": "recognition",
       "position": 79,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "当",
-      "kind": "kanji",
+      "entry": "ビール|ビール",
+      "kind": "production",
       "position": 80,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "野",
+      "kanji": "会",
       "kind": "kanji",
       "position": 81,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "文",
+      "kanji": "当",
       "kind": "kanji",
       "position": 82,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "物",
+      "kanji": "野",
       "kind": "kanji",
       "position": 83,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "水",
+      "kanji": "文",
       "kind": "kanji",
       "position": 84,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "果",
+      "kanji": "物",
       "kind": "kanji",
       "position": 85,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "注",
+      "kanji": "水",
       "kind": "kanji",
       "position": 86,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "弁",
+      "kanji": "果",
       "kind": "kanji",
       "position": 87,
       "unit": "food-and-ordering"
     },
     {
-      "kanji": "冷",
+      "kanji": "注",
       "kind": "kanji",
       "position": 88,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "弁",
+      "kind": "kanji",
+      "position": 89,
+      "unit": "food-and-ordering"
+    },
+    {
+      "kanji": "冷",
+      "kind": "kanji",
+      "position": 90,
       "unit": "food-and-ordering"
     },
     {
@@ -2425,12 +2437,6 @@
       "unit": "health-and-emergencies"
     },
     {
-      "kanji": "創",
-      "kind": "kanji",
-      "position": 115,
-      "unit": "health-and-emergencies"
-    },
-    {
       "entry": "部屋|へや",
       "kind": "recognition",
       "position": 1,
@@ -2959,12 +2965,6 @@
       "unit": "lodging"
     },
     {
-      "kanji": "波",
-      "kind": "kanji",
-      "position": 89,
-      "unit": "lodging"
-    },
-    {
       "entry": "九|きゅう",
       "kind": "recognition",
       "position": 1,
@@ -3073,549 +3073,585 @@
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "二|に",
+      "entry": "七|なな",
       "kind": "recognition",
       "position": 19,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "二|に",
+      "entry": "七|なな",
       "kind": "production",
       "position": 20,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "八|はち",
+      "entry": "二|に",
       "kind": "recognition",
       "position": 21,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "八|はち",
+      "entry": "二|に",
       "kind": "production",
       "position": 22,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "一つ|ひとつ",
+      "entry": "八|はち",
       "kind": "recognition",
       "position": 23,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "一つ|ひとつ",
+      "entry": "八|はち",
       "kind": "production",
       "position": 24,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "百|ひゃく",
+      "entry": "一つ|ひとつ",
       "kind": "recognition",
       "position": 25,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "百|ひゃく",
+      "entry": "一つ|ひとつ",
       "kind": "production",
       "position": 26,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "毎日|まいにち",
+      "entry": "百|ひゃく",
       "kind": "recognition",
       "position": 27,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "毎日|まいにち",
+      "entry": "百|ひゃく",
       "kind": "production",
       "position": 28,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "六|ろく",
+      "entry": "毎日|まいにち",
       "kind": "recognition",
       "position": 29,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "六|ろく",
+      "entry": "毎日|まいにち",
       "kind": "production",
       "position": 30,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "年|とし",
+      "entry": "四|よん",
       "kind": "recognition",
       "position": 31,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "年|とし",
+      "entry": "四|よん",
       "kind": "production",
       "position": 32,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "半分|はんぶん",
+      "entry": "六|ろく",
       "kind": "recognition",
       "position": 33,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "半分|はんぶん",
+      "entry": "六|ろく",
       "kind": "production",
       "position": 34,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "二つ|ふたつ",
+      "entry": "年|とし",
       "kind": "recognition",
       "position": 35,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "二つ|ふたつ",
+      "entry": "年|とし",
       "kind": "production",
       "position": 36,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "夜|よる",
+      "entry": "半分|はんぶん",
       "kind": "recognition",
       "position": 37,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "夜|よる",
+      "entry": "半分|はんぶん",
       "kind": "production",
       "position": 38,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "全部|ぜんぶ",
+      "entry": "二つ|ふたつ",
       "kind": "recognition",
       "position": 39,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "全部|ぜんぶ",
+      "entry": "二つ|ふたつ",
       "kind": "production",
       "position": 40,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "番号|ばんごう",
+      "entry": "夜|よる",
       "kind": "recognition",
       "position": 41,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "番号|ばんごう",
+      "entry": "夜|よる",
       "kind": "production",
       "position": 42,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "日|ひ",
+      "entry": "全部|ぜんぶ",
       "kind": "recognition",
       "position": 43,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "日|ひ",
+      "entry": "全部|ぜんぶ",
       "kind": "production",
       "position": 44,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "三つ|みっつ",
+      "entry": "番号|ばんごう",
       "kind": "recognition",
       "position": 45,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "三つ|みっつ",
+      "entry": "番号|ばんごう",
       "kind": "production",
       "position": 46,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "昼|ひる",
+      "entry": "日|ひ",
       "kind": "recognition",
       "position": 47,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "昼|ひる",
+      "entry": "日|ひ",
       "kind": "production",
       "position": 48,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "曜日|ようび",
+      "entry": "三つ|みっつ",
       "kind": "recognition",
       "position": 49,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "曜日|ようび",
+      "entry": "三つ|みっつ",
       "kind": "production",
       "position": 50,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "円|えん",
+      "entry": "昼|ひる",
       "kind": "recognition",
       "position": 51,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "円|えん",
+      "entry": "昼|ひる",
       "kind": "production",
       "position": 52,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "今週|こんしゅう",
+      "entry": "曜日|ようび",
       "kind": "recognition",
       "position": 53,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "今週|こんしゅう",
+      "entry": "曜日|ようび",
       "kind": "production",
       "position": 54,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "先週|せんしゅう",
+      "entry": "円|えん",
       "kind": "recognition",
       "position": 55,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "先週|せんしゅう",
+      "entry": "円|えん",
       "kind": "production",
       "position": 56,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "来週|らいしゅう",
+      "entry": "今週|こんしゅう",
       "kind": "recognition",
       "position": 57,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "来週|らいしゅう",
+      "entry": "今週|こんしゅう",
       "kind": "production",
       "position": 58,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "朝|あさ",
+      "entry": "先週|せんしゅう",
       "kind": "recognition",
       "position": 59,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "朝|あさ",
+      "entry": "先週|せんしゅう",
       "kind": "production",
       "position": 60,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "早い|はやい",
+      "entry": "来週|らいしゅう",
       "kind": "recognition",
       "position": 61,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "早い|はやい",
+      "entry": "来週|らいしゅう",
       "kind": "production",
       "position": 62,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "遅い|おそい",
+      "entry": "朝|あさ",
       "kind": "recognition",
       "position": 63,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "遅い|おそい",
+      "entry": "朝|あさ",
       "kind": "production",
       "position": 64,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "一|いち",
+      "entry": "早い|はやい",
       "kind": "recognition",
       "position": 65,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "一|いち",
+      "entry": "早い|はやい",
       "kind": "production",
       "position": 66,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "秒|びょう",
+      "entry": "遅い|おそい",
       "kind": "recognition",
       "position": 67,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "秒|びょう",
+      "entry": "遅い|おそい",
       "kind": "production",
       "position": 68,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "月|つき",
+      "entry": "一|いち",
       "kind": "recognition",
       "position": 69,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "月|つき",
+      "entry": "一|いち",
       "kind": "production",
       "position": 70,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "分|ふん",
+      "entry": "秒|びょう",
       "kind": "recognition",
       "position": 71,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "分|ふん",
+      "entry": "秒|びょう",
       "kind": "production",
       "position": 72,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "万|まん",
+      "entry": "月|つき",
       "kind": "recognition",
       "position": 73,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "万|まん",
+      "entry": "月|つき",
       "kind": "production",
       "position": 74,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "ゼロ|ゼロ",
+      "entry": "分|ふん",
       "kind": "recognition",
       "position": 75,
       "unit": "numbers-prices-time"
     },
     {
-      "entry": "ゼロ|ゼロ",
+      "entry": "分|ふん",
       "kind": "production",
       "position": 76,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "日",
-      "kind": "kanji",
+      "entry": "万|まん",
+      "kind": "recognition",
       "position": 77,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "一",
-      "kind": "kanji",
+      "entry": "万|まん",
+      "kind": "production",
       "position": 78,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "年",
-      "kind": "kanji",
+      "entry": "ゼロ|ゼロ",
+      "kind": "recognition",
       "position": 79,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "十",
-      "kind": "kanji",
+      "entry": "ゼロ|ゼロ",
+      "kind": "production",
       "position": 80,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "二",
+      "kanji": "日",
       "kind": "kanji",
       "position": 81,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "三",
+      "kanji": "一",
       "kind": "kanji",
       "position": 82,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "時",
+      "kanji": "年",
       "kind": "kanji",
       "position": 83,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "月",
+      "kanji": "十",
       "kind": "kanji",
       "position": 84,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "分",
+      "kanji": "二",
       "kind": "kanji",
       "position": 85,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "後",
+      "kanji": "三",
       "kind": "kanji",
       "position": 86,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "前",
+      "kanji": "時",
       "kind": "kanji",
       "position": 87,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "五",
+      "kanji": "月",
       "kind": "kanji",
       "position": 88,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "間",
+      "kanji": "分",
       "kind": "kanji",
       "position": 89,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "九",
+      "kanji": "後",
       "kind": "kanji",
       "position": 90,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "円",
+      "kanji": "前",
       "kind": "kanji",
       "position": 91,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "全",
+      "kanji": "五",
       "kind": "kanji",
       "position": 92,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "八",
+      "kanji": "間",
       "kind": "kanji",
       "position": 93,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "六",
+      "kanji": "四",
       "kind": "kanji",
       "position": 94,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "来",
+      "kanji": "九",
       "kind": "kanji",
       "position": 95,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "話",
+      "kanji": "円",
       "kind": "kanji",
       "position": 96,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "午",
+      "kanji": "全",
       "kind": "kanji",
       "position": 97,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "百",
+      "kanji": "八",
       "kind": "kanji",
       "position": 98,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "先",
+      "kanji": "六",
       "kind": "kanji",
       "position": 99,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "千",
+      "kanji": "来",
       "kind": "kanji",
       "position": 100,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "半",
+      "kanji": "七",
       "kind": "kanji",
       "position": 101,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "電",
+      "kanji": "話",
       "kind": "kanji",
       "position": 102,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "番",
+      "kanji": "午",
       "kind": "kanji",
       "position": 103,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "万",
+      "kanji": "百",
       "kind": "kanji",
       "position": 104,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "早",
+      "kanji": "先",
       "kind": "kanji",
       "position": 105,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "毎",
+      "kanji": "千",
       "kind": "kanji",
       "position": 106,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "夜",
+      "kanji": "半",
       "kind": "kanji",
       "position": 107,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "週",
+      "kanji": "電",
       "kind": "kanji",
       "position": 108,
       "unit": "numbers-prices-time"
     },
     {
-      "kanji": "号",
+      "kanji": "番",
       "kind": "kanji",
       "position": 109,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "万",
+      "kind": "kanji",
+      "position": 110,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "早",
+      "kind": "kanji",
+      "position": 111,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "毎",
+      "kind": "kanji",
+      "position": 112,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "夜",
+      "kind": "kanji",
+      "position": 113,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "週",
+      "kind": "kanji",
+      "position": 114,
+      "unit": "numbers-prices-time"
+    },
+    {
+      "kanji": "号",
+      "kind": "kanji",
+      "position": 115,
       "unit": "numbers-prices-time"
     },
     {
@@ -5007,276 +5043,207 @@
   ],
   "entries": [
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "one"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひとつ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "一つ",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
+      "freqRank": 1,
+      "gloss": [
+        "seven"
+      ],
+      "pos": "noun",
+      "reading": "なな",
+      "script": "七",
+      "source": "jmdict-e",
+      "unit": "numbers-prices-time"
+    },
+    {
       "freqRank": 1,
       "gloss": [
         "three",
         "3"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "さん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "三",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "nine",
         "9"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きゅう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "九",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "accident",
         "incident",
         "trouble"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じこ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "事故",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "two",
         "2"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "に",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "二",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "five",
         "5"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ご",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "五",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "eight",
         "8"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はち",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "八",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "six",
         "6"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ろく",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "六",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "north"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きた",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "北",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "ten",
         "10"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じゅう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "十",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "thousand",
         "1,000"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "千",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "morning",
         "a.m."
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ごぜん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "午前",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "afternoon",
         "p.m."
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ごご",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "午後",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "south"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みなみ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "南",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "right",
         "right-hand side"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みぎ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "右",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
+      "freqRank": 1,
+      "gloss": [
+        "four",
+        "4"
+      ],
+      "pos": "noun",
+      "reading": "よん",
+      "script": "四",
+      "source": "jmdict-e",
+      "unit": "numbers-prices-time"
+    },
+    {
       "freqRank": 1,
       "gloss": [
         "place",
@@ -5285,106 +5252,70 @@
         "position",
         "area"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ばしょ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "場所",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "left",
         "left-hand side"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひだり",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "左",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "time"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じかん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "時間",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "east"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひがし",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "東",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "every day",
         "daily"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "まいにち",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "毎日",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "water (esp. cool or cold)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みず",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "水",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "hospital",
@@ -5393,108 +5324,72 @@
         "doctor's surgery",
         "infirmary"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "びょういん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "病院",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "hundred",
         "100"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひゃく",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "百",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "I",
         "me"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "わたし",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "私",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "airport"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "くうこう",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "空港",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "police"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "けいさつ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "警察",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "question",
         "inquiry",
         "enquiry"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しつもん",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "質問",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "road",
@@ -5503,456 +5398,294 @@
         "lane",
         "passage"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "道",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "bank",
         "banking institution"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ぎんこう",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "銀行",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1,
       "gloss": [
         "telephone call",
         "phone call"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "でんわ",
-      "scenarioTags": [
-        "numbers-prices-time",
-        "health-and-emergencies"
-      ],
       "script": "電話",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "two"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふたつ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "二つ",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "exchange",
-        "interchange",
-        "switching",
-        "reciprocity",
-        "barter",
-        "substitution",
-        "replacement",
-        "clearing (of checks, cheques)"
+        "replacement"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こうかん",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "交換",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "today",
         "this day"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きょう",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "numbers-prices-time"
-      ],
       "script": "今日",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "insurance"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ほけん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "保険",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "half"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はんぶん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "半分",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "danger",
         "peril",
         "hazard"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きけん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "危険",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "name"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "なまえ",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "名前",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "earthquake"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じしん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "地震",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "outside",
         "exterior"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "そと",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "外",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "night",
         "evening"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "よる",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "夜",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "year"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "とし",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "年",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "Japanese (language)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にほんご",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "日本語",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
+        "local train",
         "normal",
-        "ordinary",
-        "regular",
-        "usual",
-        "common",
-        "average"
+        "ordinary"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふつう",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "普通",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "consumption tax (incl. sales tax, VAT, excise duty, etc.)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しょうひぜい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "消費税",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "understanding",
         "comprehension",
         "appreciation"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "りかい",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "理解",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "urgency",
         "emergency"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きんきゅう",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "緊急",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "English (language)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "えいご",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "英語",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "west"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にし",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "西",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 501,
       "gloss": [
         "room",
         "chamber"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "へや",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "部屋",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "soba",
         "buckwheat noodles"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "そば",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "そば",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "three"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みっつ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "三つ",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "address (of a home, business, etc.)",
         "residence",
         "domicile"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じゅうしょ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "住所",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "all",
@@ -5960,108 +5693,71 @@
         "whole",
         "altogether"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ぜんぶ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "全部",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "underground",
         "below the ground"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちか",
-      "scenarioTags": [
-        "directions",
-        "transit"
-      ],
       "script": "地下",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "embassy"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "たいしかん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "大使館",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "payment"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しはらい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "支払い",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "Shinkansen",
         "bullet train"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しんかんせん",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "新幹線",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "day",
         "days"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "日",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "cash",
@@ -6069,210 +5765,138 @@
         "money on hand",
         "currency"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "げんきん",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "現金",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "number",
         "series of digits"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ばんごう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "番号",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "blood"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ち",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "血",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "vegetable"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "やさい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "野菜",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "deposit",
         "bank account"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "よきん",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "預金",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1001,
       "gloss": [
         "fish"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "さかな",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "魚",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "money"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おかね",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "お金",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "price",
         "cost"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ねだん",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "値段",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "seat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せき",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "席",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "noon",
         "midday"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひる",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "昼",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "day of the week"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ようび",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "曜日",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "order (for an item)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちゅうもん",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "注文",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "medicine",
@@ -6282,129 +5906,85 @@
         "ointment",
         "salve"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "くすり",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "薬",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "next (to)",
         "adjoining",
         "adjacent"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "となり",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "隣",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 1501,
       "gloss": [
         "train",
         "electric train"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "でんしゃ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "電車",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "first floor",
         "ground floor"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いっかい",
-      "scenarioTags": [
-        "directions",
-        "lodging"
-      ],
       "script": "一階",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "second floor",
         "upstairs"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にかい",
-      "scenarioTags": [
-        "directions",
-        "lodging"
-      ],
       "script": "二階",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "this week"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こんしゅう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "今週",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "last week",
         "the week before"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せんしゅう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "先週",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "entrance",
@@ -6413,56 +5993,37 @@
         "approach",
         "mouth"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いりぐち",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "入り口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "yen (currency of Japan)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "えん",
-      "scenarioTags": [
-        "numbers-prices-time",
-        "shopping-and-money"
-      ],
       "script": "円",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "departure",
         "leaving",
         "setting off"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しゅっぱつ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "出発",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "eggs",
@@ -6470,38 +6031,26 @@
         "spawn",
         "roe"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "たまご",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "卵",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "subway",
         "metro",
         "underground (railway)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちかてつ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "地下鉄",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "map",
@@ -6509,72 +6058,47 @@
         "chart",
         "plan"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちず",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "地図",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "tomorrow"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あした",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "numbers-prices-time"
-      ],
       "script": "明日",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "bridge"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はし",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "橋",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "fever",
         "temperature"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ねつ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "熱",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "pain",
@@ -6583,36 +6107,24 @@
         "grief",
         "distress"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いたみ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "痛み",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "meat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にく",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "肉",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "taking refuge",
@@ -6621,38 +6133,26 @@
         "escape",
         "seeking safe haven"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひなん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "避難",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "radio wave",
         "reception",
         "signal"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "でんぱ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "電波",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "airplane",
@@ -6660,55 +6160,36 @@
         "plane",
         "aircraft"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひこうき",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "飛行機",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2001,
       "gloss": [
         "railway station",
         "train station"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "えき",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "駅",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "tea (esp. green or barley)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おちゃ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "お茶",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "reservation",
@@ -6716,98 +6197,64 @@
         "booking",
         "advance order"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "よやく",
-      "scenarioTags": [
-        "transit",
-        "lodging"
-      ],
       "script": "予約",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "physical condition",
         "state of health",
         "shape"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "たいちょう",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "体調",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
-        "signal",
-        "signalling",
-        "signaling"
+        "traffic light",
+        "signal"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しんごう",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "信号",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
-        "lively",
-        "full of spirit",
-        "energetic",
-        "vigorous",
-        "vital",
-        "spirited"
+        "healthy",
+        "well",
+        "fine",
+        "energetic"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
-      "pos": "noun",
+      "pos": "na-adjective",
       "reading": "げんき",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "元気",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "doctor",
         "physician"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いしゃ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "医者",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "safe",
@@ -6820,108 +6267,71 @@
         "OK",
         "okay"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "だいじょうぶ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "大丈夫",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "back",
         "behind",
         "rear"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "うしろ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "後ろ",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "next week"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "らいしゅう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "来週",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "hot spring"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おんせん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "温泉",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "corner",
         "edge"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かど",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "角",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 2501,
       "gloss": [
         "(passenger) fare"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "うんちん",
-      "scenarioTags": [
-        "transit",
-        "shopping-and-money"
-      ],
       "script": "運賃",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "now",
@@ -6930,276 +6340,184 @@
         "soon",
         "immediately"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いま",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "numbers-prices-time"
-      ],
       "script": "今",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "smoking (tobacco)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きつえん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "喫煙",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "big",
         "large",
         "great"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "おおきい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "大きい",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "bento",
         "Japanese box lunch"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "べんとう",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "弁当",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "guidance",
         "leading (the way)",
         "showing around"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あんない",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "案内",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3001,
       "gloss": [
         "stairs",
         "stairway",
         "staircase"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かいだん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "階段",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "exit",
         "way out"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "でぐち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "出口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "arrival"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "とうちゃく",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "到着",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "to sell"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "うる",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "売る",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "breakfast"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちょうしょく",
-      "scenarioTags": [
-        "lodging",
-        "food-and-ordering"
-      ],
       "script": "朝食",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
-        "abstaining from smoking",
-        "quitting smoking"
+        "non-smoking",
+        "no smoking"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きんえん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "禁煙",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "bag",
         "sack",
         "pouch"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふくろ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "袋",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
         "reply",
         "answer",
         "response"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "へんじ",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "返事",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 3501,
       "gloss": [
+        "expensive",
         "high",
         "tall"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "たかい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "高い",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "discount",
         "reduction",
         "rebate"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "わりびき",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "割引",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "cleaning",
@@ -7207,108 +6525,72 @@
         "dusting",
         "scrubbing"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "そうじ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "掃除",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "ryokan",
         "traditional Japanese inn"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "りょかん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "旅館",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "morning"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あさ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "朝",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "fruit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "くだもの",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "果物",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "washing",
         "laundry"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せんたく",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "洗濯",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "luggage",
         "baggage",
         "package"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にもつ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "荷物",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4001,
       "gloss": [
         "(common) cold",
@@ -7317,106 +6599,69 @@
         "ague",
         "inflammatory respiratory system illness (in general)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かぜ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "風邪",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "no"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "いいえ",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "いいえ",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "ticket (for travel, admission, etc.)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きっぷ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "切符",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "futon",
         "Japanese bedding consisting of a mattress and a duvet"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふとん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "布団",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "ambulance"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きゅうきゅうしゃ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "救急車",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "yesterday"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きのう",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "numbers-prices-time"
-      ],
       "script": "昨日",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "crossing (a road, river, etc.)",
@@ -7424,54 +6669,36 @@
         "cutting across",
         "intersecting (e.g. a railway track)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おうだん",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "横断",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "fire",
         "conflagration"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かじ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "火事",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "limited express (train for which a limited-express ticket is required)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "とっきゅう",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "特急",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "wallet",
@@ -7480,547 +6707,361 @@
         "billfold",
         "pocketbook"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "さいふ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "財布",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
         "to buy",
         "to purchase"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "かう",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "買う",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 4501,
       "gloss": [
-        "to descend (e.g. a mountain)",
-        "to go down",
-        "to come down"
+        "to get off (a train, bus)",
+        "to descend"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "おりる",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "降りる",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 5001,
       "gloss": [
         "crossing",
         "intersection"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こうさてん",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "交差点",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 5501,
       "gloss": [
         "west entrance",
         "west exit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にしぐち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "西口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "examination of tickets"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かいさつ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "改札",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "to stop (moving)",
         "to come to a stop"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "とまる",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "止まる",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "blanket"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "もうふ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "毛布",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "theft",
         "robbery"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "とうなん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "盗難",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "black tea"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こうちゃ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "紅茶",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6001,
       "gloss": [
         "medical examination",
         "checkup",
         "consultation"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しんさつ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "診察",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 6501,
       "gloss": [
         "hot (to the touch)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "あつい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "熱い",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7001,
       "gloss": [
         "thief",
         "burglar",
         "robber"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "どろぼう",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "泥棒",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7001,
       "gloss": [
         "formal receipt (of payment; oft. hand-written)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "りょうしゅうしょ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "領収書",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
         "charging (electrically)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じゅうでん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "充電",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
         "tax exemption",
         "duty exemption"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "めんぜい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "免税",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
         "izakaya",
         "tavern, bar, etc. that also serves various dishes and snacks"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いざかや",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "居酒屋",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
+        "early",
         "fast",
-        "quick",
-        "rapid",
-        "swift",
-        "speedy",
-        "brisk",
-        "prompt"
+        "quick"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "はやい",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "早い",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
         "painful",
         "sore"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "いたい",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "痛い",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 7501,
       "gloss": [
         "pharmacy",
         "drugstore",
         "chemist's (shop)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "やっきょく",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "薬局",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8001,
       "gloss": [
         "nausea",
         "feeling like throwing up",
         "feeling sick"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はきけ",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "吐き気",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8001,
       "gloss": [
         "yukata",
         "light cotton kimono worn in the summer or used as a bathrobe"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ゆかた",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "浴衣",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8001,
       "gloss": [
         "delay",
         "latency"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちえん",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "遅延",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8501,
       "gloss": [
         "police box",
         "koban",
         "small neighborhood police station"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こうばん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "交番",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8501,
       "gloss": [
         "first departure (of the day)",
         "first train",
         "first bus"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しはつ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "始発",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8501,
       "gloss": [
         "east entrance",
         "east exit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひがしぐち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "東口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8501,
       "gloss": [
+        "late",
         "slow"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "おそい",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "遅い",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 8501,
       "gloss": [
         "key"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かぎ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "鍵",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9001,
       "gloss": [
         "change",
         "money exchange"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "りょうがえ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "両替",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9001,
       "gloss": [
         "commuter pass",
         "season ticket"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ていきけん",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "定期券",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9001,
       "gloss": [
         "sweet-tasting",
@@ -8028,72 +7069,48 @@
         "sugary",
         "sugared"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "あまい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "甘い",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9001,
       "gloss": [
         "chopsticks"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はし",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "箸",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9501,
       "gloss": [
         "transfer (trains, buses, etc.)",
         "change",
         "connection"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "のりかえ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "乗り換え",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 9501,
       "gloss": [
         "express train"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きゅうこう",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "急行",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 10001,
       "gloss": [
         "to get on (train, plane, bus, ship, etc.)",
@@ -8102,38 +7119,25 @@
         "to take",
         "to embark"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "のる",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "乗る",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 10001,
       "gloss": [
         "south entrance",
         "south exit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みなみぐち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "南口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 10001,
       "gloss": [
         "to leave (in someone's keeping)",
@@ -8142,74 +7146,49 @@
         "to entrust (someone) with",
         "to deposit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "あずける",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "預ける",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11001,
       "gloss": [
         "(staying) one night",
         "overnight stay"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いっぱく",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "一泊",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11001,
       "gloss": [
         "north entrance",
         "north exit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "きたぐち",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "北口",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11001,
       "gloss": [
         "pillow",
         "bolster"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "まくら",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "枕",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11001,
       "gloss": [
         "bath",
@@ -8217,146 +7196,98 @@
         "bathtub",
         "bathroom"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふろ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "風呂",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11501,
       "gloss": [
         "small",
         "little",
         "tiny"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "ちいさい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "小さい",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11501,
       "gloss": [
         "dental brushing",
         "brushing one's teeth"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "はみがき",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "歯磨き",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11501,
       "gloss": [
         "spicy",
         "hot"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "からい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "辛い",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 11501,
       "gloss": [
         "to advance (spatially)",
         "to go forward",
         "to move forward"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "すすむ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "進む",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 12001,
       "gloss": [
         "Japan"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "にほん",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "日本",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 12001,
       "gloss": [
         "to lose one's way",
         "to get lost",
         "to go astray"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "まよう",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "迷う",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 12001,
       "gloss": [
         "to eat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "たべる",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "食べる",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 13501,
       "gloss": [
         "that way",
@@ -8364,19 +7295,13 @@
         "over there",
         "yonder"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あちら",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "あちら",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 13501,
       "gloss": [
         "cold (to the touch)",
@@ -8384,202 +7309,132 @@
         "icy",
         "freezing"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "つめたい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "冷たい",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 13501,
       "gloss": [
         "timetable",
         "schedule"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じこくひょう",
-      "scenarioTags": [
-        "transit",
-        "numbers-prices-time"
-      ],
       "script": "時刻表",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 13501,
       "gloss": [
+        "to turn",
         "to bend",
-        "to curve",
-        "to warp",
-        "to wind",
-        "to twist"
+        "to curve"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "まがる",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "曲がる",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 14001,
       "gloss": [
         "when",
         "at what time",
         "how soon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いつ",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "numbers-prices-time"
-      ],
       "script": "いつ",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 14001,
       "gloss": [
         "small change",
         "pocket change",
         "coins"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こぜに",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "小銭",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 14001,
       "gloss": [
         "to stay at (e.g. hotel)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "とまる",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "泊まる",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 14001,
       "gloss": [
         "last train (of the day)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しゅうでん",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "終電",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 14001,
       "gloss": [
         "returned goods",
         "returning purchased goods"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "へんぴん",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "返品",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 15501,
       "gloss": [
         "throat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "のど",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "のど",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 15501,
       "gloss": [
         "soap"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せっけん",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "石鹸",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 16001,
       "gloss": [
         "one",
         "1"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いち",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "一",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 16001,
       "gloss": [
         "place for boarding vehicles",
@@ -8590,36 +7445,24 @@
         "jetty",
         "wharf"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "のりば",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "乗り場",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 16001,
       "gloss": [
         "second (unit of time)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "びょう",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "秒",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 16501,
       "gloss": [
         "far",
@@ -8628,233 +7471,153 @@
         "a long way off",
         "in the distance"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "とおい",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "遠い",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 17001,
       "gloss": [
         "sushi",
         "range of dishes made with vinegared rice combined with fish, vegetables, egg, etc."
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "すし",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "寿司",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 17001,
       "gloss": [
         "to drink",
         "to swallow",
         "to take (medicine)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "のむ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "飲む",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 18001,
       "gloss": [
         "how much"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "いくら",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "いくら",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 18001,
       "gloss": [
         "(clinical) thermometer"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "たいおんけい",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "体温計",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 18001,
       "gloss": [
         "emergency exit"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひじょうぐち",
-      "scenarioTags": [
-        "health-and-emergencies",
-        "directions"
-      ],
       "script": "非常口",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 19001,
       "gloss": [
         "prescription"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しょほうせん",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "処方箋",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 19501,
       "gloss": [
         "cough",
         "coughing",
         "tussis"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "せき",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "咳",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 19501,
       "gloss": [
         "lost property",
         "something dropped and left behind"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おとしもの",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "落し物",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 21501,
       "gloss": [
         "to turn back (e.g. half-way)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "もどる",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "戻る",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 23001,
       "gloss": [
         "cooked rice"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ごはん",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "ご飯",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 23001,
       "gloss": [
         "where",
         "what place"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "どこ",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "directions"
-      ],
       "script": "どこ",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 23001,
       "gloss": [
         "cheap",
         "inexpensive"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "やすい",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "安い",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50024,
       "gloss": [
         "there",
@@ -8863,54 +7626,35 @@
         "yonder",
         "you-know-where"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あそこ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "あそこ",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50135,
       "gloss": [
         "please"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "おねがいします",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "food-and-ordering"
-      ],
       "script": "お願いします",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50141,
       "gloss": [
         "good night"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "おやすみなさい",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "おやすみなさい",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50178,
       "gloss": [
         "recommendation",
@@ -8918,125 +7662,83 @@
         "suggestion",
         "encouragement"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おすすめ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "おすすめ",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50197,
       "gloss": [
         "good morning"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "おはようございます",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "おはようございます",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50211,
       "gloss": [
         "local specialty or souvenir bought as a gift while traveling (travelling)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おみやげ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "お土産",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50220,
       "gloss": [
         "belly",
         "abdomen",
         "stomach"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おなか",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "お腹",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50382,
       "gloss": [
         "this way",
         "this direction"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "こちら",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "こちら",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50572,
       "gloss": [
         "there (place relatively near listener)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "そこ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "そこ",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50582,
       "gloss": [
         "that way",
         "that direction"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "そちら",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "そちら",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50779,
       "gloss": [
         "you're welcome",
@@ -9044,456 +7746,299 @@
         "not at all",
         "my pleasure"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "どういたしまして",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "どういたしまして",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 50871,
       "gloss": [
         "yes",
         "that is correct"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "はい",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "はい",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 51097,
       "gloss": [
         "hello (e.g. on phone)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "もしもし",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "もしもし",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 51729,
       "gloss": [
         "allergy"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "アレルギー",
-      "scenarioTags": [
-        "food-and-ordering",
-        "health-and-emergencies"
-      ],
       "script": "アレルギー",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 52350,
       "gloss": [
         "air conditioner",
         "air conditioning",
         "aircon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "エアコン",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "エアコン",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 52658,
       "gloss": [
         "elevator",
         "lift"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "エレベーター",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "エレベーター",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 53178,
       "gloss": [
         "card",
         "payment card"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "カード",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "カード",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 53325,
       "gloss": [
         "café",
         "cafe",
         "coffeehouse"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "カフェ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "カフェ",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 53976,
       "gloss": [
         "credit card"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "クレジットカード",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "クレジットカード",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 54323,
       "gloss": [
         "coffee"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "コーヒー",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "コーヒー",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 54614,
       "gloss": [
         "(electrical) outlet",
         "(wall) socket",
         "power point"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "コンセント",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "コンセント",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 54694,
       "gloss": [
         "convenience store"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "コンビニ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "コンビニ",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 54916,
       "gloss": [
         "size"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "サイズ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "サイズ",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 55465,
       "gloss": [
         "shower"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "シャワー",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "シャワー",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 55474,
       "gloss": [
         "shampoo (for washing hair)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "シャンプー",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "シャンプー",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 55829,
       "gloss": [
         "juice"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ジュース",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "ジュース",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 55895,
       "gloss": [
         "suitcase"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "スーツケース",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "スーツケース",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 55896,
       "gloss": [
         "supermarket"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "スーパー",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "スーパー",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56432,
       "gloss": [
         "spoon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "スプーン",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "スプーン",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56595,
       "gloss": [
         "sale"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "セール",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "セール",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56748,
       "gloss": [
         "towel"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "タオル",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "タオル",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56750,
       "gloss": [
         "taxi"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "タクシー",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "タクシー",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56866,
       "gloss": [
         "checking out (of a hotel)",
         "check-out"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "チェックアウト",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "チェックアウト",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 56867,
       "gloss": [
         "check-in"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "チェックイン",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "チェックイン",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 57113,
       "gloss": [
         "television",
         "TV"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "テレビ",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "テレビ",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 57380,
       "gloss": [
         "department store"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "デパート",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "デパート",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 57490,
       "gloss": [
         "toilet",
@@ -9501,353 +8046,231 @@
         "bathroom",
         "lavatory"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "トイレ",
-      "scenarioTags": [
-        "lodging",
-        "directions"
-      ],
       "script": "トイレ",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 58695,
       "gloss": [
         "bus"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "バス",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "バス",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 58981,
       "gloss": [
         "passport"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "パスポート",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "パスポート",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 58982,
       "gloss": [
         "password"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "パスワード",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "パスワード",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 59129,
       "gloss": [
         "bread",
         "(sweet) pastry"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "パン",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "パン",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 59762,
       "gloss": [
         "fork"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "フォーク",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "フォーク",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 60026,
       "gloss": [
         "front desk",
         "reception"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "フロント",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "フロント",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 60619,
       "gloss": [
         "bed"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ベッド",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "ベッド",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 60805,
       "gloss": [
         "platform"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ホーム",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "ホーム",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 60892,
       "gloss": [
         "hotel"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ホテル",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "ホテル",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 61364,
       "gloss": [
         "(face) mask"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "マスク",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "マスク",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 61873,
       "gloss": [
         "menu"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "メニュー",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "メニュー",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 62197,
       "gloss": [
         "ramen",
         "Chinese-style noodles"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ラーメン",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "ラーメン",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 62842,
       "gloss": [
         "receipt",
         "cash-register slip"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "レシート",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "レシート",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 62848,
       "gloss": [
         "(cash) register"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "レジ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "レジ",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 62864,
       "gloss": [
         "restaurant (esp. Western-style)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "レストラン",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "レストラン",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 63082,
       "gloss": [
         "lobby",
         "lounge"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ロビー",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "ロビー",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 64578,
       "gloss": [
         "a little",
         "a bit",
         "slightly"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "ちょっと",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "ちょっと",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 65490,
       "gloss": [
         "business hours",
         "opening hours",
         "office hours"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "えいぎょうじかん",
-      "scenarioTags": [
-        "shopping-and-money",
-        "numbers-prices-time"
-      ],
       "script": "営業時間",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 65492,
       "gloss": [
         "open (for business)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "えいぎょうちゅう",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "営業中",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 66491,
       "gloss": [
         "below",
@@ -9855,91 +8278,60 @@
         "under",
         "younger (e.g. daughter)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "した",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "下",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 68042,
       "gloss": [
         "injury",
         "wound"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "けが",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "怪我",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 68490,
       "gloss": [
         "train that stops at every station",
         "local train"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "かくえきていしゃ",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "各駅停車",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 70282,
       "gloss": [
         "you"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あなた",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "あなた",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 70408,
       "gloss": [
-        "well",
-        "properly",
-        "suitably"
+        "nice to meet you",
+        "please treat me well"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "よろしく",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "よろしく",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 72067,
       "gloss": [
         "near",
@@ -9947,72 +8339,48 @@
         "neighborhood",
         "vicinity"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ちかく",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "近く",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 73345,
       "gloss": [
-        "Moon"
+        "month",
+        "moon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "つき",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "月",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 74789,
       "gloss": [
         "thank you (for the meal)",
         "that was a delicious meal"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "ごちそうさま",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "food-and-ordering"
-      ],
       "script": "ごちそうさま",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 74792,
       "gloss": [
         "change (for a purchase)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おつり",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "お釣り",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 74804,
       "gloss": [
         "I'm sorry",
@@ -10020,73 +8388,49 @@
         "excuse me",
         "pardon me"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "ごめんなさい",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "ごめんなさい",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 76534,
       "gloss": [
         "here",
         "this place"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ここ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "ここ",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 76589,
       "gloss": [
         "hello",
         "good day",
         "good afternoon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "こんにちは",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "こんにちは",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 76597,
       "gloss": [
         "good evening"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "こんばんは",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "こんばんは",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 76745,
       "gloss": [
         "farewell",
@@ -10094,19 +8438,13 @@
         "goodbye",
         "so long"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "さようなら",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "さようなら",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 77136,
       "gloss": [
         "excuse me",
@@ -10114,20 +8452,13 @@
         "I'm sorry",
         "I beg your pardon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "すみません",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "food-and-ordering"
-      ],
       "script": "すみません",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 77515,
       "gloss": [
         "banknote",
@@ -10135,180 +8466,119 @@
         "note",
         "paper money"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "さつ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "札",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 78570,
       "gloss": [
         "reserved seat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "していせき",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "指定席",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 78818,
       "gloss": [
         "trying on clothes"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "しちゃく",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "試着",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 79427,
       "gloss": [
         "unreserved seat",
         "non-reserved seat"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "じゆうせき",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "自由席",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 80418,
       "gloss": [
         "alcohol",
         "sake"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おさけ",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "お酒",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 81898,
       "gloss": [
         "help!"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "たすけて",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "助けて",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 82633,
       "gloss": [
         "above",
         "over",
         "up"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "うえ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "上",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 86509,
       "gloss": [
         "in front (of)",
         "before (e.g. a building)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "まえ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "前",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 88267,
       "gloss": [
         "thank you (for the meal just served)",
         "I receive (this meal)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "いただきます",
-      "scenarioTags": [
-        "basics-and-greetings",
-        "food-and-ordering"
-      ],
       "script": "いただきます",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 89465,
       "gloss": [
         "inside",
         "interior"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "なか",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "中",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 90386,
       "gloss": [
         "street",
@@ -10316,36 +8586,24 @@
         "avenue",
         "thoroughfare"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "とおり",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "通り",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 94314,
       "gloss": [
         "sold-out"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "うりきれ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "売り切れ",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 95528,
       "gloss": [
         "good(-tasting)",
@@ -10353,127 +8611,84 @@
         "delicious",
         "tasty"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "i-adjective",
       "reading": "おいしい",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "おいしい",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 97098,
       "gloss": [
         "minute (unit of time)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ふん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "分",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 98206,
       "gloss": [
         "to walk"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "verb",
       "reading": "あるく",
-      "scenarioTags": [
-        "transit",
-        "directions"
-      ],
       "script": "歩く",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 100768,
       "gloss": [
         "thank you"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "ありがとうございます",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "ありがとうございます",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 103451,
       "gloss": [
         "dizziness",
         "giddiness",
         "vertigo"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "めまい",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "めまい",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 103510,
       "gloss": [
         "adhesive bandage",
         "sticking plaster",
         "band-aid"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ばんそうこう",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "絆創膏",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 103868,
       "gloss": [
         "udon",
         "thick Japanese wheat noodles"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "うどん",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "うどん",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 104449,
       "gloss": [
         "straight (ahead)",
@@ -10481,19 +8696,13 @@
         "upright",
         "erect"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "まっすぐ",
-      "scenarioTags": [
-        "directions"
-      ],
       "script": "まっすぐ",
       "source": "jmdict-e",
       "unit": "directions"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 104603,
       "gloss": [
         "store",
@@ -10501,268 +8710,189 @@
         "establishment",
         "restaurant"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "みせ",
-      "scenarioTags": [
-        "shopping-and-money"
-      ],
       "script": "店",
       "source": "jmdict-e",
       "unit": "shopping-and-money"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 104624,
       "gloss": [
         "head"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あたま",
-      "scenarioTags": [
-        "health-and-emergencies"
-      ],
       "script": "頭",
       "source": "jmdict-e",
       "unit": "health-and-emergencies"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 104831,
       "gloss": [
         "10,000",
         "ten thousand"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "まん",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "万",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 105004,
       "gloss": [
         "breakfast"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "あさごはん",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "朝ごはん",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 105049,
       "gloss": [
         "thank you",
         "thanks"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "ありがとう",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "ありがとう",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
+      "freqRank": 106476,
+      "gloss": [
+        "dinner",
+        "evening meal"
+      ],
+      "pos": "noun",
+      "reading": "ばんごはん",
+      "script": "晩ごはん",
+      "source": "jmdict-e",
+      "unit": "food-and-ordering"
+    },
+    {
       "freqRank": 106574,
       "gloss": [
         "lunch",
         "midday meal"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ひるごはん",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "昼ご飯",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 107556,
       "gloss": [
         "good morning"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "おはよう",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "おはよう",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 108700,
       "gloss": [
         "nice to meet you",
         "I'm glad to make your acquaintance",
         "how do you do?"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "はじめまして",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "はじめまして",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 143728,
       "gloss": [
         "bye",
         "see you later"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "またね",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "またね",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 157960,
       "gloss": [
         "route map (for buses, trains, etc.)"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ろせんず",
-      "scenarioTags": [
-        "transit"
-      ],
       "script": "路線図",
       "source": "jmdict-e",
       "unit": "transit"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 167064,
       "gloss": [
         "how are you?"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "おげんきですか",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "お元気ですか",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 167389,
       "gloss": [
         "excuse me",
         "pardon me",
         "I beg your pardon"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "expression",
       "reading": "しつれいします",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "失礼します",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 188155,
       "gloss": [
         "bill (at a restaurant)",
         "check"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "おかいけい",
-      "scenarioTags": [
-        "food-and-ordering",
-        "shopping-and-money"
-      ],
       "script": "お会計",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 214516,
       "gloss": [
         "beer"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ビール",
-      "scenarioTags": [
-        "food-and-ordering"
-      ],
       "script": "ビール",
       "source": "jmdict-e",
       "unit": "food-and-ordering"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 229995,
       "gloss": [
         "key card",
         "card key"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "カードキー",
-      "scenarioTags": [
-        "lodging"
-      ],
       "script": "カードキー",
       "source": "jmdict-e",
       "unit": "lodging"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 230568,
       "gloss": [
         "zero",
@@ -10770,29 +8900,19 @@
         "nought",
         "nil"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "ゼロ",
-      "scenarioTags": [
-        "numbers-prices-time"
-      ],
       "script": "ゼロ",
       "source": "jmdict-e",
       "unit": "numbers-prices-time"
     },
     {
-      "audioUrl": null,
-      "audioUrls": {},
       "freqRank": 236865,
       "gloss": [
         "what"
       ],
-      "noAudioReason": "missing_audio_backend:jf_alpha,jm_kumo",
       "pos": "noun",
       "reading": "なん",
-      "scenarioTags": [
-        "basics-and-greetings"
-      ],
       "script": "何",
       "source": "jmdict-e",
       "unit": "basics-and-greetings"
@@ -11390,6 +9510,23 @@
       "source": "kanjidic2"
     },
     {
+      "freqRank": 47,
+      "gloss": [
+        "four"
+      ],
+      "glyph": "四",
+      "kunReadings": [
+        "よ",
+        "よ.つ",
+        "よっ.つ",
+        "よん"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "source": "kanjidic2"
+    },
+    {
       "freqRank": 48,
       "gloss": [
         "determine",
@@ -11932,6 +10069,22 @@
       ],
       "onReadings": [
         "ショウ"
+      ],
+      "source": "kanjidic2"
+    },
+    {
+      "freqRank": 115,
+      "gloss": [
+        "seven"
+      ],
+      "glyph": "七",
+      "kunReadings": [
+        "なな",
+        "なな.つ",
+        "なの"
+      ],
+      "onReadings": [
+        "シチ"
       ],
       "source": "kanjidic2"
     },
@@ -14547,45 +12700,6 @@
       ],
       "onReadings": [
         "テイ"
-      ],
-      "source": "kanjidic2"
-    },
-    {
-      "freqRank": 740,
-      "gloss": [
-        "waves",
-        "billows",
-        "Poland"
-      ],
-      "glyph": "波",
-      "kunReadings": [
-        "なみ"
-      ],
-      "onReadings": [
-        "ハ"
-      ],
-      "source": "kanjidic2"
-    },
-    {
-      "freqRank": 741,
-      "gloss": [
-        "genesis",
-        "wound",
-        "injury",
-        "hurt",
-        "start",
-        "originate"
-      ],
-      "glyph": "創",
-      "kunReadings": [
-        "つく.る",
-        "はじ.める",
-        "きず",
-        "けず.しける"
-      ],
-      "onReadings": [
-        "ソウ",
-        "ショウ"
       ],
       "source": "kanjidic2"
     }

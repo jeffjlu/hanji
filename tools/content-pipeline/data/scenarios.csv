@@ -42,10 +42,10 @@ script,reading,scenario,tags
 一,いち,numbers-prices-time,numbers-prices-time
 二,に,numbers-prices-time,numbers-prices-time
 三,さん,numbers-prices-time,numbers-prices-time
-四,し,numbers-prices-time,numbers-prices-time
+四,よん,numbers-prices-time,numbers-prices-time
 五,ご,numbers-prices-time,numbers-prices-time
 六,ろく,numbers-prices-time,numbers-prices-time
-七,しち,numbers-prices-time,numbers-prices-time
+七,なな,numbers-prices-time,numbers-prices-time
 八,はち,numbers-prices-time,numbers-prices-time
 九,きゅう,numbers-prices-time,numbers-prices-time
 十,じゅう,numbers-prices-time,numbers-prices-time
@@ -100,7 +100,7 @@ script,reading,scenario,tags
 弁当,べんとう,food-and-ordering,food-and-ordering
 朝ごはん,あさごはん,food-and-ordering,food-and-ordering
 昼ご飯,ひるごはん,food-and-ordering,food-and-ordering
-晩ご飯,ばんごはん,food-and-ordering,food-and-ordering
+晩ごはん,ばんごはん,food-and-ordering,food-and-ordering
 メニュー,メニュー,food-and-ordering,food-and-ordering
 注文,ちゅうもん,food-and-ordering,food-and-ordering
 お会計,おかいけい,food-and-ordering,food-and-ordering|shopping-and-money
