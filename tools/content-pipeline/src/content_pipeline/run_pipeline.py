@@ -21,8 +21,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--input-dir",
         type=Path,
-        default=Path("data/raw"),
-        help="Directory containing pinned raw input files.",
+        default=Path("data/scenarios/food-and-drink.json"),
+        help="Directory or scenario JSON file containing pinned input data.",
     )
     parser.add_argument(
         "--output",
