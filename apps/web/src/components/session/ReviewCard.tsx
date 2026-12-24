@@ -309,13 +309,20 @@ function FeedbackBody({
                 key={option.id}
                 lang={card.kind === 'production' ? 'ja' : undefined}
                 className={`flex min-h-12 items-center gap-3 rounded-lg border px-3 py-2 text-base ${
-                  isAnswer ? 'border-foreground' : 'text-muted-foreground'
+                  isAnswer
+                    ? 'border-green-400 dark:border-green-300'
+                    : isPicked
+                      ? 'border-destructive text-destructive'
+                      : 'text-muted-foreground'
                 }`}
               >
                 {isAnswer ? (
-                  <Check aria-hidden="true" className="size-4 shrink-0" />
+                  <Check
+                    aria-hidden="true"
+                    className="size-4 shrink-0 text-green-600 dark:text-green-500"
+                  />
                 ) : isPicked ? (
-                  <X aria-hidden="true" className="size-4 shrink-0" />
+                  <X aria-hidden="true" className="size-4 shrink-0 text-destructive" />
                 ) : (
                   <span aria-hidden="true" className="size-4 shrink-0" />
                 )}
