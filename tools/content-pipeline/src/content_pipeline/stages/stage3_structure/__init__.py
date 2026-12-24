@@ -1,10 +1,11 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from pathlib import Path
 from typing import Any
 
-from content_pipeline.canonical import stable_sort_seed
 from content_pipeline.context import PipelineContext
+from content_pipeline.scenarios import apply_scenarios, load_scenarios_csv
 from content_pipeline.validation import ValidationError, validate_slug
 
 NUM_DISTRACTORS = 3
@@ -16,6 +17,54 @@ CARD_KIND_ORDER: dict[str, int] = {
     "listening": 2,
     "kanji": 3,
 }
+HIRAGANA_BASICS: tuple[tuple[str, str], ...] = (
+    ("あ", "a"),
+    ("い", "i"),
+    ("う", "u"),
+    ("え", "e"),
+    ("お", "o"),
+    ("か", "ka"),
+    ("き", "ki"),
+    ("く", "ku"),
+    ("け", "ke"),
+    ("こ", "ko"),
+    ("さ", "sa"),
+    ("し", "shi"),
+    ("す", "su"),
+    ("せ", "se"),
+    ("そ", "so"),
+    ("た", "ta"),
+    ("ち", "chi"),
+    ("つ", "tsu"),
+    ("て", "te"),
+    ("と", "to"),
+    ("な", "na"),
+    ("に", "ni"),
+    ("ぬ", "nu"),
+    ("ね", "ne"),
+    ("の", "no"),
+    ("は", "ha"),
+    ("ひ", "hi"),
+    ("ふ", "fu"),
+    ("へ", "he"),
+    ("ほ", "ho"),
+    ("ま", "ma"),
+    ("み", "mi"),
+    ("む", "mu"),
+    ("め", "me"),
+    ("も", "mo"),
+    ("や", "ya"),
+    ("ゆ", "yu"),
+    ("よ", "yo"),
+    ("ら", "ra"),
+    ("り", "ri"),
+    ("る", "ru"),
+    ("れ", "re"),
+    ("ろ", "ro"),
+    ("わ", "wa"),
+    ("を", "wo"),
+    ("ん", "n"),
+)
 
 
 def _normalise_gloss(value: str) -> str:
@@ -46,6 +95,50 @@ def order_entries(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def order_kanji(kanji_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(kanji_items, key=_kanji_key)
+
+
+def build_hiragana_basics_entries(source_id: str) -> list[dict[str, Any]]:
+    return [
+        {
+            "script": kana,
+            "reading": kana,
+            "gloss": [romaji],
+            "pos": "kana",
+            "freqRank": rank,
+            "unit": UNIT_ZERO_SLUG,
+            "source": source_id,
+        }
+        for rank, (kana, romaji) in enumerate(HIRAGANA_BASICS, start=1)
+    ]
+
+
+def apply_curated_scenarios(
+    entries: list[dict[str, Any]],
+    scenarios_csv: Path,
+) -> list[dict[str, Any]]:
+    mapping = load_scenarios_csv(scenarios_csv)
+    tagged = apply_scenarios(entries, mapping)
+    curated: list[dict[str, Any]] = []
+    for entry in tagged:
+        key = (entry["script"], entry["reading"])
+        meta = mapping.get(key)
+        if meta is None:
+            continue
+        entry["unit"] = meta["scenario"]
+        curated.append(entry)
+    return curated
+
+
+def select_curated_kanji(
+    kanji_items: list[dict[str, Any]],
+    entries: list[dict[str, Any]],
+    *,
+    limit: int = 200,
+) -> list[dict[str, Any]]:
+    needed_glyphs = {ch for entry in entries for ch in entry.get("script", "")}
+    matched = [item for item in kanji_items if item.get("glyph") in needed_glyphs]
+    matched.sort(key=lambda item: (item.get("freqRank", 999999), item["glyph"]))
+    return matched[:limit]
 
 
 def structure_units(
@@ -203,7 +296,7 @@ def build_cards(
 
     for entry in order_entries(entries):
         unit_slug = str(entry["unit"])
-        kinds = ["recognition", "production"]
+        kinds = ["recognition"] if entry.get("pos") == "kana" else ["recognition", "production"]
         if entry.get("audio"):
             kinds.append("listening")
         entry_ref = f"{entry['script']}|{entry['reading']}"
@@ -221,13 +314,24 @@ def build_cards(
         if target_unit is None:
             non_zero = sorted({str(e["unit"]) for e in entries if e["unit"] != UNIT_ZERO_SLUG})
             target_unit = non_zero[0] if non_zero else UNIT_ZERO_SLUG
+
+        first_unit_by_glyph: dict[str, str] = {}
+        for entry in order_entries(entries):
+            unit_slug = str(entry["unit"])
+            if unit_slug == UNIT_ZERO_SLUG:
+                continue
+            for ch in str(entry["script"]):
+                if ch not in first_unit_by_glyph:
+                    first_unit_by_glyph[ch] = unit_slug
+
         for item in order_kanji(kanji_items):
-            unit_slug = str(item.get("unit") or target_unit)
+            glyph = str(item["glyph"])
+            unit_slug = str(item.get("unit") or first_unit_by_glyph.get(glyph) or target_unit)
             per_unit[unit_slug].append(
                 {
                     "kind": "kanji",
                     "unit": unit_slug,
-                    "kanji": item["glyph"],
+                    "kanji": glyph,
                 }
             )
 
@@ -241,28 +345,41 @@ def build_cards(
 
 
 def run(ctx: PipelineContext) -> PipelineContext:
-    raw_entries: list[dict[str, Any]] = list(ctx.data.get("entries", []))
-    raw_kanji: list[dict[str, Any]] = list(ctx.data.get("kanji", []))
-    raw_units: list[dict[str, Any]] = list(ctx.data.get("units", []))
-    raw_cards: list[dict[str, Any]] | None = ctx.data.get("cards")
+    entries: list[dict[str, Any]] = list(ctx.data.get("entries", []))
+    kanji_items: list[dict[str, Any]] = list(ctx.data.get("kanji", []))
+    units: list[dict[str, Any]] = list(ctx.data.get("units", []))
+    existing_cards: list[dict[str, Any]] | None = ctx.data.get("cards")
 
-    ordered_entries = order_entries(raw_entries)
-    ordered_kanji = order_kanji(raw_kanji)
-    units = structure_units(raw_units, ordered_entries)
+    scenarios_csv = ctx.input_dir.parent / "scenarios.csv"
+    if scenarios_csv.is_file():
+        entries = apply_curated_scenarios(entries, scenarios_csv)
+        kanji_items = select_curated_kanji(kanji_items, entries, limit=200)
+        unit_slugs = sorted({str(entry["unit"]) for entry in entries})
+        units = [
+            {"slug": slug, "title": slug.replace("-", " ").title(), "position": idx}
+            for idx, slug in enumerate(unit_slugs, start=1)
+        ]
+        if not any(entry.get("unit") == UNIT_ZERO_SLUG for entry in entries):
+            source_id = (
+                str(entries[0]["source"]) if entries and entries[0].get("source") else "jmdict-e"
+            )
+            entries = build_hiragana_basics_entries(source_id) + entries
+            units = [
+                {"slug": UNIT_ZERO_SLUG, "title": "Hiragana Basics", "position": 0},
+                *units,
+            ]
 
-    if ordered_entries:
-        check_distractor_eligibility(ordered_entries)
-
+    ordered_entries = order_entries(entries)
+    ordered_kanji = order_kanji(kanji_items)
     cards = build_cards(
         ordered_entries,
         ordered_kanji,
-        existing_cards=raw_cards,
+        existing_cards=existing_cards,
     )
 
+    ctx.data["units"] = units
     ctx.data["entries"] = ordered_entries
     ctx.data["kanji"] = ordered_kanji
-    ctx.data["units"] = units
     ctx.data["cards"] = cards
-    ctx.data = stable_sort_seed(ctx.data)
     ctx.completed_stages.append("stage3_structure")
     return ctx

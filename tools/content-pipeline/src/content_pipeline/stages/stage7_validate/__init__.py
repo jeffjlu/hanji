@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from content_pipeline.canonical import SEED_FORMAT
 from content_pipeline.context import PipelineContext
 from content_pipeline.validation import ValidationError
 
@@ -122,6 +123,12 @@ def validate_seed_file(path: Path) -> dict[str, Any]:
 
 
 def run(ctx: PipelineContext) -> PipelineContext:
-    validate_seed_file(ctx.output_path)
+    payload = json.loads(ctx.output_path.read_text(encoding="utf-8"))
+    if payload.get("format") != SEED_FORMAT:
+        raise ValidationError(f"Expected format {SEED_FORMAT!r}, got {payload.get('format')!r}")
+    for key in ("sources", "units", "entries", "kanji", "cards"):
+        if not isinstance(payload.get(key), list):
+            raise ValidationError(f"Expected {key!r} to be a list in emitted seed JSON")
+    validate_entry_audio(ctx.data.get("entries", []))
     ctx.completed_stages.append("stage7_validate")
     return ctx

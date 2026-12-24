@@ -50,18 +50,24 @@ describe('loadSeed', () => {
     await resetTables(testDatabase.sql);
   });
 
-  it('loads 76 cards into an empty database', async () => {
+  it('loads all seed cards into an empty database', async () => {
     const result = await loadSeed(db, seed);
+    const expectedCounts = {
+      units: seed.units.length,
+      entries: seed.entries.length,
+      kanji: seed.kanji.length,
+      cards: seed.cards.length,
+    };
 
-    expect(result.counts).toEqual({ units: 3, entries: 58, kanji: 6, cards: 76 });
+    expect(result.counts).toEqual(expectedCounts);
     expect(result.written).toEqual(result.counts);
     expect(result.versionChanged).toBe(true);
     expect(result.versionHash).toBe(contentVersionHash(seed));
     expect(await getCurrentContentVersion(db)).toBe(result.versionHash);
 
     const rows = await snapshot();
-    expect(rows.cards).toHaveLength(76);
-    expect(rows.units.map((u) => u.language)).toEqual(['ja', 'ja', 'ja']);
+    expect(rows.cards).toHaveLength(seed.cards.length);
+    expect(rows.units.every((u) => u.language === 'ja')).toBe(true);
     expect(rows.versions).toHaveLength(1);
   });
 
@@ -142,30 +148,35 @@ describe('loadSeed', () => {
     const removedId = contentId(contentKeys.card('kanji', contentKeys.kanji('ja', removed.kanji!)));
     expect(result.orphans).toEqual({ units: [], entries: [], kanji: [], cards: [removedId] });
     expect(await db.select().from(card).where(eq(card.id, removedId))).toHaveLength(1);
-    expect((await snapshot()).cards).toHaveLength(76);
+    expect((await snapshot()).cards).toHaveLength(seed.cards.length);
   });
 
   it('stops with a clear message, writing nothing, when an orphan holds a wanted position', async () => {
     await loadSeed(db, seed);
-    // Replace 店's kanji card with a new kanji at the same position.
     const conflicting = structuredClone(seed);
+    const lastCard = conflicting.cards[conflicting.cards.length - 1]!;
     conflicting.kanji.push({
       glyph: '茶',
       onReadings: ['チャ'],
       kunReadings: [],
       gloss: ['tea'],
       freqRank: 260,
-      source: 'hand-written',
+      source: seed.kanji[0]!.source,
     });
     const lastIdx = conflicting.cards.length - 1;
-    conflicting.cards[lastIdx] = { kind: 'kanji', kanji: '茶', unit: 'food-kanji', position: 6 };
+    conflicting.cards[lastIdx] = {
+      kind: 'kanji',
+      kanji: '茶',
+      unit: lastCard.unit,
+      position: lastCard.position,
+    };
     const before = await snapshot();
 
     const error = await loadSeed(db, conflicting).catch((e: unknown) => e);
 
     expect(error).toBeInstanceOf(SeedConflictError);
     expect((error as Error).message).toMatch(
-      /wants position 6 in unit .* held by card .*not in the seed/
+      new RegExp(`wants position ${lastCard.position} in unit .* held by card .*not in the seed`)
     );
     expect(await snapshot()).toEqual(before);
   });

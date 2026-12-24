@@ -6,6 +6,12 @@ from typing import Any
 from content_pipeline.canonical import SEED_FORMAT, canonical_json_bytes
 from content_pipeline.context import PipelineContext
 
+ALLOWED_ENTRY_KEYS = ("freqRank", "gloss", "pos", "reading", "script", "source", "unit")
+
+
+def _strip_entry(item: dict[str, Any]) -> dict[str, Any]:
+    return {k: item[k] for k in ALLOWED_ENTRY_KEYS if k in item}
+
 
 def build_seed_payload(
     *,
@@ -22,7 +28,7 @@ def build_seed_payload(
         "sources": sorted(sources, key=lambda item: item["id"]),
         "units": sorted(units, key=lambda item: (item["position"], item["slug"])),
         "entries": sorted(
-            entries,
+            (_strip_entry(e) for e in entries),
             key=lambda item: (item["freqRank"], item["script"], item["reading"]),
         ),
         "kanji": sorted(

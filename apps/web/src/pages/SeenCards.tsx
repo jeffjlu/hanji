@@ -26,7 +26,8 @@ export default function SeenCardsPage() {
               .filter(Boolean)
               .join(' · ');
         const gloss = card.entry ? card.entry.gloss : (card.kanji?.gloss ?? []);
-        return { card, state, script, reading, gloss };
+        const pos = card.entry?.pos ?? null;
+        return { card, state, script, reading, gloss, pos };
       });
   }, [study]);
 
@@ -108,7 +109,7 @@ export default function SeenCardsPage() {
               <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
             ) : (
               <ul className="divide-y rounded-xl border bg-card">
-                {filtered.map(({ card, script, reading, gloss }) => (
+                {filtered.map(({ card, script, reading, gloss, pos }) => (
                   <li key={card.id} className="flex items-center justify-between gap-4 px-4 py-3">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-x-2.5">
@@ -125,6 +126,7 @@ export default function SeenCardsPage() {
                     </div>
                     <div className="flex shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
                       <span className="capitalize">{card.kind}</span>
+                      {pos && <span className="capitalize">{pos}</span>}
                     </div>
                   </li>
                 ))}

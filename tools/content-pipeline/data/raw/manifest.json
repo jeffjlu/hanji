@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "file": "JMdict_e",
+      "sha256": "8a7cc95a7e6b513383f380cb153b5d3fe7da505968e9c8ef76582cf991c41f75",
+      "metadata": {
+        "id": "jmdict-e",
+        "kind": "dataset",
+        "name": "JMdict_e (EDRDG)",
+        "version": "2026-12-24",
+        "date": "2026-12-24",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+        "attribution": "This project uses the JMdict_e dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html)."
+      }
+    },
+    {
+      "file": "kanjidic2.xml",
+      "sha256": "4b3160564cd9823a2e399fbb25a295349f0c230256c3201378176084bb705c0a",
+      "metadata": {
+        "id": "kanjidic2",
+        "kind": "dataset",
+        "name": "KANJIDIC2 (EDRDG)",
+        "version": "2026-12-24",
+        "date": "2026-12-24",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+        "attribution": "This project uses the KANJIDIC2 dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html)."
+      }
+    }
+  ]
+}

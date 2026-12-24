@@ -25,11 +25,13 @@ test('core screens have no serious or critical accessibility violations', async 
   await page.getByRole('button', { name: 'Start session' }).click();
   await expect(page).toHaveURL(/\/app\/session$/);
 
-  const introButton = page.getByRole('button', { name: /Got it/ });
+  const introButton = page.getByRole('button', { name: 'Got it' });
+  const questionSection = page.locator('section[aria-labelledby="question"]');
+  await expect(introButton.or(questionSection).first()).toBeVisible();
   if (await introButton.isVisible()) {
     await introButton.click();
   }
-  await expect(page.locator('section[aria-labelledby="question"]')).toBeVisible();
+  await expect(questionSection).toBeVisible();
   await expectNoSeriousViolations(page, 'Session prompt');
 
   // Answer once to check feedback state

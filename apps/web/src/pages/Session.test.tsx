@@ -272,7 +272,9 @@ describe('review session screen', () => {
       expect(within(status).getByText('Correct answer').closest('li')!.textContent).toContain(
         kanjiGloss()
       );
-      expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continue' }));
+      await waitFor(() =>
+        expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continue' }))
+      );
     });
 
     it('marks a wrong answer, offers no Easy button, and keeps the correct answer visible', async () => {
