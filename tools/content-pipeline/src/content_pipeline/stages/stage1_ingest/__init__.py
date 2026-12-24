@@ -8,7 +8,12 @@ from pathlib import Path
 from typing import Any
 
 from content_pipeline.context import PipelineContext
-from content_pipeline.validation import ValidationError, validate_source_metadata
+from content_pipeline.validation import (
+    ValidationError,
+    validate_entry,
+    validate_kanji,
+    validate_source_metadata,
+)
 
 
 class IngestError(RuntimeError):
@@ -110,11 +115,37 @@ def ingest_sources(
     return dict(sorted(ingested.items()))
 
 
+def load_scenario_file(scenario_path: Path) -> dict[str, list[dict[str, Any]]]:
+    raw = json.loads(scenario_path.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        raise IngestError(f"Scenario file {scenario_path} must be a JSON object")
+
+    try:
+        sources = [validate_source_metadata(s) for s in raw.get("sources", [])]
+        source_ids = {s["id"] for s in sources}
+        entries = [validate_entry(e, source_ids) for e in raw.get("entries", [])]
+        kanji = [validate_kanji(k, source_ids) for k in raw.get("kanji", [])]
+    except ValidationError as exc:
+        raise IngestError(f"Invalid scenario file {scenario_path}: {exc}") from exc
+
+    return {
+        "sources": sources,
+        "units": list(raw.get("units", [])),
+        "entries": entries,
+        "kanji": kanji,
+        "cards": list(raw["cards"]) if raw.get("cards") else None,
+    }
+
+
 def run(ctx: PipelineContext) -> PipelineContext:
-    manifest_path = ctx.input_dir / "manifest.json"
-    if manifest_path.exists():
-        ingested = ingest_sources(ctx.input_dir)
-        ctx.ingested_sources = ingested  # type: ignore[attr-defined]
-        ctx.data["sources"] = [item.metadata for item in ingested.values()]
+    if ctx.input_dir.is_file() and ctx.input_dir.suffix == ".json":
+        scenario = load_scenario_file(ctx.input_dir)
+        ctx.data.update(scenario)
+    else:
+        manifest_path = ctx.input_dir / "manifest.json"
+        if manifest_path.exists():
+            ingested = ingest_sources(ctx.input_dir)
+            ctx.ingested_sources = ingested  # type: ignore[attr-defined]
+            ctx.data["sources"] = [item.metadata for item in ingested.values()]
     ctx.completed_stages.append("stage1_ingest")
     return ctx
