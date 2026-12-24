@@ -9,6 +9,7 @@ export default tseslint.config(
       '**/coverage',
       '**/*.config.*',
       'playwright-report',
+      'tools/content-pipeline',
     ],
   },
   ...tseslint.configs.recommended,
