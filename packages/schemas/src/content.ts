@@ -8,6 +8,9 @@ export const entryDtoSchema = z.object({
   gloss: z.string().array().min(1),
   pos: z.string().min(1),
   freqRank: z.int().nonnegative(),
+  audioUrl: z.string().min(1).nullable().optional(),
+  audioUrls: z.record(z.string(), z.string().min(1)).optional(),
+  noAudioReason: z.string().min(1).nullable().optional(),
 });
 
 export const kanjiDtoSchema = z.object({

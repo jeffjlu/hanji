@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import type { CardDto } from '@hanji/schemas';
 import { toRomaji } from 'wanakana';
+import { AudioButton } from './AudioButton';
 
 type CardIntroProps = {
   card: CardDto;
@@ -95,6 +96,8 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
       <div className="rounded-xl bg-muted/50 px-4 py-3 text-center text-lg font-medium">
         {gloss.join(', ')}
       </div>
+
+      {entry && <AudioButton entry={entry} />}
 
       <button
         ref={continueBtnRef}

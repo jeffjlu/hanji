@@ -29,6 +29,8 @@ import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
 import { CardIntro } from '@/components/session/CardIntro';
+import { AudioButton } from '@/components/session/AudioButton';
+import { unlockAudio } from '@/lib/audio/unlock-audio';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -215,6 +217,16 @@ function ActiveSession({
     if (review.done && review.summary.cardsReviewed > 0) void requestPersistenceOnce(store);
   }, [review.done, review.summary.cardsReviewed, store]);
 
+  useEffect(() => {
+    const onFirstGesture = () => unlockAudio();
+    window.addEventListener('pointerdown', onFirstGesture, { once: true });
+    window.addEventListener('keydown', onFirstGesture, { once: true });
+    return () => {
+      window.removeEventListener('pointerdown', onFirstGesture);
+      window.removeEventListener('keydown', onFirstGesture);
+    };
+  }, []);
+
   const { session } = review;
   const runner = session.runner;
   const presented = session.stats.presented;
@@ -294,6 +306,10 @@ function ActiveSession({
               onEasy={() => review.act({ type: 'easy' })}
               onContinue={() => review.act({ type: 'continue' })}
             />
+            {runner.card.entry &&
+              (runner.card.kind !== 'production' || runner.state === 'feedback') && (
+                <AudioButton entry={runner.card.entry} className="mt-4" />
+              )}
           </>
         ))}
       {review.saveError && (

@@ -87,6 +87,9 @@ const entrySchema = z.strictObject({
   freqRank: rank,
   unit: slug,
   source: slug,
+  audioUrl: z.string().min(1).nullable().optional(),
+  audioUrls: z.record(z.string(), z.string().min(1)).optional(),
+  noAudioReason: z.string().min(1).nullable().optional(),
 });
 
 const kanjiSchema = z

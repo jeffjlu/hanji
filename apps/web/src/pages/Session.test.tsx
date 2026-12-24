@@ -9,6 +9,7 @@ import { DAY, kanjiCards, unitOf, userCardState, wordCards } from '@/test/fixtur
 import { SyncProvider } from '@/lib/sync/sync-context';
 import SessionPage from './Session';
 import { openStore } from '@/lib/store';
+import { stopAudio } from '@/lib/audio/audio-playback';
 
 vi.mock('@/lib/api/client', () => ({ getManifest: vi.fn(), getUnit: vi.fn(), sync: vi.fn() }));
 
@@ -96,6 +97,7 @@ async function dismissIntroIfPresent() {
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
+  stopAudio();
 });
 afterEach(() => {
   cleanup();
@@ -157,6 +159,15 @@ describe('review session screen', () => {
       expect(prompt().className).toContain('text-5xl');
       expect(optionButtons()).toHaveLength(4);
       expect(optionButtons().some((b) => b.textContent!.includes(wordGloss()))).toBe(true);
+    });
+
+    it('shows a disabled audio button when a word entry has no audio', async () => {
+      const words = [0, 1, 2, 3, 4].map(wordCards);
+      renderSession({ cards: words.map((w) => w.recognition) });
+      await waitForCard();
+
+      const btn = screen.getByRole('button', { name: 'Audio unavailable' }) as HTMLButtonElement;
+      expect(btn.disabled).toBe(true);
     });
 
     describe('production', () => {
@@ -253,6 +264,56 @@ describe('review session screen', () => {
         const reading = words[n]!.production.entry!.reading;
         fireEvent.click(options.find((b) => b.textContent!.includes(reading))!);
         expect(await screen.findByText('Correct')).toBeTruthy();
+      });
+
+      it('hides Play audio while answering a production card and shows it in feedback', async () => {
+        const entry = {
+          id: '00000000-0000-4000-8000-000000000002',
+          script: '水',
+          reading: 'みず',
+          gloss: ['water'],
+          pos: 'noun',
+          freqRank: 1,
+          audioUrl: '/audio/mizu-jf_alpha.opus',
+          audioUrls: { jf_alpha: '/audio/mizu-jf_alpha.opus' },
+        };
+        const recognitionCard: CardDto = {
+          id: '00000000-0000-4000-8000-000000000000',
+          kind: 'recognition',
+          position: 0,
+          entry,
+          kanji: null,
+        };
+        const productionCard: CardDto = {
+          id: '00000000-0000-4000-8000-000000000001',
+          kind: 'production',
+          position: 1,
+          entry,
+          kanji: null,
+        };
+
+        renderSession({
+          cards: [recognitionCard, productionCard],
+          states: [
+            userCardState(recognitionCard, NOW, {
+              due: new Date(NOW.getTime() + 30 * DAY).toISOString(),
+            }),
+          ],
+        });
+        await waitForCard();
+
+        expect(screen.queryByRole('button', { name: /Play audio/ })).toBeNull();
+
+        const input = screen.queryByLabelText(/Reading in kana or romaji/);
+        if (input) {
+          fireEvent.change(input, { target: { value: 'みず' } });
+          fireEvent.click(screen.getByRole('button', { name: 'Check' }));
+        } else {
+          clickOption('みず');
+        }
+
+        await screen.findByRole('button', { name: 'Continue' });
+        expect(screen.getByRole('button', { name: /Play audio/ })).toBeTruthy();
       });
     });
   });
