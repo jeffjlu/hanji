@@ -5,6 +5,7 @@ import unicodedata
 from typing import Any
 
 SEED_FORMAT = "hanji-seed/1"
+SEED_LANGUAGE = "ja"
 
 
 def nfc_normalize(value: Any) -> Any:
@@ -45,14 +46,15 @@ def stable_sort_seed(seed: dict[str, Any]) -> dict[str, Any]:
     cards = sorted(
         normalized.get("cards", []),
         key=lambda item: (
-            item.get("unitSlug", ""),
+            item.get("unit", item.get("unitSlug", "")),
             item.get("position", 0),
             item.get("kind", ""),
-            item.get("id", ""),
+            item.get("entry", item.get("kanji", item.get("id", ""))),
         ),
     )
     return {
         "format": normalized.get("format", SEED_FORMAT),
+        "language": normalized.get("language", SEED_LANGUAGE),
         "sources": sources,
         "units": units,
         "entries": entries,
