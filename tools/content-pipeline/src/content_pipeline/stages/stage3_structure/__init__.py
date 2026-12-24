@@ -188,7 +188,7 @@ def build_cards(
     existing_cards: list[dict[str, Any]] | None = None,
     default_kanji_unit: str | None = None,
 ) -> list[dict[str, Any]]:
-    if existing_cards is not None:
+    if existing_cards:
         validate_card_positions(existing_cards)
         return sorted(
             existing_cards,
@@ -206,13 +206,13 @@ def build_cards(
         kinds = ["recognition", "production"]
         if entry.get("audio"):
             kinds.append("listening")
+        entry_ref = f"{entry['script']}|{entry['reading']}"
         for kind in kinds:
             per_unit[unit_slug].append(
                 {
                     "kind": kind,
                     "unit": unit_slug,
-                    "entryScript": entry["script"],
-                    "entryReading": entry["reading"],
+                    "entry": entry_ref,
                 }
             )
 
@@ -227,7 +227,7 @@ def build_cards(
                 {
                     "kind": "kanji",
                     "unit": unit_slug,
-                    "kanjiGlyph": item["glyph"],
+                    "kanji": item["glyph"],
                 }
             )
 
