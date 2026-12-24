@@ -85,10 +85,23 @@ def validate_kun_reading(value: str, field: str) -> str:
     return text
 
 
+def _is_kanji_char(ch: str) -> bool:
+    code = ord(ch)
+    return (
+        0x3400 <= code <= 0x4DBF
+        or 0x4E00 <= code <= 0x9FFF
+        or 0xF900 <= code <= 0xFAFF
+        or 0x20000 <= code <= 0x2EBEF
+        or 0x2EBF0 <= code <= 0x2EE5F
+        or 0x2F800 <= code <= 0x2FA1F
+        or 0x30000 <= code <= 0x323AF
+    )
+
+
 def validate_kanji_glyph(value: str, field: str) -> str:
-    text = validate_text(value, field)
-    if not KANJI_GLYPH_RE.match(text):
-        raise ValidationError(f"{field}: must be exactly one kanji glyph, got {text!r}")
+    text = unicodedata.normalize("NFC", value).strip()
+    if len(text) != 1 or not _is_kanji_char(text):
+        raise ValidationError(f"{field}: must be exactly one kanji glyph, got {value!r}")
     return text
 
 
