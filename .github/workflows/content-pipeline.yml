@@ -32,6 +32,6 @@ jobs:
         run: pytest
       - name: Verify deterministic output bytes
         run: |
-          hanji-pipeline --output /tmp/seed-a.json
-          hanji-pipeline --output /tmp/seed-b.json
+          hanji-pipeline --input-dir data/scenarios/food-and-drink.json --output /tmp/seed-a.json
+          hanji-pipeline --input-dir data/scenarios/food-and-drink.json --output /tmp/seed-b.json
           cmp /tmp/seed-a.json /tmp/seed-b.json
