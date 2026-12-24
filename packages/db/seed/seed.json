@@ -5044,9 +5044,7 @@
   "entries": [
     {
       "freqRank": 1,
-      "gloss": [
-        "one"
-      ],
+      "gloss": ["one"],
       "pos": "noun",
       "reading": "ひとつ",
       "script": "一つ",
@@ -5055,9 +5053,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "seven"
-      ],
+      "gloss": ["seven"],
       "pos": "noun",
       "reading": "なな",
       "script": "七",
@@ -5066,10 +5062,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "three",
-        "3"
-      ],
+      "gloss": ["three", "3"],
       "pos": "noun",
       "reading": "さん",
       "script": "三",
@@ -5078,10 +5071,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "nine",
-        "9"
-      ],
+      "gloss": ["nine", "9"],
       "pos": "noun",
       "reading": "きゅう",
       "script": "九",
@@ -5090,11 +5080,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "accident",
-        "incident",
-        "trouble"
-      ],
+      "gloss": ["accident", "incident", "trouble"],
       "pos": "noun",
       "reading": "じこ",
       "script": "事故",
@@ -5103,10 +5089,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "two",
-        "2"
-      ],
+      "gloss": ["two", "2"],
       "pos": "noun",
       "reading": "に",
       "script": "二",
@@ -5115,10 +5098,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "five",
-        "5"
-      ],
+      "gloss": ["five", "5"],
       "pos": "noun",
       "reading": "ご",
       "script": "五",
@@ -5127,10 +5107,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "eight",
-        "8"
-      ],
+      "gloss": ["eight", "8"],
       "pos": "noun",
       "reading": "はち",
       "script": "八",
@@ -5139,10 +5116,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "six",
-        "6"
-      ],
+      "gloss": ["six", "6"],
       "pos": "noun",
       "reading": "ろく",
       "script": "六",
@@ -5151,9 +5125,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "north"
-      ],
+      "gloss": ["north"],
       "pos": "noun",
       "reading": "きた",
       "script": "北",
@@ -5162,10 +5134,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "ten",
-        "10"
-      ],
+      "gloss": ["ten", "10"],
       "pos": "noun",
       "reading": "じゅう",
       "script": "十",
@@ -5174,10 +5143,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "thousand",
-        "1,000"
-      ],
+      "gloss": ["thousand", "1,000"],
       "pos": "noun",
       "reading": "せん",
       "script": "千",
@@ -5186,10 +5152,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "morning",
-        "a.m."
-      ],
+      "gloss": ["morning", "a.m."],
       "pos": "noun",
       "reading": "ごぜん",
       "script": "午前",
@@ -5198,10 +5161,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "afternoon",
-        "p.m."
-      ],
+      "gloss": ["afternoon", "p.m."],
       "pos": "noun",
       "reading": "ごご",
       "script": "午後",
@@ -5210,9 +5170,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "south"
-      ],
+      "gloss": ["south"],
       "pos": "noun",
       "reading": "みなみ",
       "script": "南",
@@ -5221,10 +5179,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "right",
-        "right-hand side"
-      ],
+      "gloss": ["right", "right-hand side"],
       "pos": "noun",
       "reading": "みぎ",
       "script": "右",
@@ -5233,10 +5188,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "four",
-        "4"
-      ],
+      "gloss": ["four", "4"],
       "pos": "noun",
       "reading": "よん",
       "script": "四",
@@ -5245,13 +5197,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "place",
-        "location",
-        "spot",
-        "position",
-        "area"
-      ],
+      "gloss": ["place", "location", "spot", "position", "area"],
       "pos": "noun",
       "reading": "ばしょ",
       "script": "場所",
@@ -5260,10 +5206,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "left",
-        "left-hand side"
-      ],
+      "gloss": ["left", "left-hand side"],
       "pos": "noun",
       "reading": "ひだり",
       "script": "左",
@@ -5272,9 +5215,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "time"
-      ],
+      "gloss": ["time"],
       "pos": "noun",
       "reading": "じかん",
       "script": "時間",
@@ -5283,9 +5224,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "east"
-      ],
+      "gloss": ["east"],
       "pos": "noun",
       "reading": "ひがし",
       "script": "東",
@@ -5294,10 +5233,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "every day",
-        "daily"
-      ],
+      "gloss": ["every day", "daily"],
       "pos": "noun",
       "reading": "まいにち",
       "script": "毎日",
@@ -5306,9 +5242,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "water (esp. cool or cold)"
-      ],
+      "gloss": ["water (esp. cool or cold)"],
       "pos": "noun",
       "reading": "みず",
       "script": "水",
@@ -5317,13 +5251,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "hospital",
-        "clinic",
-        "doctor's office",
-        "doctor's surgery",
-        "infirmary"
-      ],
+      "gloss": ["hospital", "clinic", "doctor's office", "doctor's surgery", "infirmary"],
       "pos": "noun",
       "reading": "びょういん",
       "script": "病院",
@@ -5332,10 +5260,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "hundred",
-        "100"
-      ],
+      "gloss": ["hundred", "100"],
       "pos": "noun",
       "reading": "ひゃく",
       "script": "百",
@@ -5344,10 +5269,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "I",
-        "me"
-      ],
+      "gloss": ["I", "me"],
       "pos": "noun",
       "reading": "わたし",
       "script": "私",
@@ -5356,9 +5278,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "airport"
-      ],
+      "gloss": ["airport"],
       "pos": "noun",
       "reading": "くうこう",
       "script": "空港",
@@ -5367,9 +5287,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "police"
-      ],
+      "gloss": ["police"],
       "pos": "noun",
       "reading": "けいさつ",
       "script": "警察",
@@ -5378,11 +5296,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "question",
-        "inquiry",
-        "enquiry"
-      ],
+      "gloss": ["question", "inquiry", "enquiry"],
       "pos": "noun",
       "reading": "しつもん",
       "script": "質問",
@@ -5391,13 +5305,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "road",
-        "path",
-        "street",
-        "lane",
-        "passage"
-      ],
+      "gloss": ["road", "path", "street", "lane", "passage"],
       "pos": "noun",
       "reading": "みち",
       "script": "道",
@@ -5406,10 +5314,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "bank",
-        "banking institution"
-      ],
+      "gloss": ["bank", "banking institution"],
       "pos": "noun",
       "reading": "ぎんこう",
       "script": "銀行",
@@ -5418,10 +5323,7 @@
     },
     {
       "freqRank": 1,
-      "gloss": [
-        "telephone call",
-        "phone call"
-      ],
+      "gloss": ["telephone call", "phone call"],
       "pos": "noun",
       "reading": "でんわ",
       "script": "電話",
@@ -5430,9 +5332,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "two"
-      ],
+      "gloss": ["two"],
       "pos": "noun",
       "reading": "ふたつ",
       "script": "二つ",
@@ -5441,10 +5341,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "exchange",
-        "replacement"
-      ],
+      "gloss": ["exchange", "replacement"],
       "pos": "noun",
       "reading": "こうかん",
       "script": "交換",
@@ -5453,10 +5350,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "today",
-        "this day"
-      ],
+      "gloss": ["today", "this day"],
       "pos": "noun",
       "reading": "きょう",
       "script": "今日",
@@ -5465,9 +5359,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "insurance"
-      ],
+      "gloss": ["insurance"],
       "pos": "noun",
       "reading": "ほけん",
       "script": "保険",
@@ -5476,9 +5368,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "half"
-      ],
+      "gloss": ["half"],
       "pos": "noun",
       "reading": "はんぶん",
       "script": "半分",
@@ -5487,11 +5377,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "danger",
-        "peril",
-        "hazard"
-      ],
+      "gloss": ["danger", "peril", "hazard"],
       "pos": "noun",
       "reading": "きけん",
       "script": "危険",
@@ -5500,9 +5386,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "name"
-      ],
+      "gloss": ["name"],
       "pos": "noun",
       "reading": "なまえ",
       "script": "名前",
@@ -5511,9 +5395,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "earthquake"
-      ],
+      "gloss": ["earthquake"],
       "pos": "noun",
       "reading": "じしん",
       "script": "地震",
@@ -5522,10 +5404,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "outside",
-        "exterior"
-      ],
+      "gloss": ["outside", "exterior"],
       "pos": "noun",
       "reading": "そと",
       "script": "外",
@@ -5534,10 +5413,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "night",
-        "evening"
-      ],
+      "gloss": ["night", "evening"],
       "pos": "noun",
       "reading": "よる",
       "script": "夜",
@@ -5546,9 +5422,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "year"
-      ],
+      "gloss": ["year"],
       "pos": "noun",
       "reading": "とし",
       "script": "年",
@@ -5557,9 +5431,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "Japanese (language)"
-      ],
+      "gloss": ["Japanese (language)"],
       "pos": "noun",
       "reading": "にほんご",
       "script": "日本語",
@@ -5568,11 +5440,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "local train",
-        "normal",
-        "ordinary"
-      ],
+      "gloss": ["local train", "normal", "ordinary"],
       "pos": "noun",
       "reading": "ふつう",
       "script": "普通",
@@ -5581,9 +5449,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "consumption tax (incl. sales tax, VAT, excise duty, etc.)"
-      ],
+      "gloss": ["consumption tax (incl. sales tax, VAT, excise duty, etc.)"],
       "pos": "noun",
       "reading": "しょうひぜい",
       "script": "消費税",
@@ -5592,11 +5458,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "understanding",
-        "comprehension",
-        "appreciation"
-      ],
+      "gloss": ["understanding", "comprehension", "appreciation"],
       "pos": "noun",
       "reading": "りかい",
       "script": "理解",
@@ -5605,10 +5467,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "urgency",
-        "emergency"
-      ],
+      "gloss": ["urgency", "emergency"],
       "pos": "noun",
       "reading": "きんきゅう",
       "script": "緊急",
@@ -5617,9 +5476,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "English (language)"
-      ],
+      "gloss": ["English (language)"],
       "pos": "noun",
       "reading": "えいご",
       "script": "英語",
@@ -5628,9 +5485,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "west"
-      ],
+      "gloss": ["west"],
       "pos": "noun",
       "reading": "にし",
       "script": "西",
@@ -5639,10 +5494,7 @@
     },
     {
       "freqRank": 501,
-      "gloss": [
-        "room",
-        "chamber"
-      ],
+      "gloss": ["room", "chamber"],
       "pos": "noun",
       "reading": "へや",
       "script": "部屋",
@@ -5651,10 +5503,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "soba",
-        "buckwheat noodles"
-      ],
+      "gloss": ["soba", "buckwheat noodles"],
       "pos": "noun",
       "reading": "そば",
       "script": "そば",
@@ -5663,9 +5512,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "three"
-      ],
+      "gloss": ["three"],
       "pos": "noun",
       "reading": "みっつ",
       "script": "三つ",
@@ -5674,11 +5521,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "address (of a home, business, etc.)",
-        "residence",
-        "domicile"
-      ],
+      "gloss": ["address (of a home, business, etc.)", "residence", "domicile"],
       "pos": "noun",
       "reading": "じゅうしょ",
       "script": "住所",
@@ -5687,12 +5530,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "all",
-        "entire",
-        "whole",
-        "altogether"
-      ],
+      "gloss": ["all", "entire", "whole", "altogether"],
       "pos": "noun",
       "reading": "ぜんぶ",
       "script": "全部",
@@ -5701,10 +5539,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "underground",
-        "below the ground"
-      ],
+      "gloss": ["underground", "below the ground"],
       "pos": "noun",
       "reading": "ちか",
       "script": "地下",
@@ -5713,9 +5548,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "embassy"
-      ],
+      "gloss": ["embassy"],
       "pos": "noun",
       "reading": "たいしかん",
       "script": "大使館",
@@ -5724,9 +5557,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "payment"
-      ],
+      "gloss": ["payment"],
       "pos": "noun",
       "reading": "しはらい",
       "script": "支払い",
@@ -5735,10 +5566,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "Shinkansen",
-        "bullet train"
-      ],
+      "gloss": ["Shinkansen", "bullet train"],
       "pos": "noun",
       "reading": "しんかんせん",
       "script": "新幹線",
@@ -5747,10 +5575,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "day",
-        "days"
-      ],
+      "gloss": ["day", "days"],
       "pos": "noun",
       "reading": "ひ",
       "script": "日",
@@ -5759,12 +5584,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "cash",
-        "ready money",
-        "money on hand",
-        "currency"
-      ],
+      "gloss": ["cash", "ready money", "money on hand", "currency"],
       "pos": "noun",
       "reading": "げんきん",
       "script": "現金",
@@ -5773,10 +5593,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "number",
-        "series of digits"
-      ],
+      "gloss": ["number", "series of digits"],
       "pos": "noun",
       "reading": "ばんごう",
       "script": "番号",
@@ -5785,9 +5602,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "blood"
-      ],
+      "gloss": ["blood"],
       "pos": "noun",
       "reading": "ち",
       "script": "血",
@@ -5796,9 +5611,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "vegetable"
-      ],
+      "gloss": ["vegetable"],
       "pos": "noun",
       "reading": "やさい",
       "script": "野菜",
@@ -5807,10 +5620,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "deposit",
-        "bank account"
-      ],
+      "gloss": ["deposit", "bank account"],
       "pos": "noun",
       "reading": "よきん",
       "script": "預金",
@@ -5819,9 +5629,7 @@
     },
     {
       "freqRank": 1001,
-      "gloss": [
-        "fish"
-      ],
+      "gloss": ["fish"],
       "pos": "noun",
       "reading": "さかな",
       "script": "魚",
@@ -5830,9 +5638,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "money"
-      ],
+      "gloss": ["money"],
       "pos": "noun",
       "reading": "おかね",
       "script": "お金",
@@ -5841,10 +5647,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "price",
-        "cost"
-      ],
+      "gloss": ["price", "cost"],
       "pos": "noun",
       "reading": "ねだん",
       "script": "値段",
@@ -5853,9 +5656,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "seat"
-      ],
+      "gloss": ["seat"],
       "pos": "noun",
       "reading": "せき",
       "script": "席",
@@ -5864,10 +5665,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "noon",
-        "midday"
-      ],
+      "gloss": ["noon", "midday"],
       "pos": "noun",
       "reading": "ひる",
       "script": "昼",
@@ -5876,9 +5674,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "day of the week"
-      ],
+      "gloss": ["day of the week"],
       "pos": "noun",
       "reading": "ようび",
       "script": "曜日",
@@ -5887,9 +5683,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "order (for an item)"
-      ],
+      "gloss": ["order (for an item)"],
       "pos": "noun",
       "reading": "ちゅうもん",
       "script": "注文",
@@ -5898,14 +5692,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "medicine",
-        "pharmaceuticals",
-        "(legal) drugs",
-        "pill",
-        "ointment",
-        "salve"
-      ],
+      "gloss": ["medicine", "pharmaceuticals", "(legal) drugs", "pill", "ointment", "salve"],
       "pos": "noun",
       "reading": "くすり",
       "script": "薬",
@@ -5914,11 +5701,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "next (to)",
-        "adjoining",
-        "adjacent"
-      ],
+      "gloss": ["next (to)", "adjoining", "adjacent"],
       "pos": "noun",
       "reading": "となり",
       "script": "隣",
@@ -5927,10 +5710,7 @@
     },
     {
       "freqRank": 1501,
-      "gloss": [
-        "train",
-        "electric train"
-      ],
+      "gloss": ["train", "electric train"],
       "pos": "noun",
       "reading": "でんしゃ",
       "script": "電車",
@@ -5939,10 +5719,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "first floor",
-        "ground floor"
-      ],
+      "gloss": ["first floor", "ground floor"],
       "pos": "noun",
       "reading": "いっかい",
       "script": "一階",
@@ -5951,10 +5728,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "second floor",
-        "upstairs"
-      ],
+      "gloss": ["second floor", "upstairs"],
       "pos": "noun",
       "reading": "にかい",
       "script": "二階",
@@ -5963,9 +5737,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "this week"
-      ],
+      "gloss": ["this week"],
       "pos": "noun",
       "reading": "こんしゅう",
       "script": "今週",
@@ -5974,10 +5746,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "last week",
-        "the week before"
-      ],
+      "gloss": ["last week", "the week before"],
       "pos": "noun",
       "reading": "せんしゅう",
       "script": "先週",
@@ -5986,13 +5755,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "entrance",
-        "entry",
-        "gate",
-        "approach",
-        "mouth"
-      ],
+      "gloss": ["entrance", "entry", "gate", "approach", "mouth"],
       "pos": "noun",
       "reading": "いりぐち",
       "script": "入り口",
@@ -6001,9 +5764,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "yen (currency of Japan)"
-      ],
+      "gloss": ["yen (currency of Japan)"],
       "pos": "noun",
       "reading": "えん",
       "script": "円",
@@ -6012,11 +5773,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "departure",
-        "leaving",
-        "setting off"
-      ],
+      "gloss": ["departure", "leaving", "setting off"],
       "pos": "noun",
       "reading": "しゅっぱつ",
       "script": "出発",
@@ -6025,12 +5782,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "eggs",
-        "egg",
-        "spawn",
-        "roe"
-      ],
+      "gloss": ["eggs", "egg", "spawn", "roe"],
       "pos": "noun",
       "reading": "たまご",
       "script": "卵",
@@ -6039,11 +5791,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "subway",
-        "metro",
-        "underground (railway)"
-      ],
+      "gloss": ["subway", "metro", "underground (railway)"],
       "pos": "noun",
       "reading": "ちかてつ",
       "script": "地下鉄",
@@ -6052,12 +5800,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "map",
-        "atlas",
-        "chart",
-        "plan"
-      ],
+      "gloss": ["map", "atlas", "chart", "plan"],
       "pos": "noun",
       "reading": "ちず",
       "script": "地図",
@@ -6066,9 +5809,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "tomorrow"
-      ],
+      "gloss": ["tomorrow"],
       "pos": "noun",
       "reading": "あした",
       "script": "明日",
@@ -6077,9 +5818,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "bridge"
-      ],
+      "gloss": ["bridge"],
       "pos": "noun",
       "reading": "はし",
       "script": "橋",
@@ -6088,10 +5827,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "fever",
-        "temperature"
-      ],
+      "gloss": ["fever", "temperature"],
       "pos": "noun",
       "reading": "ねつ",
       "script": "熱",
@@ -6100,13 +5836,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "pain",
-        "ache",
-        "soreness",
-        "grief",
-        "distress"
-      ],
+      "gloss": ["pain", "ache", "soreness", "grief", "distress"],
       "pos": "noun",
       "reading": "いたみ",
       "script": "痛み",
@@ -6115,9 +5845,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "meat"
-      ],
+      "gloss": ["meat"],
       "pos": "noun",
       "reading": "にく",
       "script": "肉",
@@ -6126,13 +5854,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "taking refuge",
-        "finding shelter",
-        "evacuation",
-        "escape",
-        "seeking safe haven"
-      ],
+      "gloss": ["taking refuge", "finding shelter", "evacuation", "escape", "seeking safe haven"],
       "pos": "noun",
       "reading": "ひなん",
       "script": "避難",
@@ -6141,11 +5863,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "radio wave",
-        "reception",
-        "signal"
-      ],
+      "gloss": ["radio wave", "reception", "signal"],
       "pos": "noun",
       "reading": "でんぱ",
       "script": "電波",
@@ -6154,12 +5872,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "airplane",
-        "aeroplane",
-        "plane",
-        "aircraft"
-      ],
+      "gloss": ["airplane", "aeroplane", "plane", "aircraft"],
       "pos": "noun",
       "reading": "ひこうき",
       "script": "飛行機",
@@ -6168,10 +5881,7 @@
     },
     {
       "freqRank": 2001,
-      "gloss": [
-        "railway station",
-        "train station"
-      ],
+      "gloss": ["railway station", "train station"],
       "pos": "noun",
       "reading": "えき",
       "script": "駅",
@@ -6180,9 +5890,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "tea (esp. green or barley)"
-      ],
+      "gloss": ["tea (esp. green or barley)"],
       "pos": "noun",
       "reading": "おちゃ",
       "script": "お茶",
@@ -6191,12 +5899,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "reservation",
-        "appointment",
-        "booking",
-        "advance order"
-      ],
+      "gloss": ["reservation", "appointment", "booking", "advance order"],
       "pos": "noun",
       "reading": "よやく",
       "script": "予約",
@@ -6205,11 +5908,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "physical condition",
-        "state of health",
-        "shape"
-      ],
+      "gloss": ["physical condition", "state of health", "shape"],
       "pos": "noun",
       "reading": "たいちょう",
       "script": "体調",
@@ -6218,10 +5917,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "traffic light",
-        "signal"
-      ],
+      "gloss": ["traffic light", "signal"],
       "pos": "noun",
       "reading": "しんごう",
       "script": "信号",
@@ -6230,12 +5926,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "healthy",
-        "well",
-        "fine",
-        "energetic"
-      ],
+      "gloss": ["healthy", "well", "fine", "energetic"],
       "pos": "na-adjective",
       "reading": "げんき",
       "script": "元気",
@@ -6244,10 +5935,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "doctor",
-        "physician"
-      ],
+      "gloss": ["doctor", "physician"],
       "pos": "noun",
       "reading": "いしゃ",
       "script": "医者",
@@ -6275,11 +5963,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "back",
-        "behind",
-        "rear"
-      ],
+      "gloss": ["back", "behind", "rear"],
       "pos": "noun",
       "reading": "うしろ",
       "script": "後ろ",
@@ -6288,9 +5972,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "next week"
-      ],
+      "gloss": ["next week"],
       "pos": "noun",
       "reading": "らいしゅう",
       "script": "来週",
@@ -6299,9 +5981,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "hot spring"
-      ],
+      "gloss": ["hot spring"],
       "pos": "noun",
       "reading": "おんせん",
       "script": "温泉",
@@ -6310,10 +5990,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "corner",
-        "edge"
-      ],
+      "gloss": ["corner", "edge"],
       "pos": "noun",
       "reading": "かど",
       "script": "角",
@@ -6322,9 +5999,7 @@
     },
     {
       "freqRank": 2501,
-      "gloss": [
-        "(passenger) fare"
-      ],
+      "gloss": ["(passenger) fare"],
       "pos": "noun",
       "reading": "うんちん",
       "script": "運賃",
@@ -6333,13 +6008,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "now",
-        "the present time",
-        "just now",
-        "soon",
-        "immediately"
-      ],
+      "gloss": ["now", "the present time", "just now", "soon", "immediately"],
       "pos": "noun",
       "reading": "いま",
       "script": "今",
@@ -6348,9 +6017,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "smoking (tobacco)"
-      ],
+      "gloss": ["smoking (tobacco)"],
       "pos": "noun",
       "reading": "きつえん",
       "script": "喫煙",
@@ -6359,11 +6026,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "big",
-        "large",
-        "great"
-      ],
+      "gloss": ["big", "large", "great"],
       "pos": "i-adjective",
       "reading": "おおきい",
       "script": "大きい",
@@ -6372,10 +6035,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "bento",
-        "Japanese box lunch"
-      ],
+      "gloss": ["bento", "Japanese box lunch"],
       "pos": "noun",
       "reading": "べんとう",
       "script": "弁当",
@@ -6384,11 +6044,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "guidance",
-        "leading (the way)",
-        "showing around"
-      ],
+      "gloss": ["guidance", "leading (the way)", "showing around"],
       "pos": "noun",
       "reading": "あんない",
       "script": "案内",
@@ -6397,11 +6053,7 @@
     },
     {
       "freqRank": 3001,
-      "gloss": [
-        "stairs",
-        "stairway",
-        "staircase"
-      ],
+      "gloss": ["stairs", "stairway", "staircase"],
       "pos": "noun",
       "reading": "かいだん",
       "script": "階段",
@@ -6410,10 +6062,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "exit",
-        "way out"
-      ],
+      "gloss": ["exit", "way out"],
       "pos": "noun",
       "reading": "でぐち",
       "script": "出口",
@@ -6422,9 +6071,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "arrival"
-      ],
+      "gloss": ["arrival"],
       "pos": "noun",
       "reading": "とうちゃく",
       "script": "到着",
@@ -6433,9 +6080,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "to sell"
-      ],
+      "gloss": ["to sell"],
       "pos": "verb",
       "reading": "うる",
       "script": "売る",
@@ -6444,9 +6089,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "breakfast"
-      ],
+      "gloss": ["breakfast"],
       "pos": "noun",
       "reading": "ちょうしょく",
       "script": "朝食",
@@ -6455,10 +6098,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "non-smoking",
-        "no smoking"
-      ],
+      "gloss": ["non-smoking", "no smoking"],
       "pos": "noun",
       "reading": "きんえん",
       "script": "禁煙",
@@ -6467,11 +6107,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "bag",
-        "sack",
-        "pouch"
-      ],
+      "gloss": ["bag", "sack", "pouch"],
       "pos": "noun",
       "reading": "ふくろ",
       "script": "袋",
@@ -6480,11 +6116,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "reply",
-        "answer",
-        "response"
-      ],
+      "gloss": ["reply", "answer", "response"],
       "pos": "noun",
       "reading": "へんじ",
       "script": "返事",
@@ -6493,11 +6125,7 @@
     },
     {
       "freqRank": 3501,
-      "gloss": [
-        "expensive",
-        "high",
-        "tall"
-      ],
+      "gloss": ["expensive", "high", "tall"],
       "pos": "i-adjective",
       "reading": "たかい",
       "script": "高い",
@@ -6506,11 +6134,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "discount",
-        "reduction",
-        "rebate"
-      ],
+      "gloss": ["discount", "reduction", "rebate"],
       "pos": "noun",
       "reading": "わりびき",
       "script": "割引",
@@ -6519,12 +6143,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "cleaning",
-        "sweeping",
-        "dusting",
-        "scrubbing"
-      ],
+      "gloss": ["cleaning", "sweeping", "dusting", "scrubbing"],
       "pos": "noun",
       "reading": "そうじ",
       "script": "掃除",
@@ -6533,10 +6152,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "ryokan",
-        "traditional Japanese inn"
-      ],
+      "gloss": ["ryokan", "traditional Japanese inn"],
       "pos": "noun",
       "reading": "りょかん",
       "script": "旅館",
@@ -6545,9 +6161,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "morning"
-      ],
+      "gloss": ["morning"],
       "pos": "noun",
       "reading": "あさ",
       "script": "朝",
@@ -6556,9 +6170,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "fruit"
-      ],
+      "gloss": ["fruit"],
       "pos": "noun",
       "reading": "くだもの",
       "script": "果物",
@@ -6567,10 +6179,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "washing",
-        "laundry"
-      ],
+      "gloss": ["washing", "laundry"],
       "pos": "noun",
       "reading": "せんたく",
       "script": "洗濯",
@@ -6579,11 +6188,7 @@
     },
     {
       "freqRank": 4001,
-      "gloss": [
-        "luggage",
-        "baggage",
-        "package"
-      ],
+      "gloss": ["luggage", "baggage", "package"],
       "pos": "noun",
       "reading": "にもつ",
       "script": "荷物",
@@ -6607,9 +6212,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "no"
-      ],
+      "gloss": ["no"],
       "pos": "expression",
       "reading": "いいえ",
       "script": "いいえ",
@@ -6618,9 +6221,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "ticket (for travel, admission, etc.)"
-      ],
+      "gloss": ["ticket (for travel, admission, etc.)"],
       "pos": "noun",
       "reading": "きっぷ",
       "script": "切符",
@@ -6629,10 +6230,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "futon",
-        "Japanese bedding consisting of a mattress and a duvet"
-      ],
+      "gloss": ["futon", "Japanese bedding consisting of a mattress and a duvet"],
       "pos": "noun",
       "reading": "ふとん",
       "script": "布団",
@@ -6641,9 +6239,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "ambulance"
-      ],
+      "gloss": ["ambulance"],
       "pos": "noun",
       "reading": "きゅうきゅうしゃ",
       "script": "救急車",
@@ -6652,9 +6248,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "yesterday"
-      ],
+      "gloss": ["yesterday"],
       "pos": "noun",
       "reading": "きのう",
       "script": "昨日",
@@ -6677,10 +6271,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "fire",
-        "conflagration"
-      ],
+      "gloss": ["fire", "conflagration"],
       "pos": "noun",
       "reading": "かじ",
       "script": "火事",
@@ -6689,9 +6280,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "limited express (train for which a limited-express ticket is required)"
-      ],
+      "gloss": ["limited express (train for which a limited-express ticket is required)"],
       "pos": "noun",
       "reading": "とっきゅう",
       "script": "特急",
@@ -6700,13 +6289,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "wallet",
-        "purse",
-        "coin purse",
-        "billfold",
-        "pocketbook"
-      ],
+      "gloss": ["wallet", "purse", "coin purse", "billfold", "pocketbook"],
       "pos": "noun",
       "reading": "さいふ",
       "script": "財布",
@@ -6715,10 +6298,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "to buy",
-        "to purchase"
-      ],
+      "gloss": ["to buy", "to purchase"],
       "pos": "verb",
       "reading": "かう",
       "script": "買う",
@@ -6727,10 +6307,7 @@
     },
     {
       "freqRank": 4501,
-      "gloss": [
-        "to get off (a train, bus)",
-        "to descend"
-      ],
+      "gloss": ["to get off (a train, bus)", "to descend"],
       "pos": "verb",
       "reading": "おりる",
       "script": "降りる",
@@ -6739,10 +6316,7 @@
     },
     {
       "freqRank": 5001,
-      "gloss": [
-        "crossing",
-        "intersection"
-      ],
+      "gloss": ["crossing", "intersection"],
       "pos": "noun",
       "reading": "こうさてん",
       "script": "交差点",
@@ -6751,10 +6325,7 @@
     },
     {
       "freqRank": 5501,
-      "gloss": [
-        "west entrance",
-        "west exit"
-      ],
+      "gloss": ["west entrance", "west exit"],
       "pos": "noun",
       "reading": "にしぐち",
       "script": "西口",
@@ -6763,9 +6334,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "examination of tickets"
-      ],
+      "gloss": ["examination of tickets"],
       "pos": "noun",
       "reading": "かいさつ",
       "script": "改札",
@@ -6774,10 +6343,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "to stop (moving)",
-        "to come to a stop"
-      ],
+      "gloss": ["to stop (moving)", "to come to a stop"],
       "pos": "verb",
       "reading": "とまる",
       "script": "止まる",
@@ -6786,9 +6352,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "blanket"
-      ],
+      "gloss": ["blanket"],
       "pos": "noun",
       "reading": "もうふ",
       "script": "毛布",
@@ -6797,10 +6361,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "theft",
-        "robbery"
-      ],
+      "gloss": ["theft", "robbery"],
       "pos": "noun",
       "reading": "とうなん",
       "script": "盗難",
@@ -6809,9 +6370,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "black tea"
-      ],
+      "gloss": ["black tea"],
       "pos": "noun",
       "reading": "こうちゃ",
       "script": "紅茶",
@@ -6820,11 +6379,7 @@
     },
     {
       "freqRank": 6001,
-      "gloss": [
-        "medical examination",
-        "checkup",
-        "consultation"
-      ],
+      "gloss": ["medical examination", "checkup", "consultation"],
       "pos": "noun",
       "reading": "しんさつ",
       "script": "診察",
@@ -6833,9 +6388,7 @@
     },
     {
       "freqRank": 6501,
-      "gloss": [
-        "hot (to the touch)"
-      ],
+      "gloss": ["hot (to the touch)"],
       "pos": "i-adjective",
       "reading": "あつい",
       "script": "熱い",
@@ -6844,11 +6397,7 @@
     },
     {
       "freqRank": 7001,
-      "gloss": [
-        "thief",
-        "burglar",
-        "robber"
-      ],
+      "gloss": ["thief", "burglar", "robber"],
       "pos": "noun",
       "reading": "どろぼう",
       "script": "泥棒",
@@ -6857,9 +6406,7 @@
     },
     {
       "freqRank": 7001,
-      "gloss": [
-        "formal receipt (of payment; oft. hand-written)"
-      ],
+      "gloss": ["formal receipt (of payment; oft. hand-written)"],
       "pos": "noun",
       "reading": "りょうしゅうしょ",
       "script": "領収書",
@@ -6868,9 +6415,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "charging (electrically)"
-      ],
+      "gloss": ["charging (electrically)"],
       "pos": "noun",
       "reading": "じゅうでん",
       "script": "充電",
@@ -6879,10 +6424,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "tax exemption",
-        "duty exemption"
-      ],
+      "gloss": ["tax exemption", "duty exemption"],
       "pos": "noun",
       "reading": "めんぜい",
       "script": "免税",
@@ -6891,10 +6433,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "izakaya",
-        "tavern, bar, etc. that also serves various dishes and snacks"
-      ],
+      "gloss": ["izakaya", "tavern, bar, etc. that also serves various dishes and snacks"],
       "pos": "noun",
       "reading": "いざかや",
       "script": "居酒屋",
@@ -6903,11 +6442,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "early",
-        "fast",
-        "quick"
-      ],
+      "gloss": ["early", "fast", "quick"],
       "pos": "i-adjective",
       "reading": "はやい",
       "script": "早い",
@@ -6916,10 +6451,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "painful",
-        "sore"
-      ],
+      "gloss": ["painful", "sore"],
       "pos": "i-adjective",
       "reading": "いたい",
       "script": "痛い",
@@ -6928,11 +6460,7 @@
     },
     {
       "freqRank": 7501,
-      "gloss": [
-        "pharmacy",
-        "drugstore",
-        "chemist's (shop)"
-      ],
+      "gloss": ["pharmacy", "drugstore", "chemist's (shop)"],
       "pos": "noun",
       "reading": "やっきょく",
       "script": "薬局",
@@ -6941,11 +6469,7 @@
     },
     {
       "freqRank": 8001,
-      "gloss": [
-        "nausea",
-        "feeling like throwing up",
-        "feeling sick"
-      ],
+      "gloss": ["nausea", "feeling like throwing up", "feeling sick"],
       "pos": "noun",
       "reading": "はきけ",
       "script": "吐き気",
@@ -6954,10 +6478,7 @@
     },
     {
       "freqRank": 8001,
-      "gloss": [
-        "yukata",
-        "light cotton kimono worn in the summer or used as a bathrobe"
-      ],
+      "gloss": ["yukata", "light cotton kimono worn in the summer or used as a bathrobe"],
       "pos": "noun",
       "reading": "ゆかた",
       "script": "浴衣",
@@ -6966,10 +6487,7 @@
     },
     {
       "freqRank": 8001,
-      "gloss": [
-        "delay",
-        "latency"
-      ],
+      "gloss": ["delay", "latency"],
       "pos": "noun",
       "reading": "ちえん",
       "script": "遅延",
@@ -6978,11 +6496,7 @@
     },
     {
       "freqRank": 8501,
-      "gloss": [
-        "police box",
-        "koban",
-        "small neighborhood police station"
-      ],
+      "gloss": ["police box", "koban", "small neighborhood police station"],
       "pos": "noun",
       "reading": "こうばん",
       "script": "交番",
@@ -6991,11 +6505,7 @@
     },
     {
       "freqRank": 8501,
-      "gloss": [
-        "first departure (of the day)",
-        "first train",
-        "first bus"
-      ],
+      "gloss": ["first departure (of the day)", "first train", "first bus"],
       "pos": "noun",
       "reading": "しはつ",
       "script": "始発",
@@ -7004,10 +6514,7 @@
     },
     {
       "freqRank": 8501,
-      "gloss": [
-        "east entrance",
-        "east exit"
-      ],
+      "gloss": ["east entrance", "east exit"],
       "pos": "noun",
       "reading": "ひがしぐち",
       "script": "東口",
@@ -7016,10 +6523,7 @@
     },
     {
       "freqRank": 8501,
-      "gloss": [
-        "late",
-        "slow"
-      ],
+      "gloss": ["late", "slow"],
       "pos": "i-adjective",
       "reading": "おそい",
       "script": "遅い",
@@ -7028,9 +6532,7 @@
     },
     {
       "freqRank": 8501,
-      "gloss": [
-        "key"
-      ],
+      "gloss": ["key"],
       "pos": "noun",
       "reading": "かぎ",
       "script": "鍵",
@@ -7039,10 +6541,7 @@
     },
     {
       "freqRank": 9001,
-      "gloss": [
-        "change",
-        "money exchange"
-      ],
+      "gloss": ["change", "money exchange"],
       "pos": "noun",
       "reading": "りょうがえ",
       "script": "両替",
@@ -7051,10 +6550,7 @@
     },
     {
       "freqRank": 9001,
-      "gloss": [
-        "commuter pass",
-        "season ticket"
-      ],
+      "gloss": ["commuter pass", "season ticket"],
       "pos": "noun",
       "reading": "ていきけん",
       "script": "定期券",
@@ -7063,12 +6559,7 @@
     },
     {
       "freqRank": 9001,
-      "gloss": [
-        "sweet-tasting",
-        "sweet",
-        "sugary",
-        "sugared"
-      ],
+      "gloss": ["sweet-tasting", "sweet", "sugary", "sugared"],
       "pos": "i-adjective",
       "reading": "あまい",
       "script": "甘い",
@@ -7077,9 +6568,7 @@
     },
     {
       "freqRank": 9001,
-      "gloss": [
-        "chopsticks"
-      ],
+      "gloss": ["chopsticks"],
       "pos": "noun",
       "reading": "はし",
       "script": "箸",
@@ -7088,11 +6577,7 @@
     },
     {
       "freqRank": 9501,
-      "gloss": [
-        "transfer (trains, buses, etc.)",
-        "change",
-        "connection"
-      ],
+      "gloss": ["transfer (trains, buses, etc.)", "change", "connection"],
       "pos": "noun",
       "reading": "のりかえ",
       "script": "乗り換え",
@@ -7101,9 +6586,7 @@
     },
     {
       "freqRank": 9501,
-      "gloss": [
-        "express train"
-      ],
+      "gloss": ["express train"],
       "pos": "noun",
       "reading": "きゅうこう",
       "script": "急行",
@@ -7127,10 +6610,7 @@
     },
     {
       "freqRank": 10001,
-      "gloss": [
-        "south entrance",
-        "south exit"
-      ],
+      "gloss": ["south entrance", "south exit"],
       "pos": "noun",
       "reading": "みなみぐち",
       "script": "南口",
@@ -7154,10 +6634,7 @@
     },
     {
       "freqRank": 11001,
-      "gloss": [
-        "(staying) one night",
-        "overnight stay"
-      ],
+      "gloss": ["(staying) one night", "overnight stay"],
       "pos": "noun",
       "reading": "いっぱく",
       "script": "一泊",
@@ -7166,10 +6643,7 @@
     },
     {
       "freqRank": 11001,
-      "gloss": [
-        "north entrance",
-        "north exit"
-      ],
+      "gloss": ["north entrance", "north exit"],
       "pos": "noun",
       "reading": "きたぐち",
       "script": "北口",
@@ -7178,10 +6652,7 @@
     },
     {
       "freqRank": 11001,
-      "gloss": [
-        "pillow",
-        "bolster"
-      ],
+      "gloss": ["pillow", "bolster"],
       "pos": "noun",
       "reading": "まくら",
       "script": "枕",
@@ -7190,12 +6661,7 @@
     },
     {
       "freqRank": 11001,
-      "gloss": [
-        "bath",
-        "bathing",
-        "bathtub",
-        "bathroom"
-      ],
+      "gloss": ["bath", "bathing", "bathtub", "bathroom"],
       "pos": "noun",
       "reading": "ふろ",
       "script": "風呂",
@@ -7204,11 +6670,7 @@
     },
     {
       "freqRank": 11501,
-      "gloss": [
-        "small",
-        "little",
-        "tiny"
-      ],
+      "gloss": ["small", "little", "tiny"],
       "pos": "i-adjective",
       "reading": "ちいさい",
       "script": "小さい",
@@ -7217,10 +6679,7 @@
     },
     {
       "freqRank": 11501,
-      "gloss": [
-        "dental brushing",
-        "brushing one's teeth"
-      ],
+      "gloss": ["dental brushing", "brushing one's teeth"],
       "pos": "noun",
       "reading": "はみがき",
       "script": "歯磨き",
@@ -7229,10 +6688,7 @@
     },
     {
       "freqRank": 11501,
-      "gloss": [
-        "spicy",
-        "hot"
-      ],
+      "gloss": ["spicy", "hot"],
       "pos": "i-adjective",
       "reading": "からい",
       "script": "辛い",
@@ -7241,11 +6697,7 @@
     },
     {
       "freqRank": 11501,
-      "gloss": [
-        "to advance (spatially)",
-        "to go forward",
-        "to move forward"
-      ],
+      "gloss": ["to advance (spatially)", "to go forward", "to move forward"],
       "pos": "verb",
       "reading": "すすむ",
       "script": "進む",
@@ -7254,9 +6706,7 @@
     },
     {
       "freqRank": 12001,
-      "gloss": [
-        "Japan"
-      ],
+      "gloss": ["Japan"],
       "pos": "noun",
       "reading": "にほん",
       "script": "日本",
@@ -7265,11 +6715,7 @@
     },
     {
       "freqRank": 12001,
-      "gloss": [
-        "to lose one's way",
-        "to get lost",
-        "to go astray"
-      ],
+      "gloss": ["to lose one's way", "to get lost", "to go astray"],
       "pos": "verb",
       "reading": "まよう",
       "script": "迷う",
@@ -7278,9 +6724,7 @@
     },
     {
       "freqRank": 12001,
-      "gloss": [
-        "to eat"
-      ],
+      "gloss": ["to eat"],
       "pos": "verb",
       "reading": "たべる",
       "script": "食べる",
@@ -7289,12 +6733,7 @@
     },
     {
       "freqRank": 13501,
-      "gloss": [
-        "that way",
-        "that direction",
-        "over there",
-        "yonder"
-      ],
+      "gloss": ["that way", "that direction", "over there", "yonder"],
       "pos": "noun",
       "reading": "あちら",
       "script": "あちら",
@@ -7303,12 +6742,7 @@
     },
     {
       "freqRank": 13501,
-      "gloss": [
-        "cold (to the touch)",
-        "chilly",
-        "icy",
-        "freezing"
-      ],
+      "gloss": ["cold (to the touch)", "chilly", "icy", "freezing"],
       "pos": "i-adjective",
       "reading": "つめたい",
       "script": "冷たい",
@@ -7317,10 +6751,7 @@
     },
     {
       "freqRank": 13501,
-      "gloss": [
-        "timetable",
-        "schedule"
-      ],
+      "gloss": ["timetable", "schedule"],
       "pos": "noun",
       "reading": "じこくひょう",
       "script": "時刻表",
@@ -7329,11 +6760,7 @@
     },
     {
       "freqRank": 13501,
-      "gloss": [
-        "to turn",
-        "to bend",
-        "to curve"
-      ],
+      "gloss": ["to turn", "to bend", "to curve"],
       "pos": "verb",
       "reading": "まがる",
       "script": "曲がる",
@@ -7342,11 +6769,7 @@
     },
     {
       "freqRank": 14001,
-      "gloss": [
-        "when",
-        "at what time",
-        "how soon"
-      ],
+      "gloss": ["when", "at what time", "how soon"],
       "pos": "noun",
       "reading": "いつ",
       "script": "いつ",
@@ -7355,11 +6778,7 @@
     },
     {
       "freqRank": 14001,
-      "gloss": [
-        "small change",
-        "pocket change",
-        "coins"
-      ],
+      "gloss": ["small change", "pocket change", "coins"],
       "pos": "noun",
       "reading": "こぜに",
       "script": "小銭",
@@ -7368,9 +6787,7 @@
     },
     {
       "freqRank": 14001,
-      "gloss": [
-        "to stay at (e.g. hotel)"
-      ],
+      "gloss": ["to stay at (e.g. hotel)"],
       "pos": "verb",
       "reading": "とまる",
       "script": "泊まる",
@@ -7379,9 +6796,7 @@
     },
     {
       "freqRank": 14001,
-      "gloss": [
-        "last train (of the day)"
-      ],
+      "gloss": ["last train (of the day)"],
       "pos": "noun",
       "reading": "しゅうでん",
       "script": "終電",
@@ -7390,10 +6805,7 @@
     },
     {
       "freqRank": 14001,
-      "gloss": [
-        "returned goods",
-        "returning purchased goods"
-      ],
+      "gloss": ["returned goods", "returning purchased goods"],
       "pos": "noun",
       "reading": "へんぴん",
       "script": "返品",
@@ -7402,9 +6814,7 @@
     },
     {
       "freqRank": 15501,
-      "gloss": [
-        "throat"
-      ],
+      "gloss": ["throat"],
       "pos": "noun",
       "reading": "のど",
       "script": "のど",
@@ -7413,9 +6823,7 @@
     },
     {
       "freqRank": 15501,
-      "gloss": [
-        "soap"
-      ],
+      "gloss": ["soap"],
       "pos": "noun",
       "reading": "せっけん",
       "script": "石鹸",
@@ -7424,10 +6832,7 @@
     },
     {
       "freqRank": 16001,
-      "gloss": [
-        "one",
-        "1"
-      ],
+      "gloss": ["one", "1"],
       "pos": "noun",
       "reading": "いち",
       "script": "一",
@@ -7453,9 +6858,7 @@
     },
     {
       "freqRank": 16001,
-      "gloss": [
-        "second (unit of time)"
-      ],
+      "gloss": ["second (unit of time)"],
       "pos": "noun",
       "reading": "びょう",
       "script": "秒",
@@ -7464,13 +6867,7 @@
     },
     {
       "freqRank": 16501,
-      "gloss": [
-        "far",
-        "distant",
-        "far away",
-        "a long way off",
-        "in the distance"
-      ],
+      "gloss": ["far", "distant", "far away", "a long way off", "in the distance"],
       "pos": "i-adjective",
       "reading": "とおい",
       "script": "遠い",
@@ -7491,11 +6888,7 @@
     },
     {
       "freqRank": 17001,
-      "gloss": [
-        "to drink",
-        "to swallow",
-        "to take (medicine)"
-      ],
+      "gloss": ["to drink", "to swallow", "to take (medicine)"],
       "pos": "verb",
       "reading": "のむ",
       "script": "飲む",
@@ -7504,9 +6897,7 @@
     },
     {
       "freqRank": 18001,
-      "gloss": [
-        "how much"
-      ],
+      "gloss": ["how much"],
       "pos": "noun",
       "reading": "いくら",
       "script": "いくら",
@@ -7515,9 +6906,7 @@
     },
     {
       "freqRank": 18001,
-      "gloss": [
-        "(clinical) thermometer"
-      ],
+      "gloss": ["(clinical) thermometer"],
       "pos": "noun",
       "reading": "たいおんけい",
       "script": "体温計",
@@ -7526,9 +6915,7 @@
     },
     {
       "freqRank": 18001,
-      "gloss": [
-        "emergency exit"
-      ],
+      "gloss": ["emergency exit"],
       "pos": "noun",
       "reading": "ひじょうぐち",
       "script": "非常口",
@@ -7537,9 +6924,7 @@
     },
     {
       "freqRank": 19001,
-      "gloss": [
-        "prescription"
-      ],
+      "gloss": ["prescription"],
       "pos": "noun",
       "reading": "しょほうせん",
       "script": "処方箋",
@@ -7548,11 +6933,7 @@
     },
     {
       "freqRank": 19501,
-      "gloss": [
-        "cough",
-        "coughing",
-        "tussis"
-      ],
+      "gloss": ["cough", "coughing", "tussis"],
       "pos": "noun",
       "reading": "せき",
       "script": "咳",
@@ -7561,10 +6942,7 @@
     },
     {
       "freqRank": 19501,
-      "gloss": [
-        "lost property",
-        "something dropped and left behind"
-      ],
+      "gloss": ["lost property", "something dropped and left behind"],
       "pos": "noun",
       "reading": "おとしもの",
       "script": "落し物",
@@ -7573,9 +6951,7 @@
     },
     {
       "freqRank": 21501,
-      "gloss": [
-        "to turn back (e.g. half-way)"
-      ],
+      "gloss": ["to turn back (e.g. half-way)"],
       "pos": "verb",
       "reading": "もどる",
       "script": "戻る",
@@ -7584,9 +6960,7 @@
     },
     {
       "freqRank": 23001,
-      "gloss": [
-        "cooked rice"
-      ],
+      "gloss": ["cooked rice"],
       "pos": "noun",
       "reading": "ごはん",
       "script": "ご飯",
@@ -7595,10 +6969,7 @@
     },
     {
       "freqRank": 23001,
-      "gloss": [
-        "where",
-        "what place"
-      ],
+      "gloss": ["where", "what place"],
       "pos": "noun",
       "reading": "どこ",
       "script": "どこ",
@@ -7607,10 +6978,7 @@
     },
     {
       "freqRank": 23001,
-      "gloss": [
-        "cheap",
-        "inexpensive"
-      ],
+      "gloss": ["cheap", "inexpensive"],
       "pos": "i-adjective",
       "reading": "やすい",
       "script": "安い",
@@ -7619,13 +6987,7 @@
     },
     {
       "freqRank": 50024,
-      "gloss": [
-        "there",
-        "over there",
-        "that place",
-        "yonder",
-        "you-know-where"
-      ],
+      "gloss": ["there", "over there", "that place", "yonder", "you-know-where"],
       "pos": "noun",
       "reading": "あそこ",
       "script": "あそこ",
@@ -7634,9 +6996,7 @@
     },
     {
       "freqRank": 50135,
-      "gloss": [
-        "please"
-      ],
+      "gloss": ["please"],
       "pos": "expression",
       "reading": "おねがいします",
       "script": "お願いします",
@@ -7645,9 +7005,7 @@
     },
     {
       "freqRank": 50141,
-      "gloss": [
-        "good night"
-      ],
+      "gloss": ["good night"],
       "pos": "expression",
       "reading": "おやすみなさい",
       "script": "おやすみなさい",
@@ -7656,12 +7014,7 @@
     },
     {
       "freqRank": 50178,
-      "gloss": [
-        "recommendation",
-        "advice",
-        "suggestion",
-        "encouragement"
-      ],
+      "gloss": ["recommendation", "advice", "suggestion", "encouragement"],
       "pos": "noun",
       "reading": "おすすめ",
       "script": "おすすめ",
@@ -7670,9 +7023,7 @@
     },
     {
       "freqRank": 50197,
-      "gloss": [
-        "good morning"
-      ],
+      "gloss": ["good morning"],
       "pos": "expression",
       "reading": "おはようございます",
       "script": "おはようございます",
@@ -7681,9 +7032,7 @@
     },
     {
       "freqRank": 50211,
-      "gloss": [
-        "local specialty or souvenir bought as a gift while traveling (travelling)"
-      ],
+      "gloss": ["local specialty or souvenir bought as a gift while traveling (travelling)"],
       "pos": "noun",
       "reading": "おみやげ",
       "script": "お土産",
@@ -7692,11 +7041,7 @@
     },
     {
       "freqRank": 50220,
-      "gloss": [
-        "belly",
-        "abdomen",
-        "stomach"
-      ],
+      "gloss": ["belly", "abdomen", "stomach"],
       "pos": "noun",
       "reading": "おなか",
       "script": "お腹",
@@ -7705,10 +7050,7 @@
     },
     {
       "freqRank": 50382,
-      "gloss": [
-        "this way",
-        "this direction"
-      ],
+      "gloss": ["this way", "this direction"],
       "pos": "noun",
       "reading": "こちら",
       "script": "こちら",
@@ -7717,9 +7059,7 @@
     },
     {
       "freqRank": 50572,
-      "gloss": [
-        "there (place relatively near listener)"
-      ],
+      "gloss": ["there (place relatively near listener)"],
       "pos": "noun",
       "reading": "そこ",
       "script": "そこ",
@@ -7728,10 +7068,7 @@
     },
     {
       "freqRank": 50582,
-      "gloss": [
-        "that way",
-        "that direction"
-      ],
+      "gloss": ["that way", "that direction"],
       "pos": "noun",
       "reading": "そちら",
       "script": "そちら",
@@ -7740,12 +7077,7 @@
     },
     {
       "freqRank": 50779,
-      "gloss": [
-        "you're welcome",
-        "don't mention it",
-        "not at all",
-        "my pleasure"
-      ],
+      "gloss": ["you're welcome", "don't mention it", "not at all", "my pleasure"],
       "pos": "expression",
       "reading": "どういたしまして",
       "script": "どういたしまして",
@@ -7754,10 +7086,7 @@
     },
     {
       "freqRank": 50871,
-      "gloss": [
-        "yes",
-        "that is correct"
-      ],
+      "gloss": ["yes", "that is correct"],
       "pos": "expression",
       "reading": "はい",
       "script": "はい",
@@ -7766,9 +7095,7 @@
     },
     {
       "freqRank": 51097,
-      "gloss": [
-        "hello (e.g. on phone)"
-      ],
+      "gloss": ["hello (e.g. on phone)"],
       "pos": "expression",
       "reading": "もしもし",
       "script": "もしもし",
@@ -7777,9 +7104,7 @@
     },
     {
       "freqRank": 51729,
-      "gloss": [
-        "allergy"
-      ],
+      "gloss": ["allergy"],
       "pos": "noun",
       "reading": "アレルギー",
       "script": "アレルギー",
@@ -7788,11 +7113,7 @@
     },
     {
       "freqRank": 52350,
-      "gloss": [
-        "air conditioner",
-        "air conditioning",
-        "aircon"
-      ],
+      "gloss": ["air conditioner", "air conditioning", "aircon"],
       "pos": "noun",
       "reading": "エアコン",
       "script": "エアコン",
@@ -7801,10 +7122,7 @@
     },
     {
       "freqRank": 52658,
-      "gloss": [
-        "elevator",
-        "lift"
-      ],
+      "gloss": ["elevator", "lift"],
       "pos": "noun",
       "reading": "エレベーター",
       "script": "エレベーター",
@@ -7813,10 +7131,7 @@
     },
     {
       "freqRank": 53178,
-      "gloss": [
-        "card",
-        "payment card"
-      ],
+      "gloss": ["card", "payment card"],
       "pos": "noun",
       "reading": "カード",
       "script": "カード",
@@ -7825,11 +7140,7 @@
     },
     {
       "freqRank": 53325,
-      "gloss": [
-        "café",
-        "cafe",
-        "coffeehouse"
-      ],
+      "gloss": ["café", "cafe", "coffeehouse"],
       "pos": "noun",
       "reading": "カフェ",
       "script": "カフェ",
@@ -7838,9 +7149,7 @@
     },
     {
       "freqRank": 53976,
-      "gloss": [
-        "credit card"
-      ],
+      "gloss": ["credit card"],
       "pos": "noun",
       "reading": "クレジットカード",
       "script": "クレジットカード",
@@ -7849,9 +7158,7 @@
     },
     {
       "freqRank": 54323,
-      "gloss": [
-        "coffee"
-      ],
+      "gloss": ["coffee"],
       "pos": "noun",
       "reading": "コーヒー",
       "script": "コーヒー",
@@ -7860,11 +7167,7 @@
     },
     {
       "freqRank": 54614,
-      "gloss": [
-        "(electrical) outlet",
-        "(wall) socket",
-        "power point"
-      ],
+      "gloss": ["(electrical) outlet", "(wall) socket", "power point"],
       "pos": "noun",
       "reading": "コンセント",
       "script": "コンセント",
@@ -7873,9 +7176,7 @@
     },
     {
       "freqRank": 54694,
-      "gloss": [
-        "convenience store"
-      ],
+      "gloss": ["convenience store"],
       "pos": "noun",
       "reading": "コンビニ",
       "script": "コンビニ",
@@ -7884,9 +7185,7 @@
     },
     {
       "freqRank": 54916,
-      "gloss": [
-        "size"
-      ],
+      "gloss": ["size"],
       "pos": "noun",
       "reading": "サイズ",
       "script": "サイズ",
@@ -7895,9 +7194,7 @@
     },
     {
       "freqRank": 55465,
-      "gloss": [
-        "shower"
-      ],
+      "gloss": ["shower"],
       "pos": "noun",
       "reading": "シャワー",
       "script": "シャワー",
@@ -7906,9 +7203,7 @@
     },
     {
       "freqRank": 55474,
-      "gloss": [
-        "shampoo (for washing hair)"
-      ],
+      "gloss": ["shampoo (for washing hair)"],
       "pos": "noun",
       "reading": "シャンプー",
       "script": "シャンプー",
@@ -7917,9 +7212,7 @@
     },
     {
       "freqRank": 55829,
-      "gloss": [
-        "juice"
-      ],
+      "gloss": ["juice"],
       "pos": "noun",
       "reading": "ジュース",
       "script": "ジュース",
@@ -7928,9 +7221,7 @@
     },
     {
       "freqRank": 55895,
-      "gloss": [
-        "suitcase"
-      ],
+      "gloss": ["suitcase"],
       "pos": "noun",
       "reading": "スーツケース",
       "script": "スーツケース",
@@ -7939,9 +7230,7 @@
     },
     {
       "freqRank": 55896,
-      "gloss": [
-        "supermarket"
-      ],
+      "gloss": ["supermarket"],
       "pos": "noun",
       "reading": "スーパー",
       "script": "スーパー",
@@ -7950,9 +7239,7 @@
     },
     {
       "freqRank": 56432,
-      "gloss": [
-        "spoon"
-      ],
+      "gloss": ["spoon"],
       "pos": "noun",
       "reading": "スプーン",
       "script": "スプーン",
@@ -7961,9 +7248,7 @@
     },
     {
       "freqRank": 56595,
-      "gloss": [
-        "sale"
-      ],
+      "gloss": ["sale"],
       "pos": "noun",
       "reading": "セール",
       "script": "セール",
@@ -7972,9 +7257,7 @@
     },
     {
       "freqRank": 56748,
-      "gloss": [
-        "towel"
-      ],
+      "gloss": ["towel"],
       "pos": "noun",
       "reading": "タオル",
       "script": "タオル",
@@ -7983,9 +7266,7 @@
     },
     {
       "freqRank": 56750,
-      "gloss": [
-        "taxi"
-      ],
+      "gloss": ["taxi"],
       "pos": "noun",
       "reading": "タクシー",
       "script": "タクシー",
@@ -7994,10 +7275,7 @@
     },
     {
       "freqRank": 56866,
-      "gloss": [
-        "checking out (of a hotel)",
-        "check-out"
-      ],
+      "gloss": ["checking out (of a hotel)", "check-out"],
       "pos": "noun",
       "reading": "チェックアウト",
       "script": "チェックアウト",
@@ -8006,9 +7284,7 @@
     },
     {
       "freqRank": 56867,
-      "gloss": [
-        "check-in"
-      ],
+      "gloss": ["check-in"],
       "pos": "noun",
       "reading": "チェックイン",
       "script": "チェックイン",
@@ -8017,10 +7293,7 @@
     },
     {
       "freqRank": 57113,
-      "gloss": [
-        "television",
-        "TV"
-      ],
+      "gloss": ["television", "TV"],
       "pos": "noun",
       "reading": "テレビ",
       "script": "テレビ",
@@ -8029,9 +7302,7 @@
     },
     {
       "freqRank": 57380,
-      "gloss": [
-        "department store"
-      ],
+      "gloss": ["department store"],
       "pos": "noun",
       "reading": "デパート",
       "script": "デパート",
@@ -8040,12 +7311,7 @@
     },
     {
       "freqRank": 57490,
-      "gloss": [
-        "toilet",
-        "restroom",
-        "bathroom",
-        "lavatory"
-      ],
+      "gloss": ["toilet", "restroom", "bathroom", "lavatory"],
       "pos": "noun",
       "reading": "トイレ",
       "script": "トイレ",
@@ -8054,9 +7320,7 @@
     },
     {
       "freqRank": 58695,
-      "gloss": [
-        "bus"
-      ],
+      "gloss": ["bus"],
       "pos": "noun",
       "reading": "バス",
       "script": "バス",
@@ -8065,9 +7329,7 @@
     },
     {
       "freqRank": 58981,
-      "gloss": [
-        "passport"
-      ],
+      "gloss": ["passport"],
       "pos": "noun",
       "reading": "パスポート",
       "script": "パスポート",
@@ -8076,9 +7338,7 @@
     },
     {
       "freqRank": 58982,
-      "gloss": [
-        "password"
-      ],
+      "gloss": ["password"],
       "pos": "noun",
       "reading": "パスワード",
       "script": "パスワード",
@@ -8087,10 +7347,7 @@
     },
     {
       "freqRank": 59129,
-      "gloss": [
-        "bread",
-        "(sweet) pastry"
-      ],
+      "gloss": ["bread", "(sweet) pastry"],
       "pos": "noun",
       "reading": "パン",
       "script": "パン",
@@ -8099,9 +7356,7 @@
     },
     {
       "freqRank": 59762,
-      "gloss": [
-        "fork"
-      ],
+      "gloss": ["fork"],
       "pos": "noun",
       "reading": "フォーク",
       "script": "フォーク",
@@ -8110,10 +7365,7 @@
     },
     {
       "freqRank": 60026,
-      "gloss": [
-        "front desk",
-        "reception"
-      ],
+      "gloss": ["front desk", "reception"],
       "pos": "noun",
       "reading": "フロント",
       "script": "フロント",
@@ -8122,9 +7374,7 @@
     },
     {
       "freqRank": 60619,
-      "gloss": [
-        "bed"
-      ],
+      "gloss": ["bed"],
       "pos": "noun",
       "reading": "ベッド",
       "script": "ベッド",
@@ -8133,9 +7383,7 @@
     },
     {
       "freqRank": 60805,
-      "gloss": [
-        "platform"
-      ],
+      "gloss": ["platform"],
       "pos": "noun",
       "reading": "ホーム",
       "script": "ホーム",
@@ -8144,9 +7392,7 @@
     },
     {
       "freqRank": 60892,
-      "gloss": [
-        "hotel"
-      ],
+      "gloss": ["hotel"],
       "pos": "noun",
       "reading": "ホテル",
       "script": "ホテル",
@@ -8155,9 +7401,7 @@
     },
     {
       "freqRank": 61364,
-      "gloss": [
-        "(face) mask"
-      ],
+      "gloss": ["(face) mask"],
       "pos": "noun",
       "reading": "マスク",
       "script": "マスク",
@@ -8166,9 +7410,7 @@
     },
     {
       "freqRank": 61873,
-      "gloss": [
-        "menu"
-      ],
+      "gloss": ["menu"],
       "pos": "noun",
       "reading": "メニュー",
       "script": "メニュー",
@@ -8177,10 +7419,7 @@
     },
     {
       "freqRank": 62197,
-      "gloss": [
-        "ramen",
-        "Chinese-style noodles"
-      ],
+      "gloss": ["ramen", "Chinese-style noodles"],
       "pos": "noun",
       "reading": "ラーメン",
       "script": "ラーメン",
@@ -8189,10 +7428,7 @@
     },
     {
       "freqRank": 62842,
-      "gloss": [
-        "receipt",
-        "cash-register slip"
-      ],
+      "gloss": ["receipt", "cash-register slip"],
       "pos": "noun",
       "reading": "レシート",
       "script": "レシート",
@@ -8201,9 +7437,7 @@
     },
     {
       "freqRank": 62848,
-      "gloss": [
-        "(cash) register"
-      ],
+      "gloss": ["(cash) register"],
       "pos": "noun",
       "reading": "レジ",
       "script": "レジ",
@@ -8212,9 +7446,7 @@
     },
     {
       "freqRank": 62864,
-      "gloss": [
-        "restaurant (esp. Western-style)"
-      ],
+      "gloss": ["restaurant (esp. Western-style)"],
       "pos": "noun",
       "reading": "レストラン",
       "script": "レストラン",
@@ -8223,10 +7455,7 @@
     },
     {
       "freqRank": 63082,
-      "gloss": [
-        "lobby",
-        "lounge"
-      ],
+      "gloss": ["lobby", "lounge"],
       "pos": "noun",
       "reading": "ロビー",
       "script": "ロビー",
@@ -8235,11 +7464,7 @@
     },
     {
       "freqRank": 64578,
-      "gloss": [
-        "a little",
-        "a bit",
-        "slightly"
-      ],
+      "gloss": ["a little", "a bit", "slightly"],
       "pos": "expression",
       "reading": "ちょっと",
       "script": "ちょっと",
@@ -8248,11 +7473,7 @@
     },
     {
       "freqRank": 65490,
-      "gloss": [
-        "business hours",
-        "opening hours",
-        "office hours"
-      ],
+      "gloss": ["business hours", "opening hours", "office hours"],
       "pos": "noun",
       "reading": "えいぎょうじかん",
       "script": "営業時間",
@@ -8261,9 +7482,7 @@
     },
     {
       "freqRank": 65492,
-      "gloss": [
-        "open (for business)"
-      ],
+      "gloss": ["open (for business)"],
       "pos": "noun",
       "reading": "えいぎょうちゅう",
       "script": "営業中",
@@ -8272,12 +7491,7 @@
     },
     {
       "freqRank": 66491,
-      "gloss": [
-        "below",
-        "down",
-        "under",
-        "younger (e.g. daughter)"
-      ],
+      "gloss": ["below", "down", "under", "younger (e.g. daughter)"],
       "pos": "noun",
       "reading": "した",
       "script": "下",
@@ -8286,10 +7500,7 @@
     },
     {
       "freqRank": 68042,
-      "gloss": [
-        "injury",
-        "wound"
-      ],
+      "gloss": ["injury", "wound"],
       "pos": "noun",
       "reading": "けが",
       "script": "怪我",
@@ -8298,10 +7509,7 @@
     },
     {
       "freqRank": 68490,
-      "gloss": [
-        "train that stops at every station",
-        "local train"
-      ],
+      "gloss": ["train that stops at every station", "local train"],
       "pos": "noun",
       "reading": "かくえきていしゃ",
       "script": "各駅停車",
@@ -8310,9 +7518,7 @@
     },
     {
       "freqRank": 70282,
-      "gloss": [
-        "you"
-      ],
+      "gloss": ["you"],
       "pos": "noun",
       "reading": "あなた",
       "script": "あなた",
@@ -8321,10 +7527,7 @@
     },
     {
       "freqRank": 70408,
-      "gloss": [
-        "nice to meet you",
-        "please treat me well"
-      ],
+      "gloss": ["nice to meet you", "please treat me well"],
       "pos": "expression",
       "reading": "よろしく",
       "script": "よろしく",
@@ -8333,12 +7536,7 @@
     },
     {
       "freqRank": 72067,
-      "gloss": [
-        "near",
-        "neighbourhood",
-        "neighborhood",
-        "vicinity"
-      ],
+      "gloss": ["near", "neighbourhood", "neighborhood", "vicinity"],
       "pos": "noun",
       "reading": "ちかく",
       "script": "近く",
@@ -8347,10 +7545,7 @@
     },
     {
       "freqRank": 73345,
-      "gloss": [
-        "month",
-        "moon"
-      ],
+      "gloss": ["month", "moon"],
       "pos": "noun",
       "reading": "つき",
       "script": "月",
@@ -8359,10 +7554,7 @@
     },
     {
       "freqRank": 74789,
-      "gloss": [
-        "thank you (for the meal)",
-        "that was a delicious meal"
-      ],
+      "gloss": ["thank you (for the meal)", "that was a delicious meal"],
       "pos": "expression",
       "reading": "ごちそうさま",
       "script": "ごちそうさま",
@@ -8371,9 +7563,7 @@
     },
     {
       "freqRank": 74792,
-      "gloss": [
-        "change (for a purchase)"
-      ],
+      "gloss": ["change (for a purchase)"],
       "pos": "noun",
       "reading": "おつり",
       "script": "お釣り",
@@ -8382,12 +7572,7 @@
     },
     {
       "freqRank": 74804,
-      "gloss": [
-        "I'm sorry",
-        "my apologies",
-        "excuse me",
-        "pardon me"
-      ],
+      "gloss": ["I'm sorry", "my apologies", "excuse me", "pardon me"],
       "pos": "expression",
       "reading": "ごめんなさい",
       "script": "ごめんなさい",
@@ -8396,10 +7581,7 @@
     },
     {
       "freqRank": 76534,
-      "gloss": [
-        "here",
-        "this place"
-      ],
+      "gloss": ["here", "this place"],
       "pos": "noun",
       "reading": "ここ",
       "script": "ここ",
@@ -8408,11 +7590,7 @@
     },
     {
       "freqRank": 76589,
-      "gloss": [
-        "hello",
-        "good day",
-        "good afternoon"
-      ],
+      "gloss": ["hello", "good day", "good afternoon"],
       "pos": "expression",
       "reading": "こんにちは",
       "script": "こんにちは",
@@ -8421,9 +7599,7 @@
     },
     {
       "freqRank": 76597,
-      "gloss": [
-        "good evening"
-      ],
+      "gloss": ["good evening"],
       "pos": "expression",
       "reading": "こんばんは",
       "script": "こんばんは",
@@ -8432,12 +7608,7 @@
     },
     {
       "freqRank": 76745,
-      "gloss": [
-        "farewell",
-        "adieu",
-        "goodbye",
-        "so long"
-      ],
+      "gloss": ["farewell", "adieu", "goodbye", "so long"],
       "pos": "expression",
       "reading": "さようなら",
       "script": "さようなら",
@@ -8446,12 +7617,7 @@
     },
     {
       "freqRank": 77136,
-      "gloss": [
-        "excuse me",
-        "pardon me",
-        "I'm sorry",
-        "I beg your pardon"
-      ],
+      "gloss": ["excuse me", "pardon me", "I'm sorry", "I beg your pardon"],
       "pos": "expression",
       "reading": "すみません",
       "script": "すみません",
@@ -8460,12 +7626,7 @@
     },
     {
       "freqRank": 77515,
-      "gloss": [
-        "banknote",
-        "bill",
-        "note",
-        "paper money"
-      ],
+      "gloss": ["banknote", "bill", "note", "paper money"],
       "pos": "noun",
       "reading": "さつ",
       "script": "札",
@@ -8474,9 +7635,7 @@
     },
     {
       "freqRank": 78570,
-      "gloss": [
-        "reserved seat"
-      ],
+      "gloss": ["reserved seat"],
       "pos": "noun",
       "reading": "していせき",
       "script": "指定席",
@@ -8485,9 +7644,7 @@
     },
     {
       "freqRank": 78818,
-      "gloss": [
-        "trying on clothes"
-      ],
+      "gloss": ["trying on clothes"],
       "pos": "noun",
       "reading": "しちゃく",
       "script": "試着",
@@ -8496,10 +7653,7 @@
     },
     {
       "freqRank": 79427,
-      "gloss": [
-        "unreserved seat",
-        "non-reserved seat"
-      ],
+      "gloss": ["unreserved seat", "non-reserved seat"],
       "pos": "noun",
       "reading": "じゆうせき",
       "script": "自由席",
@@ -8508,10 +7662,7 @@
     },
     {
       "freqRank": 80418,
-      "gloss": [
-        "alcohol",
-        "sake"
-      ],
+      "gloss": ["alcohol", "sake"],
       "pos": "noun",
       "reading": "おさけ",
       "script": "お酒",
@@ -8520,9 +7671,7 @@
     },
     {
       "freqRank": 81898,
-      "gloss": [
-        "help!"
-      ],
+      "gloss": ["help!"],
       "pos": "expression",
       "reading": "たすけて",
       "script": "助けて",
@@ -8531,11 +7680,7 @@
     },
     {
       "freqRank": 82633,
-      "gloss": [
-        "above",
-        "over",
-        "up"
-      ],
+      "gloss": ["above", "over", "up"],
       "pos": "noun",
       "reading": "うえ",
       "script": "上",
@@ -8544,10 +7689,7 @@
     },
     {
       "freqRank": 86509,
-      "gloss": [
-        "in front (of)",
-        "before (e.g. a building)"
-      ],
+      "gloss": ["in front (of)", "before (e.g. a building)"],
       "pos": "noun",
       "reading": "まえ",
       "script": "前",
@@ -8556,10 +7698,7 @@
     },
     {
       "freqRank": 88267,
-      "gloss": [
-        "thank you (for the meal just served)",
-        "I receive (this meal)"
-      ],
+      "gloss": ["thank you (for the meal just served)", "I receive (this meal)"],
       "pos": "expression",
       "reading": "いただきます",
       "script": "いただきます",
@@ -8568,10 +7707,7 @@
     },
     {
       "freqRank": 89465,
-      "gloss": [
-        "inside",
-        "interior"
-      ],
+      "gloss": ["inside", "interior"],
       "pos": "noun",
       "reading": "なか",
       "script": "中",
@@ -8580,12 +7716,7 @@
     },
     {
       "freqRank": 90386,
-      "gloss": [
-        "street",
-        "road",
-        "avenue",
-        "thoroughfare"
-      ],
+      "gloss": ["street", "road", "avenue", "thoroughfare"],
       "pos": "noun",
       "reading": "とおり",
       "script": "通り",
@@ -8594,9 +7725,7 @@
     },
     {
       "freqRank": 94314,
-      "gloss": [
-        "sold-out"
-      ],
+      "gloss": ["sold-out"],
       "pos": "noun",
       "reading": "うりきれ",
       "script": "売り切れ",
@@ -8605,12 +7734,7 @@
     },
     {
       "freqRank": 95528,
-      "gloss": [
-        "good(-tasting)",
-        "nice",
-        "delicious",
-        "tasty"
-      ],
+      "gloss": ["good(-tasting)", "nice", "delicious", "tasty"],
       "pos": "i-adjective",
       "reading": "おいしい",
       "script": "おいしい",
@@ -8619,9 +7743,7 @@
     },
     {
       "freqRank": 97098,
-      "gloss": [
-        "minute (unit of time)"
-      ],
+      "gloss": ["minute (unit of time)"],
       "pos": "noun",
       "reading": "ふん",
       "script": "分",
@@ -8630,9 +7752,7 @@
     },
     {
       "freqRank": 98206,
-      "gloss": [
-        "to walk"
-      ],
+      "gloss": ["to walk"],
       "pos": "verb",
       "reading": "あるく",
       "script": "歩く",
@@ -8641,9 +7761,7 @@
     },
     {
       "freqRank": 100768,
-      "gloss": [
-        "thank you"
-      ],
+      "gloss": ["thank you"],
       "pos": "expression",
       "reading": "ありがとうございます",
       "script": "ありがとうございます",
@@ -8652,11 +7770,7 @@
     },
     {
       "freqRank": 103451,
-      "gloss": [
-        "dizziness",
-        "giddiness",
-        "vertigo"
-      ],
+      "gloss": ["dizziness", "giddiness", "vertigo"],
       "pos": "noun",
       "reading": "めまい",
       "script": "めまい",
@@ -8665,11 +7779,7 @@
     },
     {
       "freqRank": 103510,
-      "gloss": [
-        "adhesive bandage",
-        "sticking plaster",
-        "band-aid"
-      ],
+      "gloss": ["adhesive bandage", "sticking plaster", "band-aid"],
       "pos": "noun",
       "reading": "ばんそうこう",
       "script": "絆創膏",
@@ -8678,10 +7788,7 @@
     },
     {
       "freqRank": 103868,
-      "gloss": [
-        "udon",
-        "thick Japanese wheat noodles"
-      ],
+      "gloss": ["udon", "thick Japanese wheat noodles"],
       "pos": "noun",
       "reading": "うどん",
       "script": "うどん",
@@ -8690,12 +7797,7 @@
     },
     {
       "freqRank": 104449,
-      "gloss": [
-        "straight (ahead)",
-        "direct",
-        "upright",
-        "erect"
-      ],
+      "gloss": ["straight (ahead)", "direct", "upright", "erect"],
       "pos": "noun",
       "reading": "まっすぐ",
       "script": "まっすぐ",
@@ -8704,12 +7806,7 @@
     },
     {
       "freqRank": 104603,
-      "gloss": [
-        "store",
-        "shop",
-        "establishment",
-        "restaurant"
-      ],
+      "gloss": ["store", "shop", "establishment", "restaurant"],
       "pos": "noun",
       "reading": "みせ",
       "script": "店",
@@ -8718,9 +7815,7 @@
     },
     {
       "freqRank": 104624,
-      "gloss": [
-        "head"
-      ],
+      "gloss": ["head"],
       "pos": "noun",
       "reading": "あたま",
       "script": "頭",
@@ -8729,10 +7824,7 @@
     },
     {
       "freqRank": 104831,
-      "gloss": [
-        "10,000",
-        "ten thousand"
-      ],
+      "gloss": ["10,000", "ten thousand"],
       "pos": "noun",
       "reading": "まん",
       "script": "万",
@@ -8741,9 +7833,7 @@
     },
     {
       "freqRank": 105004,
-      "gloss": [
-        "breakfast"
-      ],
+      "gloss": ["breakfast"],
       "pos": "noun",
       "reading": "あさごはん",
       "script": "朝ごはん",
@@ -8752,10 +7842,7 @@
     },
     {
       "freqRank": 105049,
-      "gloss": [
-        "thank you",
-        "thanks"
-      ],
+      "gloss": ["thank you", "thanks"],
       "pos": "expression",
       "reading": "ありがとう",
       "script": "ありがとう",
@@ -8764,10 +7851,7 @@
     },
     {
       "freqRank": 106476,
-      "gloss": [
-        "dinner",
-        "evening meal"
-      ],
+      "gloss": ["dinner", "evening meal"],
       "pos": "noun",
       "reading": "ばんごはん",
       "script": "晩ごはん",
@@ -8776,10 +7860,7 @@
     },
     {
       "freqRank": 106574,
-      "gloss": [
-        "lunch",
-        "midday meal"
-      ],
+      "gloss": ["lunch", "midday meal"],
       "pos": "noun",
       "reading": "ひるごはん",
       "script": "昼ご飯",
@@ -8788,9 +7869,7 @@
     },
     {
       "freqRank": 107556,
-      "gloss": [
-        "good morning"
-      ],
+      "gloss": ["good morning"],
       "pos": "expression",
       "reading": "おはよう",
       "script": "おはよう",
@@ -8799,11 +7878,7 @@
     },
     {
       "freqRank": 108700,
-      "gloss": [
-        "nice to meet you",
-        "I'm glad to make your acquaintance",
-        "how do you do?"
-      ],
+      "gloss": ["nice to meet you", "I'm glad to make your acquaintance", "how do you do?"],
       "pos": "expression",
       "reading": "はじめまして",
       "script": "はじめまして",
@@ -8812,10 +7887,7 @@
     },
     {
       "freqRank": 143728,
-      "gloss": [
-        "bye",
-        "see you later"
-      ],
+      "gloss": ["bye", "see you later"],
       "pos": "expression",
       "reading": "またね",
       "script": "またね",
@@ -8824,9 +7896,7 @@
     },
     {
       "freqRank": 157960,
-      "gloss": [
-        "route map (for buses, trains, etc.)"
-      ],
+      "gloss": ["route map (for buses, trains, etc.)"],
       "pos": "noun",
       "reading": "ろせんず",
       "script": "路線図",
@@ -8835,9 +7905,7 @@
     },
     {
       "freqRank": 167064,
-      "gloss": [
-        "how are you?"
-      ],
+      "gloss": ["how are you?"],
       "pos": "expression",
       "reading": "おげんきですか",
       "script": "お元気ですか",
@@ -8846,11 +7914,7 @@
     },
     {
       "freqRank": 167389,
-      "gloss": [
-        "excuse me",
-        "pardon me",
-        "I beg your pardon"
-      ],
+      "gloss": ["excuse me", "pardon me", "I beg your pardon"],
       "pos": "expression",
       "reading": "しつれいします",
       "script": "失礼します",
@@ -8859,10 +7923,7 @@
     },
     {
       "freqRank": 188155,
-      "gloss": [
-        "bill (at a restaurant)",
-        "check"
-      ],
+      "gloss": ["bill (at a restaurant)", "check"],
       "pos": "noun",
       "reading": "おかいけい",
       "script": "お会計",
@@ -8871,9 +7932,7 @@
     },
     {
       "freqRank": 214516,
-      "gloss": [
-        "beer"
-      ],
+      "gloss": ["beer"],
       "pos": "noun",
       "reading": "ビール",
       "script": "ビール",
@@ -8882,10 +7941,7 @@
     },
     {
       "freqRank": 229995,
-      "gloss": [
-        "key card",
-        "card key"
-      ],
+      "gloss": ["key card", "card key"],
       "pos": "noun",
       "reading": "カードキー",
       "script": "カードキー",
@@ -8894,12 +7950,7 @@
     },
     {
       "freqRank": 230568,
-      "gloss": [
-        "zero",
-        "0",
-        "nought",
-        "nil"
-      ],
+      "gloss": ["zero", "0", "nought", "nil"],
       "pos": "noun",
       "reading": "ゼロ",
       "script": "ゼロ",
@@ -8908,9 +7959,7 @@
     },
     {
       "freqRank": 236865,
-      "gloss": [
-        "what"
-      ],
+      "gloss": ["what"],
       "pos": "noun",
       "reading": "なん",
       "script": "何",
@@ -8922,130 +7971,58 @@
   "kanji": [
     {
       "freqRank": 1,
-      "gloss": [
-        "day",
-        "sun",
-        "Japan",
-        "counter for days"
-      ],
+      "gloss": ["day", "sun", "Japan", "counter for days"],
       "glyph": "日",
-      "kunReadings": [
-        "ひ",
-        "-び",
-        "-か"
-      ],
-      "onReadings": [
-        "ニチ",
-        "ジツ"
-      ],
+      "kunReadings": ["ひ", "-び", "-か"],
+      "onReadings": ["ニチ", "ジツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 2,
-      "gloss": [
-        "one",
-        "one radical (no.1)"
-      ],
+      "gloss": ["one", "one radical (no.1)"],
       "glyph": "一",
-      "kunReadings": [
-        "ひと-",
-        "ひと.つ"
-      ],
-      "onReadings": [
-        "イチ",
-        "イツ"
-      ],
+      "kunReadings": ["ひと-", "ひと.つ"],
+      "onReadings": ["イチ", "イツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 4,
-      "gloss": [
-        "meeting",
-        "meet",
-        "party",
-        "association",
-        "interview",
-        "join"
-      ],
+      "gloss": ["meeting", "meet", "party", "association", "interview", "join"],
       "glyph": "会",
-      "kunReadings": [
-        "あ.う",
-        "あ.わせる",
-        "あつ.まる"
-      ],
-      "onReadings": [
-        "カイ",
-        "エ"
-      ],
+      "kunReadings": ["あ.う", "あ.わせる", "あつ.まる"],
+      "onReadings": ["カイ", "エ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 6,
-      "gloss": [
-        "year",
-        "counter for years"
-      ],
+      "gloss": ["year", "counter for years"],
       "glyph": "年",
-      "kunReadings": [
-        "とし"
-      ],
-      "onReadings": [
-        "ネン"
-      ],
+      "kunReadings": ["とし"],
+      "onReadings": ["ネン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 7,
-      "gloss": [
-        "large",
-        "big"
-      ],
+      "gloss": ["large", "big"],
       "glyph": "大",
-      "kunReadings": [
-        "おお-",
-        "おお.きい",
-        "-おお.いに"
-      ],
-      "onReadings": [
-        "ダイ",
-        "タイ"
-      ],
+      "kunReadings": ["おお-", "おお.きい", "-おお.いに"],
+      "onReadings": ["ダイ", "タイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 8,
-      "gloss": [
-        "ten"
-      ],
+      "gloss": ["ten"],
       "glyph": "十",
-      "kunReadings": [
-        "とお",
-        "と",
-        "そ"
-      ],
-      "onReadings": [
-        "ジュウ",
-        "ジッ",
-        "ジュッ"
-      ],
+      "kunReadings": ["とお", "と", "そ"],
+      "onReadings": ["ジュウ", "ジッ", "ジュッ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 9,
-      "gloss": [
-        "two",
-        "two radical (no. 7)"
-      ],
+      "gloss": ["two", "two radical (no. 7)"],
       "glyph": "二",
-      "kunReadings": [
-        "ふた",
-        "ふた.つ",
-        "ふたたび"
-      ],
-      "onReadings": [
-        "ニ",
-        "ジ"
-      ],
+      "kunReadings": ["ふた", "ふた.つ", "ふたたび"],
+      "onReadings": ["ニ", "ジ"],
       "source": "kanjidic2"
     },
     {
@@ -9060,143 +8037,61 @@
         "counter for long cylindrical things"
       ],
       "glyph": "本",
-      "kunReadings": [
-        "もと"
-      ],
-      "onReadings": [
-        "ホン"
-      ],
+      "kunReadings": ["もと"],
+      "onReadings": ["ホン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 11,
-      "gloss": [
-        "in",
-        "inside",
-        "middle",
-        "mean",
-        "center"
-      ],
+      "gloss": ["in", "inside", "middle", "mean", "center"],
       "glyph": "中",
-      "kunReadings": [
-        "なか",
-        "うち",
-        "あた.る"
-      ],
-      "onReadings": [
-        "チュウ"
-      ],
+      "kunReadings": ["なか", "うち", "あた.る"],
+      "onReadings": ["チュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 13,
-      "gloss": [
-        "exit",
-        "leave",
-        "go out",
-        "come out",
-        "put out",
-        "protrude"
-      ],
+      "gloss": ["exit", "leave", "go out", "come out", "put out", "protrude"],
       "glyph": "出",
-      "kunReadings": [
-        "で.る",
-        "-で",
-        "だ.す",
-        "-だ.す",
-        "い.でる",
-        "い.だす"
-      ],
-      "onReadings": [
-        "シュツ",
-        "スイ"
-      ],
+      "kunReadings": ["で.る", "-で", "だ.す", "-だ.す", "い.でる", "い.だす"],
+      "onReadings": ["シュツ", "スイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 14,
-      "gloss": [
-        "three"
-      ],
+      "gloss": ["three"],
       "glyph": "三",
-      "kunReadings": [
-        "み",
-        "み.つ",
-        "みっ.つ"
-      ],
-      "onReadings": [
-        "サン",
-        "ゾウ"
-      ],
+      "kunReadings": ["み", "み.つ", "みっ.つ"],
+      "onReadings": ["サン", "ゾウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 16,
-      "gloss": [
-        "time",
-        "hour"
-      ],
+      "gloss": ["time", "hour"],
       "glyph": "時",
-      "kunReadings": [
-        "とき",
-        "-どき"
-      ],
-      "onReadings": [
-        "ジ"
-      ],
+      "kunReadings": ["とき", "-どき"],
+      "onReadings": ["ジ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 18,
-      "gloss": [
-        "matter",
-        "thing",
-        "fact",
-        "business",
-        "reason",
-        "possibly"
-      ],
+      "gloss": ["matter", "thing", "fact", "business", "reason", "possibly"],
       "glyph": "事",
-      "kunReadings": [
-        "こと",
-        "つか.う",
-        "つか.える"
-      ],
-      "onReadings": [
-        "ジ",
-        "ズ"
-      ],
+      "kunReadings": ["こと", "つか.う", "つか.える"],
+      "onReadings": ["ジ", "ズ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 19,
-      "gloss": [
-        "oneself"
-      ],
+      "gloss": ["oneself"],
       "glyph": "自",
-      "kunReadings": [
-        "みずか.ら",
-        "おの.ずから",
-        "おの.ずと"
-      ],
-      "onReadings": [
-        "ジ",
-        "シ"
-      ],
+      "kunReadings": ["みずか.ら", "おの.ずから", "おの.ずと"],
+      "onReadings": ["ジ", "シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 20,
-      "gloss": [
-        "going",
-        "journey",
-        "carry out",
-        "conduct",
-        "act",
-        "line",
-        "row",
-        "bank"
-      ],
+      "gloss": ["going", "journey", "carry out", "conduct", "act", "line", "row", "bank"],
       "glyph": "行",
       "kunReadings": [
         "い.く",
@@ -9208,27 +8103,15 @@
         "おこな.う",
         "おこ.なう"
       ],
-      "onReadings": [
-        "コウ",
-        "ギョウ",
-        "アン"
-      ],
+      "onReadings": ["コウ", "ギョウ", "アン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 23,
-      "gloss": [
-        "month",
-        "moon"
-      ],
+      "gloss": ["month", "moon"],
       "glyph": "月",
-      "kunReadings": [
-        "つき"
-      ],
-      "onReadings": [
-        "ゲツ",
-        "ガツ"
-      ],
+      "kunReadings": ["つき"],
+      "onReadings": ["ゲツ", "ガツ"],
       "source": "kanjidic2"
     },
     {
@@ -9249,70 +8132,32 @@
         "shaku/100"
       ],
       "glyph": "分",
-      "kunReadings": [
-        "わ.ける",
-        "わ.け",
-        "わ.かれる",
-        "わ.かる",
-        "わ.かつ"
-      ],
-      "onReadings": [
-        "ブン",
-        "フン",
-        "ブ"
-      ],
+      "kunReadings": ["わ.ける", "わ.け", "わ.かれる", "わ.かる", "わ.かつ"],
+      "onReadings": ["ブン", "フン", "ブ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 26,
-      "gloss": [
-        "behind",
-        "back",
-        "later"
-      ],
+      "gloss": ["behind", "back", "later"],
       "glyph": "後",
-      "kunReadings": [
-        "のち",
-        "うし.ろ",
-        "うしろ",
-        "あと",
-        "おく.れる"
-      ],
-      "onReadings": [
-        "ゴ",
-        "コウ"
-      ],
+      "kunReadings": ["のち", "うし.ろ", "うしろ", "あと", "おく.れる"],
+      "onReadings": ["ゴ", "コウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 27,
-      "gloss": [
-        "in front",
-        "before"
-      ],
+      "gloss": ["in front", "before"],
       "glyph": "前",
-      "kunReadings": [
-        "まえ",
-        "-まえ"
-      ],
-      "onReadings": [
-        "ゼン"
-      ],
+      "kunReadings": ["まえ", "-まえ"],
+      "onReadings": ["ゼン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 31,
-      "gloss": [
-        "five"
-      ],
+      "gloss": ["five"],
       "glyph": "五",
-      "kunReadings": [
-        "いつ",
-        "いつ.つ"
-      ],
-      "onReadings": [
-        "ゴ"
-      ],
+      "kunReadings": ["いつ", "いつ.つ"],
+      "onReadings": ["ゴ"],
       "source": "kanjidic2"
     },
     {
@@ -9327,43 +8172,21 @@
         "counter for gunshots"
       ],
       "glyph": "発",
-      "kunReadings": [
-        "た.つ",
-        "あば.く",
-        "おこ.る",
-        "つか.わす",
-        "はな.つ"
-      ],
-      "onReadings": [
-        "ハツ",
-        "ホツ"
-      ],
+      "kunReadings": ["た.つ", "あば.く", "おこ.る", "つか.わす", "はな.つ"],
+      "onReadings": ["ハツ", "ホツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 33,
-      "gloss": [
-        "interval",
-        "space"
-      ],
+      "gloss": ["interval", "space"],
       "glyph": "間",
-      "kunReadings": [
-        "あいだ",
-        "ま",
-        "あい"
-      ],
-      "onReadings": [
-        "カン",
-        "ケン"
-      ],
+      "kunReadings": ["あいだ", "ま", "あい"],
+      "onReadings": ["カン", "ケン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 35,
-      "gloss": [
-        "above",
-        "up"
-      ],
+      "gloss": ["above", "up"],
       "glyph": "上",
       "kunReadings": [
         "うえ",
@@ -9382,11 +8205,7 @@
         "のぼ.す",
         "たてまつ.る"
       ],
-      "onReadings": [
-        "ジョウ",
-        "ショウ",
-        "シャン"
-      ],
+      "onReadings": ["ジョウ", "ショウ", "シャン"],
       "source": "kanjidic2"
     },
     {
@@ -9402,297 +8221,141 @@
         "counter for copies of a newspaper or magazine"
       ],
       "glyph": "部",
-      "kunReadings": [
-        "-べ"
-      ],
-      "onReadings": [
-        "ブ"
-      ],
+      "kunReadings": ["-べ"],
+      "onReadings": ["ブ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 37,
-      "gloss": [
-        "east"
-      ],
+      "gloss": ["east"],
       "glyph": "東",
-      "kunReadings": [
-        "ひがし"
-      ],
-      "onReadings": [
-        "トウ"
-      ],
+      "kunReadings": ["ひがし"],
+      "onReadings": ["トウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 38,
-      "gloss": [
-        "someone",
-        "person"
-      ],
+      "gloss": ["someone", "person"],
       "glyph": "者",
-      "kunReadings": [
-        "もの"
-      ],
-      "onReadings": [
-        "シャ"
-      ],
+      "kunReadings": ["もの"],
+      "onReadings": ["シャ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 40,
-      "gloss": [
-        "ground",
-        "earth"
-      ],
+      "gloss": ["ground", "earth"],
       "glyph": "地",
       "kunReadings": [],
-      "onReadings": [
-        "チ",
-        "ジ"
-      ],
+      "onReadings": ["チ", "ジ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 43,
-      "gloss": [
-        "business",
-        "vocation",
-        "arts",
-        "performance"
-      ],
+      "gloss": ["business", "vocation", "arts", "performance"],
       "glyph": "業",
-      "kunReadings": [
-        "わざ"
-      ],
-      "onReadings": [
-        "ギョウ",
-        "ゴウ"
-      ],
+      "kunReadings": ["わざ"],
+      "onReadings": ["ギョウ", "ゴウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 44,
-      "gloss": [
-        "inside",
-        "within",
-        "between",
-        "among",
-        "house",
-        "home"
-      ],
+      "gloss": ["inside", "within", "between", "among", "house", "home"],
       "glyph": "内",
-      "kunReadings": [
-        "うち"
-      ],
-      "onReadings": [
-        "ナイ",
-        "ダイ"
-      ],
+      "kunReadings": ["うち"],
+      "onReadings": ["ナイ", "ダイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 46,
-      "gloss": [
-        "direction",
-        "person",
-        "alternative"
-      ],
+      "gloss": ["direction", "person", "alternative"],
       "glyph": "方",
-      "kunReadings": [
-        "かた",
-        "-かた",
-        "-がた"
-      ],
-      "onReadings": [
-        "ホウ"
-      ],
+      "kunReadings": ["かた", "-かた", "-がた"],
+      "onReadings": ["ホウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 47,
-      "gloss": [
-        "four"
-      ],
+      "gloss": ["four"],
       "glyph": "四",
-      "kunReadings": [
-        "よ",
-        "よ.つ",
-        "よっ.つ",
-        "よん"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["よ", "よ.つ", "よっ.つ", "よん"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 48,
-      "gloss": [
-        "determine",
-        "fix",
-        "establish",
-        "decide"
-      ],
+      "gloss": ["determine", "fix", "establish", "decide"],
       "glyph": "定",
-      "kunReadings": [
-        "さだ.める",
-        "さだ.まる",
-        "さだ.か"
-      ],
-      "onReadings": [
-        "テイ",
-        "ジョウ"
-      ],
+      "kunReadings": ["さだ.める", "さだ.まる", "さだ.か"],
+      "onReadings": ["テイ", "ジョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 49,
-      "gloss": [
-        "now"
-      ],
+      "gloss": ["now"],
       "glyph": "今",
-      "kunReadings": [
-        "いま"
-      ],
-      "onReadings": [
-        "コン",
-        "キン"
-      ],
+      "kunReadings": ["いま"],
+      "onReadings": ["コン", "キン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 51,
-      "gloss": [
-        "new"
-      ],
+      "gloss": ["new"],
       "glyph": "新",
-      "kunReadings": [
-        "あたら.しい",
-        "あら.た",
-        "あら-",
-        "にい-"
-      ],
-      "onReadings": [
-        "シン"
-      ],
+      "kunReadings": ["あたら.しい", "あら.た", "あら-", "にい-"],
+      "onReadings": ["シン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 52,
-      "gloss": [
-        "location",
-        "place"
-      ],
+      "gloss": ["location", "place"],
       "glyph": "場",
-      "kunReadings": [
-        "ば"
-      ],
-      "onReadings": [
-        "ジョウ",
-        "チョウ"
-      ],
+      "kunReadings": ["ば"],
+      "onReadings": ["ジョウ", "チョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 53,
-      "gloss": [
-        "gold"
-      ],
+      "gloss": ["gold"],
       "glyph": "金",
-      "kunReadings": [
-        "かね",
-        "かな-",
-        "-がね"
-      ],
-      "onReadings": [
-        "キン",
-        "コン",
-        "ゴン"
-      ],
+      "kunReadings": ["かね", "かな-", "-がね"],
+      "onReadings": ["キン", "コン", "ゴン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 55,
-      "gloss": [
-        "nine"
-      ],
+      "gloss": ["nine"],
       "glyph": "九",
-      "kunReadings": [
-        "ここの",
-        "ここの.つ"
-      ],
-      "onReadings": [
-        "キュウ",
-        "ク"
-      ],
+      "kunReadings": ["ここの", "ここの.つ"],
+      "onReadings": ["キュウ", "ク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 56,
-      "gloss": [
-        "enter",
-        "insert"
-      ],
+      "gloss": ["enter", "insert"],
       "glyph": "入",
-      "kunReadings": [
-        "い.る",
-        "-い.る",
-        "-い.り",
-        "い.れる",
-        "-い.れ",
-        "はい.る"
-      ],
-      "onReadings": [
-        "ニュウ",
-        "ジュ"
-      ],
+      "kunReadings": ["い.る", "-い.る", "-い.り", "い.れる", "-い.れ", "はい.る"],
+      "onReadings": ["ニュウ", "ジュ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 64,
-      "gloss": [
-        "question",
-        "ask",
-        "problem"
-      ],
+      "gloss": ["question", "ask", "problem"],
       "glyph": "問",
-      "kunReadings": [
-        "と.う",
-        "と.い",
-        "とん"
-      ],
-      "onReadings": [
-        "モン"
-      ],
+      "kunReadings": ["と.う", "と.い", "とん"],
+      "onReadings": ["モン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 65,
-      "gloss": [
-        "tall",
-        "high",
-        "expensive"
-      ],
+      "gloss": ["tall", "high", "expensive"],
       "glyph": "高",
-      "kunReadings": [
-        "たか.い",
-        "たか",
-        "-だか",
-        "たか.まる",
-        "たか.める"
-      ],
-      "onReadings": [
-        "コウ"
-      ],
+      "kunReadings": ["たか.い", "たか", "-だか", "たか.まる", "たか.める"],
+      "onReadings": ["コウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 67,
-      "gloss": [
-        "bright",
-        "light"
-      ],
+      "gloss": ["bright", "light"],
       "glyph": "明",
       "kunReadings": [
         "あ.かり",
@@ -9706,71 +8369,31 @@
         "あ.くる",
         "あ.かす"
       ],
-      "onReadings": [
-        "メイ",
-        "ミョウ",
-        "ミン"
-      ],
+      "onReadings": ["メイ", "ミョウ", "ミン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 69,
-      "gloss": [
-        "circle",
-        "yen",
-        "round"
-      ],
+      "gloss": ["circle", "yen", "round"],
       "glyph": "円",
-      "kunReadings": [
-        "まる.い",
-        "まる",
-        "まど",
-        "まど.か",
-        "まろ.やか"
-      ],
-      "onReadings": [
-        "エン"
-      ],
+      "kunReadings": ["まる.い", "まる", "まど", "まど.か", "まろ.やか"],
+      "onReadings": ["エン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 75,
-      "gloss": [
-        "whole",
-        "entire",
-        "all",
-        "complete",
-        "fulfill"
-      ],
+      "gloss": ["whole", "entire", "all", "complete", "fulfill"],
       "glyph": "全",
-      "kunReadings": [
-        "まった.く",
-        "すべ.て"
-      ],
-      "onReadings": [
-        "ゼン"
-      ],
+      "kunReadings": ["まった.く", "すべ.て"],
+      "onReadings": ["ゼン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 77,
-      "gloss": [
-        "surface",
-        "table",
-        "chart",
-        "diagram"
-      ],
+      "gloss": ["surface", "table", "chart", "diagram"],
       "glyph": "表",
-      "kunReadings": [
-        "おもて",
-        "-おもて",
-        "あらわ.す",
-        "あらわ.れる",
-        "あら.わす"
-      ],
-      "onReadings": [
-        "ヒョウ"
-      ],
+      "kunReadings": ["おもて", "-おもて", "あらわ.す", "あらわ.れる", "あら.わす"],
+      "onReadings": ["ヒョウ"],
       "source": "kanjidic2"
     },
     {
@@ -9793,66 +8416,31 @@
         "-どお.し",
         "かよ.う"
       ],
-      "onReadings": [
-        "ツウ",
-        "ツ"
-      ],
+      "onReadings": ["ツウ", "ツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 81,
-      "gloss": [
-        "outside"
-      ],
+      "gloss": ["outside"],
       "glyph": "外",
-      "kunReadings": [
-        "そと",
-        "ほか",
-        "はず.す",
-        "はず.れる",
-        "と-"
-      ],
-      "onReadings": [
-        "ガイ",
-        "ゲ"
-      ],
+      "kunReadings": ["そと", "ほか", "はず.す", "はず.れる", "と-"],
+      "onReadings": ["ガイ", "ゲ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 85,
-      "gloss": [
-        "present",
-        "existing",
-        "actual"
-      ],
+      "gloss": ["present", "existing", "actual"],
       "glyph": "現",
-      "kunReadings": [
-        "あらわ.れる",
-        "あらわ.す",
-        "うつつ",
-        "うつ.つ"
-      ],
-      "onReadings": [
-        "ゲン"
-      ],
+      "kunReadings": ["あらわ.れる", "あらわ.す", "うつつ", "うつ.つ"],
+      "onReadings": ["ゲン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 86,
-      "gloss": [
-        "logic",
-        "arrangement",
-        "reason",
-        "justice",
-        "truth"
-      ],
+      "gloss": ["logic", "arrangement", "reason", "justice", "truth"],
       "glyph": "理",
-      "kunReadings": [
-        "ことわり"
-      ],
-      "onReadings": [
-        "リ"
-      ],
+      "kunReadings": ["ことわり"],
+      "onReadings": ["リ"],
       "source": "kanjidic2"
     },
     {
@@ -9870,124 +8458,53 @@
         "mediate"
       ],
       "glyph": "調",
-      "kunReadings": [
-        "しら.べる",
-        "しら.べ",
-        "ととの.う",
-        "ととの.える"
-      ],
-      "onReadings": [
-        "チョウ"
-      ],
+      "kunReadings": ["しら.べる", "しら.べ", "ととの.う", "ととの.える"],
+      "onReadings": ["チョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 88,
-      "gloss": [
-        "body",
-        "substance",
-        "object",
-        "reality",
-        "counter for images"
-      ],
+      "gloss": ["body", "substance", "object", "reality", "counter for images"],
       "glyph": "体",
-      "kunReadings": [
-        "からだ",
-        "かたち"
-      ],
-      "onReadings": [
-        "タイ",
-        "テイ"
-      ],
+      "kunReadings": ["からだ", "かたち"],
+      "onReadings": ["タイ", "テイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 91,
-      "gloss": [
-        "hit",
-        "right",
-        "appropriate",
-        "himself"
-      ],
+      "gloss": ["hit", "right", "appropriate", "himself"],
       "glyph": "当",
-      "kunReadings": [
-        "あ.たる",
-        "あ.たり",
-        "あ.てる",
-        "あ.て",
-        "まさ.に",
-        "まさ.にべし"
-      ],
-      "onReadings": [
-        "トウ"
-      ],
+      "kunReadings": ["あ.たる", "あ.たり", "あ.てる", "あ.て", "まさ.に", "まさ.にべし"],
+      "onReadings": ["トウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 92,
-      "gloss": [
-        "eight",
-        "eight radical (no. 12)"
-      ],
+      "gloss": ["eight", "eight radical (no. 12)"],
       "glyph": "八",
-      "kunReadings": [
-        "や",
-        "や.つ",
-        "やっ.つ",
-        "よう"
-      ],
-      "onReadings": [
-        "ハチ",
-        "ハツ"
-      ],
+      "kunReadings": ["や", "や.つ", "やっ.つ", "よう"],
+      "onReadings": ["ハチ", "ハツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 93,
-      "gloss": [
-        "six"
-      ],
+      "gloss": ["six"],
       "glyph": "六",
-      "kunReadings": [
-        "む",
-        "む.つ",
-        "むっ.つ",
-        "むい"
-      ],
-      "onReadings": [
-        "ロク",
-        "リク"
-      ],
+      "kunReadings": ["む", "む.つ", "むっ.つ", "むい"],
+      "onReadings": ["ロク", "リク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 94,
-      "gloss": [
-        "promise",
-        "approximately",
-        "shrink"
-      ],
+      "gloss": ["promise", "approximately", "shrink"],
       "glyph": "約",
-      "kunReadings": [
-        "つづ.まる",
-        "つづ.める",
-        "つづま.やか"
-      ],
-      "onReadings": [
-        "ヤク"
-      ],
+      "kunReadings": ["つづ.まる", "つづ.める", "つづま.やか"],
+      "onReadings": ["ヤク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 97,
-      "gloss": [
-        "below",
-        "down",
-        "descend",
-        "give",
-        "low",
-        "inferior"
-      ],
+      "gloss": ["below", "down", "descend", "give", "low", "inferior"],
       "glyph": "下",
       "kunReadings": [
         "した",
@@ -10003,124 +8520,55 @@
         "お.ろす",
         "お.りる"
       ],
-      "onReadings": [
-        "カ",
-        "ゲ"
-      ],
+      "onReadings": ["カ", "ゲ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 102,
-      "gloss": [
-        "come",
-        "due",
-        "next",
-        "cause",
-        "become"
-      ],
+      "gloss": ["come", "due", "next", "cause", "become"],
       "glyph": "来",
-      "kunReadings": [
-        "く.る",
-        "きた.る",
-        "きた.す",
-        "き.たす",
-        "き.たる",
-        "き",
-        "こ"
-      ],
-      "onReadings": [
-        "ライ",
-        "タイ"
-      ],
+      "kunReadings": ["く.る", "きた.る", "きた.す", "き.たす", "き.たる", "き", "こ"],
+      "onReadings": ["ライ", "タイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 113,
-      "gloss": [
-        "spirit",
-        "mind",
-        "air",
-        "atmosphere",
-        "mood"
-      ],
+      "gloss": ["spirit", "mind", "air", "atmosphere", "mood"],
       "glyph": "気",
-      "kunReadings": [
-        "いき",
-        "き"
-      ],
-      "onReadings": [
-        "キ",
-        "ケ"
-      ],
+      "kunReadings": ["いき", "き"],
+      "onReadings": ["キ", "ケ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 114,
-      "gloss": [
-        "little",
-        "small"
-      ],
+      "gloss": ["little", "small"],
       "glyph": "小",
-      "kunReadings": [
-        "ちい.さい",
-        "こ-",
-        "お-",
-        "さ-"
-      ],
-      "onReadings": [
-        "ショウ"
-      ],
+      "kunReadings": ["ちい.さい", "こ-", "お-", "さ-"],
+      "onReadings": ["ショウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 115,
-      "gloss": [
-        "seven"
-      ],
+      "gloss": ["seven"],
       "glyph": "七",
-      "kunReadings": [
-        "なな",
-        "なな.つ",
-        "なの"
-      ],
-      "onReadings": [
-        "シチ"
-      ],
+      "kunReadings": ["なな", "なな.つ", "なの"],
+      "onReadings": ["シチ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 117,
-      "gloss": [
-        "period",
-        "time",
-        "date",
-        "term"
-      ],
+      "gloss": ["period", "time", "date", "term"],
       "glyph": "期",
       "kunReadings": [],
-      "onReadings": [
-        "キ",
-        "ゴ"
-      ],
+      "onReadings": ["キ", "ゴ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 120,
-      "gloss": [
-        "plains",
-        "field",
-        "rustic",
-        "civilian life"
-      ],
+      "gloss": ["plains", "field", "rustic", "civilian life"],
       "glyph": "野",
-      "kunReadings": [
-        "の",
-        "の-"
-      ],
-      "onReadings": [
-        "ヤ",
-        "ショ"
-      ],
+      "kunReadings": ["の", "の-"],
+      "onReadings": ["ヤ", "ショ"],
       "source": "kanjidic2"
     },
     {
@@ -10136,313 +8584,136 @@
         "occasion"
       ],
       "glyph": "機",
-      "kunReadings": [
-        "はた"
-      ],
-      "onReadings": [
-        "キ"
-      ],
+      "kunReadings": ["はた"],
+      "onReadings": ["キ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 134,
-      "gloss": [
-        "tale",
-        "talk"
-      ],
+      "gloss": ["tale", "talk"],
       "glyph": "話",
-      "kunReadings": [
-        "はな.す",
-        "はなし"
-      ],
-      "onReadings": [
-        "ワ"
-      ],
+      "kunReadings": ["はな.す", "はなし"],
+      "onReadings": ["ワ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 138,
-      "gloss": [
-        "jurisdiction",
-        "dominion",
-        "territory",
-        "fief",
-        "reign"
-      ],
+      "gloss": ["jurisdiction", "dominion", "territory", "fief", "reign"],
       "glyph": "領",
-      "kunReadings": [
-        "えり"
-      ],
-      "onReadings": [
-        "リョウ"
-      ],
+      "kunReadings": ["えり"],
+      "onReadings": ["リョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 142,
-      "gloss": [
-        "advance",
-        "proceed",
-        "progress",
-        "promote"
-      ],
+      "gloss": ["advance", "proceed", "progress", "promote"],
       "glyph": "進",
-      "kunReadings": [
-        "すす.む",
-        "すす.める"
-      ],
-      "onReadings": [
-        "シン"
-      ],
+      "kunReadings": ["すす.む", "すす.める"],
+      "onReadings": ["シン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 144,
-      "gloss": [
-        "relax",
-        "cheap",
-        "low",
-        "quiet",
-        "rested",
-        "contented",
-        "peaceful"
-      ],
+      "gloss": ["relax", "cheap", "low", "quiet", "rested", "contented", "peaceful"],
       "glyph": "安",
-      "kunReadings": [
-        "やす.い",
-        "やす.まる",
-        "やす",
-        "やす.らか"
-      ],
-      "onReadings": [
-        "アン"
-      ],
+      "kunReadings": ["やす.い", "やす.まる", "やす", "やす.らか"],
+      "onReadings": ["アン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 146,
-      "gloss": [
-        "protect",
-        "guarantee",
-        "keep",
-        "preserve",
-        "sustain",
-        "support"
-      ],
+      "gloss": ["protect", "guarantee", "keep", "preserve", "sustain", "support"],
       "glyph": "保",
-      "kunReadings": [
-        "たも.つ"
-      ],
-      "onReadings": [
-        "ホ",
-        "ホウ"
-      ],
+      "kunReadings": ["たも.つ"],
+      "onReadings": ["ホ", "ホウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 147,
-      "gloss": [
-        "reformation",
-        "change",
-        "modify",
-        "mend",
-        "renew",
-        "examine",
-        "inspect",
-        "search"
-      ],
+      "gloss": ["reformation", "change", "modify", "mend", "renew", "examine", "inspect", "search"],
       "glyph": "改",
-      "kunReadings": [
-        "あらた.める",
-        "あらた.まる"
-      ],
-      "onReadings": [
-        "カイ"
-      ],
+      "kunReadings": ["あらた.める", "あらた.まる"],
+      "onReadings": ["カイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 150,
-      "gloss": [
-        "Inst.",
-        "institution",
-        "temple",
-        "mansion",
-        "school"
-      ],
+      "gloss": ["Inst.", "institution", "temple", "mansion", "school"],
       "glyph": "院",
       "kunReadings": [],
-      "onReadings": [
-        "イン"
-      ],
+      "onReadings": ["イン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 153,
-      "gloss": [
-        "north"
-      ],
+      "gloss": ["north"],
       "glyph": "北",
-      "kunReadings": [
-        "きた"
-      ],
-      "onReadings": [
-        "ホク"
-      ],
+      "kunReadings": ["きた"],
+      "onReadings": ["ホク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 154,
-      "gloss": [
-        "noon",
-        "sign of the horse",
-        "11AM-1PM",
-        "seventh sign of Chinese zodiac"
-      ],
+      "gloss": ["noon", "sign of the horse", "11AM-1PM", "seventh sign of Chinese zodiac"],
       "glyph": "午",
-      "kunReadings": [
-        "うま"
-      ],
-      "onReadings": [
-        "ゴ"
-      ],
+      "kunReadings": ["うま"],
+      "onReadings": ["ゴ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 155,
-      "gloss": [
-        "finger",
-        "point to",
-        "indicate",
-        "put into",
-        "play (chess)",
-        "measure (ruler)"
-      ],
+      "gloss": ["finger", "point to", "indicate", "put into", "play (chess)", "measure (ruler)"],
       "glyph": "指",
-      "kunReadings": [
-        "ゆび",
-        "さ.す",
-        "-さ.し"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["ゆび", "さ.す", "-さ.し"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 159,
-      "gloss": [
-        "branch",
-        "support",
-        "sustain",
-        "branch radical (no. 65)"
-      ],
+      "gloss": ["branch", "support", "sustain", "branch radical (no. 65)"],
       "glyph": "支",
-      "kunReadings": [
-        "ささ.える",
-        "つか.える",
-        "か.う"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["ささ.える", "つか.える", "か.う"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 161,
-      "gloss": [
-        "products",
-        "bear",
-        "give birth",
-        "yield",
-        "childbirth",
-        "native",
-        "property"
-      ],
+      "gloss": ["products", "bear", "give birth", "yield", "childbirth", "native", "property"],
       "glyph": "産",
-      "kunReadings": [
-        "う.む",
-        "う.まれる",
-        "うぶ-",
-        "む.す"
-      ],
-      "onReadings": [
-        "サン"
-      ],
+      "kunReadings": ["う.む", "う.まれる", "うぶ-", "む.す"],
+      "onReadings": ["サン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 163,
-      "gloss": [
-        "hundred"
-      ],
+      "gloss": ["hundred"],
       "glyph": "百",
-      "kunReadings": [
-        "もも"
-      ],
-      "onReadings": [
-        "ヒャク",
-        "ビャク"
-      ],
+      "kunReadings": ["もも"],
+      "onReadings": ["ヒャク", "ビャク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 165,
-      "gloss": [
-        "spot",
-        "point",
-        "mark",
-        "speck",
-        "decimal point"
-      ],
+      "gloss": ["spot", "point", "mark", "speck", "decimal point"],
       "glyph": "点",
-      "kunReadings": [
-        "つ.ける",
-        "つ.く",
-        "た.てる",
-        "さ.す",
-        "とぼ.す",
-        "とも.す",
-        "ぼち"
-      ],
-      "onReadings": [
-        "テン"
-      ],
+      "kunReadings": ["つ.ける", "つ.く", "た.てる", "さ.す", "とぼ.す", "とも.す", "ぼち"],
+      "onReadings": ["テン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 169,
-      "gloss": [
-        "write"
-      ],
+      "gloss": ["write"],
       "glyph": "書",
-      "kunReadings": [
-        "か.く",
-        "-が.き",
-        "-がき"
-      ],
-      "onReadings": [
-        "ショ"
-      ],
+      "kunReadings": ["か.く", "-が.き", "-がき"],
+      "onReadings": ["ショ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 173,
-      "gloss": [
-        "before",
-        "ahead",
-        "previous",
-        "future",
-        "precedence"
-      ],
+      "gloss": ["before", "ahead", "previous", "future", "precedence"],
       "glyph": "先",
-      "kunReadings": [
-        "さき",
-        "ま.ず"
-      ],
-      "onReadings": [
-        "セン"
-      ],
+      "kunReadings": ["さき", "ま.ず"],
+      "onReadings": ["セン"],
       "source": "kanjidic2"
     },
     {
@@ -10463,48 +8734,21 @@
         "minute"
       ],
       "glyph": "解",
-      "kunReadings": [
-        "と.く",
-        "と.かす",
-        "と.ける",
-        "ほど.く",
-        "ほぐ.す",
-        "わか.る",
-        "さと.る"
-      ],
-      "onReadings": [
-        "カイ",
-        "ゲ"
-      ],
+      "kunReadings": ["と.く", "と.かす", "と.ける", "ほど.く", "ほぐ.す", "わか.る", "さと.る"],
+      "onReadings": ["カイ", "ゲ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 177,
-      "gloss": [
-        "name",
-        "noted",
-        "distinguished",
-        "reputation"
-      ],
+      "gloss": ["name", "noted", "distinguished", "reputation"],
       "glyph": "名",
-      "kunReadings": [
-        "な",
-        "-な"
-      ],
-      "onReadings": [
-        "メイ",
-        "ミョウ"
-      ],
+      "kunReadings": ["な", "-な"],
+      "onReadings": ["メイ", "ミョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 178,
-      "gloss": [
-        "mingle",
-        "mixing",
-        "association",
-        "coming & going"
-      ],
+      "gloss": ["mingle", "mixing", "association", "coming & going"],
       "glyph": "交",
       "kunReadings": [
         "まじ.わる",
@@ -10518,27 +8762,15 @@
         "かわ.す",
         "こもごも"
       ],
-      "onReadings": [
-        "コウ"
-      ],
+      "onReadings": ["コウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 180,
-      "gloss": [
-        "beforehand",
-        "previous",
-        "myself",
-        "I"
-      ],
+      "gloss": ["beforehand", "previous", "myself", "I"],
       "glyph": "予",
-      "kunReadings": [
-        "あらかじ.め"
-      ],
-      "onReadings": [
-        "ヨ",
-        "シャ"
-      ],
+      "kunReadings": ["あらかじ.め"],
+      "onReadings": ["ヨ", "シャ"],
       "source": "kanjidic2"
     },
     {
@@ -10554,78 +8786,40 @@
         "literary radical (no. 67)"
       ],
       "glyph": "文",
-      "kunReadings": [
-        "ふみ",
-        "あや"
-      ],
-      "onReadings": [
-        "ブン",
-        "モン"
-      ],
+      "kunReadings": ["ふみ", "あや"],
+      "onReadings": ["ブン", "モン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 192,
-      "gloss": [
-        "beginning",
-        "former time",
-        "origin"
-      ],
+      "gloss": ["beginning", "former time", "origin"],
       "glyph": "元",
-      "kunReadings": [
-        "もと"
-      ],
-      "onReadings": [
-        "ゲン",
-        "ガン"
-      ],
+      "kunReadings": ["もと"],
+      "onReadings": ["ゲン", "ガン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 194,
-      "gloss": [
-        "near",
-        "early",
-        "akin",
-        "tantamount"
-      ],
+      "gloss": ["near", "early", "akin", "tantamount"],
       "glyph": "近",
-      "kunReadings": [
-        "ちか.い"
-      ],
-      "onReadings": [
-        "キン",
-        "コン"
-      ],
+      "kunReadings": ["ちか.い"],
+      "onReadings": ["キン", "コン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 195,
-      "gloss": [
-        "thousand"
-      ],
+      "gloss": ["thousand"],
       "glyph": "千",
-      "kunReadings": [
-        "ち"
-      ],
-      "onReadings": [
-        "セン"
-      ],
+      "kunReadings": ["ち"],
+      "onReadings": ["セン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 202,
-      "gloss": [
-        "sell"
-      ],
+      "gloss": ["sell"],
       "glyph": "売",
-      "kunReadings": [
-        "う.る",
-        "う.れる"
-      ],
-      "onReadings": [
-        "バイ"
-      ],
+      "kunReadings": ["う.る", "う.れる"],
+      "onReadings": ["バイ"],
       "source": "kanjidic2"
     },
     {
@@ -10644,460 +8838,208 @@
         "bench"
       ],
       "glyph": "案",
-      "kunReadings": [
-        "つくえ"
-      ],
-      "onReadings": [
-        "アン"
-      ],
+      "kunReadings": ["つくえ"],
+      "onReadings": ["アン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 207,
-      "gloss": [
-        "road-way",
-        "street",
-        "district",
-        "journey",
-        "course",
-        "moral",
-        "teachings"
-      ],
+      "gloss": ["road-way", "street", "district", "journey", "course", "moral", "teachings"],
       "glyph": "道",
-      "kunReadings": [
-        "みち",
-        "いう"
-      ],
-      "onReadings": [
-        "ドウ",
-        "トウ"
-      ],
+      "kunReadings": ["みち", "いう"],
+      "onReadings": ["ドウ", "トウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 208,
-      "gloss": [
-        "faith",
-        "truth",
-        "fidelity",
-        "trust"
-      ],
+      "gloss": ["faith", "truth", "fidelity", "trust"],
       "glyph": "信",
       "kunReadings": [],
-      "onReadings": [
-        "シン"
-      ],
+      "onReadings": ["シン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 213,
-      "gloss": [
-        "group",
-        "association"
-      ],
+      "gloss": ["group", "association"],
       "glyph": "団",
-      "kunReadings": [
-        "かたまり",
-        "まる.い"
-      ],
-      "onReadings": [
-        "ダン",
-        "トン"
-      ],
+      "kunReadings": ["かたまり", "まる.い"],
+      "onReadings": ["ダン", "トン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 215,
-      "gloss": [
-        "thing",
-        "object",
-        "matter"
-      ],
+      "gloss": ["thing", "object", "matter"],
       "glyph": "物",
-      "kunReadings": [
-        "もの",
-        "もの-"
-      ],
-      "onReadings": [
-        "ブツ",
-        "モツ"
-      ],
+      "kunReadings": ["もの", "もの-"],
+      "onReadings": ["ブツ", "モツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 218,
-      "gloss": [
-        "pull",
-        "tug",
-        "jerk",
-        "admit",
-        "install",
-        "quote",
-        "refer to"
-      ],
+      "gloss": ["pull", "tug", "jerk", "admit", "install", "quote", "refer to"],
       "glyph": "引",
-      "kunReadings": [
-        "ひ.く",
-        "ひ.ける"
-      ],
-      "onReadings": [
-        "イン"
-      ],
+      "kunReadings": ["ひ.く", "ひ.ける"],
+      "onReadings": ["イン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 219,
-      "gloss": [
-        "use",
-        "send on a mission",
-        "order",
-        "messenger",
-        "envoy",
-        "ambassador",
-        "cause"
-      ],
+      "gloss": ["use", "send on a mission", "order", "messenger", "envoy", "ambassador", "cause"],
       "glyph": "使",
-      "kunReadings": [
-        "つか.う",
-        "つか.い",
-        "-つか.い",
-        "-づか.い"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["つか.う", "つか.い", "-つか.い", "-づか.い"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 221,
-      "gloss": [
-        "place",
-        "extent"
-      ],
+      "gloss": ["place", "extent"],
       "glyph": "所",
-      "kunReadings": [
-        "ところ",
-        "-ところ",
-        "どころ",
-        "とこ"
-      ],
-      "onReadings": [
-        "ショ"
-      ],
+      "kunReadings": ["ところ", "-ところ", "どころ", "とこ"],
+      "onReadings": ["ショ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 223,
-      "gloss": [
-        "water"
-      ],
+      "gloss": ["water"],
       "glyph": "水",
-      "kunReadings": [
-        "みず",
-        "みず-"
-      ],
-      "onReadings": [
-        "スイ"
-      ],
+      "kunReadings": ["みず", "みず-"],
+      "onReadings": ["スイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 224,
-      "gloss": [
-        "half",
-        "middle",
-        "odd number",
-        "semi-",
-        "part-"
-      ],
+      "gloss": ["half", "middle", "odd number", "semi-", "part-"],
       "glyph": "半",
-      "kunReadings": [
-        "なか.ば"
-      ],
-      "onReadings": [
-        "ハン"
-      ],
+      "kunReadings": ["なか.ば"],
+      "onReadings": ["ハン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 225,
-      "gloss": [
-        "goods",
-        "refinement",
-        "dignity",
-        "article",
-        "counter for meal courses"
-      ],
+      "gloss": ["goods", "refinement", "dignity", "article", "counter for meal courses"],
       "glyph": "品",
-      "kunReadings": [
-        "しな"
-      ],
-      "onReadings": [
-        "ヒン",
-        "ホン"
-      ],
+      "kunReadings": ["しな"],
+      "onReadings": ["ヒン", "ホン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 226,
-      "gloss": [
-        "yesterday",
-        "previous"
-      ],
+      "gloss": ["yesterday", "previous"],
       "glyph": "昨",
       "kunReadings": [],
-      "onReadings": [
-        "サク"
-      ],
+      "onReadings": ["サク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 228,
-      "gloss": [
-        "plot",
-        "plan",
-        "scheme",
-        "measure"
-      ],
+      "gloss": ["plot", "plan", "scheme", "measure"],
       "glyph": "計",
-      "kunReadings": [
-        "はか.る",
-        "はか.らう"
-      ],
-      "onReadings": [
-        "ケイ"
-      ],
+      "kunReadings": ["はか.る", "はか.らう"],
+      "onReadings": ["ケイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 234,
-      "gloss": [
-        "special"
-      ],
+      "gloss": ["special"],
       "glyph": "特",
       "kunReadings": [],
-      "onReadings": [
-        "トク"
-      ],
+      "onReadings": ["トク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 242,
-      "gloss": [
-        "private",
-        "I",
-        "me"
-      ],
+      "gloss": ["private", "I", "me"],
       "glyph": "私",
-      "kunReadings": [
-        "わたくし",
-        "わたし"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["わたくし", "わたし"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 243,
-      "gloss": [
-        "each",
-        "every",
-        "either"
-      ],
+      "gloss": ["each", "every", "either"],
       "glyph": "各",
-      "kunReadings": [
-        "おのおの"
-      ],
-      "onReadings": [
-        "カク"
-      ],
+      "kunReadings": ["おのおの"],
+      "onReadings": ["カク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 244,
-      "gloss": [
-        "commence",
-        "begin"
-      ],
+      "gloss": ["commence", "begin"],
       "glyph": "始",
-      "kunReadings": [
-        "はじ.める",
-        "-はじ.める",
-        "はじ.まる"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["はじ.める", "-はじ.める", "はじ.まる"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 247,
-      "gloss": [
-        "both",
-        "old Japanese coin",
-        "counter for carriages (e.g., in a train)",
-        "two"
-      ],
+      "gloss": ["both", "old Japanese coin", "counter for carriages (e.g., in a train)", "two"],
       "glyph": "両",
-      "kunReadings": [
-        "てる",
-        "ふたつ"
-      ],
-      "onReadings": [
-        "リョウ"
-      ],
+      "kunReadings": ["てる", "ふたつ"],
+      "onReadings": ["リョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 248,
-      "gloss": [
-        "morning",
-        "dynasty",
-        "regime",
-        "epoch",
-        "period",
-        "(North) Korea"
-      ],
+      "gloss": ["morning", "dynasty", "regime", "epoch", "period", "(North) Korea"],
       "glyph": "朝",
-      "kunReadings": [
-        "あさ"
-      ],
-      "onReadings": [
-        "チョウ"
-      ],
+      "kunReadings": ["あさ"],
+      "onReadings": ["チョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 255,
-      "gloss": [
-        "carry",
-        "luck",
-        "destiny",
-        "fate",
-        "lot",
-        "transport",
-        "progress",
-        "advance"
-      ],
+      "gloss": ["carry", "luck", "destiny", "fate", "lot", "transport", "progress", "advance"],
       "glyph": "運",
-      "kunReadings": [
-        "はこ.ぶ"
-      ],
-      "onReadings": [
-        "ウン"
-      ],
+      "kunReadings": ["はこ.ぶ"],
+      "onReadings": ["ウン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 256,
-      "gloss": [
-        "end",
-        "finish"
-      ],
+      "gloss": ["end", "finish"],
       "glyph": "終",
-      "kunReadings": [
-        "お.わる",
-        "-お.わる",
-        "おわ.る",
-        "お.える",
-        "つい",
-        "つい.に"
-      ],
-      "onReadings": [
-        "シュウ"
-      ],
+      "kunReadings": ["お.わる", "-お.わる", "おわ.る", "お.える", "つい", "つい.に"],
+      "onReadings": ["シュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 258,
-      "gloss": [
-        "fruit",
-        "reward",
-        "carry out",
-        "achieve",
-        "complete",
-        "end",
-        "finish",
-        "succeed"
-      ],
+      "gloss": ["fruit", "reward", "carry out", "achieve", "complete", "end", "finish", "succeed"],
       "glyph": "果",
-      "kunReadings": [
-        "は.たす",
-        "はた.す",
-        "-は.たす",
-        "は.てる",
-        "-は.てる",
-        "は.て"
-      ],
-      "onReadings": [
-        "カ"
-      ],
+      "kunReadings": ["は.たす", "はた.す", "-は.たす", "は.てる", "-は.てる", "は.て"],
+      "onReadings": ["カ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 259,
-      "gloss": [
-        "west",
-        "Spain"
-      ],
+      "gloss": ["west", "Spain"],
       "glyph": "西",
-      "kunReadings": [
-        "にし"
-      ],
-      "onReadings": [
-        "セイ",
-        "サイ",
-        "ス"
-      ],
+      "kunReadings": ["にし"],
+      "onReadings": ["セイ", "サイ", "ス"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 268,
-      "gloss": [
-        "electricity"
-      ],
+      "gloss": ["electricity"],
       "glyph": "電",
       "kunReadings": [],
-      "onReadings": [
-        "デン"
-      ],
+      "onReadings": ["デン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 270,
-      "gloss": [
-        "dwell",
-        "reside",
-        "live",
-        "inhabit"
-      ],
+      "gloss": ["dwell", "reside", "live", "inhabit"],
       "glyph": "住",
-      "kunReadings": [
-        "す.む",
-        "す.まう",
-        "-ず.まい"
-      ],
-      "onReadings": [
-        "ジュウ",
-        "ヂュウ",
-        "チュウ"
-      ],
+      "kunReadings": ["す.む", "す.まう", "-ず.まい"],
+      "onReadings": ["ジュウ", "ヂュウ", "チュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 284,
-      "gloss": [
-        "mouth"
-      ],
+      "gloss": ["mouth"],
       "glyph": "口",
-      "kunReadings": [
-        "くち"
-      ],
-      "onReadings": [
-        "コウ",
-        "ク"
-      ],
+      "kunReadings": ["くち"],
+      "onReadings": ["コウ", "ク"],
       "source": "kanjidic2"
     },
     {
@@ -11113,25 +9055,16 @@
         "her apartment"
       ],
       "glyph": "局",
-      "kunReadings": [
-        "つぼね"
-      ],
-      "onReadings": [
-        "キョク"
-      ],
+      "kunReadings": ["つぼね"],
+      "onReadings": ["キョク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 289,
-      "gloss": [
-        "tax",
-        "duty"
-      ],
+      "gloss": ["tax", "duty"],
       "glyph": "税",
       "kunReadings": [],
-      "onReadings": [
-        "ゼイ"
-      ],
+      "onReadings": ["ゼイ"],
       "source": "kanjidic2"
     },
     {
@@ -11147,118 +9080,53 @@
         "long-lasting"
       ],
       "glyph": "常",
-      "kunReadings": [
-        "つね",
-        "とこ-"
-      ],
-      "onReadings": [
-        "ジョウ"
-      ],
+      "kunReadings": ["つね", "とこ-"],
+      "onReadings": ["ジョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 301,
-      "gloss": [
-        "word",
-        "speech",
-        "language"
-      ],
+      "gloss": ["word", "speech", "language"],
       "glyph": "語",
-      "kunReadings": [
-        "かた.る",
-        "かた.らう"
-      ],
-      "onReadings": [
-        "ゴ"
-      ],
+      "kunReadings": ["かた.る", "かた.らう"],
+      "onReadings": ["ゴ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 303,
-      "gloss": [
-        "camp",
-        "perform",
-        "build",
-        "conduct (business)"
-      ],
+      "gloss": ["camp", "perform", "build", "conduct (business)"],
       "glyph": "営",
-      "kunReadings": [
-        "いとな.む",
-        "いとな.み"
-      ],
-      "onReadings": [
-        "エイ"
-      ],
+      "kunReadings": ["いとな.む", "いとな.み"],
+      "onReadings": ["エイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 304,
-      "gloss": [
-        "empty",
-        "sky",
-        "void",
-        "vacant",
-        "vacuum"
-      ],
+      "gloss": ["empty", "sky", "void", "vacant", "vacuum"],
       "glyph": "空",
-      "kunReadings": [
-        "そら",
-        "あ.く",
-        "あ.き",
-        "あ.ける",
-        "から",
-        "す.く",
-        "す.かす",
-        "むな.しい"
-      ],
-      "onReadings": [
-        "クウ"
-      ],
+      "kunReadings": ["そら", "あ.く", "あ.き", "あ.ける", "から", "す.く", "す.かす", "むな.しい"],
+      "onReadings": ["クウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 307,
-      "gloss": [
-        "soil",
-        "earth",
-        "ground",
-        "Turkey"
-      ],
+      "gloss": ["soil", "earth", "ground", "Turkey"],
       "glyph": "土",
-      "kunReadings": [
-        "つち"
-      ],
-      "onReadings": [
-        "ド",
-        "ト"
-      ],
+      "kunReadings": ["つち"],
+      "onReadings": ["ド", "ト"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 309,
-      "gloss": [
-        "hurry",
-        "emergency",
-        "sudden",
-        "steep"
-      ],
+      "gloss": ["hurry", "emergency", "sudden", "steep"],
       "glyph": "急",
-      "kunReadings": [
-        "いそ.ぐ",
-        "いそ.ぎ",
-        "せ.く"
-      ],
-      "onReadings": [
-        "キュウ"
-      ],
+      "kunReadings": ["いそ.ぐ", "いそ.ぎ", "せ.く"],
+      "onReadings": ["キュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 310,
-      "gloss": [
-        "stop",
-        "halt"
-      ],
+      "gloss": ["stop", "halt"],
       "glyph": "止",
       "kunReadings": [
         "と.まる",
@@ -11276,60 +9144,28 @@
         "-さ.す",
         "-さ.し"
       ],
-      "onReadings": [
-        "シ"
-      ],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 318,
-      "gloss": [
-        "proportion",
-        "comparatively",
-        "divide",
-        "cut",
-        "separate",
-        "split"
-      ],
+      "gloss": ["proportion", "comparatively", "divide", "cut", "separate", "split"],
       "glyph": "割",
-      "kunReadings": [
-        "わ.る",
-        "わり",
-        "わ.り",
-        "わ.れる",
-        "さ.く"
-      ],
-      "onReadings": [
-        "カツ"
-      ],
+      "kunReadings": ["わ.る", "わり", "わ.り", "わ.れる", "さ.く"],
+      "onReadings": ["カツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 321,
-      "gloss": [
-        "expense",
-        "cost",
-        "spend",
-        "consume",
-        "waste"
-      ],
+      "gloss": ["expense", "cost", "spend", "consume", "waste"],
       "glyph": "費",
-      "kunReadings": [
-        "つい.やす",
-        "つい.える"
-      ],
-      "onReadings": [
-        "ヒ"
-      ],
+      "kunReadings": ["つい.やす", "つい.える"],
+      "onReadings": ["ヒ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 324,
-      "gloss": [
-        "cut",
-        "cutoff",
-        "be sharp"
-      ],
+      "gloss": ["cut", "cutoff", "be sharp"],
       "glyph": "切",
       "kunReadings": [
         "き.る",
@@ -11343,58 +9179,28 @@
         "-き.れ",
         "-ぎ.れ"
       ],
-      "onReadings": [
-        "セツ",
-        "サイ"
-      ],
+      "onReadings": ["セツ", "サイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 325,
-      "gloss": [
-        "wherefore",
-        "a reason"
-      ],
+      "gloss": ["wherefore", "a reason"],
       "glyph": "由",
-      "kunReadings": [
-        "よし",
-        "よ.る"
-      ],
-      "onReadings": [
-        "ユ",
-        "ユウ",
-        "ユイ"
-      ],
+      "kunReadings": ["よし", "よ.る"],
+      "onReadings": ["ユ", "ユウ", "ユイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 328,
-      "gloss": [
-        "eat",
-        "food"
-      ],
+      "gloss": ["eat", "food"],
       "glyph": "食",
-      "kunReadings": [
-        "く.う",
-        "く.らう",
-        "た.べる",
-        "は.む"
-      ],
-      "onReadings": [
-        "ショク",
-        "ジキ"
-      ],
+      "kunReadings": ["く.う", "く.らう", "た.べる", "は.む"],
+      "onReadings": ["ショク", "ジキ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 330,
-      "gloss": [
-        "difficult",
-        "impossible",
-        "trouble",
-        "accident",
-        "defect"
-      ],
+      "gloss": ["difficult", "impossible", "trouble", "accident", "defect"],
       "glyph": "難",
       "kunReadings": [
         "かた.い",
@@ -11404,61 +9210,31 @@
         "むつか.しい",
         "-にく.い"
       ],
-      "onReadings": [
-        "ナン"
-      ],
+      "onReadings": ["ナン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 333,
-      "gloss": [
-        "car"
-      ],
+      "gloss": ["car"],
       "glyph": "車",
-      "kunReadings": [
-        "くるま"
-      ],
-      "onReadings": [
-        "シャ"
-      ],
+      "kunReadings": ["くるま"],
+      "onReadings": ["シャ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 335,
-      "gloss": [
-        "husband",
-        "man"
-      ],
+      "gloss": ["husband", "man"],
       "glyph": "夫",
-      "kunReadings": [
-        "おっと",
-        "それ"
-      ],
-      "onReadings": [
-        "フ",
-        "フウ",
-        "ブ"
-      ],
+      "kunReadings": ["おっと", "それ"],
+      "onReadings": ["フ", "フウ", "ブ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 337,
-      "gloss": [
-        "income",
-        "obtain",
-        "reap",
-        "pay",
-        "supply",
-        "store"
-      ],
+      "gloss": ["income", "obtain", "reap", "pay", "supply", "store"],
       "glyph": "収",
-      "kunReadings": [
-        "おさ.める",
-        "おさ.まる"
-      ],
-      "onReadings": [
-        "シュウ"
-      ],
+      "kunReadings": ["おさ.める", "おさ.まる"],
+      "onReadings": ["シュウ"],
       "source": "kanjidic2"
     },
     {
@@ -11476,182 +9252,88 @@
         "cutting"
       ],
       "glyph": "断",
-      "kunReadings": [
-        "た.つ",
-        "ことわ.る",
-        "さだ.める"
-      ],
-      "onReadings": [
-        "ダン"
-      ],
+      "kunReadings": ["た.つ", "ことわ.る", "さだ.める"],
+      "onReadings": ["ダン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 340,
-      "gloss": [
-        "what"
-      ],
+      "gloss": ["what"],
       "glyph": "何",
-      "kunReadings": [
-        "なに",
-        "なん",
-        "なに-",
-        "なん-"
-      ],
-      "onReadings": [
-        "カ"
-      ],
+      "kunReadings": ["なに", "なん", "なに-", "なん-"],
+      "onReadings": ["カ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 341,
-      "gloss": [
-        "south"
-      ],
+      "gloss": ["south"],
       "glyph": "南",
-      "kunReadings": [
-        "みなみ"
-      ],
-      "onReadings": [
-        "ナン",
-        "ナ"
-      ],
+      "kunReadings": ["みなみ"],
+      "onReadings": ["ナン", "ナ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 342,
-      "gloss": [
-        "stone"
-      ],
+      "gloss": ["stone"],
       "glyph": "石",
-      "kunReadings": [
-        "いし"
-      ],
-      "onReadings": [
-        "セキ",
-        "シャク",
-        "コク"
-      ],
+      "kunReadings": ["いし"],
+      "onReadings": ["セキ", "シャク", "コク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 345,
-      "gloss": [
-        "extinguish",
-        "blow out",
-        "turn off",
-        "neutralize",
-        "cancel"
-      ],
+      "gloss": ["extinguish", "blow out", "turn off", "neutralize", "cancel"],
       "glyph": "消",
-      "kunReadings": [
-        "き.える",
-        "け.す"
-      ],
-      "onReadings": [
-        "ショウ"
-      ],
+      "kunReadings": ["き.える", "け.す"],
+      "onReadings": ["ショウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 348,
-      "gloss": [
-        "turn",
-        "number in a series"
-      ],
+      "gloss": ["turn", "number in a series"],
       "glyph": "番",
-      "kunReadings": [
-        "つが.い"
-      ],
-      "onReadings": [
-        "バン"
-      ],
+      "kunReadings": ["つが.い"],
+      "onReadings": ["バン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 364,
-      "gloss": [
-        "tree trunk",
-        "main part",
-        "talent",
-        "capability"
-      ],
+      "gloss": ["tree trunk", "main part", "talent", "capability"],
       "glyph": "幹",
-      "kunReadings": [
-        "みき"
-      ],
-      "onReadings": [
-        "カン"
-      ],
+      "kunReadings": ["みき"],
+      "onReadings": ["カン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 366,
-      "gloss": [
-        "admonish",
-        "commandment"
-      ],
+      "gloss": ["admonish", "commandment"],
       "glyph": "警",
-      "kunReadings": [
-        "いまし.める"
-      ],
-      "onReadings": [
-        "ケイ"
-      ],
+      "kunReadings": ["いまし.める"],
+      "onReadings": ["ケイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 370,
-      "gloss": [
-        "seat",
-        "mat",
-        "occasion",
-        "place"
-      ],
+      "gloss": ["seat", "mat", "occasion", "place"],
       "glyph": "席",
-      "kunReadings": [
-        "むしろ"
-      ],
-      "onReadings": [
-        "セキ"
-      ],
+      "kunReadings": ["むしろ"],
+      "onReadings": ["セキ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 375,
-      "gloss": [
-        "ten thousand",
-        "10,000"
-      ],
+      "gloss": ["ten thousand", "10,000"],
       "glyph": "万",
-      "kunReadings": [
-        "よろず"
-      ],
-      "onReadings": [
-        "マン",
-        "バン"
-      ],
+      "kunReadings": ["よろず"],
+      "onReadings": ["マン", "バン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 376,
-      "gloss": [
-        "don",
-        "arrive",
-        "wear",
-        "counter for suits of clothing"
-      ],
+      "gloss": ["don", "arrive", "wear", "counter for suits of clothing"],
       "glyph": "着",
-      "kunReadings": [
-        "き.る",
-        "き.せる",
-        "つ.く",
-        "つ.ける"
-      ],
-      "onReadings": [
-        "チャク",
-        "ジャク"
-      ],
+      "kunReadings": ["き.る", "き.せる", "つ.く", "つ.ける"],
+      "onReadings": ["チャク", "ジャク"],
       "source": "kanjidic2"
     },
     {
@@ -11667,406 +9349,184 @@
         "join"
       ],
       "glyph": "乗",
-      "kunReadings": [
-        "の.る",
-        "-の.り",
-        "の.せる"
-      ],
-      "onReadings": [
-        "ジョウ",
-        "ショウ"
-      ],
+      "kunReadings": ["の.る", "-の.り", "の.せる"],
+      "onReadings": ["ジョウ", "ショウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 378,
-      "gloss": [
-        "store",
-        "shop"
-      ],
+      "gloss": ["store", "shop"],
       "glyph": "店",
-      "kunReadings": [
-        "みせ",
-        "たな"
-      ],
-      "onReadings": [
-        "テン"
-      ],
+      "kunReadings": ["みせ", "たな"],
+      "onReadings": ["テン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 382,
-      "gloss": [
-        "line",
-        "track"
-      ],
+      "gloss": ["line", "track"],
       "glyph": "線",
-      "kunReadings": [
-        "すじ"
-      ],
-      "onReadings": [
-        "セン"
-      ],
+      "kunReadings": ["すじ"],
+      "onReadings": ["セン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 384,
-      "gloss": [
-        "ill",
-        "sick"
-      ],
+      "gloss": ["ill", "sick"],
       "glyph": "病",
-      "kunReadings": [
-        "や.む",
-        "-や.み",
-        "やまい"
-      ],
-      "onReadings": [
-        "ビョウ",
-        "ヘイ"
-      ],
+      "kunReadings": ["や.む", "-や.み", "やまい"],
+      "onReadings": ["ビョウ", "ヘイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 389,
-      "gloss": [
-        "substance",
-        "quality",
-        "matter",
-        "temperament"
-      ],
+      "gloss": ["substance", "quality", "matter", "temperament"],
       "glyph": "質",
-      "kunReadings": [
-        "たち",
-        "ただ.す",
-        "もと",
-        "わりふ"
-      ],
-      "onReadings": [
-        "シツ",
-        "シチ",
-        "チ"
-      ],
+      "kunReadings": ["たち", "ただ.す", "もと", "わりふ"],
+      "onReadings": ["シツ", "シチ", "チ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 392,
-      "gloss": [
-        "test",
-        "try",
-        "attempt",
-        "experiment",
-        "ordeal"
-      ],
+      "gloss": ["test", "try", "attempt", "experiment", "ordeal"],
       "glyph": "試",
-      "kunReadings": [
-        "こころ.みる",
-        "ため.す"
-      ],
-      "onReadings": [
-        "シ"
-      ],
+      "kunReadings": ["こころ.みる", "ため.す"],
+      "onReadings": ["シ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 395,
-      "gloss": [
-        "silver"
-      ],
+      "gloss": ["silver"],
       "glyph": "銀",
-      "kunReadings": [
-        "しろがね"
-      ],
-      "onReadings": [
-        "ギン"
-      ],
+      "kunReadings": ["しろがね"],
+      "onReadings": ["ギン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 397,
-      "gloss": [
-        "help",
-        "rescue",
-        "assist"
-      ],
+      "gloss": ["help", "rescue", "assist"],
       "glyph": "助",
-      "kunReadings": [
-        "たす.ける",
-        "たす.かる",
-        "す.ける",
-        "すけ"
-      ],
-      "onReadings": [
-        "ジョ"
-      ],
+      "kunReadings": ["たす.ける", "たす.かる", "す.ける", "すけ"],
+      "onReadings": ["ジョ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 402,
-      "gloss": [
-        "early",
-        "fast"
-      ],
+      "gloss": ["early", "fast"],
       "glyph": "早",
-      "kunReadings": [
-        "はや.い",
-        "はや",
-        "はや-",
-        "はや.まる",
-        "はや.める",
-        "さ-"
-      ],
-      "onReadings": [
-        "ソウ",
-        "サッ"
-      ],
+      "kunReadings": ["はや.い", "はや", "はや-", "はや.まる", "はや.める", "さ-"],
+      "onReadings": ["ソウ", "サッ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 420,
-      "gloss": [
-        "fall",
-        "drop",
-        "come down",
-        "village",
-        "hamlet"
-      ],
+      "gloss": ["fall", "drop", "come down", "village", "hamlet"],
       "glyph": "落",
-      "kunReadings": [
-        "お.ちる",
-        "お.ち",
-        "お.とす"
-      ],
-      "onReadings": [
-        "ラク"
-      ],
+      "kunReadings": ["お.ちる", "お.ち", "お.とす"],
+      "onReadings": ["ラク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 430,
-      "gloss": [
-        "England",
-        "English",
-        "hero",
-        "outstanding",
-        "calyx"
-      ],
+      "gloss": ["England", "English", "hero", "outstanding", "calyx"],
       "glyph": "英",
-      "kunReadings": [
-        "はなぶさ"
-      ],
-      "onReadings": [
-        "エイ"
-      ],
+      "kunReadings": ["はなぶさ"],
+      "onReadings": ["エイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 433,
-      "gloss": [
-        "head",
-        "counter for large animals"
-      ],
+      "gloss": ["head", "counter for large animals"],
       "glyph": "頭",
-      "kunReadings": [
-        "あたま",
-        "かしら",
-        "-がしら",
-        "かぶり"
-      ],
-      "onReadings": [
-        "トウ",
-        "ズ",
-        "ト"
-      ],
+      "kunReadings": ["あたま", "かしら", "-がしら", "かぶり"],
+      "onReadings": ["トウ", "ズ", "ト"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 436,
-      "gloss": [
-        "every"
-      ],
+      "gloss": ["every"],
       "glyph": "毎",
-      "kunReadings": [
-        "ごと",
-        "-ごと.に"
-      ],
-      "onReadings": [
-        "マイ"
-      ],
+      "kunReadings": ["ごと", "-ごと.に"],
+      "onReadings": ["マイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 437,
-      "gloss": [
-        "doctor",
-        "medicine"
-      ],
+      "gloss": ["doctor", "medicine"],
       "glyph": "医",
-      "kunReadings": [
-        "い.やす",
-        "い.する",
-        "くすし"
-      ],
-      "onReadings": [
-        "イ"
-      ],
+      "kunReadings": ["い.やす", "い.する", "くすし"],
+      "onReadings": ["イ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 447,
-      "gloss": [
-        "lose",
-        "error",
-        "fault",
-        "disadvantage",
-        "loss"
-      ],
+      "gloss": ["lose", "error", "fault", "disadvantage", "loss"],
       "glyph": "失",
-      "kunReadings": [
-        "うしな.う",
-        "う.せる"
-      ],
-      "onReadings": [
-        "シツ"
-      ],
+      "kunReadings": ["うしな.う", "う.せる"],
+      "onReadings": ["シツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 449,
-      "gloss": [
-        "distinction",
-        "difference",
-        "variation",
-        "discrepancy",
-        "margin",
-        "balance"
-      ],
+      "gloss": ["distinction", "difference", "variation", "discrepancy", "margin", "balance"],
       "glyph": "差",
-      "kunReadings": [
-        "さ.す",
-        "さ.し"
-      ],
-      "onReadings": [
-        "サ"
-      ],
+      "kunReadings": ["さ.す", "さ.し"],
+      "onReadings": ["サ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 472,
-      "gloss": [
-        "un-",
-        "mistake",
-        "negative",
-        "injustice",
-        "non-"
-      ],
+      "gloss": ["un-", "mistake", "negative", "injustice", "non-"],
       "glyph": "非",
-      "kunReadings": [
-        "あら.ず"
-      ],
-      "onReadings": [
-        "ヒ"
-      ],
+      "kunReadings": ["あら.ず"],
+      "onReadings": ["ヒ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 477,
-      "gloss": [
-        "guess",
-        "presume",
-        "surmise",
-        "judge",
-        "understand"
-      ],
+      "gloss": ["guess", "presume", "surmise", "judge", "understand"],
       "glyph": "察",
       "kunReadings": [],
-      "onReadings": [
-        "サツ"
-      ],
+      "onReadings": ["サツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 479,
-      "gloss": [
-        "grade",
-        "steps",
-        "stairs"
-      ],
+      "gloss": ["grade", "steps", "stairs"],
       "glyph": "段",
       "kunReadings": [],
-      "onReadings": [
-        "ダン",
-        "タン"
-      ],
+      "onReadings": ["ダン", "タン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 480,
-      "gloss": [
-        "sideways",
-        "side",
-        "horizontal",
-        "width",
-        "woof",
-        "unreasonable",
-        "perverse"
-      ],
+      "gloss": ["sideways", "side", "horizontal", "width", "woof", "unreasonable", "perverse"],
       "glyph": "横",
-      "kunReadings": [
-        "よこ"
-      ],
-      "onReadings": [
-        "オウ"
-      ],
+      "kunReadings": ["よこ"],
+      "onReadings": ["オウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 487,
-      "gloss": [
-        "night",
-        "evening"
-      ],
+      "gloss": ["night", "evening"],
       "glyph": "夜",
-      "kunReadings": [
-        "よ",
-        "よる"
-      ],
-      "onReadings": [
-        "ヤ"
-      ],
+      "kunReadings": ["よ", "よる"],
+      "onReadings": ["ヤ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 494,
-      "gloss": [
-        "property",
-        "money",
-        "wealth",
-        "assets"
-      ],
+      "gloss": ["property", "money", "wealth", "assets"],
       "glyph": "財",
-      "kunReadings": [
-        "たから"
-      ],
-      "onReadings": [
-        "ザイ",
-        "サイ",
-        "ゾク"
-      ],
+      "kunReadings": ["たから"],
+      "onReadings": ["ザイ", "サイ", "ゾク"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 495,
-      "gloss": [
-        "harbor"
-      ],
+      "gloss": ["harbor"],
       "glyph": "港",
-      "kunReadings": [
-        "みなと"
-      ],
-      "onReadings": [
-        "コウ"
-      ],
+      "kunReadings": ["みなと"],
+      "onReadings": ["コウ"],
       "source": "kanjidic2"
     },
     {
@@ -12082,330 +9542,152 @@
         "annotate"
       ],
       "glyph": "注",
-      "kunReadings": [
-        "そそ.ぐ",
-        "さ.す",
-        "つ.ぐ"
-      ],
-      "onReadings": [
-        "チュウ"
-      ],
+      "kunReadings": ["そそ.ぐ", "さ.す", "つ.ぐ"],
+      "onReadings": ["チュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 513,
-      "gloss": [
-        "storey",
-        "stair",
-        "counter for storeys of a building"
-      ],
+      "gloss": ["storey", "stair", "counter for storeys of a building"],
       "glyph": "階",
-      "kunReadings": [
-        "きざはし"
-      ],
-      "onReadings": [
-        "カイ"
-      ],
+      "kunReadings": ["きざはし"],
+      "onReadings": ["カイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 518,
-      "gloss": [
-        "price",
-        "cost",
-        "value"
-      ],
+      "gloss": ["price", "cost", "value"],
       "glyph": "値",
-      "kunReadings": [
-        "ね",
-        "あたい"
-      ],
-      "onReadings": [
-        "チ"
-      ],
+      "kunReadings": ["ね", "あたい"],
+      "onReadings": ["チ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 520,
-      "gloss": [
-        "buy"
-      ],
+      "gloss": ["buy"],
       "glyph": "買",
-      "kunReadings": [
-        "か.う"
-      ],
-      "onReadings": [
-        "バイ"
-      ],
+      "kunReadings": ["か.う"],
+      "onReadings": ["バイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 529,
-      "gloss": [
-        "path",
-        "route",
-        "road",
-        "distance"
-      ],
+      "gloss": ["path", "route", "road", "distance"],
       "glyph": "路",
-      "kunReadings": [
-        "-じ",
-        "みち"
-      ],
-      "onReadings": [
-        "ロ",
-        "ル"
-      ],
+      "kunReadings": ["-じ", "みち"],
+      "onReadings": ["ロ", "ル"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 539,
-      "gloss": [
-        "map",
-        "drawing",
-        "plan",
-        "extraordinary",
-        "audacious"
-      ],
+      "gloss": ["map", "drawing", "plan", "extraordinary", "audacious"],
       "glyph": "図",
-      "kunReadings": [
-        "え",
-        "はか.る"
-      ],
-      "onReadings": [
-        "ズ",
-        "ト"
-      ],
+      "kunReadings": ["え", "はか.る"],
+      "onReadings": ["ズ", "ト"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 540,
-      "gloss": [
-        "week"
-      ],
+      "gloss": ["week"],
       "glyph": "週",
       "kunReadings": [],
-      "onReadings": [
-        "シュウ"
-      ],
+      "onReadings": ["シュウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 547,
-      "gloss": [
-        "dispose",
-        "manage",
-        "deal with",
-        "sentence",
-        "condemn",
-        "act",
-        "behave",
-        "place"
-      ],
+      "gloss": ["dispose", "manage", "deal with", "sentence", "condemn", "act", "behave", "place"],
       "glyph": "処",
-      "kunReadings": [
-        "ところ",
-        "-こ",
-        "お.る"
-      ],
-      "onReadings": [
-        "ショ"
-      ],
+      "kunReadings": ["ところ", "-こ", "お.る"],
+      "onReadings": ["ショ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 553,
-      "gloss": [
-        "bridge"
-      ],
+      "gloss": ["bridge"],
       "glyph": "橋",
-      "kunReadings": [
-        "はし"
-      ],
-      "onReadings": [
-        "キョウ"
-      ],
+      "kunReadings": ["はし"],
+      "onReadings": ["キョウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 554,
-      "gloss": [
-        "walk",
-        "counter for steps"
-      ],
+      "gloss": ["walk", "counter for steps"],
       "glyph": "歩",
-      "kunReadings": [
-        "ある.く",
-        "あゆ.む"
-      ],
-      "onReadings": [
-        "ホ",
-        "ブ",
-        "フ"
-      ],
+      "kunReadings": ["ある.く", "あゆ.む"],
+      "onReadings": ["ホ", "ブ", "フ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 558,
-      "gloss": [
-        "wind",
-        "air",
-        "style",
-        "manner"
-      ],
+      "gloss": ["wind", "air", "style", "manner"],
       "glyph": "風",
-      "kunReadings": [
-        "かぜ",
-        "かざ-"
-      ],
-      "onReadings": [
-        "フウ",
-        "フ"
-      ],
+      "kunReadings": ["かぜ", "かざ-"],
+      "onReadings": ["フウ", "フ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 574,
-      "gloss": [
-        "fire"
-      ],
+      "gloss": ["fire"],
       "glyph": "火",
-      "kunReadings": [
-        "ひ",
-        "-び",
-        "ほ-"
-      ],
-      "onReadings": [
-        "カ"
-      ],
+      "kunReadings": ["ひ", "-び", "ほ-"],
+      "onReadings": ["カ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 580,
-      "gloss": [
-        "fly",
-        "skip (pages)",
-        "scatter"
-      ],
+      "gloss": ["fly", "skip (pages)", "scatter"],
       "glyph": "飛",
-      "kunReadings": [
-        "と.ぶ",
-        "と.ばす",
-        "-と.ばす"
-      ],
-      "onReadings": [
-        "ヒ"
-      ],
+      "kunReadings": ["と.ぶ", "と.ばす", "-と.ばす"],
+      "onReadings": ["ヒ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 583,
-      "gloss": [
-        "ticket"
-      ],
+      "gloss": ["ticket"],
       "glyph": "券",
       "kunReadings": [],
-      "onReadings": [
-        "ケン"
-      ],
+      "onReadings": ["ケン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 585,
-      "gloss": [
-        "nickname",
-        "number",
-        "item",
-        "title",
-        "pseudonym",
-        "name",
-        "call"
-      ],
+      "gloss": ["nickname", "number", "item", "title", "pseudonym", "name", "call"],
       "glyph": "号",
-      "kunReadings": [
-        "さけ.ぶ",
-        "よびな"
-      ],
-      "onReadings": [
-        "ゴウ"
-      ],
+      "kunReadings": ["さけ.ぶ", "よびな"],
+      "onReadings": ["ゴウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 594,
-      "gloss": [
-        "exclude",
-        "division (x/3)",
-        "remove",
-        "abolish",
-        "cancel",
-        "except"
-      ],
+      "gloss": ["exclude", "division (x/3)", "remove", "abolish", "cancel", "except"],
       "glyph": "除",
-      "kunReadings": [
-        "のぞ.く",
-        "-よ.け"
-      ],
-      "onReadings": [
-        "ジョ",
-        "ジ"
-      ],
+      "kunReadings": ["のぞ.く", "-よ.け"],
+      "onReadings": ["ジョ", "ジ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 596,
-      "gloss": [
-        "descend",
-        "precipitate",
-        "fall",
-        "surrender"
-      ],
+      "gloss": ["descend", "precipitate", "fall", "surrender"],
       "glyph": "降",
-      "kunReadings": [
-        "お.りる",
-        "お.ろす",
-        "ふ.る",
-        "ふ.り",
-        "くだ.る",
-        "くだ.す"
-      ],
-      "onReadings": [
-        "コウ",
-        "ゴ"
-      ],
+      "kunReadings": ["お.りる", "お.ろす", "ふ.る", "ふ.り", "くだ.る", "くだ.す"],
+      "onReadings": ["コウ", "ゴ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 602,
-      "gloss": [
-        "right"
-      ],
+      "gloss": ["right"],
       "glyph": "右",
-      "kunReadings": [
-        "みぎ"
-      ],
-      "onReadings": [
-        "ウ",
-        "ユウ"
-      ],
+      "kunReadings": ["みぎ"],
+      "onReadings": ["ウ", "ユウ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 606,
-      "gloss": [
-        "dangerous",
-        "fear",
-        "uneasy"
-      ],
+      "gloss": ["dangerous", "fear", "uneasy"],
       "glyph": "危",
-      "kunReadings": [
-        "あぶ.ない",
-        "あや.うい",
-        "あや.ぶむ"
-      ],
-      "onReadings": [
-        "キ"
-      ],
+      "kunReadings": ["あぶ.ない", "あや.うい", "あや.ぶむ"],
+      "onReadings": ["キ"],
       "source": "kanjidic2"
     },
     {
@@ -12422,50 +9704,24 @@
         "consequently"
       ],
       "glyph": "故",
-      "kunReadings": [
-        "ゆえ",
-        "ふる.い",
-        "もと"
-      ],
-      "onReadings": [
-        "コ"
-      ],
+      "kunReadings": ["ゆえ", "ふる.い", "もと"],
+      "onReadings": ["コ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 613,
-      "gloss": [
-        "building",
-        "mansion",
-        "large building",
-        "palace"
-      ],
+      "gloss": ["building", "mansion", "large building", "palace"],
       "glyph": "館",
-      "kunReadings": [
-        "やかた",
-        "たて"
-      ],
-      "onReadings": [
-        "カン"
-      ],
+      "kunReadings": ["やかた", "たて"],
+      "onReadings": ["カン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 616,
-      "gloss": [
-        "roof",
-        "house",
-        "shop",
-        "dealer",
-        "seller"
-      ],
+      "gloss": ["roof", "house", "shop", "dealer", "seller"],
       "glyph": "屋",
-      "kunReadings": [
-        "や"
-      ],
-      "onReadings": [
-        "オク"
-      ],
+      "kunReadings": ["や"],
+      "onReadings": ["オク"],
       "source": "kanjidic2"
     },
     {
@@ -12482,41 +9738,21 @@
         "conical cap"
       ],
       "glyph": "弁",
-      "kunReadings": [
-        "かんむり",
-        "わきま.える",
-        "わ.ける",
-        "はなびら",
-        "あらそ.う"
-      ],
-      "onReadings": [
-        "ベン",
-        "ヘン"
-      ],
+      "kunReadings": ["かんむり", "わきま.える", "わ.ける", "はなびら", "あらそ.う"],
+      "onReadings": ["ベン", "ヘン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 630,
-      "gloss": [
-        "left"
-      ],
+      "gloss": ["left"],
       "glyph": "左",
-      "kunReadings": [
-        "ひだり"
-      ],
-      "onReadings": [
-        "サ",
-        "シャ"
-      ],
+      "kunReadings": ["ひだり"],
+      "onReadings": ["サ", "シャ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 667,
-      "gloss": [
-        "cool",
-        "cold (beer, person)",
-        "chill"
-      ],
+      "gloss": ["cool", "cold (beer, person)", "chill"],
       "glyph": "冷",
       "kunReadings": [
         "つめ.たい",
@@ -12528,133 +9764,63 @@
         "さ.める",
         "さ.ます"
       ],
-      "onReadings": [
-        "レイ"
-      ],
+      "onReadings": ["レイ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 672,
-      "gloss": [
-        "iron"
-      ],
+      "gloss": ["iron"],
       "glyph": "鉄",
-      "kunReadings": [
-        "くろがね"
-      ],
-      "onReadings": [
-        "テツ"
-      ],
+      "kunReadings": ["くろがね"],
+      "onReadings": ["テツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 677,
-      "gloss": [
-        "tense",
-        "solid",
-        "hard",
-        "reliable",
-        "tight"
-      ],
+      "gloss": ["tense", "solid", "hard", "reliable", "tight"],
       "glyph": "緊",
-      "kunReadings": [
-        "し.める",
-        "し.まる"
-      ],
-      "onReadings": [
-        "キン"
-      ],
+      "kunReadings": ["し.める", "し.まる"],
+      "onReadings": ["キン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 681,
-      "gloss": [
-        "prohibition",
-        "ban",
-        "forbid"
-      ],
+      "gloss": ["prohibition", "ban", "forbid"],
       "glyph": "禁",
       "kunReadings": [],
-      "onReadings": [
-        "キン"
-      ],
+      "onReadings": ["キン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 685,
-      "gloss": [
-        "return",
-        "answer",
-        "fade",
-        "repay"
-      ],
+      "gloss": ["return", "answer", "fade", "repay"],
       "glyph": "返",
-      "kunReadings": [
-        "かえ.す",
-        "-かえ.す",
-        "かえ.る",
-        "-かえ.る"
-      ],
-      "onReadings": [
-        "ヘン"
-      ],
+      "kunReadings": ["かえ.す", "-かえ.す", "かえ.る", "-かえ.る"],
+      "onReadings": ["ヘン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 687,
-      "gloss": [
-        "interchange",
-        "period",
-        "change",
-        "convert",
-        "replace",
-        "renew"
-      ],
+      "gloss": ["interchange", "period", "change", "convert", "replace", "renew"],
       "glyph": "換",
-      "kunReadings": [
-        "か.える",
-        "-か.える",
-        "か.わる"
-      ],
-      "onReadings": [
-        "カン"
-      ],
+      "kunReadings": ["か.える", "-か.える", "か.わる"],
+      "onReadings": ["カン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 700,
-      "gloss": [
-        "heat",
-        "temperature",
-        "fever",
-        "mania",
-        "passion"
-      ],
+      "gloss": ["heat", "temperature", "fever", "mania", "passion"],
       "glyph": "熱",
-      "kunReadings": [
-        "あつ.い"
-      ],
-      "onReadings": [
-        "ネツ"
-      ],
+      "kunReadings": ["あつ.い"],
+      "onReadings": ["ネツ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 702,
-      "gloss": [
-        "medicine",
-        "chemical",
-        "enamel",
-        "gunpowder",
-        "benefit"
-      ],
+      "gloss": ["medicine", "chemical", "enamel", "gunpowder", "benefit"],
       "glyph": "薬",
-      "kunReadings": [
-        "くすり"
-      ],
-      "onReadings": [
-        "ヤク"
-      ],
+      "kunReadings": ["くすり"],
+      "onReadings": ["ヤク"],
       "source": "kanjidic2"
     },
     {
@@ -12667,40 +9833,24 @@
         "sharp eyes"
       ],
       "glyph": "険",
-      "kunReadings": [
-        "けわ.しい"
-      ],
-      "onReadings": [
-        "ケン"
-      ],
+      "kunReadings": ["けわ.しい"],
+      "onReadings": ["ケン"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 724,
-      "gloss": [
-        "station"
-      ],
+      "gloss": ["station"],
       "glyph": "駅",
       "kunReadings": [],
-      "onReadings": [
-        "エキ"
-      ],
+      "onReadings": ["エキ"],
       "source": "kanjidic2"
     },
     {
       "freqRank": 733,
-      "gloss": [
-        "halt",
-        "stopping"
-      ],
+      "gloss": ["halt", "stopping"],
       "glyph": "停",
-      "kunReadings": [
-        "と.める",
-        "と.まる"
-      ],
-      "onReadings": [
-        "テイ"
-      ],
+      "kunReadings": ["と.める", "と.まる"],
+      "onReadings": ["テイ"],
       "source": "kanjidic2"
     }
   ],
