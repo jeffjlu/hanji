@@ -20,6 +20,11 @@ from content_pipeline.validation import (
 )
 
 NF_PRIORITY_RE = re.compile(r"^nf(\d{2})$")
+KANA_SCRIPT_OVERRIDES: frozenset[str] = frozenset(
+    {
+        "またね",
+    }
+)
 
 JMDICT_POS_MAP: dict[str, str] = {
     "n": "noun",
@@ -60,13 +65,33 @@ JMDICT_POS_MAP: dict[str, str] = {
 }
 
 
+SKIP_KE_INF = {"&ateji;", "&iK;", "&oK;", "&rK;", "&sK;"}
+SKIP_RE_INF = {"&ik;", "&ok;", "&sk;", "&rk;"}
+
+
 class NormaliseError(ValueError):
     """Raised when raw dictionary data cannot be normalised into hanji-seed/1 shape."""
 
 
 def map_pos_tag(raw_pos: str) -> str | None:
     cleaned = normalise_text(raw_pos).strip("&;").lower()
-    return JMDICT_POS_MAP.get(cleaned)
+    if cleaned in JMDICT_POS_MAP:
+        return JMDICT_POS_MAP[cleaned]
+    if "noun" in cleaned or cleaned.startswith("pronoun"):
+        return "noun"
+    if "verb" in cleaned:
+        return "verb"
+    if "keiyoushi" in cleaned or "i-adjective" in cleaned:
+        return "i-adjective"
+    if "keiyodoshi" in cleaned or "na-adjective" in cleaned or "adjectival nouns" in cleaned:
+        return "na-adjective"
+    if "adverb" in cleaned:
+        return "adverb"
+    if "expression" in cleaned or "interjection" in cleaned or "particle" in cleaned:
+        return "expression"
+    if "numeric" in cleaned or cleaned == "num":
+        return "noun"
+    return None
 
 
 def parse_nf_rank(priority_tags: list[str], *, fallback_rank: int = 99999) -> int:
@@ -77,6 +102,10 @@ def parse_nf_rank(priority_tags: list[str], *, fallback_rank: int = 99999) -> in
             band = int(match.group(1))
             ranks.append((band - 1) * 500 + 1)
     return min(ranks) if ranks else fallback_rank
+
+
+def _has_skip_inf(elem: ET.Element, tag: str, skip_set: set[str]) -> bool:
+    return any(normalise_text(inf.text or "") in skip_set for inf in elem.findall(tag))
 
 
 def parse_jmdict_xml(
@@ -90,42 +119,70 @@ def parse_jmdict_xml(
     tree = ET.parse(xml_path)
     root = tree.getroot()
 
-    entries: list[dict[str, Any]] = []
+    by_key: dict[tuple[str, str], dict[str, Any]] = {}
     for seq_idx, elem in enumerate(root.findall("entry"), start=1):
         k_eles = elem.findall("k_ele")
         r_eles = elem.findall("r_ele")
         if not r_eles:
             continue
 
-        reading = normalise_text(r_eles[0].findtext("reb") or "")
+        r_ele = r_eles[0]
+        if _has_skip_inf(r_ele, "re_inf", SKIP_RE_INF):
+            continue
+
+        reading = normalise_text(r_ele.findtext("reb") or "")
         if not KANA_RE.match(reading):
             continue
 
-        if k_eles:
-            script = normalise_text(k_eles[0].findtext("keb") or "") or reading
-            priorities = [p.text or "" for p in k_eles[0].findall("ke_pri")]
-        else:
-            script = reading
-            priorities = []
-        priorities.extend(p.text or "" for p in r_eles[0].findall("re_pri"))
+        if k_eles and _has_skip_inf(k_eles[0], "ke_inf", SKIP_KE_INF):
+            continue
 
         senses = elem.findall("sense")
         pos: str | None = None
         raw_glosses: list[str] = []
+        usually_kana = False
         for sense in senses:
+            if not usually_kana:
+                for misc_elem in sense.findall("misc"):
+                    misc_text = normalise_text(misc_elem.text or "").strip("&;").lower()
+                    if misc_text == "uk" or "usually written using kana alone" in misc_text:
+                        usually_kana = True
+                        break
             if pos is None:
+                sense_pos: str | None = None
                 for pos_elem in sense.findall("pos"):
                     mapped = map_pos_tag(pos_elem.text or "")
                     if mapped is not None:
-                        pos = mapped
+                        sense_pos = mapped
                         break
-            for gloss_elem in sense.findall("gloss"):
-                lang = gloss_elem.attrib.get("{http://www.w3.org/XML/1998/namespace}lang", "eng")
-                if lang == "eng" and gloss_elem.text:
-                    raw_glosses.append(gloss_elem.text)
+                if sense_pos is not None:
+                    sense_glosses: list[str] = []
+                    for gloss_elem in sense.findall("gloss"):
+                        lang = gloss_elem.attrib.get(
+                            "{http://www.w3.org/XML/1998/namespace}lang", "eng"
+                        )
+                        if lang == "eng" and gloss_elem.text:
+                            sense_glosses.append(gloss_elem.text)
+                    if sense_glosses:
+                        pos = sense_pos
+                        raw_glosses = sense_glosses
+
+        if k_eles and not usually_kana and reading not in KANA_SCRIPT_OVERRIDES:
+            script = normalise_text(k_eles[0].findtext("keb") or "") or reading
+            priorities = [p.text or "" for p in k_eles[0].findall("ke_pri")]
+        else:
+            script = reading
+            priorities = [p.text or "" for p in k_eles[0].findall("ke_pri")] if k_eles else []
+        priorities.extend(p.text or "" for p in r_ele.findall("re_pri"))
 
         glosses = dedupe_glosses(raw_glosses)
         if pos is None or not glosses:
+            continue
+
+        freq_rank = parse_nf_rank(priorities, fallback_rank=50000 + seq_idx)
+        key = (script, reading)
+        existing = by_key.get(key)
+        if existing is not None and existing["freqRank"] <= freq_rank:
             continue
 
         candidate = {
@@ -133,16 +190,16 @@ def parse_jmdict_xml(
             "reading": reading,
             "gloss": glosses,
             "pos": pos,
-            "freqRank": parse_nf_rank(priorities, fallback_rank=50000 + seq_idx),
+            "freqRank": freq_rank,
             "unit": default_unit,
             "source": source_id,
         }
         try:
-            entries.append(validate_entry(candidate, allowed_sources))
+            by_key[key] = validate_entry(candidate, allowed_sources)
         except ValidationError as exc:
             raise NormaliseError(f"Invalid JMdict entry {script}|{reading}: {exc}") from exc
 
-    return sorted(entries, key=lambda e: (e["freqRank"], e["script"], e["reading"]))
+    return sorted(by_key.values(), key=lambda e: (e["freqRank"], e["script"], e["reading"]))
 
 
 def parse_kanjidic2_xml(
