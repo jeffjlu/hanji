@@ -1,3 +1,7 @@
 pnpm-lock.yaml
 *.md
 drizzle/
+tools/content-pipeline/
+apps/web/public/audio/
+dist/
+coverage/
