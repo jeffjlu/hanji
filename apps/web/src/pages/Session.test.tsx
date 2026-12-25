@@ -498,9 +498,11 @@ describe('review session screen', () => {
       clickOption(kanjiGloss());
       await screen.findByRole('button', { name: 'Continue' });
 
-      const event = new Event('beforeunload', { cancelable: true });
-      window.dispatchEvent(event);
-      expect(event.defaultPrevented).toBe(true);
+      await waitFor(() => {
+        const event = new Event('beforeunload', { cancelable: true });
+        window.dispatchEvent(event);
+        expect(event.defaultPrevented).toBe(true);
+      });
     });
 
     it('does not warn when nothing is waiting to be saved', async () => {
