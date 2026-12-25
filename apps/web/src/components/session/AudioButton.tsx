@@ -1,12 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
-import {
-  playAudioUrl,
-  resolveAudioUrl,
-  type AudioVoice,
-  type AudioEntryLike,
-} from '@/lib/audio/audio-playback';
-import { unlockAudio } from '@/lib/audio/unlock-audio';
+import { resolveAudioUrl, type AudioVoice, type AudioEntryLike } from '@/lib/audio/audio-playback';
 
 type AudioButtonProps = {
   entry: AudioEntryLike | null | undefined;
@@ -20,6 +14,8 @@ const VOICE_LABEL: Record<AudioVoice, string> = {
   jf_alpha: 'Female',
   jm_kumo: 'Male',
 };
+
+let currentAudio: HTMLAudioElement | null = null;
 
 function isTypingTarget(target: EventTarget | null): boolean {
   if (!(target instanceof HTMLElement)) return false;
@@ -42,11 +38,20 @@ export function AudioButton({
   const canToggleVoice = !controlledVoice && availableVoices.length > 1;
 
   const handlePlay = useCallback(async () => {
-    if (!url || !enableShortcut) return;
-    unlockAudio();
+    if (!url) return;
+    if (currentAudio) {
+      currentAudio.pause();
+      currentAudio.currentTime = 0;
+      currentAudio = null;
+    }
     setPlaying(true);
-    await playAudioUrl(url);
-    setPlaying(false);
+    try {
+      const audio = new Audio(url);
+      currentAudio = audio;
+      await audio.play();
+    } finally {
+      setPlaying(false);
+    }
   }, [url]);
 
   const handleToggleVoice = () => {
