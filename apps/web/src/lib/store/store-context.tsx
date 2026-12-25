@@ -27,6 +27,7 @@ export function useStoreContext(): StoreContextValue {
   return value;
 }
 export const useStore = () => useStoreContext().store;
+export const useOptionalStore = (): Store | null => useContext(StoreContext)?.store ?? null;
 
 /** Always render with key={userId}, so a different user gets a fresh store. */
 export function StoreProvider({ userId, children }: { userId: string; children: ReactNode }) {

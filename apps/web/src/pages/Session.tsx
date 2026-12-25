@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
 import {
   buildSchedulers,
@@ -365,7 +365,14 @@ function Shell({
     <div className="min-h-screen">
       <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
-          {header ?? <span className="text-base font-medium">Hanji</span>}
+          {header ?? (
+            <Link
+              to="/"
+              className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+            >
+              Hanji
+            </Link>
+          )}
         </div>
         <SyncStatusChip />
       </header>

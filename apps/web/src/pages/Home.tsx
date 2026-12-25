@@ -1,6 +1,9 @@
 import { Link } from 'react-router';
 import { buttonVariants } from '@/components/ui/Button';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { SignOut } from '@/components/auth/SignOut';
+import { readIdentity } from '@/lib/auth/identity';
+import { useCurrentUser } from '@/lib/queries/auth';
 
 const steps = [
   {
@@ -40,15 +43,46 @@ const highlights = [
 export default function HomePage() {
   useDocumentTitle('Hanji | Learn Japanese');
 
+  const { data: user } = useCurrentUser();
+  const email = user?.email ?? readIdentity()?.email;
+  const isSignedIn = Boolean(user ?? email);
+
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-6 py-4">
-        <Link
-          to="/"
-          className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          Hanji
-        </Link>
+      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+        <div className="flex min-w-0 items-center gap-3">
+          <Link
+            to="/"
+            className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          >
+            Hanji
+          </Link>
+        </div>
+        {isSignedIn && (
+          <nav
+            aria-label="Account and study tools"
+            className="flex flex-wrap items-center gap-1 sm:gap-2"
+          >
+            <Link
+              to="/app/seen"
+              className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+            >
+              Seen cards
+            </Link>
+            <Link
+              to="/app/offline"
+              className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+            >
+              Offline audio
+            </Link>
+            {email && (
+              <span className="hidden max-w-60 truncate px-2 text-sm text-muted-foreground md:block">
+                {email}
+              </span>
+            )}
+            <SignOut />
+          </nav>
+        )}
       </header>
 
       <main className="mx-auto w-full max-w-5xl px-6 pt-8 pb-16 sm:pt-16">
@@ -70,19 +104,30 @@ export default function HomePage() {
             </p>
 
             <nav aria-label="Account" className="mt-8 flex flex-wrap gap-3">
-              <Link to="/login" className={buttonVariants({ size: 'xl', className: 'min-h-12' })}>
-                Sign in
-              </Link>
-              <Link
-                to="/register"
-                className={buttonVariants({
-                  variant: 'outline',
-                  size: 'xl',
-                  className: 'min-h-12',
-                })}
-              >
-                Register
-              </Link>
+              {isSignedIn ? (
+                <Link to="/app" className={buttonVariants({ size: 'xl', className: 'min-h-12' })}>
+                  Go to Today
+                </Link>
+              ) : (
+                <>
+                  <Link
+                    to="/login"
+                    className={buttonVariants({ size: 'xl', className: 'min-h-12' })}
+                  >
+                    Sign in
+                  </Link>
+                  <Link
+                    to="/register"
+                    className={buttonVariants({
+                      variant: 'outline',
+                      size: 'xl',
+                      className: 'min-h-12',
+                    })}
+                  >
+                    Register
+                  </Link>
+                </>
+              )}
             </nav>
           </div>
 

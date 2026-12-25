@@ -5,6 +5,7 @@ import { createSyncManager, type SyncManager } from './sync-manager';
 
 export const SyncContext = createContext<SyncManager | null>(null);
 export const useSyncManager = () => useContext(SyncContext)!;
+export const useOptionalSyncManager = () => useContext(SyncContext);
 
 export function SyncProvider({ children }: { children: ReactNode }) {
   const store = useStore();
