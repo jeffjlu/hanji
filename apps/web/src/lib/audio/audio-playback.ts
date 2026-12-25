@@ -1,15 +1,21 @@
 import { unlockAudio } from './unlock-audio';
+import { getCachedAudioBlobUrl } from './audio-cache';
 
 export const VOICES = ['jf_alpha', 'jm_kumo'] as const;
 export type AudioVoice = (typeof VOICES)[number];
 
 let currentAudio: HTMLAudioElement | null = null;
+let currentObjectUrl: string | null = null;
 
 export function stopAudio(): void {
   if (currentAudio) {
     currentAudio.pause();
     currentAudio.currentTime = 0;
     currentAudio = null;
+  }
+  if (currentObjectUrl) {
+    URL.revokeObjectURL(currentObjectUrl);
+    currentObjectUrl = null;
   }
 }
 
@@ -47,7 +53,11 @@ export async function playAudioUrl(url: string): Promise<boolean> {
   try {
     unlockAudio();
     stopAudio();
-    const audio = new Audio(url);
+    const blobUrl = await getCachedAudioBlobUrl(url);
+    if (blobUrl) {
+      currentObjectUrl = blobUrl;
+    }
+    const audio = new Audio(blobUrl ?? url);
     currentAudio = audio;
     await audio.play();
     return true;

@@ -132,6 +132,15 @@ export async function cacheUnitAudioFiles(
   return { cachedFiles, cachedBytes };
 }
 
+export async function getCachedAudioBlobUrl(url: string): Promise<string | null> {
+  if (!isCacheStorageSupported()) return null;
+  const cache = await caches.open(AUDIO_CACHE_NAME);
+  const match = await cache.match(url);
+  if (!match) return null;
+  const blob = await match.blob();
+  return URL.createObjectURL(blob);
+}
+
 export async function removeUnitAudioFiles(urls: string[]): Promise<void> {
   if (!isCacheStorageSupported() || urls.length === 0) return;
   const cache = await caches.open(AUDIO_CACHE_NAME);

@@ -9,6 +9,7 @@ import SessionPage from '@/pages/Session';
 import SeenCardsPage from '@/pages/SeenCards';
 import NotFoundPage from '@/pages/NotFound';
 import { RequireAuth } from './components/auth/RequireAuth';
+import OfflinePage from './pages/Offline';
 
 const queryClient = new QueryClient();
 export default function App() {
@@ -22,6 +23,7 @@ export default function App() {
           <Route path="/app" element={<AppPage />} />
           <Route path="/app/session" element={<SessionPage />} />
           <Route path="/app/seen" element={<SeenCardsPage />} />
+          <Route path="/app/offline" element={<OfflinePage />} />
         </Route>
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
