@@ -6,6 +6,7 @@ import {
   type AudioEntryLike,
   type AudioVoice,
 } from '@/lib/audio/audio-playback';
+import { isAudioUrlCached } from '@/lib/audio/audio-cache';
 
 type AudioButtonProps = {
   entry: AudioEntryLike | null | undefined;
@@ -36,12 +37,21 @@ export function AudioButton({
   const [internalVoice, setInternalVoice] = useState<AudioVoice>('jf_alpha');
   const voice = controlledVoice ?? internalVoice;
   const [playing, setPlaying] = useState(false);
+  const [offlineError, setOfflineError] = useState<string | null>(null);
 
   const { url, voice: resolvedVoice, availableVoices } = resolveAudioUrl(entry, voice);
   const canToggleVoice = !controlledVoice && availableVoices.length > 1;
 
   const handlePlay = useCallback(async () => {
     if (!url) return;
+    setOfflineError(null);
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      const cached = await isAudioUrlCached(url);
+      if (!cached) {
+        setOfflineError('Audio not downloaded for offline playback.');
+        return;
+      }
+    }
     setPlaying(true);
     try {
       await playAudioUrl(url);
@@ -88,47 +98,61 @@ export function AudioButton({
 
   if (variant === 'icon') {
     return (
-      <button
-        type="button"
-        onClick={() => void handlePlay()}
-        aria-label={
-          resolvedVoice ? `Play audio (${VOICE_LABEL[resolvedVoice]} voice)` : 'Play audio'
-        }
-        aria-busy={playing}
-        className={`inline-flex size-9 shrink-0 items-center justify-center rounded-lg border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${className}`}
-      >
-        <Volume2 aria-hidden="true" className="size-4" />
-      </button>
+      <div className={`inline-flex flex-col items-end gap-1 ${className}`}>
+        <button
+          type="button"
+          onClick={() => void handlePlay()}
+          aria-label={
+            resolvedVoice ? `Play audio (${VOICE_LABEL[resolvedVoice]} voice)` : 'Play audio'
+          }
+          aria-busy={playing}
+          className="inline-flex size-9 shrink-0 items-center justify-center rounded-lg border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          <Volume2 aria-hidden="true" className="size-4" />
+        </button>
+        {offlineError && (
+          <span role="alert" className="text-xs text-red-700">
+            {offlineError}
+          </span>
+        )}
+      </div>
     );
   }
 
   return (
-    <div className={`flex items-center justify-center gap-2 ${className}`}>
-      <button
-        type="button"
-        onClick={() => void handlePlay()}
-        aria-label={
-          resolvedVoice
-            ? `Play audio (${VOICE_LABEL[resolvedVoice]} voice, shortcut A)`
-            : 'Play audio (shortcut A)'
-        }
-        aria-keyshortcuts="a"
-        aria-busy={playing}
-        className="inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-      >
-        <Volume2 aria-hidden="true" className="size-4 shrink-0" />
-        <span>Play audio</span>
-      </button>
-
-      {canToggleVoice && (
+    <div className={`flex flex-col items-center gap-1.5 ${className}`}>
+      <div className="flex items-center justify-center gap-2">
         <button
           type="button"
-          onClick={handleToggleVoice}
-          aria-label={`Switch voice (currently ${VOICE_LABEL[voice]})`}
-          className="inline-flex min-h-10 items-center rounded-lg border px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          onClick={() => void handlePlay()}
+          aria-label={
+            resolvedVoice
+              ? `Play audio (${VOICE_LABEL[resolvedVoice]} voice, shortcut A)`
+              : 'Play audio (shortcut A)'
+          }
+          aria-keyshortcuts="a"
+          aria-busy={playing}
+          className="inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          {VOICE_LABEL[voice]}
+          <Volume2 aria-hidden="true" className="size-4 shrink-0" />
+          <span>Play audio</span>
         </button>
+
+        {canToggleVoice && (
+          <button
+            type="button"
+            onClick={handleToggleVoice}
+            aria-label={`Switch voice (currently ${VOICE_LABEL[voice]})`}
+            className="inline-flex min-h-10 items-center rounded-lg border px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            {VOICE_LABEL[voice]}
+          </button>
+        )}
+      </div>
+      {offlineError && (
+        <p role="alert" className="text-xs text-red-700">
+          {offlineError}
+        </p>
       )}
     </div>
   );
