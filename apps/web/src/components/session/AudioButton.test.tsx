@@ -88,4 +88,20 @@ describe('AudioButton', () => {
     fireEvent.keyDown(window, { key: 'a' });
     await waitFor(() => expect(playMock).toHaveBeenCalledWith('/audio/water_jf_alpha.mp3'));
   });
+
+  it('ignores shortcut A when enableShortcut is false', () => {
+    render(
+      <AudioButton
+        enableShortcut={false}
+        entry={{
+          id: '11111111-1111-1111-1111-111111111111',
+          audioUrl: '/audio/water_jf_alpha.ogg',
+          audioUrls: { jf_alpha: '/audio/water_jf_alpha.ogg' },
+        }}
+      />
+    );
+
+    fireEvent.keyDown(window, { key: 'a' });
+    expect(playMock).not.toHaveBeenCalled();
+  });
 });

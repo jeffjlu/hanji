@@ -1,6 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
-import { resolveAudioUrl, type AudioVoice, type AudioEntryLike } from '@/lib/audio/audio-playback';
+import {
+  playAudioUrl,
+  resolveAudioUrl,
+  type AudioEntryLike,
+  type AudioVoice,
+} from '@/lib/audio/audio-playback';
 
 type AudioButtonProps = {
   entry: AudioEntryLike | null | undefined;
@@ -14,8 +19,6 @@ const VOICE_LABEL: Record<AudioVoice, string> = {
   jf_alpha: 'Female',
   jm_kumo: 'Male',
 };
-
-let currentAudio: HTMLAudioElement | null = null;
 
 function isTypingTarget(target: EventTarget | null): boolean {
   if (!(target instanceof HTMLElement)) return false;
@@ -39,16 +42,9 @@ export function AudioButton({
 
   const handlePlay = useCallback(async () => {
     if (!url) return;
-    if (currentAudio) {
-      currentAudio.pause();
-      currentAudio.currentTime = 0;
-      currentAudio = null;
-    }
     setPlaying(true);
     try {
-      const audio = new Audio(url);
-      currentAudio = audio;
-      await audio.play();
+      await playAudioUrl(url);
     } finally {
       setPlaying(false);
     }
@@ -59,7 +55,7 @@ export function AudioButton({
   };
 
   useEffect(() => {
-    if (!url) return;
+    if (!enableShortcut || !url) return;
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       if (isTypingTarget(event.target)) return;
