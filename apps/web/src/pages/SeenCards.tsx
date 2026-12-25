@@ -5,10 +5,10 @@ import type { AudioVoice } from '@/lib/audio/audio-playback';
 import { buttonVariants } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Label } from '@/components/ui/Label';
-import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { useStudyData } from '@/lib/queries/study-data';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { readingToRomaji } from '@/lib/romaji';
+import { AppHeader } from '@/components/layout/AppHeader';
 
 export default function SeenCardsPage() {
   useDocumentTitle('Seen cards | Hanji');
@@ -50,17 +50,9 @@ export default function SeenCardsPage() {
 
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-4 px-6 py-4">
-        <Link
-          to="/app"
-          className="rounded-sm text-sm font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          ← Back to Today
-        </Link>
-        <SyncStatusChip />
-      </header>
+      <AppHeader />
 
-      <main className="mx-auto w-full max-w-3xl px-6 pt-4 pb-16 sm:pt-8">
+      <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-12">
         <h1 className="text-3xl font-light">Seen cards</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Read-only list of cards you've already seen on this device. Viewing them here does not

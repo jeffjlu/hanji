@@ -2,64 +2,24 @@ import { useNavigate } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { type HomeSummary } from '@/lib/home-summary';
 import { startNote } from '@/lib/home-message';
-import { useCurrentUser } from '@/lib/queries/auth';
 import { useHomeData } from '@/lib/queries/home';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
-import { SignOut } from '@/components/auth/SignOut';
 import { StorageNotice } from '@/components/StorageNotice';
-import { readIdentity } from '@/lib/auth/identity';
 import { RejectedBanner } from '@/components/sync/RejectedBanner';
-import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
 import { unlockAudio } from '@/lib/audio/unlock-audio';
-import { Link } from 'react-router';
-import { buttonVariants } from '@/components/ui/Button';
+import { AppHeader } from '@/components/layout/AppHeader';
 
 const SESSION_PATH = '/app/session';
 
 export default function AppPage() {
   useDocumentTitle('Today | Hanji');
-  const { data: user } = useCurrentUser();
-  const email = user?.email ?? readIdentity()?.email;
   const home = useHomeData();
 
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
-        <div className="flex min-w-0 items-center gap-3">
-          <Link
-            to="/"
-            className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-          >
-            Hanji
-          </Link>
-          <SyncStatusChip />
-        </div>
-        <nav
-          aria-label="Account and study tools"
-          className="flex flex-wrap items-center gap-1 sm:gap-2"
-        >
-          <Link
-            to="/app/seen"
-            className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
-          >
-            Seen cards
-          </Link>
-          <Link
-            to="/app/offline"
-            className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
-          >
-            Offline audio
-          </Link>
-          {email && (
-            <span className="hidden max-w-60 truncate px-2 text-sm text-muted-foreground md:block">
-              {email}
-            </span>
-          )}
-          <SignOut />
-        </nav>
-      </header>
+      <AppHeader />
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
         <StorageNotice />
         <h1 className="flex items-baseline gap-3">

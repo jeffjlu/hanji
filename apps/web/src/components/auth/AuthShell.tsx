@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Link } from 'react-router';
+import { AppHeader } from '@/components/layout/AppHeader';
 
 type AuthShellProps = {
   title: string;
@@ -12,14 +12,7 @@ type AuthShellProps = {
 export function AuthShell({ title, subtitle, children, footer }: AuthShellProps) {
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-6 py-4">
-        <Link
-          to="/"
-          className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          Hanji
-        </Link>
-      </header>
+      <AppHeader showNav={false} showSyncStatus={false} />
       <main className="mx-auto w-full max-w-md px-6 pt-8 pb-16 sm:pt-16">
         <h1 className="text-3xl font-light">{title}</h1>
         {subtitle && (

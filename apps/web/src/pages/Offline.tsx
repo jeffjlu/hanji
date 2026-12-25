@@ -1,10 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Link } from 'react-router';
 import { Button } from '@/components/ui/Button';
-import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { UnitOfflineControl } from '@/components/UnitOfflineControl';
 import { useStore } from '@/lib/store/store-context';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { AppHeader } from '@/components/layout/AppHeader';
 
 type UnitSummary = {
   slug: string;
@@ -68,15 +67,7 @@ export default function OfflinePage() {
 
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-4 px-6 py-4">
-        <Link
-          to="/app"
-          className="rounded-sm text-sm font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          ← Back to Today
-        </Link>
-        <SyncStatusChip />
-      </header>
+      <AppHeader />
 
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-12">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
