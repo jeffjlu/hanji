@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 import { describe, expect, it } from 'vitest';
 import seed from '../../../../packages/db/seed/seed.json';
@@ -38,14 +38,19 @@ describe('Credits page', () => {
 
     for (const source of sources) {
       if (source.kind === 'dataset') {
-        expect(screen.getByRole('heading', { name: source.name })).toBeTruthy();
-        expect(screen.getByText(source.version)).toBeTruthy();
-        expect(screen.getByText(source.date)).toBeTruthy();
-        expect(screen.getByText(source.licence)).toBeTruthy();
-        expect(screen.getByText(source.attribution)).toBeTruthy();
+        const heading = screen.getByRole('heading', { name: source.name });
+        const card = heading.closest('article');
+        expect(card).toBeTruthy();
+        const scope = within(card!);
+        expect(scope.getAllByText(source.version).length).toBeGreaterThan(0);
+        expect(scope.getAllByText(source.date).length).toBeGreaterThan(0);
+        expect(scope.getByText(source.licence)).toBeTruthy();
+        expect(scope.getByText(source.attribution)).toBeTruthy();
       } else {
-        expect(screen.getByRole('heading', { name: source.id })).toBeTruthy();
-        expect(screen.getByText(source.description)).toBeTruthy();
+        const heading = screen.getByRole('heading', { name: source.id });
+        const card = heading.closest('article');
+        expect(card).toBeTruthy();
+        expect(within(card!).getByText(source.description)).toBeTruthy();
       }
     }
   });
