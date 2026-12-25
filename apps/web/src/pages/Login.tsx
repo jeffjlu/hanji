@@ -154,7 +154,7 @@ export default function LoginPage() {
               aria-label={showPassword ? 'Hide password' : 'Show password'}
               aria-pressed={showPassword}
               onClick={() => setShowPassword((visible) => !visible)}
-              className="absolute inset-y-0 right-0 flex items-center rounded-sm px-3 text-xs font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+              className="absolute inset-y-0 right-0 flex min-w-[44px] items-center justify-center rounded-sm px-3 text-xs font-medium text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
             >
               {showPassword ? 'Hide' : 'Show'}
             </button>
