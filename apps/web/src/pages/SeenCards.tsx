@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { AudioButton } from '@/components/session/AudioButton';
+import type { AudioVoice } from '@/lib/audio/audio-playback';
 import { buttonVariants } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Label } from '@/components/ui/Label';
@@ -11,6 +13,7 @@ export default function SeenCardsPage() {
   useDocumentTitle('Seen cards | Hanji');
   const study = useStudyData();
   const [query, setQuery] = useState('');
+  const [voice, setVoice] = useState<AudioVoice>('jf_alpha');
 
   const items = useMemo(() => {
     if (study.status !== 'ready') return [];
@@ -101,9 +104,19 @@ export default function SeenCardsPage() {
               />
             </div>
 
-            <p className="text-xs text-muted-foreground tabular-nums">
-              Showing {filtered.length} of {items.length} cards
-            </p>
+            <div className="flex items-center justify-between gap-4">
+              <p className="text-xs text-muted-foreground tabular-nums">
+                Showing {filtered.length} of {items.length} cards
+              </p>
+              <button
+                type="button"
+                onClick={() => setVoice((v) => (v === 'jf_alpha' ? 'jm_kumo' : 'jf_alpha'))}
+                aria-label={`Switch audio voice (currently ${voice === 'jf_alpha' ? 'Female' : 'Male'})`}
+                className="inline-flex min-h-8 items-center rounded-md border px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                Voice: {voice === 'jf_alpha' ? 'Female' : 'Male'}
+              </button>
+            </div>
 
             {filtered.length === 0 ? (
               <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
@@ -124,9 +137,19 @@ export default function SeenCardsPage() {
                       </div>
                       <p className="mt-0.5 text-sm text-foreground/90">{gloss.join(', ')}</p>
                     </div>
-                    <div className="flex shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
-                      <span className="capitalize">{card.kind}</span>
-                      {pos && <span className="capitalize">{pos}</span>}
+                    <div className="flex shrink-0 items-center gap-4">
+                      {card.entry && (
+                        <AudioButton
+                          entry={card.entry}
+                          variant="icon"
+                          voice={voice}
+                          enableShortcut={false}
+                        />
+                      )}
+                      <div className="flex shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
+                        <span className="capitalize">{card.kind}</span>
+                        {pos && <span className="capitalize">{pos}</span>}
+                      </div>
                     </div>
                   </li>
                 ))}

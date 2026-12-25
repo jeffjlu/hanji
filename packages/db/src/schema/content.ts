@@ -1,5 +1,15 @@
 import { sql } from 'drizzle-orm';
-import { check, index, integer, pgTable, text, timestamp, unique, uuid } from 'drizzle-orm/pg-core';
+import {
+  check,
+  index,
+  integer,
+  jsonb,
+  pgTable,
+  text,
+  timestamp,
+  unique,
+  uuid,
+} from 'drizzle-orm/pg-core';
 
 export const unit = pgTable('unit', {
   id: uuid('id').primaryKey(),
@@ -21,6 +31,9 @@ export const entry = pgTable(
     unitId: uuid('unit_id')
       .references(() => unit.id)
       .notNull(),
+    audioUrl: text('audio_url'),
+    audioUrls: jsonb('audio_urls').$type<Record<string, string>>().default({}).notNull(),
+    noAudioReason: text('no_audio_reason'),
   },
   (t) => [
     index('entry_unit_id_idx').on(t.unitId),

@@ -38,6 +38,9 @@ export function seedToRows(seed: Seed): SeedRows {
       pos: e.pos,
       freqRank: e.freqRank,
       unitId: unitId(e.unit),
+      audioUrl: e.audioUrl ?? null,
+      audioUrls: e.audioUrls ?? {},
+      noAudioReason: e.noAudioReason ?? null,
     })),
     kanji: seed.kanji.map((k) => ({
       id: contentId(kanjiKey(k.glyph)),
