@@ -7,7 +7,7 @@ import * as api from '@/lib/api/client';
 import { ApiError, NetworkError } from '@/lib/api/errors';
 import { readIdentity, writeIdentity } from '@/lib/auth/identity';
 import { renderHome } from '@/test/render';
-import { RequireAuth } from './RequireAuth';
+import RequireAuth from './RequireAuth';
 import { SignOut } from './SignOut';
 
 vi.mock('@/lib/api/client', () => ({
