@@ -42,6 +42,12 @@ export default function AppPage() {
         >
           Seen cards
         </Link>
+        <Link
+          to="/app/offline"
+          className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+        >
+          Offline audio
+        </Link>
         <SignOut />
       </header>
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
