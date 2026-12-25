@@ -5,7 +5,7 @@ import { useCurrentUser } from '@/lib/queries/auth';
 import { StoreProvider } from '@/lib/store/store-context';
 import { SyncProvider } from '@/lib/sync/sync-context';
 
-export function RequireAuth() {
+export default function RequireAuth() {
   const { data, isPending, refetch } = useCurrentUser();
 
   if (isPending) {
