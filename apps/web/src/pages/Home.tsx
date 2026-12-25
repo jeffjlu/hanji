@@ -1,6 +1,9 @@
 import { Link } from 'react-router';
 import { buttonVariants } from '@/components/ui/Button';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { readIdentity } from '@/lib/auth/identity';
+import { useCurrentUser } from '@/lib/queries/auth';
+import { AppHeader } from '@/components/layout/AppHeader';
 
 const steps = [
   {
@@ -40,16 +43,13 @@ const highlights = [
 export default function HomePage() {
   useDocumentTitle('Hanji | Learn Japanese');
 
+  const { data: user } = useCurrentUser();
+  const email = user?.email ?? readIdentity()?.email;
+  const isSignedIn = Boolean(user ?? email);
+
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-6 py-4">
-        <Link
-          to="/"
-          className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-        >
-          Hanji
-        </Link>
-      </header>
+      <AppHeader showNav={isSignedIn} showSyncStatus={false} />
 
       <main className="mx-auto w-full max-w-5xl px-6 pt-8 pb-16 sm:pt-16">
         <section
@@ -70,19 +70,30 @@ export default function HomePage() {
             </p>
 
             <nav aria-label="Account" className="mt-8 flex flex-wrap gap-3">
-              <Link to="/login" className={buttonVariants({ size: 'xl', className: 'min-h-12' })}>
-                Sign in
-              </Link>
-              <Link
-                to="/register"
-                className={buttonVariants({
-                  variant: 'outline',
-                  size: 'xl',
-                  className: 'min-h-12',
-                })}
-              >
-                Register
-              </Link>
+              {isSignedIn ? (
+                <Link to="/app" className={buttonVariants({ size: 'xl', className: 'min-h-12' })}>
+                  Go to Today
+                </Link>
+              ) : (
+                <>
+                  <Link
+                    to="/login"
+                    className={buttonVariants({ size: 'xl', className: 'min-h-12' })}
+                  >
+                    Sign in
+                  </Link>
+                  <Link
+                    to="/register"
+                    className={buttonVariants({
+                      variant: 'outline',
+                      size: 'xl',
+                      className: 'min-h-12',
+                    })}
+                  >
+                    Register
+                  </Link>
+                </>
+              )}
             </nav>
           </div>
 

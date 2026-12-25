@@ -1,18 +1,12 @@
 import { useEffect, useRef } from 'react';
 import type { CardDto } from '@hanji/schemas';
-import { toRomaji } from 'wanakana';
 import { AudioButton } from './AudioButton';
+import { formatReadings, readingToRomaji, stripOkuriganaDot } from '@/lib/romaji';
 
 type CardIntroProps = {
   card: CardDto;
   onContinue: () => void;
 };
-
-function formatReading(readings: string[]): { kana: string; romaji: string } | null {
-  if (readings.length === 0) return null;
-  const kana = readings.join('、').replaceAll('.', '');
-  return { kana, romaji: toRomaji(kana) };
-}
 
 export function CardIntro({ card, onContinue }: CardIntroProps) {
   const continueBtnRef = useRef<HTMLButtonElement>(null);
@@ -27,11 +21,10 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
   const mainText = entry ? entry.script : (kanji?.glyph ?? '');
   const gloss = entry ? entry.gloss : (kanji?.gloss ?? []);
 
-  const wordReading = entry ? entry.reading.replaceAll('.', '') : null;
-  const wordRomaji = wordReading ? toRomaji(wordReading.replaceAll('・', ' · ')) : null;
-
-  const onReading = kanji ? formatReading(kanji.onReadings) : null;
-  const kunReading = kanji ? formatReading(kanji.kunReadings) : null;
+  const wordReading = entry ? stripOkuriganaDot(entry.reading) : null;
+  const wordRomaji = wordReading ? readingToRomaji(wordReading) : null;
+  const onReading = kanji ? formatReadings(kanji.onReadings) : null;
+  const kunReading = kanji ? formatReadings(kanji.kunReadings) : null;
   const hasKanjiReadings = Boolean(onReading || kunReading);
 
   return (

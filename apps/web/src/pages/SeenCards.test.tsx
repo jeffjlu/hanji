@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes } from 'react-router';
 import { useStudyData } from '@/lib/queries/study-data';
 import { kanjiCards, userCardState, wordCards } from '@/test/fixtures';
@@ -17,14 +18,17 @@ const mockUseStudyData = vi.mocked(useStudyData);
 const NOW = new Date();
 
 function renderSeenCards() {
+  const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
-    <MemoryRouter initialEntries={['/app/seen']}>
-      <Routes>
-        <Route path="/app/seen" element={<SeenCardsPage />} />
-        <Route path="/app" element={<p>Today screen</p>} />
-        <Route path="/app/session" element={<p>Session screen</p>} />
-      </Routes>
-    </MemoryRouter>
+    <QueryClientProvider client={queryClient}>
+      <MemoryRouter initialEntries={['/app/seen']}>
+        <Routes>
+          <Route path="/app/seen" element={<SeenCardsPage />} />
+          <Route path="/app" element={<p>Today screen</p>} />
+          <Route path="/app/session" element={<p>Session screen</p>} />
+        </Routes>
+      </MemoryRouter>
+    </QueryClientProvider>
   );
 }
 
@@ -188,7 +192,7 @@ describe('SeenCardsPage', () => {
 
     renderSeenCards();
 
-    fireEvent.click(screen.getByRole('link', { name: '← Back to Today' }));
+    fireEvent.click(screen.getByRole('link', { name: 'Today' }));
     expect(screen.getByText('Today screen')).toBeTruthy();
   });
 });

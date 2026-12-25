@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
 import {
   buildSchedulers,
@@ -248,9 +248,13 @@ function ActiveSession({
   const live =
     runner &&
     (runner.state === 'intro' || runner.state === 'answering' || runner.state === 'feedback');
+  const totalInRun = session.stats.presented + session.queue.length;
+  const progress =
+    totalInRun > 0 ? Math.min(1, Math.max(0, session.stats.presented / totalInRun)) : 0;
 
   return (
     <Shell
+      progress={progress}
       header={
         <>
           <Button variant="ghost" className="min-h-11 px-3" onClick={review.endEarly}>
@@ -305,11 +309,13 @@ function ActiveSession({
               onHint={() => review.act({ type: 'hint' })}
               onEasy={() => review.act({ type: 'easy' })}
               onContinue={() => review.act({ type: 'continue' })}
+              audioControl={
+                runner.card.entry &&
+                (runner.card.kind !== 'production' || runner.state === 'feedback') ? (
+                  <AudioButton entry={runner.card.entry} />
+                ) : undefined
+              }
             />
-            {runner.card.entry &&
-              (runner.card.kind !== 'production' || runner.state === 'feedback') && (
-                <AudioButton entry={runner.card.entry} className="mt-4" />
-              )}
           </>
         ))}
       {review.saveError && (
@@ -346,15 +352,47 @@ function BackLink({
 }
 
 /** Wide header matching Today, with a calmer focus column for reviewing. */
-function Shell({ header, children }: { header?: ReactNode; children: ReactNode }) {
+function Shell({
+  header,
+  progress,
+  children,
+}: {
+  header?: ReactNode;
+  progress?: number;
+  children: ReactNode;
+}) {
   return (
     <div className="min-h-screen">
       <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
-          {header ?? <span className="text-base font-medium">Hanji</span>}
+          {header ?? (
+            <Link
+              to="/"
+              className="rounded-sm text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+            >
+              Hanji
+            </Link>
+          )}
         </div>
         <SyncStatusChip />
       </header>
+      {typeof progress === 'number' && (
+        <div className="mx-auto w-full max-w-3xl px-6">
+          <div
+            role="progressbar"
+            aria-label="Session progress"
+            aria-valuenow={Math.round(progress * 100)}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            className="h-0.5 w-full overflow-hidden rounded-full bg-border"
+          >
+            <div
+              className="h-full bg-foreground transition-[width] duration-300"
+              style={{ width: `${Math.round(progress * 100)}%` }}
+            />
+          </div>
+        </div>
+      )}
       <main className="mx-auto w-full max-w-3xl px-6 pt-4 pb-16 sm:pt-8">
         <StorageNotice />
         {children}

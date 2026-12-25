@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Button } from '@/components/ui/Button';
 import { useLogout } from '@/lib/queries/auth';
-import { useStore } from '@/lib/store/store-context';
-import { useSyncStatus } from '@/lib/sync/use-sync-status';
+import { useOptionalStore } from '@/lib/store/store-context';
+import { useOptionalSyncStatus } from '@/lib/sync/use-sync-status';
 
 function subscribe(onChange: () => void) {
   window.addEventListener('online', onChange);
@@ -20,10 +20,11 @@ const unsynced = (n: number) =>
 
 /** Renders into a wrapping flex header: the button, then any message on its own row. */
 export function SignOut() {
-  const store = useStore();
+  const store = useOptionalStore();
   const logout = useLogout();
   const online = useSyncExternalStore(subscribe, () => navigator.onLine);
-  const offline = useSyncStatus().state === 'offline' || !online;
+  const syncStatus = useOptionalSyncStatus();
+  const offline = syncStatus?.state === 'offline' || !online;
   const [confirming, setConfirming] = useState<number | null>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const stay = useRef<HTMLButtonElement>(null);
@@ -33,8 +34,7 @@ export function SignOut() {
   }, [confirming]);
 
   async function start() {
-    // If the count can't be read, sign out: nothing on the device is deleted either way.
-    const pending = await store.outbox.pendingCount().catch(() => 0);
+    const pending = store ? await store.outbox.pendingCount().catch(() => 0) : 0;
     if (pending > 0) setConfirming(pending);
     else logout.mutate();
   }

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Check, X } from 'lucide-react';
 import { checkReading, type RunnerState } from '@hanji/core';
 import { Rating, type CardDto } from '@hanji/schemas';
@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Label } from '@/components/ui/Label';
 import { hintEliminated, type ChoiceSet } from '@/lib/session/choices';
+import { readingToRomaji, formatReadings } from '@/lib/romaji';
 
 type Runner = Extract<RunnerState, { state: 'answering' | 'feedback' }>;
 
@@ -18,9 +19,12 @@ export type ReviewCardProps = {
   onHint: () => void;
   onEasy: () => void;
   onContinue: () => void;
+  /** Optional audio control rendered alongside Hint or Continue. */
+  audioControl?: ReactNode;
 };
 
-const OPTION_CLASS = 'h-auto min-h-14 w-full justify-start gap-3 py-3 text-left whitespace-normal';
+const OPTION_CLASS =
+  'h-auto min-h-[68px] w-full justify-start gap-3 py-3 text-left whitespace-normal';
 
 /**
  * One card: the prompt, the answer controls, then feedback.
@@ -36,6 +40,7 @@ export function ReviewCard({
   onHint,
   onEasy,
   onContinue,
+  audioControl,
 }: ReviewCardProps) {
   const [picked, setPicked] = useState<string | null>(null);
   const [typed, setTyped] = useState('');
@@ -184,29 +189,39 @@ export function ReviewCard({
       )}
 
       {!feedback && (
-        <div className={`mt-2 ${!choices ? 'sm:mx-auto sm:max-w-md' : ''}`}>
-          {hintUsed && !choices && card.entry ? (
-            <p role="status" className="py-3 text-sm text-muted-foreground">
-              Starts with{' '}
-              <span lang="ja" className="text-base text-foreground">
-                {Array.from(card.entry.reading)[0]}
-              </span>
-              . This card will count as Hard.
-            </p>
-          ) : hintUsed ? (
-            <p role="status" className="py-3 text-sm text-muted-foreground">
-              Two wrong options removed. This card will count as Hard.
-            </p>
-          ) : (
-            <Button
-              variant="ghost"
-              className="min-h-11 px-3 text-muted-foreground"
-              onClick={onHint}
-            >
-              Hint
-              <span className="font-normal"> (counts as Hard)</span>
-            </Button>
-          )}
+        <div
+          className={`mt-3 flex flex-wrap items-center justify-between gap-3 ${
+            !choices ? 'sm:mx-auto sm:max-w-md' : ''
+          }`}
+        >
+          <div>
+            {hintUsed && !choices && card.entry ? (
+              <p role="status" className="py-2 text-sm text-muted-foreground">
+                Starts with{' '}
+                <span lang="ja" className="text-base text-foreground">
+                  {Array.from(card.entry.reading)[0]}
+                </span>
+                <span className="ml-1 text-sm text-muted-foreground">
+                  ({readingToRomaji(Array.from(card.entry.reading)[0] ?? '')})
+                </span>
+                . This card will count as Hard.
+              </p>
+            ) : hintUsed ? (
+              <p role="status" className="py-2 text-sm text-muted-foreground">
+                Two wrong options removed. This card will count as Hard.
+              </p>
+            ) : (
+              <Button
+                variant="ghost"
+                className="min-h-11 px-3 text-muted-foreground"
+                onClick={onHint}
+              >
+                Hint
+                <span className="font-normal"> (counts as Hard)</span>
+              </Button>
+            )}
+          </div>
+          {audioControl}
         </div>
       )}
 
@@ -224,26 +239,29 @@ export function ReviewCard({
       </div>
 
       {feedback && (
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
-          <Button
-            ref={continueRef}
-            size="xl"
-            className="min-h-12 w-full sm:w-auto sm:min-w-48"
-            onClick={onContinue}
-          >
-            Continue
-          </Button>
-          {easyAllowed && (
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button
-              variant="outline"
+              ref={continueRef}
               size="xl"
-              className="min-h-12 w-full sm:w-auto"
-              onClick={onEasy}
+              className="min-h-12 w-full sm:w-auto sm:min-w-48"
+              onClick={onContinue}
             >
-              Easy
-              <span className="font-normal text-muted-foreground"> (see it less often)</span>
+              Continue
             </Button>
-          )}
+            {easyAllowed && (
+              <Button
+                variant="outline"
+                size="xl"
+                className="min-h-12 w-full sm:w-auto"
+                onClick={onEasy}
+              >
+                Easy
+                <span className="font-normal text-muted-foreground"> (see it less often)</span>
+              </Button>
+            )}
+          </div>
+          {audioControl && <div className="flex justify-center sm:justify-end">{audioControl}</div>}
         </div>
       )}
     </div>
@@ -295,8 +313,15 @@ function FeedbackBody({
   const correct = runner.event.correct;
   return (
     <div className="mt-6 border-t pt-6">
-      <p className={correct ? 'text-lg font-medium' : 'text-lg font-medium text-destructive'}>
-        {correct ? 'Correct' : 'Not quite'}
+      <p
+        className={
+          correct
+            ? 'flex items-center gap-2 text-lg font-medium text-green-700 dark:text-green-400'
+            : 'text-lg font-medium text-destructive'
+        }
+      >
+        {correct && <Check aria-hidden="true" className="size-5 shrink-0" />}
+        <span>{correct ? 'Correct' : 'Not quite'}</span>
       </p>
 
       {choices && (
@@ -352,28 +377,34 @@ function FeedbackBody({
  * adds only the remaining facts.
  */
 function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
-  const rows: [string, string, boolean][] = [];
+  const rows: [string, string, boolean, string?][] = [];
 
   if (card.kind === 'recognition' && card.entry) {
-    rows.push(['Reading', card.entry.reading, true]);
+    rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
   } else if (card.kind === 'production' && card.entry) {
     rows.push(['Word', card.entry.script, true]);
-    if (!hasChoices) rows.push(['Reading', card.entry.reading, true]);
+    if (!hasChoices) {
+      rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
+    }
   } else if (card.kanji) {
-    const { onReadings, kunReadings } = card.kanji;
-    if (onReadings.length) rows.push(['On reading', onReadings.join('、'), true]);
-    if (kunReadings.length) rows.push(['Kun reading', kunReadings.join('、'), true]);
+    const on = formatReadings(card.kanji.onReadings);
+    const kun = formatReadings(card.kanji.kunReadings);
+    if (on) rows.push(['On reading', on.kana, true, on.romaji]);
+    if (kun) rows.push(['Kun reading', kun.kana, true, kun.romaji]);
   }
 
   if (rows.length === 0) return null;
 
   return (
     <dl className="mt-4 border-t">
-      {rows.map(([term, value, japanese]) => (
+      {rows.map(([term, value, japanese, romaji]) => (
         <div key={term} className="flex items-baseline justify-between gap-4 border-b py-3">
           <dt className="text-sm text-muted-foreground">{term}</dt>
-          <dd lang={japanese ? 'ja' : undefined} className="text-right text-base">
-            {value}
+          <dd className="text-right">
+            <div lang={japanese ? 'ja' : undefined} className="text-base">
+              {value}
+            </div>
+            {romaji && <div className="text-xs text-muted-foreground">{romaji}</div>}
           </dd>
         </div>
       ))}

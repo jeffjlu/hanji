@@ -235,7 +235,7 @@ describe('review session screen', () => {
         fireEvent.click(check);
 
         expect(await screen.findByText('Not quite')).toBeTruthy();
-        expect(screen.getByText('Reading').nextSibling!.textContent).toBe(reading);
+        expect(screen.getByText('Reading').nextSibling!.firstChild!.textContent).toBe(reading);
         expect(screen.getByText(/You typed/).textContent).toContain('xyz');
       });
 
