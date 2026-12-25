@@ -31,24 +31,29 @@ export default function AppPage() {
           <span className="text-base font-medium">Hanji</span>
           <SyncStatusChip />
         </div>
-        {email && (
-          <span className="hidden max-w-60 truncate text-sm text-muted-foreground sm:block">
-            {email}
-          </span>
-        )}
-        <Link
-          to="/app/seen"
-          className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+        <nav
+          aria-label="Account and study tools"
+          className="flex flex-wrap items-center gap-1 sm:gap-2"
         >
-          Seen cards
-        </Link>
-        <Link
-          to="/app/offline"
-          className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
-        >
-          Offline audio
-        </Link>
-        <SignOut />
+          <Link
+            to="/app/seen"
+            className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+          >
+            Seen cards
+          </Link>
+          <Link
+            to="/app/offline"
+            className={buttonVariants({ variant: 'ghost', className: 'min-h-11 px-3' })}
+          >
+            Offline audio
+          </Link>
+          {email && (
+            <span className="hidden max-w-60 truncate px-2 text-sm text-muted-foreground md:block">
+              {email}
+            </span>
+          )}
+          <SignOut />
+        </nav>
       </header>
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
         <StorageNotice />

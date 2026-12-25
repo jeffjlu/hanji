@@ -152,7 +152,7 @@ export default function SeenCardsPage() {
                           enableShortcut={false}
                         />
                       )}
-                      <div className="flex shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
+                      <div className="flex w-20 shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
                         <span className="capitalize">{card.kind}</span>
                         {pos && <span className="capitalize">{pos}</span>}
                       </div>
