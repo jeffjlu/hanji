@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Label } from '@/components/ui/Label';
 import { hintEliminated, type ChoiceSet } from '@/lib/session/choices';
+import { readingToRomaji, formatReadings } from '@/lib/romaji';
 
 type Runner = Extract<RunnerState, { state: 'answering' | 'feedback' }>;
 
@@ -191,6 +192,9 @@ export function ReviewCard({
               <span lang="ja" className="text-base text-foreground">
                 {Array.from(card.entry.reading)[0]}
               </span>
+              <span className="ml-1 text-sm text-muted-foreground">
+                ({readingToRomaji(Array.from(card.entry.reading)[0] ?? '')})
+              </span>
               . This card will count as Hard.
             </p>
           ) : hintUsed ? (
@@ -352,28 +356,34 @@ function FeedbackBody({
  * adds only the remaining facts.
  */
 function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
-  const rows: [string, string, boolean][] = [];
+  const rows: [string, string, boolean, string?][] = [];
 
   if (card.kind === 'recognition' && card.entry) {
-    rows.push(['Reading', card.entry.reading, true]);
+    rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
   } else if (card.kind === 'production' && card.entry) {
     rows.push(['Word', card.entry.script, true]);
-    if (!hasChoices) rows.push(['Reading', card.entry.reading, true]);
+    if (!hasChoices) {
+      rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
+    }
   } else if (card.kanji) {
-    const { onReadings, kunReadings } = card.kanji;
-    if (onReadings.length) rows.push(['On reading', onReadings.join('、'), true]);
-    if (kunReadings.length) rows.push(['Kun reading', kunReadings.join('、'), true]);
+    const on = formatReadings(card.kanji.onReadings);
+    const kun = formatReadings(card.kanji.kunReadings);
+    if (on) rows.push(['On reading', on.kana, true, on.romaji]);
+    if (kun) rows.push(['Kun reading', kun.kana, true, kun.romaji]);
   }
 
   if (rows.length === 0) return null;
 
   return (
     <dl className="mt-4 border-t">
-      {rows.map(([term, value, japanese]) => (
+      {rows.map(([term, value, japanese, romaji]) => (
         <div key={term} className="flex items-baseline justify-between gap-4 border-b py-3">
           <dt className="text-sm text-muted-foreground">{term}</dt>
-          <dd lang={japanese ? 'ja' : undefined} className="text-right text-base">
-            {value}
+          <dd className="text-right">
+            <div lang={japanese ? 'ja' : undefined} className="text-base">
+              {value}
+            </div>
+            {romaji && <div className="text-xs text-muted-foreground">{romaji}</div>}
           </dd>
         </div>
       ))}

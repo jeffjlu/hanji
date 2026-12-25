@@ -8,6 +8,7 @@ import { Label } from '@/components/ui/Label';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { useStudyData } from '@/lib/queries/study-data';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { readingToRomaji } from '@/lib/romaji';
 
 export default function SeenCardsPage() {
   useDocumentTitle('Seen cards | Hanji');
@@ -30,7 +31,8 @@ export default function SeenCardsPage() {
               .join(' · ');
         const gloss = card.entry ? card.entry.gloss : (card.kanji?.gloss ?? []);
         const pos = card.entry?.pos ?? null;
-        return { card, state, script, reading, gloss, pos };
+        const romaji = card.entry ? readingToRomaji(card.entry.reading) : '';
+        return { card, state, script, reading, romaji, gloss, pos };
       });
   }, [study]);
 
@@ -38,9 +40,10 @@ export default function SeenCardsPage() {
     const q = query.trim().toLowerCase();
     if (!q) return items;
     return items.filter(
-      ({ script, reading, gloss }) =>
+      ({ script, reading, romaji, gloss }) =>
         script.toLowerCase().includes(q) ||
         reading.toLowerCase().includes(q) ||
+        romaji.toLowerCase().includes(q) ||
         gloss.some((g) => g.toLowerCase().includes(q))
     );
   }, [items, query]);
@@ -122,7 +125,7 @@ export default function SeenCardsPage() {
               <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
             ) : (
               <ul className="divide-y rounded-xl border bg-card">
-                {filtered.map(({ card, script, reading, gloss, pos }) => (
+                {filtered.map(({ card, script, reading, romaji, gloss, pos }) => (
                   <li key={card.id} className="flex items-center justify-between gap-4 px-4 py-3">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-x-2.5">
@@ -133,6 +136,9 @@ export default function SeenCardsPage() {
                           <span lang="ja" className="text-sm text-muted-foreground">
                             {reading.replaceAll('.', '')}
                           </span>
+                        )}
+                        {romaji && (
+                          <span className="text-sm text-muted-foreground/80">({romaji})</span>
                         )}
                       </div>
                       <p className="mt-0.5 text-sm text-foreground/90">{gloss.join(', ')}</p>
