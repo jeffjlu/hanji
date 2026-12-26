@@ -1,63 +1,8 @@
 import { test, expect, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { driveSession, EXPECTED_CARDS, EXPECTED_SESSION_CARDS } from '../helpers/session-driver.js';
 
 const INVITE_CODE = 'e2e-invite-code';
 const PASSWORD = 'Password123!';
-const EXPECTED_CARDS = 20; // DEFAULT_NEW_PER_DAY: full cap available on day one
-type SeedEntry = { script: string; reading: string; gloss: string[] };
-type SeedKanji = { glyph: string; gloss: string[] };
-type SeedCard = { kind: string; entry?: string; kanji?: string };
-type Seed = { entries: SeedEntry[]; kanji: SeedKanji[]; cards: SeedCard[] };
-
-const seed = JSON.parse(
-  readFileSync(new URL('../../packages/db/seed/seed.json', import.meta.url), 'utf8')
-) as Seed;
-
-function entryOf(reference: string): SeedEntry | undefined {
-  const [script, reading] = reference.split('|');
-  return seed.entries.find((e) => e.script === script && e.reading === reading);
-}
-
-/** The text a learner sees as this card's prompt. */
-function promptKey(card: SeedCard): string | null {
-  if (card.kind === 'production' && card.entry) {
-    const entry = entryOf(card.entry);
-    return entry ? entry.gloss.join(', ') : null;
-  }
-  if (card.kind === 'recognition' && card.entry) {
-    const entry = entryOf(card.entry);
-    return entry ? entry.script : null;
-  }
-  if (card.kind === 'kanji' && card.kanji) return card.kanji;
-  return null;
-}
-
-/** Meanings that mark a correct option for a prompt key. */
-function correctLabels(key: string): Set<string> {
-  const labels = new Set<string>();
-  for (const entry of seed.entries) if (entry.script === key) labels.add(entry.gloss.join(', '));
-  for (const kanji of seed.kanji) if (kanji.glyph === key) labels.add(kanji.gloss.join(', '));
-  return labels;
-}
-
-const readingByPrompt = new Map(seed.entries.map((e) => [e.gloss.join(', '), e.reading]));
-
-// Prompt keys shared by more than one card (a recognition script and a kanji
-// glyph can coincide) cannot identify one specific card, so they are not used
-// for the deliberately wrong answer.
-const keyCounts = new Map<string, number>();
-for (const card of seed.cards) {
-  const key = promptKey(card);
-  if (key) keyCounts.set(key, (keyCounts.get(key) ?? 0) + 1);
-}
-const uniqueKeys = new Set(
-  [...keyCounts.entries()].filter(([, count]) => count === 1).map(([key]) => key)
-);
-
-const EXPECTED_SESSION_CARDS = Math.min(
-  EXPECTED_CARDS,
-  seed.cards.filter((c) => c.kind === 'recognition' || c.kind === 'kanji').length
-);
 
 function countsLocator(page: Page, label: string) {
   return page.locator(`xpath=//dt[normalize-space()="${label}"]/following-sibling::dd`);
@@ -70,13 +15,6 @@ async function captureCounts(page: Page) {
   const doneText = await page.getByText(/^[0-9]+ done$/).textContent();
   const introduced = Number(doneText?.match(/[0-9]+/)?.[0] ?? '0');
   return { due, newCards, introducedToday: introduced };
-}
-
-/** Continue saves the review before the card moves on, so wait for that to finish. */
-async function continueToNext(page: Page) {
-  const next = page.getByRole('button', { name: 'Continue' });
-  await next.click();
-  await expect(next).toBeHidden({ timeout: 15_000 });
 }
 
 async function pull(page: Page) {
@@ -112,66 +50,7 @@ test('a learner completes a session and the card state persists', async ({ page 
   await expect(page).toHaveURL(/\/app\/session$/);
 
   // --- Drive the session to the end ---
-  let wrongKey: string | null = null;
-  let wrongCardReturned = false;
-
-  for (let round = 0; round < 300; round++) {
-    const introButton = page.getByRole('button', { name: 'Got it' });
-    const answerable = introButton
-      .or(page.getByRole('group')) // choice cards
-      .or(page.getByLabel('Reading in kana or romaji')) // typed production cards
-      .or(page.getByText('Session complete'))
-      .first();
-    await expect(answerable).toBeVisible();
-
-    if (await page.locator('h1:has-text("Session complete")').isVisible()) break;
-
-    if (await introButton.isVisible()) {
-      await introButton.click();
-      await expect(introButton).toBeHidden();
-      continue;
-    }
-
-    const section = page.locator('section[aria-labelledby="question"]');
-    await expect(section).toBeVisible({ timeout: 10_000 });
-
-    const key = ((await section.locator('p.mt-4').textContent()) ?? '').trim();
-    const isWrongCardRound = wrongKey === null && uniqueKeys.has(key);
-    const isComeback = wrongKey !== null && key === wrongKey;
-    if (isComeback) wrongCardReturned = true;
-    if (isWrongCardRound) wrongKey = key;
-
-    const input = page.locator('#reading');
-    if ((await input.count()) > 0) {
-      // Production card (desktop): type the reading.
-      const expected = readingByPrompt.get(key);
-      if (!expected) throw new Error(`Unknown production prompt: ${key}`);
-      await input.fill(isWrongCardRound ? 'xxxxx' : expected);
-      await page.getByRole('button', { name: 'Check' }).click();
-    } else {
-      // Recognition or kanji card: pick the meaning from the options.
-      const correct = correctLabels(key);
-      if (correct.size === 0) throw new Error(`Unknown prompt: ${key}`);
-      const buttons = page.locator('[role="group"] button');
-      const labels = (await buttons.allTextContents()).map((label) =>
-        label.replace(/^[0-9]+ */, '').trim()
-      );
-      const target = labels.find((label) => {
-        const clean = label.trim();
-        return isWrongCardRound ? !correct.has(clean) : correct.has(clean);
-      });
-      if (!target)
-        throw new Error(
-          `No ${isWrongCardRound ? 'wrong' : 'correct'} option for prompt ${key}: labels=${JSON.stringify(labels)} correct=${JSON.stringify(
-            [...correct]
-          )}`
-        );
-      await page.getByRole('button', { name: target, exact: true }).click();
-    }
-    const continueButton = page.getByRole('button', { name: 'Continue' });
-    await expect(continueButton).toBeVisible();
-    await continueToNext(page);
-  }
+  const { wrongCardReturned } = await driveSession(page, { answerOneWrong: true });
 
   expect(await page.locator('h1:has-text("Session complete")').isVisible()).toBeTruthy();
   expect(wrongCardReturned).toBe(true);
