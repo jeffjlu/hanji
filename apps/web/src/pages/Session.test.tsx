@@ -110,11 +110,18 @@ const prompt = () => document.querySelector<HTMLElement>('#question + p')!;
 const waitForCard = async () => {
   await waitFor(() => {
     const hasIntro = screen.queryByRole('button', { name: /Got it/ });
-    const hasPrompt = screen.queryByText(/What does this|Type the reading|Pick the reading/);
+    const hasPrompt = screen.queryByText(
+      /What does this|What is this|Type the reading|Pick the reading/,
+      {
+        selector: '#question',
+      }
+    );
     expect(hasIntro || hasPrompt).toBeTruthy();
   });
   await dismissIntroIfPresent();
-  return screen.findByText(/What does this|Type the reading|Pick the reading/);
+  return screen.findByText(/What does this|What is this|Type the reading|Pick the reading/, {
+    selector: '#question',
+  });
 };
 const optionButtons = () =>
   within(screen.getByRole('group')).getAllByRole('button') as HTMLButtonElement[];

@@ -271,6 +271,7 @@ export function ReviewCard({
 function questionFor(card: CardDto, hasChoices: boolean): string {
   if (card.kind === 'kanji') return 'What does this kanji mean?';
   if (card.kind === 'production') return hasChoices ? 'Pick the reading' : 'Type the reading';
+  if (card.entry?.pos === 'kana') return 'What is this character?';
   return 'What does this mean?';
 }
 
