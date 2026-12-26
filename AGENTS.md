@@ -115,3 +115,16 @@ pnpm format:check
 - Server states win on pull except for cards with unsent local reviews (`packages/core/src/sync/merge.ts`).
 - `apps/api` and `packages/*` run from TypeScript `src/` via `tsx` in production; only `apps/web` is compiled (`apps/web/dist`).
 - Existing migrations are frozen; `node scripts/check-migrations.ts <base-ref>` rejects edits/renames/deletes.
+
+## Phase 3 conventions
+
+- Always run Python tools via `uv run` (never raw `ruff` or `pytest`).
+- The pipeline test directory is `test/` (not `tests/`).
+
+```bash
+cd tools/content-pipeline
+uv run ruff check src test
+uv run ruff format --check src test
+uv run pytest
+uv run hanji-pipeline --input-dir data/raw --output ../../packages/db/seed/seed.json
+```

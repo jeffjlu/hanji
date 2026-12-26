@@ -8,7 +8,7 @@ Hanji is an evidence-based Chinese and Japanese learning app for English-speakin
 
 ## Status
 
-Phase 2 (offline-first PWA, sync, and live deployment) is complete: learners can review offline with a per-user IndexedDB store, sync across devices when back online, and use the live single-origin deployment. Audio, per-unit offline downloads, XP, levels, streaks, and the reader are later phases.
+Phase 3 delivers the curated travel scenarios (`basics-and-greetings`, `numbers-prices-time`, `food-and-ordering`, `transit`, `lodging`, `shopping-and-money`, `directions`, and `health-and-emergencies`), per-unit offline audio caching, and `/credits`. XP, levels, streaks, and the reader are later phases.
 
 ## Architecture
 
@@ -49,6 +49,7 @@ Open `http://localhost:5173` in your browser. The web app runs there and proxies
 - **No password reset or email verification:** Registration is invite-only via `REGISTRATION_CODE`.
 - **Safari storage eviction:** On iOS/Safari, IndexedDB data may be evicted under storage pressure or inactivity.
 - **No offline sign-out:** Signing in offline uses a cached identity; signing out requires a network connection.
+- **iOS audio & offline verification (P3-12 pending):** `unlockAudio()`, silent-mode switch behaviour, home-screen PWA installation, and Airplane Mode unit audio playback have not yet been verified on a real iPhone.
 
 ## Auth notes
 
