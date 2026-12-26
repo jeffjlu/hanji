@@ -6,103 +6,90 @@ type HomeProgressProps = {
   isOffline: boolean;
 };
 
-const formatStreak = (streak: number | null) => {
+const formatStreakChip = (streak: number | null) => {
   if (streak === null) return '—';
-  return `${streak} ${streak === 1 ? 'day' : 'days'}`;
+  return `${streak}d streak`;
 };
 
-export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
-  const { level, xp, streak, tripReadiness, units } = overview;
+export function HomeProgressChips({ overview }: Pick<HomeProgressProps, 'overview'>) {
+  const { level, xp, streak } = overview;
 
   return (
-    <section aria-labelledby="progress-heading" className="mt-12">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="progress-heading" className="text-lg font-medium">
-          Progress
-        </h2>
-        {isOffline && (
-          <p role="status" className="text-xs text-muted-foreground">
-            Offline — showing saved progress.
-          </p>
-        )}
-      </div>
+    <div className="flex flex-wrap items-center gap-2">
+      <span className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium tabular-nums">
+        Lv. {level}
+        {xp !== null && <span className="text-muted-foreground"> · {xp} XP</span>}
+      </span>
+      <span
+        className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium tabular-nums"
+        title={streak === null ? 'Syncs when online' : undefined}
+      >
+        {formatStreakChip(streak)}
+      </span>
+    </div>
+  );
+}
 
-      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <CardDescription>Level</CardDescription>
-          </CardHeader>
-          <CardContent className="min-w-0">
-            <p className="text-2xl leading-none font-extralight tabular-nums sm:text-3xl">
-              <span className="text-base text-muted-foreground">Lv. </span>
-              {level}
-            </p>
-            {xp !== null && (
-              <p className="mt-2 truncate text-xs text-muted-foreground tabular-nums">{xp} XP</p>
-            )}
-          </CardContent>
-        </Card>
+export function HomeProgressChipsSkeleton() {
+  const bar = 'rounded-full bg-muted motion-safe:animate-pulse';
+  return (
+    <div aria-hidden="true" className="flex items-center gap-2">
+      <div className={`${bar} h-6 w-20`} />
+      <div className={`${bar} h-6 w-20`} />
+    </div>
+  );
+}
 
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <CardDescription>Streak</CardDescription>
-          </CardHeader>
-          <CardContent className="min-w-0">
-            <p className="text-2xl leading-none font-extralight tabular-nums sm:text-3xl">
-              {formatStreak(streak)}
-            </p>
-            {streak === null && (
-              <p className="mt-2 truncate text-xs text-muted-foreground">Syncs when online</p>
-            )}
-          </CardContent>
-        </Card>
+export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
+  const { tripReadiness, units } = overview;
 
-        <Card size="sm" className="col-span-2 min-w-0 sm:col-span-1">
-          <CardHeader>
-            <CardDescription>Trip readiness</CardDescription>
-          </CardHeader>
-          <CardContent className="min-w-0">
-            <p className="text-2xl leading-none font-extralight tabular-nums sm:text-3xl">
+  return (
+    <section aria-labelledby="trip-readiness-heading" className="mt-6">
+      <Card className="min-w-0">
+        <CardHeader>
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <CardTitle id="trip-readiness-heading">Trip readiness</CardTitle>
+            <span className="text-lg font-medium tabular-nums">
               {tripReadiness.hasScenarios ? `${tripReadiness.percent}%` : '—'}
-            </p>
-            <div
-              role="progressbar"
-              aria-label="Trip readiness"
-              aria-valuenow={tripReadiness.percent}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              className="mt-3 h-2 w-full overflow-hidden rounded-full bg-muted"
-            >
-              <div
-                className="h-full rounded-full bg-foreground transition-[width] duration-300"
-                style={{ width: `${tripReadiness.percent}%` }}
-              />
-            </div>
-            <p className="mt-2 truncate text-xs text-muted-foreground tabular-nums">
+            </span>
+          </div>
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <CardDescription className="tabular-nums">
               {tripReadiness.hasScenarios
                 ? `${tripReadiness.known} / ${tripReadiness.total} known`
                 : 'No scenario cards yet'}
-            </p>
-          </CardContent>
-        </Card>
-      </div>
-
-      <Card className="mt-4 min-w-0">
-        <CardHeader>
-          <CardTitle>Unit progress</CardTitle>
-          <CardDescription>Cards mastered per unit</CardDescription>
+            </CardDescription>
+            {isOffline && (
+              <p role="status" className="text-xs text-muted-foreground">
+                Offline — showing saved progress.
+              </p>
+            )}
+          </div>
+          <div
+            role="progressbar"
+            aria-label="Trip readiness"
+            aria-valuenow={tripReadiness.percent}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            className="mt-2 h-2 w-full overflow-hidden rounded-full bg-muted"
+          >
+            <div
+              className="h-full rounded-full bg-foreground transition-[width] duration-300"
+              style={{ width: `${tripReadiness.percent}%` }}
+            />
+          </div>
         </CardHeader>
-        <CardContent className="min-w-0">
+        <CardContent className="min-w-0 border-t pt-6">
           {units.length === 0 ? (
             <p className="text-sm text-muted-foreground">No units available yet.</p>
           ) : (
-            <ul className="space-y-4">
+            <ul className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
               {units.map((unit) => (
                 <li key={unit.id} className="min-w-0">
                   <div className="flex items-baseline justify-between gap-3 text-sm">
                     <span className="min-w-0 break-words font-medium">{unit.title}</span>
                     <span className="shrink-0 text-xs text-muted-foreground tabular-nums">
-                      {unit.known} / {unit.total} ({unit.percent}%)
+                      {unit.known} / {unit.total}
                     </span>
                   </div>
                   <div
@@ -111,7 +98,7 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
                     aria-valuenow={unit.percent}
                     aria-valuemin={0}
                     aria-valuemax={100}
-                    className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-muted"
+                    className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted"
                   >
                     <div
                       className="h-full rounded-full bg-foreground transition-[width] duration-300"
@@ -131,51 +118,29 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
 export function HomeProgressSkeleton() {
   const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
   return (
-    <div role="status" aria-busy="true" className="mt-12">
+    <div role="status" aria-busy="true" className="mt-6">
       <span className="sr-only">Loading your progress</span>
-      <div aria-hidden="true" className={`${bar} h-5 w-24`} />
-      <div aria-hidden="true" className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <div className={`${bar} h-4 w-12`} />
-          </CardHeader>
-          <CardContent>
-            <div className={`${bar} h-7 w-16`} />
-          </CardContent>
-        </Card>
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <div className={`${bar} h-4 w-14`} />
-          </CardHeader>
-          <CardContent>
-            <div className={`${bar} h-7 w-20`} />
-          </CardContent>
-        </Card>
-        <Card size="sm" className="col-span-2 min-w-0 sm:col-span-1">
-          <CardHeader>
-            <div className={`${bar} h-4 w-24`} />
-          </CardHeader>
-          <CardContent>
-            <div className={`${bar} h-7 w-14`} />
-            <div className={`${bar} mt-3 h-2 w-full rounded-full`} />
-          </CardContent>
-        </Card>
-      </div>
-      <Card aria-hidden="true" className="mt-4 min-w-0">
+      <Card aria-hidden="true" className="min-w-0">
         <CardHeader>
-          <div className={`${bar} h-5 w-28`} />
-          <div className={`${bar} h-4 w-40`} />
+          <div className="flex items-baseline justify-between gap-2">
+            <div className={`${bar} h-5 w-32`} />
+            <div className={`${bar} h-5 w-10`} />
+          </div>
+          <div className={`${bar} h-4 w-24`} />
+          <div className={`${bar} mt-2 h-2 w-full rounded-full`} />
         </CardHeader>
-        <CardContent className="space-y-4">
-          {[0, 1, 2].map((index) => (
-            <div key={index}>
-              <div className="flex justify-between gap-3">
-                <div className={`${bar} h-4 w-32`} />
-                <div className={`${bar} h-4 w-16`} />
+        <CardContent className="border-t pt-6">
+          <div className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
+            {[0, 1, 2, 3, 4, 5].map((index) => (
+              <div key={index}>
+                <div className="flex justify-between gap-3">
+                  <div className={`${bar} h-4 w-32`} />
+                  <div className={`${bar} h-4 w-12`} />
+                </div>
+                <div className={`${bar} mt-1.5 h-1.5 w-full rounded-full`} />
               </div>
-              <div className={`${bar} mt-1.5 h-2 w-full rounded-full`} />
-            </div>
-          ))}
+            ))}
+          </div>
         </CardContent>
       </Card>
     </div>
