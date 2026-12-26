@@ -7,7 +7,6 @@ import { useHomeData } from '@/lib/queries/home';
 import { useHomeProgress } from '@/lib/queries/home-progress';
 import { useSyncStatus } from '@/lib/sync/use-sync-status';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
-import { StorageNotice } from '@/components/StorageNotice';
 import {
   HomeProgress,
   HomeProgressChips,
@@ -18,7 +17,7 @@ import { RejectedBanner } from '@/components/sync/RejectedBanner';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
 import { unlockAudio } from '@/lib/audio/unlock-audio';
-import { AppHeader } from '@/components/layout/AppHeader';
+import { PageShell } from '@/components/layout/PageShell';
 
 const SESSION_PATH = '/app/session';
 
@@ -30,47 +29,46 @@ export default function AppPage() {
   const isOffline = sync.state === 'offline';
 
   return (
-    <div className="min-h-screen overflow-x-hidden">
-      <AppHeader />
-      <main className="mx-auto w-full max-w-4xl px-6 pt-4 pb-16 sm:pt-8">
-        <StorageNotice />
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h1 className="flex items-baseline gap-3">
-            <span lang="ja" className="text-3xl font-normal">
-              今日
-            </span>
-            <span className="text-sm text-muted-foreground">Today</span>
-          </h1>
-          {home.status === 'pending' || progress.status === 'pending' ? (
-            <HomeProgressChipsSkeleton />
-          ) : (
-            <HomeProgressChips overview={progress.overview} />
-          )}
-        </div>
+    <PageShell
+      showStorageNotice
+      title={
+        <span className="flex items-baseline gap-3">
+          <span lang="ja" className="font-normal">
+            今日
+          </span>
+          <span className="text-sm text-muted-foreground">Today</span>
+        </span>
+      }
+      actions={
+        home.status === 'pending' || progress.status === 'pending' ? (
+          <HomeProgressChipsSkeleton />
+        ) : (
+          <HomeProgressChips overview={progress.overview} />
+        )
+      }
+    >
+      <UnsyncedWarning />
+      <RejectedBanner />
+      <UpdatePrompt />
 
-        <UnsyncedWarning />
-        <RejectedBanner />
-        <UpdatePrompt />
-
-        {home.status === 'pending' && (
-          <>
-            <HomeSkeleton />
+      {home.status === 'pending' && (
+        <>
+          <HomeSkeleton />
+          <HomeProgressSkeleton />
+        </>
+      )}
+      {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}
+      {home.status === 'success' && (
+        <>
+          <HomeContent summary={home.summary} />
+          {progress.status === 'pending' ? (
             <HomeProgressSkeleton />
-          </>
-        )}
-        {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}
-        {home.status === 'success' && (
-          <>
-            <HomeContent summary={home.summary} />
-            {progress.status === 'pending' ? (
-              <HomeProgressSkeleton />
-            ) : (
-              <HomeProgress overview={progress.overview} isOffline={isOffline} />
-            )}
-          </>
-        )}
-      </main>
-    </div>
+          ) : (
+            <HomeProgress overview={progress.overview} isOffline={isOffline} />
+          )}
+        </>
+      )}
+    </PageShell>
   );
 }
 
