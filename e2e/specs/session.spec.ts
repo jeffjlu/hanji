@@ -117,14 +117,12 @@ test('a learner completes a session and the card state persists', async ({ page 
 
   for (let round = 0; round < 300; round++) {
     const introButton = page.getByRole('button', { name: 'Got it' });
-    const answerable = introButton
-      .or(page.getByRole('group')) // choice cards
-      .or(page.getByLabel('Reading in kana or romaji')) // typed production cards
-      .or(page.getByText('Session complete'))
-      .first();
+    const questionSection = page.locator('section[aria-labelledby="question"]');
+    const summaryHeading = page.getByRole('heading', { name: 'Session complete' });
+    const answerable = introButton.or(questionSection).or(summaryHeading).first();
     await expect(answerable).toBeVisible();
 
-    if (await page.locator('h1:has-text("Session complete")').isVisible()) break;
+    if (await summaryHeading.isVisible()) break;
 
     if (await introButton.isVisible()) {
       await introButton.click();
@@ -132,7 +130,7 @@ test('a learner completes a session and the card state persists', async ({ page 
       continue;
     }
 
-    const section = page.locator('section[aria-labelledby="question"]');
+    const section = questionSection;
     await expect(section).toBeVisible({ timeout: 10_000 });
 
     const key = ((await section.locator('p.mt-4').textContent()) ?? '').trim();
