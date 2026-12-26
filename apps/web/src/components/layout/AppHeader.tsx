@@ -61,7 +61,7 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
   }, [menuOpen]);
 
   return (
-    <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+    <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-2">
       <div className="flex min-w-0 items-center gap-3">
         <Link
           to="/"

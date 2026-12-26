@@ -27,7 +27,7 @@ export function PageShell({
   return (
     <div className="min-h-screen overflow-x-hidden">
       <AppHeader />
-      <main className="mx-auto w-full max-w-4xl px-6 pt-6 pb-16 sm:pt-12">
+      <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-12">
         {showStorageNotice && <StorageNotice />}
         <div className={`flex flex-col gap-4 ${actions ? `${alignment} sm:justify-between` : ''}`}>
           <div>

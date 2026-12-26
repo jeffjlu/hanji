@@ -42,8 +42,8 @@ test('registration and authentication flow', async ({ page }) => {
 
   // Requirement 3: should redirect to /login after signing out
   await page.getByText('Account', { exact: true }).click();
-  await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Sign out', exact: true }).click();
+  await expect(page.getByRole('menuitem', { name: 'Sign out', exact: true })).toBeVisible();
+  await page.getByRole('menuitem', { name: 'Sign out', exact: true }).click();
   await expect(page).toHaveURL(/\/login$/);
 
   // Requirement 4: should be able to sign in again with same credentials
