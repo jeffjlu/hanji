@@ -13,25 +13,17 @@ type Runner = Extract<RunnerState, { state: 'answering' | 'feedback' }>;
 export type ReviewCardProps = {
   card: CardDto;
   runner: Runner;
-  /** Null when the card is answered by typing. */
   choices: ChoiceSet | null;
   onAnswer: (correct: boolean) => void;
   onHint: () => void;
   onEasy: () => void;
   onContinue: () => void;
-  /** Optional audio control rendered alongside Hint or Continue. */
   audioControl?: ReactNode;
 };
 
 const OPTION_CLASS =
   'h-auto min-h-[68px] w-full justify-start gap-3 py-3 text-left whitespace-normal';
 
-/**
- * One card: the prompt, the answer controls, then feedback.
- *
- * The parent gives each presentation its own `key`, so what the learner picked
- * or typed is local here and starts empty for every card.
- */
 export function ReviewCard({
   card,
   runner,
@@ -51,24 +43,24 @@ export function ReviewCard({
   const hintUsed = feedback ? runner.event.hintUsed : runner.hintUsed;
   const rating = feedback ? runner.event.rating : null;
   const eliminated = choices && hintUsed ? hintEliminated(choices) : null;
+  const isKanaOnlyRecognition =
+    card.kind === 'recognition' &&
+    Boolean(card.entry) &&
+    card.entry!.script === card.entry!.reading;
 
-  // New card: focus the input or the first option. After an answer: focus Continue.
   useEffect(() => {
     if (feedback) continueRef.current?.focus();
     else answerRef.current?.focus();
   }, [feedback]);
 
-  // The Hint button disappears once used, so keep focus on the answer controls.
   useEffect(() => {
     if (hintUsed && !feedback) answerRef.current?.focus();
   }, [hintUsed, feedback]);
 
-  // Easy removes the button that had focus, so hand focus back to Continue.
   useEffect(() => {
     if (rating === Rating.Easy) continueRef.current?.focus();
   }, [rating]);
 
-  // Desktop extra: number keys pick an option.
   useEffect(() => {
     if (feedback || !choices) return;
     const options = choices.options;
@@ -108,6 +100,11 @@ export function ReviewCard({
           {questionFor(card, choices !== null)}
         </p>
         <Prompt card={card} />
+        {feedback && isKanaOnlyRecognition && card.entry && (
+          <p className="mt-2 text-sm text-muted-foreground">
+            {readingToRomaji(card.entry.reading)}
+          </p>
+        )}
       </section>
 
       {!feedback && choices && (
@@ -225,7 +222,6 @@ export function ReviewCard({
         </div>
       )}
 
-      {/* Always mounted, so a screen reader announces the result when it appears. */}
       <div role="status" aria-live="polite">
         {feedback && (
           <FeedbackBody
@@ -372,16 +368,13 @@ function FeedbackBody({
   );
 }
 
-/**
- * What the learner has not already seen on screen. The prompt shows the card's
- * own question, and the options list shows the meaning or reading, so this
- * adds only the remaining facts.
- */
 function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
   const rows: [string, string, boolean, string?][] = [];
 
   if (card.kind === 'recognition' && card.entry) {
-    rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
+    if (card.entry.script !== card.entry.reading) {
+      rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
+    }
   } else if (card.kind === 'production' && card.entry) {
     rows.push(['Word', card.entry.script, true]);
     if (!hasChoices) {
@@ -405,7 +398,7 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
             <div lang={japanese ? 'ja' : undefined} className="text-base">
               {value}
             </div>
-            {romaji && <div className="text-xs text-muted-foreground">{romaji}</div>}
+            {romaji && <div className="text-sm text-muted-foreground">{romaji}</div>}
           </dd>
         </div>
       ))}

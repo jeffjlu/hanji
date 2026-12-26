@@ -54,7 +54,7 @@ export default function SessionPage() {
     queryKey: ['responseHistory', store.userId],
     queryFn: () => store.outbox.responseHistory(),
     staleTime: 0,
-    gcTime: 0, // always read fresh: a stale median would grade against old data
+    gcTime: 0,
     retry: false,
     networkMode: 'always',
   });
@@ -119,7 +119,6 @@ export default function SessionPage() {
 
 const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
 
-/** Takes its inputs once. Background refetches never rebuild a session in progress. */
 function SessionLoaded({
   content,
   userCards,
@@ -253,7 +252,6 @@ function ActiveSession({
   const runner = session.runner;
   const presented = session.stats.presented;
   const card = runner?.card;
-  // Fixed per presentation, so a re-render never reshuffles the options on screen.
   const choices = useMemo(
     () => (card ? choicesFor(card, pools, seed + presented, coarse) : null),
     [card, pools, seed, presented, coarse]
@@ -321,13 +319,6 @@ function ActiveSession({
                 }
               />
             )}
-            {runner.state === 'feedback' && (
-              <InlineHint
-                userId={store.userId}
-                hintKey="feedback"
-                text="Saved on this device and scheduled with FSRS. Missed cards return sooner; easy ones get spaced further out."
-              />
-            )}
             <ReviewCard
               key={presented}
               card={runner.card}
@@ -345,6 +336,15 @@ function ActiveSession({
                 ) : undefined
               }
             />
+            {runner.state === 'feedback' && (
+              <div className="mt-4">
+                <InlineHint
+                  userId={store.userId}
+                  hintKey="feedback"
+                  text="Saved. Missed cards come back sooner."
+                />
+              </div>
+            )}
           </>
         ))}
       {review.saveError && (
@@ -380,7 +380,6 @@ function BackLink({
   );
 }
 
-/** Wide header matching Today, with a calmer focus column for reviewing. */
 function Shell({
   header,
   progress,
@@ -392,7 +391,7 @@ function Shell({
 }) {
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+      <header className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
           {header ?? (
             <Link
