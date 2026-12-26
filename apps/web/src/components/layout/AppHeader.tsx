@@ -54,12 +54,26 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
               {label}
             </Link>
           ))}
-          {email && (
-            <span className="hidden max-w-60 truncate px-2 text-sm text-muted-foreground md:block">
-              {email}
-            </span>
-          )}
-          <SignOut />
+          <details className="relative">
+            <summary
+              className={buttonVariants({
+                variant: 'ghost',
+                className: 'min-h-11 cursor-pointer list-none px-3',
+              })}
+            >
+              Account
+            </summary>
+            <div className="absolute right-0 z-20 mt-1 flex min-w-52 flex-col gap-1 rounded-lg border bg-background p-2 shadow-sm">
+              {email && (
+                <p className="truncate border-b px-2 pt-1 pb-2 text-xs text-muted-foreground">
+                  {email}
+                </p>
+              )}
+              <div className="flex flex-col items-stretch">
+                <SignOut />
+              </div>
+            </div>
+          </details>
         </nav>
       )}
     </header>

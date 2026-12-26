@@ -1,3 +1,4 @@
+import { Check } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/Card';
 import type { HomeProgressOverview } from '@/lib/home-progress';
 
@@ -5,6 +6,25 @@ type HomeProgressProps = {
   overview: HomeProgressOverview;
   isOffline: boolean;
 };
+
+const UNIT_TITLE_OVERRIDES: Record<string, string> = {
+  'basics-and-greetings': 'Basics and greetings',
+  directions: 'Directions',
+  'food-and-ordering': 'Food and ordering',
+  'health-and-emergencies': 'Health and emergencies',
+  lodging: 'Lodging',
+  'numbers-prices-time': 'Numbers, prices and time',
+  'shopping-and-money': 'Shopping and money',
+  transit: 'Transit',
+};
+
+function formatUnitTitle(slug: string, fallbackTitle: string): string {
+  const override = UNIT_TITLE_OVERRIDES[slug];
+  if (override) return override;
+  const trimmed = fallbackTitle.trim();
+  if (!trimmed) return fallbackTitle;
+  return trimmed.charAt(0).toUpperCase() + trimmed.slice(1).toLowerCase();
+}
 
 const formatStreakChip = (streak: number | null) => {
   if (streak === null) return '—';
@@ -15,13 +35,18 @@ export function HomeProgressChips({ overview }: Pick<HomeProgressProps, 'overvie
   const { level, xp, streak } = overview;
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
-      <span className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium tabular-nums">
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs tabular-nums">
+      <span className="font-medium text-foreground">
         Lv. {level}
-        {xp !== null && <span className="text-muted-foreground"> · {xp} XP</span>}
+        {xp !== null && (
+          <span className="font-normal text-muted-foreground"> &middot; {xp} XP</span>
+        )}
+      </span>
+      <span aria-hidden="true" className="text-muted-foreground/50">
+        |
       </span>
       <span
-        className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium tabular-nums"
+        className="font-medium text-foreground"
         title={streak === null ? 'Syncs when online' : undefined}
       >
         {formatStreakChip(streak)}
@@ -31,11 +56,11 @@ export function HomeProgressChips({ overview }: Pick<HomeProgressProps, 'overvie
 }
 
 export function HomeProgressChipsSkeleton() {
-  const bar = 'rounded-full bg-muted motion-safe:animate-pulse';
+  const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
   return (
-    <div aria-hidden="true" className="flex items-center gap-2">
-      <div className={`${bar} h-6 w-20`} />
-      <div className={`${bar} h-6 w-20`} />
+    <div aria-hidden="true" className="flex items-center gap-3">
+      <div className={`${bar} h-4 w-20`} />
+      <div className={`${bar} h-4 w-16`} />
     </div>
   );
 }
@@ -71,10 +96,10 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
             aria-valuenow={tripReadiness.percent}
             aria-valuemin={0}
             aria-valuemax={100}
-            className="mt-2 h-2 w-full overflow-hidden rounded-full bg-muted"
+            className="mt-2 h-2 w-full overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"
           >
             <div
-              className="h-full rounded-full bg-emerald-600/100 transition-[width] duration-300 dark:bg-green-400/85"
+              className="h-full rounded-full bg-emerald-700 transition-[width] duration-300 dark:bg-emerald-400"
               style={{ width: `${tripReadiness.percent}%` }}
             />
           </div>
@@ -84,29 +109,42 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
             <p className="text-sm text-muted-foreground">No units available yet.</p>
           ) : (
             <ul className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
-              {units.map((unit) => (
-                <li key={unit.id} className="min-w-0">
-                  <div className="flex items-baseline justify-between gap-3 text-sm">
-                    <span className="min-w-0 break-words font-medium">{unit.title}</span>
-                    <span className="shrink-0 text-xs text-muted-foreground tabular-nums">
-                      {unit.known} / {unit.total}
-                    </span>
-                  </div>
-                  <div
-                    role="progressbar"
-                    aria-label={`${unit.title} progress`}
-                    aria-valuenow={unit.percent}
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-muted"
-                  >
+              {units.map((unit) => {
+                const title = formatUnitTitle(unit.slug, unit.title);
+                const isComplete = unit.total > 0 && unit.known >= unit.total;
+                return (
+                  <li key={unit.id} className="min-w-0">
+                    <div className="flex items-baseline justify-between gap-3 text-sm leading-5">
+                      <span className="min-w-0 break-words font-medium">{title}</span>
+                      <span className="inline-flex shrink-0 items-center gap-1 text-xs leading-5 text-muted-foreground tabular-nums">
+                        {isComplete && (
+                          <>
+                            <Check
+                              aria-hidden="true"
+                              className="size-3.5 shrink-0 text-emerald-700 dark:text-emerald-400"
+                            />
+                            <span className="sr-only">Complete:</span>
+                          </>
+                        )}
+                        {unit.known} / {unit.total}
+                      </span>
+                    </div>
                     <div
-                      className="h-full rounded-full bg-emerald-600/100 transition-[width] duration-300 dark:bg-green-400/80"
-                      style={{ width: `${unit.percent}%` }}
-                    />
-                  </div>
-                </li>
-              ))}
+                      role="progressbar"
+                      aria-label={`${title} progress`}
+                      aria-valuenow={unit.percent}
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"
+                    >
+                      <div
+                        className="h-full rounded-full bg-emerald-700 transition-[width] duration-300 dark:bg-emerald-400"
+                        style={{ width: `${unit.percent}%` }}
+                      />
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           )}
         </CardContent>
