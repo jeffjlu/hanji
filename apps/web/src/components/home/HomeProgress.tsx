@@ -74,7 +74,7 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
             className="mt-2 h-2 w-full overflow-hidden rounded-full bg-muted"
           >
             <div
-              className="h-full rounded-full bg-foreground transition-[width] duration-300"
+              className="h-full rounded-full bg-emerald-600/100 transition-[width] duration-300 dark:bg-green-400/85"
               style={{ width: `${tripReadiness.percent}%` }}
             />
           </div>
@@ -98,10 +98,10 @@ export function HomeProgress({ overview, isOffline }: HomeProgressProps) {
                     aria-valuenow={unit.percent}
                     aria-valuemin={0}
                     aria-valuemax={100}
-                    className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted"
+                    className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-muted"
                   >
                     <div
-                      className="h-full rounded-full bg-foreground transition-[width] duration-300"
+                      className="h-full rounded-full bg-emerald-600/100 transition-[width] duration-300 dark:bg-green-400/80"
                       style={{ width: `${unit.percent}%` }}
                     />
                   </div>
