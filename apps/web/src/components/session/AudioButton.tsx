@@ -142,7 +142,7 @@ export function AudioButton({
           <button
             type="button"
             onClick={handleToggleVoice}
-            aria-label={`Switch voice (currently ${VOICE_LABEL[voice]})`}
+            aria-label={`${VOICE_LABEL[voice]} — switch voice`}
             className="inline-flex min-h-10 items-center rounded-lg border px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             {VOICE_LABEL[voice]}

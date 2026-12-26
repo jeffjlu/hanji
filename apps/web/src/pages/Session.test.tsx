@@ -430,8 +430,17 @@ describe('review session screen', () => {
       const seen: string[] = [];
       let failed: string | null = null;
       for (let i = 0; i < 80 && !screen.queryByText('Session complete'); i++) {
-        await Promise.race([waitForCard(), screen.findByText('Session complete')]);
+        await waitFor(() => {
+          const hasIntro = screen.queryByRole('button', { name: /Got it/ });
+          const hasPrompt = screen.queryByText(
+            /What does this|What is this|Type the reading|Pick the reading/,
+            { selector: '#question' }
+          );
+          const isComplete = screen.queryByText('Session complete');
+          expect(hasIntro || hasPrompt || isComplete).toBeTruthy();
+        });
         if (screen.queryByText('Session complete')) break;
+        await dismissIntroIfPresent();
         const glyph = prompt().textContent!;
         seen.push(glyph);
         const wrong = failed === null;
