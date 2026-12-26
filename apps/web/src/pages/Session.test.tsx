@@ -491,12 +491,9 @@ describe('review session screen', () => {
       });
       await finishAll();
 
-      expect(await screen.findByText('Your reviews are saved.')).toBeTruthy();
-      expect(
-        screen.getByText('Accuracy').closest('div[data-slot="card"], div')?.parentElement
-          ?.textContent
-      ).toContain('100%');
-      expect(screen.getByText('New cards introduced: 3')).toBeTruthy();
+      await waitFor(() => expect(screen.queryByText('Saving your reviews…')).toBeNull());
+      expect(screen.getByText('Accuracy').nextElementSibling?.textContent).toBe('100%');
+      expect(screen.getByText('New cards').nextElementSibling?.textContent).toBe('3');
       fireEvent.click(screen.getByRole('button', { name: 'Back to Today' }));
       expect(await screen.findByText('Home screen')).toBeTruthy();
       // The cache moved on to the server's cursor, so Home sees the new state.
@@ -521,9 +518,7 @@ describe('review session screen', () => {
       expect(failure.textContent).toContain("We couldn't save your reviews");
 
       fireEvent.click(within(failure).getByRole('button', { name: 'Try again' }));
-      expect(await screen.findByText('Your reviews are saved.')).toBeTruthy();
-
-      expect(batches).toHaveLength(2);
+      await waitFor(() => expect(batches).toHaveLength(2));
       expect(batches[1]).toEqual(batches[0]);
       expect(new Set(batches[1]!.map((e) => e.id)).size).toBe(batches[1]!.length);
     });
@@ -559,9 +554,7 @@ describe('review session screen', () => {
       fireEvent.click(screen.getByRole('button', { name: 'End session' }));
 
       await screen.findByText('Session complete');
-      expect(
-        screen.getByText('Cards reviewed').parentElement?.nextElementSibling?.textContent
-      ).toBe('1');
+      expect(screen.getByText('Cards reviewed').nextElementSibling?.textContent).toBe('1');
       await waitFor(() => expect(sentEvents()).toHaveLength(1));
     });
   });
