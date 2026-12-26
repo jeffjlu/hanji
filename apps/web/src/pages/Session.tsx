@@ -17,6 +17,7 @@ import { startNote } from '@/lib/home-message';
 import { summarizeHome } from '@/lib/home-summary';
 import { type ContentMap } from '@/lib/queries/content';
 import { buildChoicePools, choicesFor } from '@/lib/session/choices';
+import { computeSessionXp } from '@/lib/session/session-xp';
 import { startSession, toCardState } from '@/lib/session/start-session';
 import { useReviewSession } from '@/lib/session/use-review-session';
 import { uuidv7 } from '@/lib/session/uuid7';
@@ -26,6 +27,7 @@ import { useStore } from '@/lib/store/store-context';
 import type { UserCardState } from '@hanji/schemas';
 import { StorageNotice } from '@/components/StorageNotice';
 import { useCurrentUser } from '@/lib/queries/auth';
+import { useCachedProgress } from '@/lib/queries/progress';
 import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
@@ -218,6 +220,7 @@ function ActiveSession({
   );
   const store = useStore();
   const { outbox } = store;
+  const cachedProgress = useCachedProgress();
 
   const review = useReviewSession({
     initial,
@@ -226,6 +229,11 @@ function ActiveSession({
     sync: manager.syncNow,
     subscribeStatus: manager.subscribeStatus,
   });
+
+  const sessionXp = useMemo(() => {
+    if (!review.done) return 0;
+    return computeSessionXp(initial.cardStates, review.summary.events, getScheduler);
+  }, [review.done, review.summary.events, initial.cardStates, getScheduler]);
 
   useEffect(() => {
     if (review.done && review.summary.cardsReviewed > 0) void requestPersistenceOnce(store);
@@ -254,7 +262,13 @@ function ActiveSession({
   if (review.done) {
     return (
       <Shell>
-        <SessionSummary summary={review.summary} sync={review.sync} onRetry={review.retrySync} />
+        <SessionSummary
+          summary={review.summary}
+          sessionXp={sessionXp}
+          streak={cachedProgress.progress?.streak ?? null}
+          sync={review.sync}
+          onRetry={review.retrySync}
+        />
       </Shell>
     );
   }

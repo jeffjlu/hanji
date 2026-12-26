@@ -1,17 +1,25 @@
 import { useNavigate } from 'react-router';
 import type { SessionSummary as Summary } from '@hanji/core';
 import { Button } from '@/components/ui/Button';
+import { Card, CardContent, CardDescription, CardHeader } from '@/components/ui/Card';
 import type { SyncState } from '@/lib/session/use-review-session';
 
 export type SessionSummaryProps = {
   summary: Summary;
+  sessionXp: number;
+  streak: number | null;
   sync: SyncState;
   onRetry: () => void;
 };
 
 const percent = (ratio: number) => `${Math.round(ratio * 100)}%`;
 
-export function SessionSummary({ summary, sync, onRetry }: SessionSummaryProps) {
+const formatStreak = (streak: number | null) => {
+  if (streak === null) return '—';
+  return `${streak} ${streak === 1 ? 'day' : 'days'}`;
+};
+
+export function SessionSummary({ summary, sessionXp, streak, sync, onRetry }: SessionSummaryProps) {
   const navigate = useNavigate();
   return (
     <>
@@ -22,26 +30,53 @@ export function SessionSummary({ summary, sync, onRetry }: SessionSummaryProps) 
         <span className="text-sm text-muted-foreground">Session complete</span>
       </h1>
 
-      <dl className="mt-10 border-y md:grid md:grid-cols-3">
-        <div className="py-8 md:border-r md:pr-8">
-          <dt className="text-sm text-muted-foreground">Cards reviewed</dt>
-          <dd className="mt-2 text-7xl leading-none font-extralight tabular-nums">
+      <Card className="mt-8">
+        <CardHeader>
+          <CardDescription>Cards reviewed</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <p className="text-6xl leading-none font-extralight tabular-nums sm:text-7xl">
             {summary.cardsReviewed}
-          </dd>
-        </div>
-        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
-          <dt className="text-sm text-muted-foreground">Accuracy</dt>
-          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
-            {percent(summary.accuracy)}
-          </dd>
-        </div>
-        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
-          <dt className="text-sm text-muted-foreground">New cards introduced</dt>
-          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
-            {summary.newCardsIntroduced}
-          </dd>
-        </div>
+          </p>
+        </CardContent>
+      </Card>
+
+      <dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <Card size="sm" className="min-w-0">
+          <CardHeader>
+            <dt className="text-sm text-muted-foreground">XP earned</dt>
+          </CardHeader>
+          <CardContent>
+            <dd className="text-3xl leading-none font-extralight tabular-nums">+{sessionXp}</dd>
+          </CardContent>
+        </Card>
+
+        <Card size="sm" className="min-w-0">
+          <CardHeader>
+            <dt className="text-sm text-muted-foreground">Accuracy</dt>
+          </CardHeader>
+          <CardContent>
+            <dd className="text-3xl leading-none font-extralight tabular-nums">
+              {percent(summary.accuracy)}
+            </dd>
+          </CardContent>
+        </Card>
+
+        <Card size="sm" className="min-w-0">
+          <CardHeader>
+            <dt className="text-sm text-muted-foreground">Streak</dt>
+          </CardHeader>
+          <CardContent>
+            <dd className="text-3xl leading-none font-extralight tabular-nums">
+              {formatStreak(streak)}
+            </dd>
+          </CardContent>
+        </Card>
       </dl>
+
+      <p className="mt-4 text-sm text-muted-foreground tabular-nums">
+        New cards introduced: {summary.newCardsIntroduced}
+      </p>
 
       <SyncNote sync={sync} onRetry={onRetry} />
 
