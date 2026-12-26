@@ -23,6 +23,7 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
 
   const wordReading = entry ? stripOkuriganaDot(entry.reading) : null;
   const wordRomaji = wordReading ? readingToRomaji(wordReading) : null;
+  const isKanaOnly = Boolean(entry && entry.script === wordReading);
   const onReading = kanji ? formatReadings(kanji.onReadings) : null;
   const kunReading = kanji ? formatReadings(kanji.kunReadings) : null;
   const hasKanjiReadings = Boolean(onReading || kunReading);
@@ -42,11 +43,13 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
           {mainText}
         </div>
 
-        {entry && wordReading && (
+        {entry && (wordReading || wordRomaji) && (
           <div className="flex flex-col items-center gap-0.5">
-            <div lang="ja" className="text-xl text-muted-foreground">
-              {wordReading}
-            </div>
+            {wordReading && !isKanaOnly && (
+              <div lang="ja" className="text-xl text-muted-foreground">
+                {wordReading}
+              </div>
+            )}
             {wordRomaji && <div className="text-sm text-muted-foreground/80">{wordRomaji}</div>}
           </div>
         )}

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
 import {
+  VOICES,
   playAudioUrl,
   resolveAudioUrl,
   type AudioEntryLike,
@@ -59,10 +60,6 @@ export function AudioButton({
       setPlaying(false);
     }
   }, [url]);
-
-  const handleToggleVoice = () => {
-    setInternalVoice((prev) => (prev === 'jf_alpha' ? 'jm_kumo' : 'jf_alpha'));
-  };
 
   useEffect(() => {
     if (!enableShortcut || !url) return;
@@ -139,14 +136,30 @@ export function AudioButton({
         </button>
 
         {canToggleVoice && (
-          <button
-            type="button"
-            onClick={handleToggleVoice}
-            aria-label={`${VOICE_LABEL[voice]} — switch voice`}
-            className="inline-flex min-h-10 items-center rounded-lg border px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          <div
+            role="group"
+            aria-label="Voice"
+            className="inline-flex min-h-10 items-center overflow-hidden rounded-lg border p-0.5 text-xs font-medium"
           >
-            {VOICE_LABEL[voice]}
-          </button>
+            {VOICES.map((option) => {
+              const selected = voice === option;
+              return (
+                <button
+                  key={option}
+                  type="button"
+                  aria-pressed={selected}
+                  onClick={() => setInternalVoice(option)}
+                  className={`inline-flex h-8 items-center rounded-md px-2.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
+                    selected
+                      ? 'border border-foreground bg-muted text-foreground'
+                      : 'border border-transparent text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  {VOICE_LABEL[option]}
+                </button>
+              );
+            })}
+          </div>
         )}
       </div>
       {offlineError && (

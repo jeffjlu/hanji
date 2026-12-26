@@ -17,6 +17,7 @@ import { startNote } from '@/lib/home-message';
 import { summarizeHome } from '@/lib/home-summary';
 import { type ContentMap } from '@/lib/queries/content';
 import { buildChoicePools, choicesFor } from '@/lib/session/choices';
+import { computeSessionXp } from '@/lib/session/session-xp';
 import { startSession, toCardState } from '@/lib/session/start-session';
 import { useReviewSession } from '@/lib/session/use-review-session';
 import { uuidv7 } from '@/lib/session/uuid7';
@@ -26,6 +27,7 @@ import { useStore } from '@/lib/store/store-context';
 import type { UserCardState } from '@hanji/schemas';
 import { StorageNotice } from '@/components/StorageNotice';
 import { useCurrentUser } from '@/lib/queries/auth';
+import { useCachedProgress } from '@/lib/queries/progress';
 import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
@@ -52,7 +54,7 @@ export default function SessionPage() {
     queryKey: ['responseHistory', store.userId],
     queryFn: () => store.outbox.responseHistory(),
     staleTime: 0,
-    gcTime: 0, // always read fresh: a stale median would grade against old data
+    gcTime: 0,
     retry: false,
     networkMode: 'always',
   });
@@ -117,7 +119,6 @@ export default function SessionPage() {
 
 const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
 
-/** Takes its inputs once. Background refetches never rebuild a session in progress. */
 function SessionLoaded({
   content,
   userCards,
@@ -218,6 +219,7 @@ function ActiveSession({
   );
   const store = useStore();
   const { outbox } = store;
+  const cachedProgress = useCachedProgress();
 
   const review = useReviewSession({
     initial,
@@ -226,6 +228,11 @@ function ActiveSession({
     sync: manager.syncNow,
     subscribeStatus: manager.subscribeStatus,
   });
+
+  const sessionXp = useMemo(() => {
+    if (!review.done) return 0;
+    return computeSessionXp(initial.cardStates, review.summary.events, getScheduler);
+  }, [review.done, review.summary.events, initial.cardStates, getScheduler]);
 
   useEffect(() => {
     if (review.done && review.summary.cardsReviewed > 0) void requestPersistenceOnce(store);
@@ -245,7 +252,6 @@ function ActiveSession({
   const runner = session.runner;
   const presented = session.stats.presented;
   const card = runner?.card;
-  // Fixed per presentation, so a re-render never reshuffles the options on screen.
   const choices = useMemo(
     () => (card ? choicesFor(card, pools, seed + presented, coarse) : null),
     [card, pools, seed, presented, coarse]
@@ -254,7 +260,13 @@ function ActiveSession({
   if (review.done) {
     return (
       <Shell>
-        <SessionSummary summary={review.summary} sync={review.sync} onRetry={review.retrySync} />
+        <SessionSummary
+          summary={review.summary}
+          sessionXp={sessionXp}
+          streak={cachedProgress.progress?.streak ?? null}
+          sync={review.sync}
+          onRetry={review.retrySync}
+        />
       </Shell>
     );
   }
@@ -307,13 +319,6 @@ function ActiveSession({
                 }
               />
             )}
-            {runner.state === 'feedback' && (
-              <InlineHint
-                userId={store.userId}
-                hintKey="feedback"
-                text="Saved on this device and scheduled with FSRS. Missed cards return sooner; easy ones get spaced further out."
-              />
-            )}
             <ReviewCard
               key={presented}
               card={runner.card}
@@ -331,6 +336,15 @@ function ActiveSession({
                 ) : undefined
               }
             />
+            {runner.state === 'feedback' && (
+              <div className="mt-4">
+                <InlineHint
+                  userId={store.userId}
+                  hintKey="feedback"
+                  text="Saved. Missed cards come back sooner."
+                />
+              </div>
+            )}
           </>
         ))}
       {review.saveError && (
@@ -366,7 +380,6 @@ function BackLink({
   );
 }
 
-/** Wide header matching Today, with a calmer focus column for reviewing. */
 function Shell({
   header,
   progress,
@@ -378,7 +391,7 @@ function Shell({
 }) {
   return (
     <div className="min-h-screen">
-      <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+      <header className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
         <div className="flex min-w-0 items-center gap-3">
           {header ?? (
             <Link

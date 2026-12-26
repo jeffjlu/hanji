@@ -4,7 +4,11 @@ import { type CardState } from '../fsrs/card-state.js';
 import { dedupeAndSort } from '../fsrs/replay.js';
 import { buildSchedulers } from '../fsrs/scheduler.js';
 import { localDay } from '../time/local-day.js';
+import { DEFAULT_NEW_PER_DAY } from '../constants.js';
 import { MAX_XP_PER_REVIEW, MS_PER_DAY } from './constants.js';
+
+/** Flat XP awarded when a brand-new card is answered correctly on its first review. */
+export const NEW_CARD_XP = 5;
 
 export type XpLedgerEntry = {
   eventId: string;
@@ -29,6 +33,8 @@ export type ComputeXpOptions = {
   now?: Date;
   /** Time zone for computing the 7-day `weeklyXp` window. */
   tz?: string;
+  /** Daily cap on new cards eligible for intro XP (defaults to `DEFAULT_NEW_PER_DAY`). */
+  newPerDay?: number;
 };
 
 /**
@@ -44,10 +50,13 @@ export function computeReviewXp(stabilityBefore: number): number {
  * Replays review events deterministically to build an XP ledger.
  *
  * - Deduplicates by event ID (via `dedupeAndSort`) so replay never double-counts XP.
- * - Awards XP only when a card was already reviewed (`stateBefore !== null`),
- *   was due at `event.reviewedAt` (`reviewedAt >= stateBefore.due`), and was
- *   answered correctly (`event.correct === true`).
- * - Early, repeated, incorrect, or first-time (new) reviews award 0 XP.
+ * - Awards `computeReviewXp(stateBefore.stability)` when a previously reviewed
+ *   card (`stateBefore !== null`) was due at `event.reviewedAt`
+ *   (`reviewedAt >= stateBefore.due`) and answered correctly.
+ * - Awards `NEW_CARD_XP` on a card's first review (`stateBefore === null`) when
+ *   answered correctly, capped per local day at `options.newPerDay`
+ *   (defaulting to `DEFAULT_NEW_PER_DAY`).
+ * - Early, repeated, or incorrect reviews award 0 XP.
  */
 export async function computeXpLedger(
   events: readonly ReviewEventIn[],
@@ -62,16 +71,24 @@ export async function computeXpLedger(
   const stateByCard = new Map<string, CardState>();
   const byEventId: Record<string, number> = {};
   const entries: XpLedgerEntry[] = [];
+  const newPaidByDay = new Map<string, number>();
+  const newCap = options.newPerDay ?? DEFAULT_NEW_PER_DAY;
 
   let totalXp = 0;
 
   for (const event of sorted) {
     const stateBefore = stateByCard.get(event.cardId) ?? null;
+    const day = localDay(new Date(event.reviewedAt), event.tz);
     const isDue =
       stateBefore !== null && Date.parse(event.reviewedAt) >= Date.parse(stateBefore.due);
+    const isNewCorrect =
+      stateBefore === null && event.correct && (newPaidByDay.get(day) ?? 0) < newCap;
 
-    if (isDue && event.correct) {
-      const xp = computeReviewXp(stateBefore.stability);
+    if ((isDue && event.correct) || isNewCorrect) {
+      const xp = isDue ? computeReviewXp(stateBefore!.stability) : NEW_CARD_XP;
+      if (isNewCorrect) {
+        newPaidByDay.set(day, (newPaidByDay.get(day) ?? 0) + 1);
+      }
       byEventId[event.id] = xp;
       totalXp += xp;
       entries.push({
@@ -79,8 +96,8 @@ export async function computeXpLedger(
         cardId: event.cardId,
         reviewedAt: event.reviewedAt,
         tz: event.tz,
-        localDay: localDay(new Date(event.reviewedAt), event.tz),
-        stabilityBefore: stateBefore.stability,
+        localDay: day,
+        stabilityBefore: stateBefore?.stability ?? 0,
         xp,
       });
     }

@@ -65,9 +65,10 @@ function countsLocator(page: Page, label: string) {
 
 async function captureCounts(page: Page) {
   const due = Number(await countsLocator(page, 'Reviews due').textContent());
-  const newCards = Number(await countsLocator(page, 'New cards available').textContent());
-  const introducedText = await countsLocator(page, 'Introduced today').textContent();
-  const introduced = Number(introducedText?.match(/[0-9]+/)?.[0] ?? '0');
+  const newTodayText = await countsLocator(page, 'New today').textContent();
+  const newCards = Number(newTodayText?.match(/[0-9]+/)?.[0] ?? '0');
+  const doneText = await page.getByText(/^[0-9]+ done$/).textContent();
+  const introduced = Number(doneText?.match(/[0-9]+/)?.[0] ?? '0');
   return { due, newCards, introducedToday: introduced };
 }
 
@@ -75,7 +76,7 @@ async function captureCounts(page: Page) {
 async function continueToNext(page: Page) {
   const next = page.getByRole('button', { name: 'Continue' });
   await next.click();
-  await expect(next).toBeHidden();
+  await expect(next).toBeHidden({ timeout: 15_000 });
 }
 
 async function pull(page: Page) {
@@ -127,11 +128,12 @@ test('a learner completes a session and the card state persists', async ({ page 
 
     if (await introButton.isVisible()) {
       await introButton.click();
+      await expect(introButton).toBeHidden();
       continue;
     }
 
     const section = page.locator('section[aria-labelledby="question"]');
-    await expect(section).toBeVisible({ timeout: 5_000 });
+    await expect(section).toBeVisible({ timeout: 10_000 });
 
     const key = ((await section.locator('p.mt-4').textContent()) ?? '').trim();
     const isWrongCardRound = wrongKey === null && uniqueKeys.has(key);

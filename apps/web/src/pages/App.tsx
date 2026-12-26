@@ -1,10 +1,19 @@
 import { useNavigate } from 'react-router';
 import { Button } from '@/components/ui/Button';
+import { Card, CardContent } from '@/components/ui/Card';
 import { type HomeSummary } from '@/lib/home-summary';
 import { startNote } from '@/lib/home-message';
 import { useHomeData } from '@/lib/queries/home';
+import { useHomeProgress } from '@/lib/queries/home-progress';
+import { useSyncStatus } from '@/lib/sync/use-sync-status';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { StorageNotice } from '@/components/StorageNotice';
+import {
+  HomeProgress,
+  HomeProgressChips,
+  HomeProgressChipsSkeleton,
+  HomeProgressSkeleton,
+} from '@/components/home/HomeProgress';
 import { RejectedBanner } from '@/components/sync/RejectedBanner';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
@@ -13,29 +22,133 @@ import { AppHeader } from '@/components/layout/AppHeader';
 
 const SESSION_PATH = '/app/session';
 
+const MOCK_PROGRESS_OVERVIEW = {
+  level: 4,
+  xp: 620,
+  streak: 7,
+  knownCount: 318,
+  tripReadiness: {
+    ratio: 318 / 840,
+    hasScenarios: true,
+    known: 318,
+    total: 840,
+    percent: 38,
+  },
+  units: [
+    {
+      id: '1',
+      slug: 'basics-and-greetings',
+      title: 'Basics and greetings',
+      known: 82,
+      total: 97,
+      percent: 85,
+      ratio: 82 / 97,
+    },
+    {
+      id: '2',
+      slug: 'directions',
+      title: 'Directions',
+      known: 54,
+      total: 105,
+      percent: 51,
+      ratio: 54 / 105,
+    },
+    {
+      id: '3',
+      slug: 'food-and-ordering',
+      title: 'Food and ordering',
+      known: 90,
+      total: 90,
+      percent: 100,
+      ratio: 1,
+    },
+    {
+      id: '4',
+      slug: 'health-and-emergencies',
+      title: 'Health and emergencies',
+      known: 12,
+      total: 114,
+      percent: 11,
+      ratio: 12 / 114,
+    },
+    {
+      id: '5',
+      slug: 'lodging',
+      title: 'Lodging',
+      known: 35,
+      total: 88,
+      percent: 40,
+      ratio: 35 / 88,
+    },
+    {
+      id: '6',
+      slug: 'numbers-prices-time',
+      title: 'Numbers, prices and time',
+      known: 45,
+      total: 115,
+      percent: 39,
+      ratio: 45 / 115,
+    },
+    {
+      id: '7',
+      slug: 'shopping-and-money',
+      title: 'Shopping and money',
+      known: 0,
+      total: 112,
+      percent: 0,
+      ratio: 0,
+    },
+    { id: '8', slug: 'transit', title: 'Transit', known: 0, total: 119, percent: 0, ratio: 0 },
+  ],
+};
+
 export default function AppPage() {
   useDocumentTitle('Today | Hanji');
   const home = useHomeData();
+  const progress = useHomeProgress();
+  const sync = useSyncStatus();
+  const isOffline = sync.state === 'offline';
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-x-hidden">
       <AppHeader />
-      <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
+      <main className="mx-auto w-full max-w-4xl px-6 pt-4 pb-16 sm:pt-8">
         <StorageNotice />
-        <h1 className="flex items-baseline gap-3">
-          <span lang="ja" className="text-3xl font-light">
-            今日
-          </span>
-          <span className="text-sm text-muted-foreground">Today</span>
-        </h1>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h1 className="flex items-baseline gap-3">
+            <span lang="ja" className="text-3xl font-light">
+              今日
+            </span>
+            <span className="text-sm text-muted-foreground">Today</span>
+          </h1>
+          {home.status === 'pending' || progress.status === 'pending' ? (
+            <HomeProgressChipsSkeleton />
+          ) : (
+            <HomeProgressChips overview={MOCK_PROGRESS_OVERVIEW} />
+          )}
+        </div>
 
         <UnsyncedWarning />
         <RejectedBanner />
         <UpdatePrompt />
 
-        {home.status === 'pending' && <HomeSkeleton />}
+        {home.status === 'pending' && (
+          <>
+            <HomeSkeleton />
+            <HomeProgressSkeleton />
+          </>
+        )}
         {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}
-        {home.status === 'success' && <HomeContent summary={home.summary} />}
+        {home.status === 'success' && (
+          <>
+            <HomeContent summary={home.summary} />
+            {progress.status === 'pending' ? (
+              <HomeProgressSkeleton />
+            ) : (
+              <HomeProgress overview={MOCK_PROGRESS_OVERVIEW} isOffline={isOffline} />
+            )}
+          </>
+        )}
       </main>
     </div>
   );
@@ -45,33 +158,53 @@ function HomeContent({ summary }: { summary: HomeSummary }) {
   const navigate = useNavigate();
   const { counts, newPerDay } = summary;
   const message = startNote(summary);
+  const introducedPct =
+    newPerDay > 0 ? Math.min(100, (counts.introducedToday / newPerDay) * 100) : 0;
+  const newLeft = Math.max(0, newPerDay - counts.introducedToday);
 
   return (
-    <>
-      <dl className="mt-10 border-y md:grid md:grid-cols-3">
-        <div className="py-8 md:border-r md:pr-8">
-          <dt className="text-sm text-muted-foreground">Reviews due</dt>
-          <dd className="mt-2 text-7xl leading-none font-extralight tabular-nums">{counts.due}</dd>
+    <Card className="mt-6">
+      <CardContent className="p-6">
+        <dl className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-0">
+          <div className="md:border-r md:pr-6">
+            <dt className="text-sm text-muted-foreground">Reviews due</dt>
+            <dd className="mt-1 text-2xl leading-none font-medium tabular-nums">{counts.due}</dd>
+          </div>
+          <div className="flex items-baseline justify-between border-t pt-4 md:flex-col md:justify-start md:border-t-0 md:pt-0 md:pl-6">
+            <dt className="text-sm text-muted-foreground">New today</dt>
+            <dd className="mt-1 text-2xl leading-none font-medium tabular-nums">
+              {newLeft}
+              <span className="text-base font-normal text-muted-foreground">
+                {' '}
+                left of {newPerDay}
+              </span>
+            </dd>
+          </div>
+        </dl>
+        <div className="mt-2.5 grid grid-cols-1 md:grid-cols-2">
+          <div className="flex items-center gap-2.5 md:col-start-2 md:pl-6">
+            <div
+              role="progressbar"
+              aria-label="Daily new cards introduced"
+              aria-valuenow={Math.round(introducedPct)}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"
+            >
+              <div
+                className="h-full rounded-full bg-emerald-700 transition-[width] duration-300 dark:bg-emerald-400"
+                style={{ width: `${introducedPct}%` }}
+              />
+            </div>
+            <span className="shrink-0 text-xs leading-none text-muted-foreground tabular-nums">
+              {counts.introducedToday} done
+            </span>
+          </div>
         </div>
-        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
-          <dt className="text-sm text-muted-foreground">New cards available</dt>
-          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
-            {counts.newCards}
-          </dd>
-        </div>
-        <div className="flex items-baseline justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
-          <dt className="text-sm text-muted-foreground">Introduced today</dt>
-          <dd className="text-lg tabular-nums md:mt-2 md:text-5xl md:leading-none md:font-extralight">
-            {counts.introducedToday}
-            <span className="text-muted-foreground md:text-2xl"> / {newPerDay}</span>
-          </dd>
-        </div>
-      </dl>
 
-      <div className="mt-10 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <Button
           size="xl"
-          className="w-full md:w-auto md:min-w-56"
+          className="mt-6 w-full"
           disabled={!summary.canStart}
           aria-describedby={message ? 'start-note' : undefined}
           onClick={() => {
@@ -86,36 +219,37 @@ function HomeContent({ summary }: { summary: HomeSummary }) {
           <p
             id="start-note"
             role="status"
-            className="text-sm leading-relaxed text-muted-foreground md:text-right"
+            className="mt-3 text-center text-sm leading-relaxed text-muted-foreground"
           >
             {message}
           </p>
         )}
-      </div>
-    </>
+      </CardContent>
+    </Card>
   );
 }
 
 function HomeSkeleton() {
   const bar = 'rounded-sm bg-muted motion-safe:animate-pulse';
   return (
-    <div role="status" aria-busy="true" className="mt-10">
+    <div role="status" aria-busy="true" className="mt-6">
       <span className="sr-only">Loading your study data</span>
-      <div aria-hidden="true" className="border-y md:grid md:grid-cols-3">
-        <div className="py-8 md:border-r md:pr-8">
-          <div className={`${bar} h-4 w-24`} />
-          <div className={`${bar} mt-3 h-[4.5rem] w-28`} />
-        </div>
-        <div className="flex justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:border-r md:px-8 md:py-8">
-          <div className={`${bar} h-5 w-36`} />
-          <div className={`${bar} h-5 w-8 md:mt-3 md:h-12 md:w-16`} />
-        </div>
-        <div className="flex justify-between border-t py-4 md:flex-col md:justify-start md:border-t-0 md:py-8 md:pl-8">
-          <div className={`${bar} h-5 w-32`} />
-          <div className={`${bar} h-5 w-14 md:mt-3 md:h-12 md:w-24`} />
-        </div>
-      </div>
-      <div aria-hidden="true" className={`${bar} mt-10 h-12 w-full md:w-56`} />
+      <Card aria-hidden="true">
+        <CardContent className="p-6">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-0">
+            <div className="md:border-r md:pr-6">
+              <div className={`${bar} h-4 w-24`} />
+              <div className={`${bar} mt-2 h-6 w-14`} />
+            </div>
+            <div className="flex flex-col border-t pt-4 md:border-t-0 md:pt-0 md:pl-6">
+              <div className={`${bar} h-4 w-24`} />
+              <div className={`${bar} mt-2 h-6 w-28`} />
+              <div className={`${bar} mt-2.5 h-1.5 w-full rounded-full`} />
+            </div>
+          </div>
+          <div className={`${bar} mt-6 h-12 w-full`} />
+        </CardContent>
+      </Card>
     </div>
   );
 }

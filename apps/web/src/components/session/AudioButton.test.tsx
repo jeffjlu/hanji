@@ -62,7 +62,7 @@ describe('AudioButton', () => {
     fireEvent.click(screen.getByRole('button', { name: /Play audio/ }));
     await waitFor(() => expect(playMock).toHaveBeenCalledWith('/audio/water_jf_alpha.mp3'));
 
-    fireEvent.click(screen.getByRole('button', { name: /switch voice/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Male' }));
     fireEvent.click(screen.getByRole('button', { name: /Play audio/ }));
     await waitFor(() => expect(playMock).toHaveBeenLastCalledWith('/audio/water_jm_kumo.mp3'));
   });

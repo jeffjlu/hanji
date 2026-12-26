@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { type ReviewEventIn } from '@hanji/schemas';
 import { replayCard } from '../fsrs/replay.js';
-import { computeReviewXp, computeXpLedger } from './xp.js';
+import { computeReviewXp, computeXpLedger, NEW_CARD_XP } from './xp.js';
 
 const CARD_A = '00000000-0000-4000-8000-000000000001';
 const CARD_B = '00000000-0000-4000-8000-000000000002';
@@ -49,7 +49,7 @@ describe('computeXpLedger', () => {
     expect(ledger).toEqual({ totalXp: 0, weeklyXp: 0, byEventId: {}, entries: [] });
   });
 
-  it('awards XP only for due cards answered correctly and ignores early/new/incorrect reviews', async () => {
+  it('awards XP for due and first-time correct reviews and ignores early/incorrect reviews', async () => {
     const first = makeEvent({
       id: eventId(1),
       cardId: CARD_A,
@@ -93,11 +93,16 @@ describe('computeXpLedger', () => {
     const expectedXp = computeReviewXp(afterWrong!.stability);
 
     const ledger = await computeXpLedger([first, early, dueWrong, dueCorrect]);
-    expect(ledger.totalXp).toBe(expectedXp);
-    expect(ledger.byEventId).toEqual({ [dueCorrect.id]: expectedXp });
-    expect(ledger.entries).toHaveLength(1);
-    expect(ledger.entries[0]!.eventId).toBe(dueCorrect.id);
-    expect(ledger.entries[0]!.xp).toBe(expectedXp);
+    expect(ledger.totalXp).toBe(NEW_CARD_XP + expectedXp);
+    expect(ledger.byEventId).toEqual({
+      [first.id]: NEW_CARD_XP,
+      [dueCorrect.id]: expectedXp,
+    });
+    expect(ledger.entries).toHaveLength(2);
+    expect(ledger.entries[0]!.eventId).toBe(first.id);
+    expect(ledger.entries[0]!.xp).toBe(NEW_CARD_XP);
+    expect(ledger.entries[1]!.eventId).toBe(dueCorrect.id);
+    expect(ledger.entries[1]!.xp).toBe(expectedXp);
   });
 
   it('never double-counts XP when identical events are replayed or shuffled', async () => {
@@ -121,7 +126,7 @@ describe('computeXpLedger', () => {
     const replayed = await computeXpLedger([second, first, first, second, second]);
 
     expect(replayed).toEqual(once);
-    expect(replayed.totalXp).toBe(computeReviewXp(afterFirst!.stability));
+    expect(replayed.totalXp).toBe(NEW_CARD_XP + computeReviewXp(afterFirst!.stability));
   });
 
   it('computes weeklyXp over the last 7 local days inclusive', async () => {
@@ -160,12 +165,12 @@ describe('computeXpLedger', () => {
 
     const oldXp = computeReviewXp(s1!.stability);
     const recentXp = computeReviewXp(s3!.stability);
-    expect(ledger.totalXp).toBe(oldXp + recentXp);
+    expect(ledger.totalXp).toBe(NEW_CARD_XP * 2 + oldXp + recentXp);
     // If oldDue is more than 6 days before recentDueAt, weeklyXp excludes oldXp
     if (Date.parse(oldDue.reviewedAt) < now.getTime() - 7 * 86_400_000) {
-      expect(ledger.weeklyXp).toBe(recentXp);
+      expect(ledger.weeklyXp).toBe(NEW_CARD_XP + recentXp);
     } else {
-      expect(ledger.weeklyXp).toBe(oldXp + recentXp);
+      expect(ledger.weeklyXp).toBe(NEW_CARD_XP * 2 + oldXp + recentXp);
     }
     expect(s2).not.toBeNull();
   });

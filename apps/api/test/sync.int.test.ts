@@ -570,9 +570,9 @@ describe('POST /api/v1/sync', () => {
 
       expect(res.statusCode).toBe(200);
       expect(res.json().accepted).toEqual([tamperedEvent.id]);
-      // First review of a new card earns 0 XP regardless of client payload
+      // Server computes XP for the first correct review of a new card, ignoring client payload
       expect(res.json().progress).toEqual({
-        xp: 0,
+        xp: 5,
         level: 1,
         streak: 0,
         knownCount: 0,

@@ -33,6 +33,11 @@ function runnerDeps(
   return { ...deps, medianResponseMs: median(samples), responseSampleCount: samples.length };
 }
 
+/** Identifies the underlying word or kanji shared across card kinds (falls back to card id). */
+function introKey(card: CardDto): string {
+  return card.entry?.id ?? card.kanji?.id ?? card.id;
+}
+
 /** Builds the runner for a card and starts it, so every presented card is answerable. */
 function present(
   card: CardDto,
@@ -42,7 +47,7 @@ function present(
   deps: SessionDeps
 ): RunnerState {
   const current = cardStates.get(card.id) ?? null;
-  if (!current && !introSeenIds.has(card.id)) {
+  if (!current && !introSeenIds.has(introKey(card))) {
     return { state: 'intro', card, current };
   }
   const prompt: RunnerState = { state: 'prompt', card, current };
@@ -59,7 +64,8 @@ export type SessionSummary = {
 export function createSession(
   queue: readonly QueueItem[],
   initialStates: ReadonlyMap<string, CardState>,
-  responseHistory: SessionState['responseMs'] = {}
+  responseHistory: SessionState['responseMs'] = {},
+  initialIntroSeenIds: ReadonlySet<string> = new Set()
 ): SessionState {
   return {
     queue,
@@ -69,7 +75,7 @@ export function createSession(
     responseMs: { ...responseHistory },
     stats: { presented: 0, correct: 0, newIntroduced: 0 },
     status: 'idle',
-    introSeenIds: new Set(),
+    introSeenIds: new Set(initialIntroSeenIds),
   };
 }
 
@@ -100,7 +106,7 @@ export function advance(
       if (runner === session.runner) return session;
       const introSeenIds =
         action.type === 'acknowledge_intro'
-          ? new Set(session.introSeenIds).add(session.runner.card.id)
+          ? new Set(session.introSeenIds).add(introKey(session.runner.card))
           : session.introSeenIds;
       return { ...session, runner, introSeenIds };
     }
