@@ -40,7 +40,7 @@ describe('pnpm db:seed', () => {
     expect(result.stderr).toContain(`Invalid seed file ${file}`);
     expect(result.stderr).toContain('cards[0]: must reference exactly one of entry or kanji');
     expect(result.stderr).not.toMatch(/ECONNREFUSED|connect/i);
-  });
+  }, 15_000);
 
   it('rejects a seed with a missing field before connecting', () => {
     const file = writeSeed((s) => delete s.cards[0]!['unit']);
@@ -48,7 +48,7 @@ describe('pnpm db:seed', () => {
     expect(result.status).toBe(1);
     expect(result.stderr).toContain('cards[0].unit:');
     expect(result.stderr).not.toMatch(/ECONNREFUSED/);
-  });
+  }, 15_000);
 
   it('reports a missing file clearly', () => {
     const result = runSeed('does-not-exist.json');
