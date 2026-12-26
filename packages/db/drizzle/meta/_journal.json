@@ -36,6 +36,13 @@
       "when": 1798152940600,
       "tag": "0004_ordinary_lady_bullseye",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798259811625,
+      "tag": "0005_add_user_settings",
+      "breakpoints": true
     }
   ]
 }

@@ -17,7 +17,7 @@ export function apiRoutes(deps: Deps): FastifyPluginAsync {
     // Protected routes
     await app.register(async (protectedScope) => {
       protectedScope.addHook('onRequest', requireAuth(deps));
-      await protectedScope.register(meRoute());
+      await protectedScope.register(meRoute(deps));
       await protectedScope.register(syncRoutes(deps));
       await protectedScope.register(contentRoutes(deps), { prefix: '/content' });
       // TODO: add rest of routes
