@@ -139,6 +139,18 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
                   Offline audio
                 </Link>
 
+                <Link
+                  role="menuitem"
+                  to="/app/settings"
+                  onClick={() => setMenuOpen(false)}
+                  className={buttonVariants({
+                    variant: 'ghost',
+                    className: 'min-h-10 w-full justify-start rounded-md px-3 text-sm font-normal',
+                  })}
+                >
+                  Settings
+                </Link>
+
                 <SignOut menuItem />
               </div>
             )}

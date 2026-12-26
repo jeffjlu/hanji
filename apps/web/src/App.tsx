@@ -12,6 +12,7 @@ import RequireAuth from '@/components/auth/RequireAuth';
 import OfflinePage from '@/pages/Offline';
 import Credits from '@/pages/Credits';
 import StatsPage from '@/pages/Stats';
+import SettingsPage from '@/pages/Settings';
 
 const queryClient = new QueryClient();
 
@@ -29,6 +30,7 @@ export default function App() {
           <Route path="/app/seen" element={<SeenCardsPage />} />
           <Route path="/app/offline" element={<OfflinePage />} />
           <Route path="/app/stats" element={<StatsPage />} />
+          <Route path="/app/settings" element={<SettingsPage />} />
         </Route>
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
