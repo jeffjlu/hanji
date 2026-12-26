@@ -27,7 +27,9 @@ test('registration and authentication flow', async ({ page }) => {
       inviteCode
     );
 
-    await expect(page.getByRole('button', { name: 'Create an account', exact: true })).toBeVisible();
+    await expect(
+      page.getByRole('button', { name: 'Create an account', exact: true })
+    ).toBeVisible();
     await page.getByRole('button', { name: 'Create an account', exact: true }).click();
   });
 
