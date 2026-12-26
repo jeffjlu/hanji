@@ -25,6 +25,7 @@ import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { useStore } from '@/lib/store/store-context';
 import type { UserCardState } from '@hanji/schemas';
 import { StorageNotice } from '@/components/StorageNotice';
+import { useCurrentUser } from '@/lib/queries/auth';
 import { useStudyData } from '@/lib/queries/study-data';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
@@ -37,9 +38,12 @@ const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 export default function SessionPage() {
   useDocumentTitle('Session | Hanji');
   const study = useStudyData();
+  const { data: user } = useCurrentUser();
+  const retention = user?.settings?.retention ?? DEFAULT_RETENTION;
+  const newPerDay = user?.settings?.newPerDay ?? DEFAULT_NEW_PER_DAY;
   const schedulers = useQuery({
-    queryKey: ['schedulers', DEFAULT_RETENTION],
-    queryFn: () => buildSchedulers([DEFAULT_RETENTION]),
+    queryKey: ['schedulers', retention],
+    queryFn: () => buildSchedulers([retention]),
     staleTime: Infinity,
     networkMode: 'always',
   });
@@ -60,6 +64,8 @@ export default function SessionPage() {
         userCards={study.userCards}
         getScheduler={schedulers.data}
         responseHistory={history.data ?? {}}
+        retention={retention}
+        newPerDay={newPerDay}
       />
     );
   }
@@ -117,11 +123,15 @@ function SessionLoaded({
   userCards,
   getScheduler,
   responseHistory,
+  retention,
+  newPerDay,
 }: {
   content: ContentMap;
   userCards: UserCardState[];
   getScheduler: SessionDeps['getScheduler'];
   responseHistory: Readonly<Record<string, readonly number[]>>;
+  retention: number;
+  newPerDay: number;
 }) {
   const [start] = useState(() => {
     const now = new Date();
@@ -133,7 +143,8 @@ function SessionLoaded({
       seed,
       cards: content.cards,
       userCards,
-      newPerDay: DEFAULT_NEW_PER_DAY,
+      newPerDay,
+      retention,
       responseHistory,
     });
     const empty =
@@ -144,11 +155,11 @@ function SessionLoaded({
               tz,
               content: content.cards,
               userCards: userCards.map(toCardState),
-              newPerDay: DEFAULT_NEW_PER_DAY,
+              newPerDay,
             })
           )
         : null;
-    return { session, tz, seed, empty };
+    return { session, tz, seed, retention, empty };
   });
 
   if (start.session.queue.length === 0) {
@@ -172,6 +183,7 @@ function SessionLoaded({
       seed={start.seed}
       content={content}
       getScheduler={getScheduler}
+      retention={start.retention}
     />
   );
 }
@@ -182,12 +194,14 @@ function ActiveSession({
   seed,
   content,
   getScheduler,
+  retention,
 }: {
   initial: SessionState;
   tz: string;
   seed: number;
   content: ContentMap;
   getScheduler: SessionDeps['getScheduler'];
+  retention: number;
 }) {
   const manager = useSyncManager();
   const coarse = useCoarsePointer();
@@ -196,11 +210,11 @@ function ActiveSession({
     () => ({
       now: () => new Date(),
       newEventId: () => uuidv7(),
-      retention: DEFAULT_RETENTION,
+      retention,
       tz,
       getScheduler,
     }),
-    [tz, getScheduler]
+    [retention, tz, getScheduler]
   );
   const store = useStore();
   const { outbox } = store;

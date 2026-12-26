@@ -14,6 +14,7 @@ export type StartSessionInput = {
   cards: readonly CardDto[];
   userCards: readonly UserCardState[];
   newPerDay: number;
+  retention?: number;
   responseHistory?: Readonly<Record<string, readonly number[]>>;
 };
 
@@ -35,6 +36,7 @@ export function startSession(input: StartSessionInput): SessionState {
     content: [...input.cards],
     userCards,
     newPerDay: input.newPerDay,
+    ...(input.retention !== undefined ? { retention: input.retention } : {}),
   });
 
   const byId = new Map(input.cards.map((card) => [card.id, card]));

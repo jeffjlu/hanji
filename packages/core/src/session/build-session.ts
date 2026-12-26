@@ -12,6 +12,8 @@ export type BuildSessionInput = {
   content: CardDto[];
   userCards: CardState[];
   newPerDay: number;
+  /** Target retention from user settings (0.70–0.97). Does not mutate existing card state. */
+  retention?: number;
   newCardOrder?: (a: CardDto, b: CardDto) => number;
 };
 

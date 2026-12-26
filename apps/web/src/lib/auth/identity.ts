@@ -20,10 +20,13 @@ export function readIdentity(): CurrentUserResponse | null {
  * When `persistent` is omitted, keeps the current storage location so a
  * background `/me` refresh never upgrades a non-remembered session to localStorage.
  */
-export function writeIdentity({ id, email }: CurrentUserResponse, persistent?: boolean): void {
+export function writeIdentity(
+  { id, email, settings }: CurrentUserResponse,
+  persistent?: boolean
+): void {
   const usePersistent =
     persistent ?? (readFrom(sessionStorage) === null || readFrom(localStorage) !== null);
-  const value = JSON.stringify({ id, email });
+  const value = JSON.stringify(settings ? { id, email, settings } : { id, email });
   try {
     if (usePersistent) {
       localStorage.setItem(KEY, value);

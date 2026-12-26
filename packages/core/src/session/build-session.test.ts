@@ -481,3 +481,83 @@ describe('empty queue', () => {
     expect(result.blockedReason).toBeNull(); // nothing left to introduce, so neither guard applies
   });
 });
+
+// ---------------------------------------------------------------------------
+// User settings (retention & newPerDay)
+// ---------------------------------------------------------------------------
+
+describe('user settings', () => {
+  const RETENTIONS = [0.7, 0.8, 0.9, 0.95, 0.97] as const;
+
+  it.each(RETENTIONS)('is deterministic and preserves daily caps for retention %s', (retention) => {
+    const content = freshKanji(15);
+    const intro = content.slice(0, 2);
+    const userCards = intro.map((c) => state(c, { firstReview: ago(MIN), due: ahead(DAY) }));
+
+    const first = build({ content, userCards, newPerDay: 5, retention, seed: 7 });
+    const second = build({ content, userCards, newPerDay: 5, retention, seed: 7 });
+
+    expect(first).toEqual(second);
+    expect(first.counts.introducedToday).toBe(2);
+    expect(newIds(first)).toHaveLength(3);
+    expect(first.blockedReason).toBeNull();
+  });
+
+  it.each(RETENTIONS)(
+    'preserves the backlog guard boundary (100 vs 101 overdue) for retention %s',
+    (retention) => {
+      const supply = freshKanji(5);
+
+      const atLimit = overdue(100);
+      const allowed = build({
+        content: [...atLimit.cards, ...supply],
+        userCards: atLimit.userCards,
+        newPerDay: 5,
+        retention,
+      });
+      expect(allowed.blockedReason).toBeNull();
+      expect(newIds(allowed)).toHaveLength(5);
+
+      const overLimit = overdue(101);
+      const blocked = build({
+        content: [...overLimit.cards, ...supply],
+        userCards: overLimit.userCards,
+        newPerDay: 5,
+        retention,
+      });
+      expect(blocked.blockedReason).toBe('backlog');
+      expect(dueIds(blocked)).toHaveLength(101);
+      expect(newIds(blocked)).toEqual([]);
+    }
+  );
+
+  it('updates queued new cards deterministically when newPerDay changes without mutating existing card state', () => {
+    const { cards: dueCards, userCards } = overdue(4);
+    const content = [...dueCards, ...freshKanji(10)];
+    const snapshot = structuredClone(userCards);
+
+    const small = build({ content, userCards, newPerDay: 2, retention: 0.85, seed: 11 });
+    const large = build({ content, userCards, newPerDay: 6, retention: 0.85, seed: 11 });
+    const zero = build({ content, userCards, newPerDay: 0, retention: 0.97, seed: 11 });
+
+    expect(dueIds(small)).toEqual(dueIds(large));
+    expect(dueIds(small)).toEqual(dueIds(zero));
+    expect(newIds(small)).toHaveLength(2);
+    expect(newIds(large)).toHaveLength(6);
+    expect(newIds(zero)).toHaveLength(0);
+    expect(zero.blockedReason).toBe('cap');
+    expect(userCards).toEqual(snapshot);
+  });
+
+  it('does not retroactively alter due selection or mutate existing userCards when retention changes', () => {
+    const { cards: dueCards, userCards } = overdue(5);
+    const content = [...dueCards, ...freshKanji(5)];
+    const snapshot = structuredClone(userCards);
+
+    const low = build({ content, userCards, newPerDay: 3, retention: 0.7, seed: 19 });
+    const high = build({ content, userCards, newPerDay: 3, retention: 0.97, seed: 19 });
+
+    expect(high).toEqual(low);
+    expect(userCards).toEqual(snapshot);
+  });
+});
