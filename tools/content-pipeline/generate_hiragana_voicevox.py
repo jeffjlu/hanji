@@ -74,8 +74,7 @@ VOICEVOX_SOURCE = {
     "date": "2026-12-25",
     "licence": "VOICEVOX Nemo Terms of Use (credit required)",
     "url": "https://voicevox.hiroshiba.jp/nemo/term/",
-    "attribution": "Hiragana pronunciation audio generated offline with"
-    "VOICEVOX Nemo (女声3, 男声3). Credit: VOICEVOX Nemo.",
+    "attribution": "Pronunciation audio generated offline with VOICEVOX Nemo (女声3, 男声3).",
 }
 
 
