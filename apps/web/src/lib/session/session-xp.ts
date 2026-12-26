@@ -2,6 +2,7 @@ import {
   applyReview,
   computeReviewXp,
   dedupeAndSort,
+  NEW_CARD_XP,
   type CardState,
   type Scheduler,
 } from '@hanji/core';
@@ -9,8 +10,9 @@ import type { ReviewEventIn } from '@hanji/schemas';
 
 /**
  * Computes XP earned by the finalized events of a single session, matching
- * core's `computeXpLedger` rules: only due, previously reviewed cards answered
- * correctly earn `computeReviewXp(stateBefore.stability)`.
+ * core's `computeXpLedger` rules: due, previously reviewed cards answered
+ * correctly earn `computeReviewXp(stateBefore.stability)`, and first-time
+ * (new) cards answered correctly earn `NEW_CARD_XP`.
  */
 export function computeSessionXp(
   initialCardStates: ReadonlyMap<string, CardState>,
@@ -30,6 +32,8 @@ export function computeSessionXp(
 
     if (isDue && event.correct) {
       totalXp += computeReviewXp(stateBefore.stability);
+    } else if (stateBefore === null && event.correct) {
+      totalXp += NEW_CARD_XP;
     }
 
     stateByCard.set(event.cardId, applyReview(stateBefore, event, getScheduler));
