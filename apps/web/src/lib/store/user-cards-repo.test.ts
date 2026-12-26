@@ -126,6 +126,27 @@ describe('applyServerStates', () => {
     expect(result.applied).toBe(0);
   });
 
+  it('persists the server progress snapshot in meta when provided', async () => {
+    const { store } = await setup();
+    const progress = {
+      xp: 250,
+      level: 4,
+      streak: 7,
+      knownCount: 55,
+      tripReadiness: 0.48,
+    };
+
+    await store.applyServerStates({ cardStates: [], serverSeq: 3, progress });
+
+    expect(await store.getMeta('progress')).toEqual(progress);
+    expect(await store.getMeta('sinceSeq')).toBe(3);
+
+    // A later response without progress keeps the previously stored snapshot.
+    await store.applyServerStates({ cardStates: [], serverSeq: 4 });
+    expect(await store.getMeta('progress')).toEqual(progress);
+    expect(await store.getMeta('sinceSeq')).toBe(4);
+  });
+
   it('leaves states and cursor unchanged when a failure happens mid-merge', async () => {
     const { store } = await setup();
     const bad = { ...userCardState(c, NOW, { lastSeq: 3 }), cardId: undefined as never };

@@ -1,6 +1,6 @@
 import Dexie, { type Table } from 'dexie';
 import type { CardState } from '@hanji/core';
-import type { CardDto, ReviewEventIn, UnitDto } from '@hanji/schemas';
+import type { CardDto, ProgressSnapshot, ReviewEventIn, UnitDto, UserSettings } from '@hanji/schemas';
 
 export type MetaValues = {
   deviceId: string;
@@ -8,6 +8,8 @@ export type MetaValues = {
   contentVersion: string;
   persisted: boolean | null;
   divergences: number;
+  progress: ProgressSnapshot;
+  settings: UserSettings;
 };
 export type MetaKey = keyof MetaValues;
 
