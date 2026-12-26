@@ -1,3 +1,4 @@
+import Dexie from 'dexie';
 import { type ContentDownload, contentRepo, type ContentSnapshot } from './content-repo';
 import { type UserCardState } from '@hanji/schemas';
 import { HanjiDb, type MetaKey, type MetaValues } from './db';
@@ -5,6 +6,7 @@ import { userCardsRepo, type MergeResult, type ServerStates } from './user-cards
 import { outboxRepo, type Outbox } from './outbox-repo';
 import {
   cacheUnitAudioFiles,
+  clearAllCachedAudio,
   collectUnitAudioUrls,
   isAudioUrlCached,
   measureCachedAudioUrls,
@@ -242,6 +244,11 @@ async function ensureDeviceId(db: HanjiDb) {
       value: id && UUID.test(id) ? id : crypto.randomUUID(),
     });
   });
+}
+
+export async function wipeUserStorage(userId: string): Promise<void> {
+  if (!UUID.test(userId)) throw new Error('wipeUserStorage needs the signed-in user id (a UUID)');
+  await Promise.all([Dexie.delete(`hanji-${userId}`), clearAllCachedAudio()]);
 }
 
 export async function canPlayAudioOffline(url: string): Promise<{

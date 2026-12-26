@@ -1,8 +1,12 @@
 import { mergeServerState, sameCardState } from '@hanji/core';
-import type { UserCardState } from '@hanji/schemas';
+import type { ProgressSnapshot, UserCardState } from '@hanji/schemas';
 import type { HanjiDb, UserCardRow } from './db';
 
-export type ServerStates = { cardStates: UserCardState[]; serverSeq: number };
+export type ServerStates = {
+  cardStates: UserCardState[];
+  serverSeq: number;
+  progress?: ProgressSnapshot;
+};
 
 export type MergeResult = {
   /** Rows written (new, or changed by the server). Identical rows are not rewritten. */
@@ -55,7 +59,7 @@ export function userCardsRepo(db: HanjiDb) {
      * New again.
      */
     async applyServerStates(
-      { cardStates, serverSeq }: ServerStates,
+      { cardStates, serverSeq, progress }: ServerStates,
       { fullPull = false }: { fullPull?: boolean } = {}
     ): Promise<MergeResult> {
       const result = await db.transaction('rw', db.userCards, db.outbox, db.meta, async () => {
@@ -106,6 +110,10 @@ export function userCardsRepo(db: HanjiDb) {
         if (out.divergent.length > 0) {
           const total = ((await db.meta.get('divergences'))?.value as number | undefined) ?? 0;
           await db.meta.put({ key: 'divergences', value: total + out.divergent.length });
+        }
+
+        if (progress !== undefined) {
+          await db.meta.put({ key: 'progress', value: progress });
         }
         return out;
       });
