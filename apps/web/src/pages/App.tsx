@@ -3,8 +3,11 @@ import { Button } from '@/components/ui/Button';
 import { type HomeSummary } from '@/lib/home-summary';
 import { startNote } from '@/lib/home-message';
 import { useHomeData } from '@/lib/queries/home';
+import { useHomeProgress } from '@/lib/queries/home-progress';
+import { useSyncStatus } from '@/lib/sync/use-sync-status';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { StorageNotice } from '@/components/StorageNotice';
+import { HomeProgress, HomeProgressSkeleton } from '@/components/home/HomeProgress';
 import { RejectedBanner } from '@/components/sync/RejectedBanner';
 import { UnsyncedWarning } from '@/components/sync/UnsyncedWarning';
 import { UpdatePrompt } from '@/components/pwa/UpdatePrompt';
@@ -16,9 +19,12 @@ const SESSION_PATH = '/app/session';
 export default function AppPage() {
   useDocumentTitle('Today | Hanji');
   const home = useHomeData();
+  const progress = useHomeProgress();
+  const sync = useSyncStatus();
+  const isOffline = sync.state === 'offline';
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-x-hidden">
       <AppHeader />
       <main className="mx-auto w-full max-w-4xl px-6 pt-8 pb-16 sm:pt-16">
         <StorageNotice />
@@ -33,9 +39,23 @@ export default function AppPage() {
         <RejectedBanner />
         <UpdatePrompt />
 
-        {home.status === 'pending' && <HomeSkeleton />}
+        {home.status === 'pending' && (
+          <>
+            <HomeSkeleton />
+            <HomeProgressSkeleton />
+          </>
+        )}
         {home.status === 'error' && <HomeError message={home.message} onRetry={home.retry} />}
-        {home.status === 'success' && <HomeContent summary={home.summary} />}
+        {home.status === 'success' && (
+          <>
+            <HomeContent summary={home.summary} />
+            {progress.status === 'pending' ? (
+              <HomeProgressSkeleton />
+            ) : (
+              <HomeProgress overview={progress.overview} isOffline={isOffline} />
+            )}
+          </>
+        )}
       </main>
     </div>
   );
