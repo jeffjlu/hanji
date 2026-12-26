@@ -435,10 +435,11 @@ describe('queue', () => {
     expect(queue).toHaveLength(30);
   });
 
-  it('mixes due and new cards rather than listing one group first', () => {
+  it('lists shuffled due reviews first, followed by new cards in order', () => {
     const queue = build(input).queue;
-    expect(queue.slice(0, 15).some((i) => i.isNew)).toBe(true);
-    expect(queue.slice(0, 15).some((i) => !i.isNew)).toBe(true);
+    expect(queue.slice(0, 15).every((i) => !i.isNew)).toBe(true);
+    expect(queue.slice(15).every((i) => i.isNew)).toBe(true);
+    expect(queue.slice(15).map((i) => i.cardId)).toEqual(input.content.slice(15).map((c) => c.id));
   });
 
   it('does not mutate its inputs', () => {

@@ -2467,249 +2467,477 @@
       "unit": "hiragana-basics"
     },
     {
-      "entry": "か|か",
+      "entry": "あい|あい",
       "kind": "recognition",
       "position": 6,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "き|き",
+      "entry": "いえ|いえ",
       "kind": "recognition",
       "position": 7,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "く|く",
+      "entry": "うえ|うえ",
       "kind": "recognition",
       "position": 8,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "け|け",
+      "entry": "あお|あお",
       "kind": "recognition",
       "position": 9,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "こ|こ",
+      "entry": "か|か",
       "kind": "recognition",
       "position": 10,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "さ|さ",
+      "entry": "き|き",
       "kind": "recognition",
       "position": 11,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "し|し",
+      "entry": "く|く",
       "kind": "recognition",
       "position": 12,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "す|す",
+      "entry": "け|け",
       "kind": "recognition",
       "position": 13,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "せ|せ",
+      "entry": "こ|こ",
       "kind": "recognition",
       "position": 14,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "そ|そ",
+      "entry": "えき|えき",
       "kind": "recognition",
       "position": 15,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "た|た",
+      "entry": "かお|かお",
       "kind": "recognition",
       "position": 16,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ち|ち",
+      "entry": "あき|あき",
       "kind": "recognition",
       "position": 17,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "つ|つ",
+      "entry": "いけ|いけ",
       "kind": "recognition",
       "position": 18,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "て|て",
+      "entry": "さ|さ",
       "kind": "recognition",
       "position": 19,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "と|と",
+      "entry": "し|し",
       "kind": "recognition",
       "position": 20,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "な|な",
+      "entry": "す|す",
       "kind": "recognition",
       "position": 21,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "に|に",
+      "entry": "せ|せ",
       "kind": "recognition",
       "position": 22,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ぬ|ぬ",
+      "entry": "そ|そ",
       "kind": "recognition",
       "position": 23,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ね|ね",
+      "entry": "かさ|かさ",
       "kind": "recognition",
       "position": 24,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "の|の",
+      "entry": "あさ|あさ",
       "kind": "recognition",
       "position": 25,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "は|は",
+      "entry": "すし|すし",
       "kind": "recognition",
       "position": 26,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ひ|ひ",
+      "entry": "いす|いす",
       "kind": "recognition",
       "position": 27,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ふ|ふ",
+      "entry": "た|た",
       "kind": "recognition",
       "position": 28,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "へ|へ",
+      "entry": "ち|ち",
       "kind": "recognition",
       "position": 29,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ほ|ほ",
+      "entry": "つ|つ",
       "kind": "recognition",
       "position": 30,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ま|ま",
+      "entry": "て|て",
       "kind": "recognition",
       "position": 31,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "み|み",
+      "entry": "と|と",
       "kind": "recognition",
       "position": 32,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "む|む",
+      "entry": "くつ|くつ",
       "kind": "recognition",
       "position": 33,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "め|め",
+      "entry": "たこ|たこ",
       "kind": "recognition",
       "position": 34,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "も|も",
+      "entry": "とけい|とけい",
       "kind": "recognition",
       "position": 35,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "や|や",
+      "entry": "そと|そと",
       "kind": "recognition",
       "position": 36,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ゆ|ゆ",
+      "entry": "な|な",
       "kind": "recognition",
       "position": 37,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "よ|よ",
+      "entry": "に|に",
       "kind": "recognition",
       "position": 38,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ら|ら",
+      "entry": "ぬ|ぬ",
       "kind": "recognition",
       "position": 39,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "り|り",
+      "entry": "ね|ね",
       "kind": "recognition",
       "position": 40,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "る|る",
+      "entry": "の|の",
       "kind": "recognition",
       "position": 41,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "れ|れ",
+      "entry": "いぬ|いぬ",
       "kind": "recognition",
       "position": 42,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ろ|ろ",
+      "entry": "ねこ|ねこ",
       "kind": "recognition",
       "position": 43,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "わ|わ",
+      "entry": "なつ|なつ",
       "kind": "recognition",
       "position": 44,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "を|を",
+      "entry": "この|この",
       "kind": "recognition",
       "position": 45,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ん|ん",
+      "entry": "は|は",
       "kind": "recognition",
       "position": 46,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひ|ひ",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ふ|ふ",
+      "kind": "recognition",
+      "position": 48,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "へ|へ",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほ|ほ",
+      "kind": "recognition",
+      "position": 50,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "はな|はな",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひと|ひと",
+      "kind": "recognition",
+      "position": 52,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ふね|ふね",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほし|ほし",
+      "kind": "recognition",
+      "position": 54,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ま|ま",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "み|み",
+      "kind": "recognition",
+      "position": 56,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "む|む",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "め|め",
+      "kind": "recognition",
+      "position": 58,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "も|も",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "みみ|みみ",
+      "kind": "recognition",
+      "position": 60,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "もの|もの",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "まち|まち",
+      "kind": "recognition",
+      "position": 62,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "うみ|うみ",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "や|や",
+      "kind": "recognition",
+      "position": 64,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ゆ|ゆ",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "よ|よ",
+      "kind": "recognition",
+      "position": 66,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "やま|やま",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ゆめ|ゆめ",
+      "kind": "recognition",
+      "position": 68,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "よる|よる",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ら|ら",
+      "kind": "recognition",
+      "position": 70,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "り|り",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "る|る",
+      "kind": "recognition",
+      "position": 72,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "れ|れ",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ろ|ろ",
+      "kind": "recognition",
+      "position": 74,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "とり|とり",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "くろ|くろ",
+      "kind": "recognition",
+      "position": 76,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひる|ひる",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "はる|はる",
+      "kind": "recognition",
+      "position": 78,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "わ|わ",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "を|を",
+      "kind": "recognition",
+      "position": 80,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ん|ん",
+      "kind": "recognition",
+      "position": 81,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "かわ|かわ",
+      "kind": "recognition",
+      "position": 82,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "にわ|にわ",
+      "kind": "recognition",
+      "position": 83,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほん|ほん",
+      "kind": "recognition",
+      "position": 84,
       "unit": "hiragana-basics"
     },
     {
@@ -5340,13 +5568,7 @@
       "reading": "ひとつ",
       "script": "一つ",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/a14e479710fdd887_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a14e479710fdd887_jf_alpha.ogg",
-        "jm_kumo": "/audio/2f6408d71cef2306_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5355,13 +5577,7 @@
       "reading": "なな",
       "script": "七",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/81e9035497cc87e1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/81e9035497cc87e1_jf_alpha.ogg",
-        "jm_kumo": "/audio/7c95e7d052864fae_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5370,13 +5586,7 @@
       "reading": "さん",
       "script": "三",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/dfaaddff64532201_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/dfaaddff64532201_jf_alpha.ogg",
-        "jm_kumo": "/audio/3fbbe6ee2f5e8b3a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5385,13 +5595,7 @@
       "reading": "きゅう",
       "script": "九",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/a3e98a4027df7962_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a3e98a4027df7962_jf_alpha.ogg",
-        "jm_kumo": "/audio/3eb4ecb7a03aeb9a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5400,13 +5604,7 @@
       "reading": "じこ",
       "script": "事故",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/7f4ce7a5121032f8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7f4ce7a5121032f8_jf_alpha.ogg",
-        "jm_kumo": "/audio/50f02147cdee1286_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1,
@@ -5415,13 +5613,7 @@
       "reading": "に",
       "script": "二",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/eda39c65a7e07da6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/eda39c65a7e07da6_jf_alpha.ogg",
-        "jm_kumo": "/audio/888e26ea3c9abedf_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5430,13 +5622,7 @@
       "reading": "ご",
       "script": "五",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/96bb1e429f6a28c2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/96bb1e429f6a28c2_jf_alpha.ogg",
-        "jm_kumo": "/audio/170d81197ab19572_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5445,13 +5631,7 @@
       "reading": "はち",
       "script": "八",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/6705f7767dfe35d0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6705f7767dfe35d0_jf_alpha.ogg",
-        "jm_kumo": "/audio/214b3d97dafecd14_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5460,13 +5640,7 @@
       "reading": "ろく",
       "script": "六",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/d734a34a6a238c3e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d734a34a6a238c3e_jf_alpha.ogg",
-        "jm_kumo": "/audio/b4b8b983129f20a9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5475,13 +5649,7 @@
       "reading": "きた",
       "script": "北",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/71ca3238a0d7e1d6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/71ca3238a0d7e1d6_jf_alpha.ogg",
-        "jm_kumo": "/audio/d69251d15c46fa25_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5490,13 +5658,7 @@
       "reading": "じゅう",
       "script": "十",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/d6eb0d05dbdcb1c0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d6eb0d05dbdcb1c0_jf_alpha.ogg",
-        "jm_kumo": "/audio/2dcf8142b8e1aa6f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5505,13 +5667,7 @@
       "reading": "せん",
       "script": "千",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/eb315ef41d16fc08_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/eb315ef41d16fc08_jf_alpha.ogg",
-        "jm_kumo": "/audio/a9ae38f8b9ee49c2_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5520,13 +5676,7 @@
       "reading": "ごぜん",
       "script": "午前",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/b303eef9da81015b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b303eef9da81015b_jf_alpha.ogg",
-        "jm_kumo": "/audio/695aadca6d0423b9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5535,13 +5685,7 @@
       "reading": "ごご",
       "script": "午後",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/36b2b0b996e9a829_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/36b2b0b996e9a829_jf_alpha.ogg",
-        "jm_kumo": "/audio/d6b838680855a4fc_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5550,13 +5694,7 @@
       "reading": "みなみ",
       "script": "南",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/96ed029af36b45f7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/96ed029af36b45f7_jf_alpha.ogg",
-        "jm_kumo": "/audio/76ace4b327cbc883_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5565,13 +5703,7 @@
       "reading": "みぎ",
       "script": "右",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/46288759620fafe4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/46288759620fafe4_jf_alpha.ogg",
-        "jm_kumo": "/audio/36b97e593ea0a569_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5580,13 +5712,7 @@
       "reading": "よん",
       "script": "四",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/9000caed126671b4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9000caed126671b4_jf_alpha.ogg",
-        "jm_kumo": "/audio/83d0174863f2c490_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5595,13 +5721,7 @@
       "reading": "ばしょ",
       "script": "場所",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/fa2ee6142052aa3c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fa2ee6142052aa3c_jf_alpha.ogg",
-        "jm_kumo": "/audio/d5e2e0edcaa28596_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5610,13 +5730,7 @@
       "reading": "ひだり",
       "script": "左",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/037ad95cbe0e2785_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/037ad95cbe0e2785_jf_alpha.ogg",
-        "jm_kumo": "/audio/dcf56928168e3c95_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5625,13 +5739,7 @@
       "reading": "じかん",
       "script": "時間",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/446faaadf159514e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/446faaadf159514e_jf_alpha.ogg",
-        "jm_kumo": "/audio/3c08d6ccc478b253_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5640,13 +5748,7 @@
       "reading": "ひがし",
       "script": "東",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/8285b72b4f5825ec_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8285b72b4f5825ec_jf_alpha.ogg",
-        "jm_kumo": "/audio/724c550df16cddc0_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1,
@@ -5655,13 +5757,7 @@
       "reading": "まいにち",
       "script": "毎日",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/ac1e693e28389b2e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ac1e693e28389b2e_jf_alpha.ogg",
-        "jm_kumo": "/audio/18f12074996aa325_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5670,13 +5766,7 @@
       "reading": "みず",
       "script": "水",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/ef5ffc1cbb381b03_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ef5ffc1cbb381b03_jf_alpha.ogg",
-        "jm_kumo": "/audio/f9ed4a67f700639c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 1,
@@ -5685,13 +5775,7 @@
       "reading": "びょういん",
       "script": "病院",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/a2fd0d5555b79233_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a2fd0d5555b79233_jf_alpha.ogg",
-        "jm_kumo": "/audio/4a491c1ccaa32fc6_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1,
@@ -5700,13 +5784,7 @@
       "reading": "ひゃく",
       "script": "百",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/0a4858e64743c6a6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0a4858e64743c6a6_jf_alpha.ogg",
-        "jm_kumo": "/audio/03fac3d4843ad81f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1,
@@ -5715,13 +5793,7 @@
       "reading": "わたし",
       "script": "私",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/20d60e4f632f1536_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/20d60e4f632f1536_jf_alpha.ogg",
-        "jm_kumo": "/audio/9ad47dd97551b2fa_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 1,
@@ -5730,13 +5802,7 @@
       "reading": "くうこう",
       "script": "空港",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/18d8d9a6912af1d7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/18d8d9a6912af1d7_jf_alpha.ogg",
-        "jm_kumo": "/audio/a5d04f2411a98239_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 1,
@@ -5745,13 +5811,7 @@
       "reading": "けいさつ",
       "script": "警察",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/c5cb3e64cae7ff00_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c5cb3e64cae7ff00_jf_alpha.ogg",
-        "jm_kumo": "/audio/907ed3d93a462207_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1,
@@ -5760,13 +5820,7 @@
       "reading": "しつもん",
       "script": "質問",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/a9ec4b619137f238_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a9ec4b619137f238_jf_alpha.ogg",
-        "jm_kumo": "/audio/061c01cb8daad241_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 1,
@@ -5775,13 +5829,7 @@
       "reading": "みち",
       "script": "道",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/a1304560cdfee205_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a1304560cdfee205_jf_alpha.ogg",
-        "jm_kumo": "/audio/6af6aced340ed9b3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 1,
@@ -5790,13 +5838,7 @@
       "reading": "ぎんこう",
       "script": "銀行",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/0e539fdb8f256cc6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0e539fdb8f256cc6_jf_alpha.ogg",
-        "jm_kumo": "/audio/8544e16cdf4c5d68_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1,
@@ -5805,13 +5847,7 @@
       "reading": "でんわ",
       "script": "電話",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/c5f746886bf30881_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c5f746886bf30881_jf_alpha.ogg",
-        "jm_kumo": "/audio/ec25ef53b89582ae_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 2,
@@ -5875,6 +5911,66 @@
     },
     {
       "freqRank": 6,
+      "gloss": ["love"],
+      "pos": "noun",
+      "reading": "あい",
+      "script": "あい",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/b565de4815ac17f9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b565de4815ac17f9_jf_alpha.ogg",
+        "jm_kumo": "/audio/7d69d120ea8ed06f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 7,
+      "gloss": ["house"],
+      "pos": "noun",
+      "reading": "いえ",
+      "script": "いえ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/dc19ce5dceeb6fa5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/dc19ce5dceeb6fa5_jf_alpha.ogg",
+        "jm_kumo": "/audio/32d92ffced79153a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 8,
+      "gloss": ["up, above"],
+      "pos": "noun",
+      "reading": "うえ",
+      "script": "うえ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/30e176445a0f4eaa_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/30e176445a0f4eaa_jf_alpha.ogg",
+        "jm_kumo": "/audio/0694fe06cab0fa45_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 9,
+      "gloss": ["blue"],
+      "pos": "noun",
+      "reading": "あお",
+      "script": "あお",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/518f3def8a1d20e1_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/518f3def8a1d20e1_jf_alpha.ogg",
+        "jm_kumo": "/audio/7d0364dab098a732_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 10,
       "gloss": ["ka"],
       "pos": "kana",
       "reading": "か",
@@ -5889,7 +5985,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 7,
+      "freqRank": 11,
       "gloss": ["ki"],
       "pos": "kana",
       "reading": "き",
@@ -5904,7 +6000,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 8,
+      "freqRank": 12,
       "gloss": ["ku"],
       "pos": "kana",
       "reading": "く",
@@ -5919,7 +6015,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 9,
+      "freqRank": 13,
       "gloss": ["ke"],
       "pos": "kana",
       "reading": "け",
@@ -5934,7 +6030,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 10,
+      "freqRank": 14,
       "gloss": ["ko"],
       "pos": "kana",
       "reading": "こ",
@@ -5949,7 +6045,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 11,
+      "freqRank": 15,
+      "gloss": ["station"],
+      "pos": "noun",
+      "reading": "えき",
+      "script": "えき",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a3bd1f2cf4b0c54a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a3bd1f2cf4b0c54a_jf_alpha.ogg",
+        "jm_kumo": "/audio/7bf473718a3525ca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 16,
+      "gloss": ["face"],
+      "pos": "noun",
+      "reading": "かお",
+      "script": "かお",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/4ae8ad5faa0f755e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4ae8ad5faa0f755e_jf_alpha.ogg",
+        "jm_kumo": "/audio/6a270c9e428f590f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 17,
+      "gloss": ["autumn"],
+      "pos": "noun",
+      "reading": "あき",
+      "script": "あき",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/4a32e1a3d739b67e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4a32e1a3d739b67e_jf_alpha.ogg",
+        "jm_kumo": "/audio/5fab6c0d9ad6dba8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 18,
+      "gloss": ["pond"],
+      "pos": "noun",
+      "reading": "いけ",
+      "script": "いけ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/7b5c9e5719970327_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/7b5c9e5719970327_jf_alpha.ogg",
+        "jm_kumo": "/audio/c79137a141b2bda9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 19,
       "gloss": ["sa"],
       "pos": "kana",
       "reading": "さ",
@@ -5964,7 +6120,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 12,
+      "freqRank": 20,
       "gloss": ["shi"],
       "pos": "kana",
       "reading": "し",
@@ -5979,7 +6135,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 13,
+      "freqRank": 21,
       "gloss": ["su"],
       "pos": "kana",
       "reading": "す",
@@ -5994,7 +6150,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 14,
+      "freqRank": 22,
       "gloss": ["se"],
       "pos": "kana",
       "reading": "せ",
@@ -6009,7 +6165,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 15,
+      "freqRank": 23,
       "gloss": ["so"],
       "pos": "kana",
       "reading": "そ",
@@ -6024,7 +6180,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 16,
+      "freqRank": 24,
+      "gloss": ["umbrella"],
+      "pos": "noun",
+      "reading": "かさ",
+      "script": "かさ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/1fa1e4009fcc75b9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/1fa1e4009fcc75b9_jf_alpha.ogg",
+        "jm_kumo": "/audio/c19ad858bba6c1cb_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 25,
+      "gloss": ["morning"],
+      "pos": "noun",
+      "reading": "あさ",
+      "script": "あさ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a9c0fb3ba9288915_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a9c0fb3ba9288915_jf_alpha.ogg",
+        "jm_kumo": "/audio/e13da164b4e24a6b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 26,
+      "gloss": ["sushi"],
+      "pos": "noun",
+      "reading": "すし",
+      "script": "すし",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/ea955e75a0a45240_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ea955e75a0a45240_jf_alpha.ogg",
+        "jm_kumo": "/audio/c139490d1a563382_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 27,
+      "gloss": ["chair"],
+      "pos": "noun",
+      "reading": "いす",
+      "script": "いす",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/b95f53f6e629c015_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b95f53f6e629c015_jf_alpha.ogg",
+        "jm_kumo": "/audio/c0062eb396ed41dd_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 28,
       "gloss": ["ta"],
       "pos": "kana",
       "reading": "た",
@@ -6039,7 +6255,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 17,
+      "freqRank": 29,
       "gloss": ["chi"],
       "pos": "kana",
       "reading": "ち",
@@ -6054,7 +6270,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 18,
+      "freqRank": 30,
       "gloss": ["tsu"],
       "pos": "kana",
       "reading": "つ",
@@ -6069,7 +6285,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 19,
+      "freqRank": 31,
       "gloss": ["te"],
       "pos": "kana",
       "reading": "て",
@@ -6084,7 +6300,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 20,
+      "freqRank": 32,
       "gloss": ["to"],
       "pos": "kana",
       "reading": "と",
@@ -6099,7 +6315,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 21,
+      "freqRank": 33,
+      "gloss": ["shoes"],
+      "pos": "noun",
+      "reading": "くつ",
+      "script": "くつ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/64547e35c7a83bbf_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/64547e35c7a83bbf_jf_alpha.ogg",
+        "jm_kumo": "/audio/c639194944f4db22_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 34,
+      "gloss": ["octopus"],
+      "pos": "noun",
+      "reading": "たこ",
+      "script": "たこ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a3300673bbece3d1_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a3300673bbece3d1_jf_alpha.ogg",
+        "jm_kumo": "/audio/fdbc5ec302d10ad4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 35,
+      "gloss": ["clock"],
+      "pos": "noun",
+      "reading": "とけい",
+      "script": "とけい",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/91413941f0343870_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/91413941f0343870_jf_alpha.ogg",
+        "jm_kumo": "/audio/63aae0ac832f31c4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 36,
+      "gloss": ["outside"],
+      "pos": "noun",
+      "reading": "そと",
+      "script": "そと",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/757e379ef81f4270_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/757e379ef81f4270_jf_alpha.ogg",
+        "jm_kumo": "/audio/ffe43f8868c419c3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 37,
       "gloss": ["na"],
       "pos": "kana",
       "reading": "な",
@@ -6114,7 +6390,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 22,
+      "freqRank": 38,
       "gloss": ["ni"],
       "pos": "kana",
       "reading": "に",
@@ -6129,7 +6405,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 23,
+      "freqRank": 39,
       "gloss": ["nu"],
       "pos": "kana",
       "reading": "ぬ",
@@ -6144,7 +6420,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 24,
+      "freqRank": 40,
       "gloss": ["ne"],
       "pos": "kana",
       "reading": "ね",
@@ -6159,7 +6435,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 25,
+      "freqRank": 41,
       "gloss": ["no"],
       "pos": "kana",
       "reading": "の",
@@ -6174,7 +6450,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 26,
+      "freqRank": 42,
+      "gloss": ["dog"],
+      "pos": "noun",
+      "reading": "いぬ",
+      "script": "いぬ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/61d41f5ddb6feda6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/61d41f5ddb6feda6_jf_alpha.ogg",
+        "jm_kumo": "/audio/08d8b4d36b37d2a5_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 43,
+      "gloss": ["cat"],
+      "pos": "noun",
+      "reading": "ねこ",
+      "script": "ねこ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/67d6c9781da18689_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/67d6c9781da18689_jf_alpha.ogg",
+        "jm_kumo": "/audio/716e0af59024db6d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 44,
+      "gloss": ["summer"],
+      "pos": "noun",
+      "reading": "なつ",
+      "script": "なつ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/cc5e7f9e1b636a34_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/cc5e7f9e1b636a34_jf_alpha.ogg",
+        "jm_kumo": "/audio/fb89e9afe504aca2_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 45,
+      "gloss": ["this"],
+      "pos": "expression",
+      "reading": "この",
+      "script": "この",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/e30cfd0bf5656202_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e30cfd0bf5656202_jf_alpha.ogg",
+        "jm_kumo": "/audio/aa5a07f671a954e1_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 46,
       "gloss": ["ha"],
       "pos": "kana",
       "reading": "は",
@@ -6189,7 +6525,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 27,
+      "freqRank": 47,
       "gloss": ["hi"],
       "pos": "kana",
       "reading": "ひ",
@@ -6204,7 +6540,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 28,
+      "freqRank": 48,
       "gloss": ["fu"],
       "pos": "kana",
       "reading": "ふ",
@@ -6219,7 +6555,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 29,
+      "freqRank": 49,
       "gloss": ["he"],
       "pos": "kana",
       "reading": "へ",
@@ -6234,7 +6570,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 30,
+      "freqRank": 50,
       "gloss": ["ho"],
       "pos": "kana",
       "reading": "ほ",
@@ -6249,7 +6585,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 31,
+      "freqRank": 51,
+      "gloss": ["flower"],
+      "pos": "noun",
+      "reading": "はな",
+      "script": "はな",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/6d5a2f4a5531c751_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6d5a2f4a5531c751_jf_alpha.ogg",
+        "jm_kumo": "/audio/50d4ed79b60e6c2d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 52,
+      "gloss": ["person"],
+      "pos": "noun",
+      "reading": "ひと",
+      "script": "ひと",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/01f5ab649f53330b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/01f5ab649f53330b_jf_alpha.ogg",
+        "jm_kumo": "/audio/b9e7dcece94f2ded_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 53,
+      "gloss": ["boat"],
+      "pos": "noun",
+      "reading": "ふね",
+      "script": "ふね",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/9f23f68abcfe33dd_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9f23f68abcfe33dd_jf_alpha.ogg",
+        "jm_kumo": "/audio/bea47731e0dd0e89_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 54,
+      "gloss": ["star"],
+      "pos": "noun",
+      "reading": "ほし",
+      "script": "ほし",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/e7e9b70c37f0e66a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e7e9b70c37f0e66a_jf_alpha.ogg",
+        "jm_kumo": "/audio/62d01de46bae5ce3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 55,
       "gloss": ["ma"],
       "pos": "kana",
       "reading": "ま",
@@ -6264,7 +6660,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 32,
+      "freqRank": 56,
       "gloss": ["mi"],
       "pos": "kana",
       "reading": "み",
@@ -6279,7 +6675,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 33,
+      "freqRank": 57,
       "gloss": ["mu"],
       "pos": "kana",
       "reading": "む",
@@ -6294,7 +6690,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 34,
+      "freqRank": 58,
       "gloss": ["me"],
       "pos": "kana",
       "reading": "め",
@@ -6309,7 +6705,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 35,
+      "freqRank": 59,
       "gloss": ["mo"],
       "pos": "kana",
       "reading": "も",
@@ -6324,7 +6720,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 36,
+      "freqRank": 60,
+      "gloss": ["ear"],
+      "pos": "noun",
+      "reading": "みみ",
+      "script": "みみ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/9f30c6ec95034bac_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9f30c6ec95034bac_jf_alpha.ogg",
+        "jm_kumo": "/audio/4a847c75bb2e0b38_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 61,
+      "gloss": ["thing"],
+      "pos": "noun",
+      "reading": "もの",
+      "script": "もの",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/22e88637d5a72923_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/22e88637d5a72923_jf_alpha.ogg",
+        "jm_kumo": "/audio/eff77df2f1643f83_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 62,
+      "gloss": ["town"],
+      "pos": "noun",
+      "reading": "まち",
+      "script": "まち",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/2acb2a764697a727_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2acb2a764697a727_jf_alpha.ogg",
+        "jm_kumo": "/audio/d86bf035f5b2355a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 63,
+      "gloss": ["sea"],
+      "pos": "noun",
+      "reading": "うみ",
+      "script": "うみ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/1e1f6e306fdfe36f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/1e1f6e306fdfe36f_jf_alpha.ogg",
+        "jm_kumo": "/audio/4a874150dab7f510_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 64,
       "gloss": ["ya"],
       "pos": "kana",
       "reading": "や",
@@ -6339,7 +6795,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 37,
+      "freqRank": 65,
       "gloss": ["yu"],
       "pos": "kana",
       "reading": "ゆ",
@@ -6354,7 +6810,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 38,
+      "freqRank": 66,
       "gloss": ["yo"],
       "pos": "kana",
       "reading": "よ",
@@ -6369,7 +6825,52 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 39,
+      "freqRank": 67,
+      "gloss": ["mountain"],
+      "pos": "noun",
+      "reading": "やま",
+      "script": "やま",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/c7da579a4d70f17b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/c7da579a4d70f17b_jf_alpha.ogg",
+        "jm_kumo": "/audio/49bf58266bf859a0_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 68,
+      "gloss": ["dream"],
+      "pos": "noun",
+      "reading": "ゆめ",
+      "script": "ゆめ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/274be97c09159adb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/274be97c09159adb_jf_alpha.ogg",
+        "jm_kumo": "/audio/4fdc088ab40f50ee_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 69,
+      "gloss": ["night"],
+      "pos": "noun",
+      "reading": "よる",
+      "script": "よる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
+        "jm_kumo": "/audio/4067ddaa8153b0a7_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 70,
       "gloss": ["ra"],
       "pos": "kana",
       "reading": "ら",
@@ -6384,7 +6885,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 40,
+      "freqRank": 71,
       "gloss": ["ri"],
       "pos": "kana",
       "reading": "り",
@@ -6399,7 +6900,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 41,
+      "freqRank": 72,
       "gloss": ["ru"],
       "pos": "kana",
       "reading": "る",
@@ -6414,7 +6915,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 42,
+      "freqRank": 73,
       "gloss": ["re"],
       "pos": "kana",
       "reading": "れ",
@@ -6429,7 +6930,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 43,
+      "freqRank": 74,
       "gloss": ["ro"],
       "pos": "kana",
       "reading": "ろ",
@@ -6444,7 +6945,67 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 44,
+      "freqRank": 75,
+      "gloss": ["bird"],
+      "pos": "noun",
+      "reading": "とり",
+      "script": "とり",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/2542560add4546c9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2542560add4546c9_jf_alpha.ogg",
+        "jm_kumo": "/audio/0a4273835ccf6129_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 76,
+      "gloss": ["black"],
+      "pos": "noun",
+      "reading": "くろ",
+      "script": "くろ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/70914644a62d15f5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/70914644a62d15f5_jf_alpha.ogg",
+        "jm_kumo": "/audio/a4532759c2f41fca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 77,
+      "gloss": ["daytime"],
+      "pos": "noun",
+      "reading": "ひる",
+      "script": "ひる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/3bc0e55532e34d7e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/3bc0e55532e34d7e_jf_alpha.ogg",
+        "jm_kumo": "/audio/86e30276bf885fe4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 78,
+      "gloss": ["spring"],
+      "pos": "noun",
+      "reading": "はる",
+      "script": "はる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/0a05060cab747a31_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0a05060cab747a31_jf_alpha.ogg",
+        "jm_kumo": "/audio/82d2aebbb62351f2_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 79,
       "gloss": ["wa"],
       "pos": "kana",
       "reading": "わ",
@@ -6459,7 +7020,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 45,
+      "freqRank": 80,
       "gloss": ["wo"],
       "pos": "kana",
       "reading": "を",
@@ -6474,7 +7035,7 @@
       "noAudioReason": null
     },
     {
-      "freqRank": 46,
+      "freqRank": 81,
       "gloss": ["n"],
       "pos": "kana",
       "reading": "ん",
@@ -6489,19 +7050,58 @@
       "noAudioReason": null
     },
     {
+      "freqRank": 82,
+      "gloss": ["river"],
+      "pos": "noun",
+      "reading": "かわ",
+      "script": "かわ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/aff7877bc327f212_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/aff7877bc327f212_jf_alpha.ogg",
+        "jm_kumo": "/audio/8af731342700989d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 83,
+      "gloss": ["garden, yard"],
+      "pos": "noun",
+      "reading": "にわ",
+      "script": "にわ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/050d6984177ace60_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/050d6984177ace60_jf_alpha.ogg",
+        "jm_kumo": "/audio/1012c75d8d7d47e7_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 84,
+      "gloss": ["book"],
+      "pos": "noun",
+      "reading": "ほん",
+      "script": "ほん",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/ce4c3985eafe1577_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ce4c3985eafe1577_jf_alpha.ogg",
+        "jm_kumo": "/audio/18a541e97e1ef17b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
       "freqRank": 501,
       "gloss": ["two"],
       "pos": "noun",
       "reading": "ふたつ",
       "script": "二つ",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/f57f15e4915aeaf9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f57f15e4915aeaf9_jf_alpha.ogg",
-        "jm_kumo": "/audio/caa41358759b9aa7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 501,
@@ -6510,13 +7110,7 @@
       "reading": "こうかん",
       "script": "交換",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/71f681c7666853f1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/71f681c7666853f1_jf_alpha.ogg",
-        "jm_kumo": "/audio/60245e004c75e57d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 501,
@@ -6525,13 +7119,7 @@
       "reading": "きょう",
       "script": "今日",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/7c238371d149a10a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7c238371d149a10a_jf_alpha.ogg",
-        "jm_kumo": "/audio/9c240670cb2bfb2d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 501,
@@ -6540,13 +7128,7 @@
       "reading": "ほけん",
       "script": "保険",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/7b9f084ee555d15c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7b9f084ee555d15c_jf_alpha.ogg",
-        "jm_kumo": "/audio/3383ac54fca6160a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 501,
@@ -6555,13 +7137,7 @@
       "reading": "はんぶん",
       "script": "半分",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/60fa354341e16b52_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/60fa354341e16b52_jf_alpha.ogg",
-        "jm_kumo": "/audio/7f12b9702a33a7b9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 501,
@@ -6570,13 +7146,7 @@
       "reading": "きけん",
       "script": "危険",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/6413fc1523fe1019_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6413fc1523fe1019_jf_alpha.ogg",
-        "jm_kumo": "/audio/64312f89bfc15a94_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 501,
@@ -6585,13 +7155,7 @@
       "reading": "なまえ",
       "script": "名前",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/6f82372f5069c667_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6f82372f5069c667_jf_alpha.ogg",
-        "jm_kumo": "/audio/f0b3516a809f0e8f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 501,
@@ -6600,13 +7164,7 @@
       "reading": "じしん",
       "script": "地震",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/b09fc9cd67fca01a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b09fc9cd67fca01a_jf_alpha.ogg",
-        "jm_kumo": "/audio/2fd7ce088908bd29_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 501,
@@ -6615,13 +7173,7 @@
       "reading": "そと",
       "script": "外",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/b36bf6236e7e507f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b36bf6236e7e507f_jf_alpha.ogg",
-        "jm_kumo": "/audio/c470289012870b88_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 501,
@@ -6630,13 +7182,7 @@
       "reading": "よる",
       "script": "夜",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/e7f887cfdac94e48_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e7f887cfdac94e48_jf_alpha.ogg",
-        "jm_kumo": "/audio/a4318e271fac460a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 501,
@@ -6645,13 +7191,7 @@
       "reading": "とし",
       "script": "年",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/3518855af19debf7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3518855af19debf7_jf_alpha.ogg",
-        "jm_kumo": "/audio/2562e1ed45512d43_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 501,
@@ -6660,13 +7200,7 @@
       "reading": "にほんご",
       "script": "日本語",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/33435735e27576f9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/33435735e27576f9_jf_alpha.ogg",
-        "jm_kumo": "/audio/a38820b45bb7c520_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 501,
@@ -6675,13 +7209,7 @@
       "reading": "ふつう",
       "script": "普通",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/90fbc15a646abd5a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/90fbc15a646abd5a_jf_alpha.ogg",
-        "jm_kumo": "/audio/fedb35796ddcda37_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 501,
@@ -6690,13 +7218,7 @@
       "reading": "しょうひぜい",
       "script": "消費税",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/78021dfa8785498e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/78021dfa8785498e_jf_alpha.ogg",
-        "jm_kumo": "/audio/cdc85ab6b3467277_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 501,
@@ -6705,13 +7227,7 @@
       "reading": "りかい",
       "script": "理解",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/7e2f07689e8e1e65_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7e2f07689e8e1e65_jf_alpha.ogg",
-        "jm_kumo": "/audio/51a11d9208af1199_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 501,
@@ -6720,13 +7236,7 @@
       "reading": "きんきゅう",
       "script": "緊急",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/76a75c1fe7402611_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/76a75c1fe7402611_jf_alpha.ogg",
-        "jm_kumo": "/audio/d49ccbc9227a6c41_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 501,
@@ -6735,13 +7245,7 @@
       "reading": "えいご",
       "script": "英語",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/39a9bcd6b4309b38_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/39a9bcd6b4309b38_jf_alpha.ogg",
-        "jm_kumo": "/audio/e2588c37e01898be_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 501,
@@ -6750,13 +7254,7 @@
       "reading": "にし",
       "script": "西",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/8586db4118830612_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8586db4118830612_jf_alpha.ogg",
-        "jm_kumo": "/audio/b1a0913bc8ba9ffe_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 501,
@@ -6765,13 +7263,7 @@
       "reading": "へや",
       "script": "部屋",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/0ea294d2f4d392b1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0ea294d2f4d392b1_jf_alpha.ogg",
-        "jm_kumo": "/audio/81b91501747d7736_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 1001,
@@ -6780,13 +7272,7 @@
       "reading": "そば",
       "script": "そば",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/447b261b45b01896_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/447b261b45b01896_jf_alpha.ogg",
-        "jm_kumo": "/audio/9636230a4ffcd33c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 1001,
@@ -6795,13 +7281,7 @@
       "reading": "みっつ",
       "script": "三つ",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/4cef46ef1faeec3b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4cef46ef1faeec3b_jf_alpha.ogg",
-        "jm_kumo": "/audio/a6548ab6d9366d6c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1001,
@@ -6810,13 +7290,7 @@
       "reading": "じゅうしょ",
       "script": "住所",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/eb4de8ed4f9a8a0c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/eb4de8ed4f9a8a0c_jf_alpha.ogg",
-        "jm_kumo": "/audio/6e403476abe505c3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1001,
@@ -6825,13 +7299,7 @@
       "reading": "ぜんぶ",
       "script": "全部",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/922c39e415ce188b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/922c39e415ce188b_jf_alpha.ogg",
-        "jm_kumo": "/audio/6fbb00f9f6be2e09_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1001,
@@ -6840,13 +7308,7 @@
       "reading": "ちか",
       "script": "地下",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/38f78589f9d67fd8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/38f78589f9d67fd8_jf_alpha.ogg",
-        "jm_kumo": "/audio/bea124059a997d21_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1001,
@@ -6855,13 +7317,7 @@
       "reading": "たいしかん",
       "script": "大使館",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/01dd366b1682fbfa_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/01dd366b1682fbfa_jf_alpha.ogg",
-        "jm_kumo": "/audio/cb53349c911b6384_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1001,
@@ -6870,13 +7326,7 @@
       "reading": "しはらい",
       "script": "支払い",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/d345f56d6b5fad57_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d345f56d6b5fad57_jf_alpha.ogg",
-        "jm_kumo": "/audio/6cbd32ec7cf6f2a4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1001,
@@ -6885,13 +7335,7 @@
       "reading": "しんかんせん",
       "script": "新幹線",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/945f148cdf740445_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/945f148cdf740445_jf_alpha.ogg",
-        "jm_kumo": "/audio/577f833f1ad85cb1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 1001,
@@ -6900,13 +7344,7 @@
       "reading": "ひ",
       "script": "日",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/f0720ad1b81fe9b7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f0720ad1b81fe9b7_jf_alpha.ogg",
-        "jm_kumo": "/audio/00327ef721b28ffe_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1001,
@@ -6915,13 +7353,7 @@
       "reading": "げんきん",
       "script": "現金",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/b5b384c66405b42c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b5b384c66405b42c_jf_alpha.ogg",
-        "jm_kumo": "/audio/a3249a7fa4af0f95_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1001,
@@ -6930,13 +7362,7 @@
       "reading": "ばんごう",
       "script": "番号",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/22c4e2fb3c88fa6d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/22c4e2fb3c88fa6d_jf_alpha.ogg",
-        "jm_kumo": "/audio/77ed16a23e7e0946_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1001,
@@ -6945,13 +7371,7 @@
       "reading": "ち",
       "script": "血",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/138f4286131786c4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/138f4286131786c4_jf_alpha.ogg",
-        "jm_kumo": "/audio/3629fb71e217278a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1001,
@@ -6960,13 +7380,7 @@
       "reading": "やさい",
       "script": "野菜",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/b9b9d40fe150554d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b9b9d40fe150554d_jf_alpha.ogg",
-        "jm_kumo": "/audio/924bc024cedc4aff_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 1001,
@@ -6975,13 +7389,7 @@
       "reading": "よきん",
       "script": "預金",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/fd7cb317cb50bd13_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fd7cb317cb50bd13_jf_alpha.ogg",
-        "jm_kumo": "/audio/93d8e9f9a7a642ce_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1001,
@@ -6990,13 +7398,7 @@
       "reading": "さかな",
       "script": "魚",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/cb6449fc1368abb1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/cb6449fc1368abb1_jf_alpha.ogg",
-        "jm_kumo": "/audio/afa78172702fc02d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 1501,
@@ -7005,13 +7407,7 @@
       "reading": "おかね",
       "script": "お金",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/4ff6eb99bbf1afbc_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4ff6eb99bbf1afbc_jf_alpha.ogg",
-        "jm_kumo": "/audio/acec3ce0ec88183d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1501,
@@ -7020,13 +7416,7 @@
       "reading": "ねだん",
       "script": "値段",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/c4f04917ca8893f4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c4f04917ca8893f4_jf_alpha.ogg",
-        "jm_kumo": "/audio/41cc5c071e0ed9a3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 1501,
@@ -7035,13 +7425,7 @@
       "reading": "せき",
       "script": "席",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/89be32d053b51524_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/89be32d053b51524_jf_alpha.ogg",
-        "jm_kumo": "/audio/c9ff4e8cb6e07400_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 1501,
@@ -7050,13 +7434,7 @@
       "reading": "ひる",
       "script": "昼",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/777174cea2ff1d4c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/777174cea2ff1d4c_jf_alpha.ogg",
-        "jm_kumo": "/audio/a894e9b09e65b4fa_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1501,
@@ -7065,13 +7443,7 @@
       "reading": "ようび",
       "script": "曜日",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/4cb32496a6c8c9fe_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4cb32496a6c8c9fe_jf_alpha.ogg",
-        "jm_kumo": "/audio/9fc358be6cc50452_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 1501,
@@ -7080,13 +7452,7 @@
       "reading": "ちゅうもん",
       "script": "注文",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/b1b137067be4124f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b1b137067be4124f_jf_alpha.ogg",
-        "jm_kumo": "/audio/0aa946ad93c3ad7e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 1501,
@@ -7095,13 +7461,7 @@
       "reading": "くすり",
       "script": "薬",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/7cad3f263e606c75_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7cad3f263e606c75_jf_alpha.ogg",
-        "jm_kumo": "/audio/7fe4a51de707ce29_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 1501,
@@ -7110,13 +7470,7 @@
       "reading": "となり",
       "script": "隣",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/73a9255d373dee27_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/73a9255d373dee27_jf_alpha.ogg",
-        "jm_kumo": "/audio/ce748f300d02ca49_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 1501,
@@ -7125,13 +7479,7 @@
       "reading": "でんしゃ",
       "script": "電車",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/804b2312c2f39e39_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/804b2312c2f39e39_jf_alpha.ogg",
-        "jm_kumo": "/audio/79047ce9bd88390e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2001,
@@ -7140,13 +7488,7 @@
       "reading": "いっかい",
       "script": "一階",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/a17d014e1ce1b219_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a17d014e1ce1b219_jf_alpha.ogg",
-        "jm_kumo": "/audio/4dea350296bdf576_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2001,
@@ -7155,13 +7497,7 @@
       "reading": "にかい",
       "script": "二階",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/c0b6689f6d4ffe70_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c0b6689f6d4ffe70_jf_alpha.ogg",
-        "jm_kumo": "/audio/c67e0982de5e8657_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2001,
@@ -7170,13 +7506,7 @@
       "reading": "こんしゅう",
       "script": "今週",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/bb47b05b0a71cf15_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/bb47b05b0a71cf15_jf_alpha.ogg",
-        "jm_kumo": "/audio/afdd7fc52a3f5fcd_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 2001,
@@ -7185,13 +7515,7 @@
       "reading": "せんしゅう",
       "script": "先週",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/13c97277aadd9e6f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/13c97277aadd9e6f_jf_alpha.ogg",
-        "jm_kumo": "/audio/056c621d84535369_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 2001,
@@ -7200,13 +7524,7 @@
       "reading": "いりぐち",
       "script": "入り口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/d9172b7c751cc240_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d9172b7c751cc240_jf_alpha.ogg",
-        "jm_kumo": "/audio/057427d93ef1b499_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2001,
@@ -7215,13 +7533,7 @@
       "reading": "えん",
       "script": "円",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/af5eb0ac68154e0a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/af5eb0ac68154e0a_jf_alpha.ogg",
-        "jm_kumo": "/audio/72116a227be76e11_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 2001,
@@ -7230,13 +7542,7 @@
       "reading": "しゅっぱつ",
       "script": "出発",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/6a368780051f2830_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6a368780051f2830_jf_alpha.ogg",
-        "jm_kumo": "/audio/199140a77b69c7d9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2001,
@@ -7245,13 +7551,7 @@
       "reading": "たまご",
       "script": "卵",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/952ec129c285959f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/952ec129c285959f_jf_alpha.ogg",
-        "jm_kumo": "/audio/6efb81c684e80007_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 2001,
@@ -7260,13 +7560,7 @@
       "reading": "ちかてつ",
       "script": "地下鉄",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/08612642555adc96_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/08612642555adc96_jf_alpha.ogg",
-        "jm_kumo": "/audio/d9a80052ea744c0c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2001,
@@ -7275,13 +7569,7 @@
       "reading": "ちず",
       "script": "地図",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/6c07d52d9116e30e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6c07d52d9116e30e_jf_alpha.ogg",
-        "jm_kumo": "/audio/a93a2b61417512d4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2001,
@@ -7290,13 +7578,7 @@
       "reading": "あした",
       "script": "明日",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/4b56f67dca13532b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4b56f67dca13532b_jf_alpha.ogg",
-        "jm_kumo": "/audio/90c431834c3c768f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 2001,
@@ -7305,13 +7587,7 @@
       "reading": "はし",
       "script": "橋",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/75b40ad284b696cf_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/75b40ad284b696cf_jf_alpha.ogg",
-        "jm_kumo": "/audio/b167f32c012d7554_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2001,
@@ -7320,13 +7596,7 @@
       "reading": "ねつ",
       "script": "熱",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/5ca08c8db77c4563_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5ca08c8db77c4563_jf_alpha.ogg",
-        "jm_kumo": "/audio/2ed79ff8f632f08c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2001,
@@ -7335,13 +7605,7 @@
       "reading": "いたみ",
       "script": "痛み",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/e618c2d59f32aa84_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e618c2d59f32aa84_jf_alpha.ogg",
-        "jm_kumo": "/audio/10ba2159785cf3b2_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2001,
@@ -7350,13 +7614,7 @@
       "reading": "にく",
       "script": "肉",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/3a086da7400a5ba7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3a086da7400a5ba7_jf_alpha.ogg",
-        "jm_kumo": "/audio/c8a877be16f68dd5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 2001,
@@ -7365,13 +7623,7 @@
       "reading": "ひなん",
       "script": "避難",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/b5cad53a03932e8d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b5cad53a03932e8d_jf_alpha.ogg",
-        "jm_kumo": "/audio/50bd8a2ba0e995f5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2001,
@@ -7380,13 +7632,7 @@
       "reading": "でんぱ",
       "script": "電波",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/7582b47edc462490_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7582b47edc462490_jf_alpha.ogg",
-        "jm_kumo": "/audio/e2f9b1caf560ca10_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 2001,
@@ -7395,13 +7641,7 @@
       "reading": "ひこうき",
       "script": "飛行機",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/97cba2b8c90f80ed_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/97cba2b8c90f80ed_jf_alpha.ogg",
-        "jm_kumo": "/audio/cad1fc3f3a252b0c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2001,
@@ -7410,13 +7650,7 @@
       "reading": "えき",
       "script": "駅",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/091114462f6d4153_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/091114462f6d4153_jf_alpha.ogg",
-        "jm_kumo": "/audio/cf403681b46a106d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2501,
@@ -7425,13 +7659,7 @@
       "reading": "おちゃ",
       "script": "お茶",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/43ecf83efa4007a5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/43ecf83efa4007a5_jf_alpha.ogg",
-        "jm_kumo": "/audio/10221d715ea3ac78_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 2501,
@@ -7440,13 +7668,7 @@
       "reading": "よやく",
       "script": "予約",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/57349a288149aedb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/57349a288149aedb_jf_alpha.ogg",
-        "jm_kumo": "/audio/b65ecbf0063fa27e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 2501,
@@ -7455,13 +7677,7 @@
       "reading": "たいちょう",
       "script": "体調",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/e6ae5955f45dac77_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e6ae5955f45dac77_jf_alpha.ogg",
-        "jm_kumo": "/audio/6b22c8c691fb6805_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2501,
@@ -7470,13 +7686,7 @@
       "reading": "しんごう",
       "script": "信号",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/5fff83691b16625c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5fff83691b16625c_jf_alpha.ogg",
-        "jm_kumo": "/audio/2a8dacee556c5dbe_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2501,
@@ -7485,13 +7695,7 @@
       "reading": "げんき",
       "script": "元気",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/f2d1a1b81794e5cf_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f2d1a1b81794e5cf_jf_alpha.ogg",
-        "jm_kumo": "/audio/4f885237313bfd4a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 2501,
@@ -7500,13 +7704,7 @@
       "reading": "いしゃ",
       "script": "医者",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/1b6b3de7f6da3df5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1b6b3de7f6da3df5_jf_alpha.ogg",
-        "jm_kumo": "/audio/80d8605dd74a2bce_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2501,
@@ -7525,13 +7723,7 @@
       "reading": "だいじょうぶ",
       "script": "大丈夫",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/56fa1a5948bddd23_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/56fa1a5948bddd23_jf_alpha.ogg",
-        "jm_kumo": "/audio/7ea695e2e2981be0_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 2501,
@@ -7540,13 +7732,7 @@
       "reading": "うしろ",
       "script": "後ろ",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/51e707ed6af95f7c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/51e707ed6af95f7c_jf_alpha.ogg",
-        "jm_kumo": "/audio/62aac6a618c57840_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2501,
@@ -7555,13 +7741,7 @@
       "reading": "らいしゅう",
       "script": "来週",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/1e5e4b4f26878cb7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1e5e4b4f26878cb7_jf_alpha.ogg",
-        "jm_kumo": "/audio/ab05773de6b618d1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 2501,
@@ -7570,13 +7750,7 @@
       "reading": "おんせん",
       "script": "温泉",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/4cf6ac4fb23f6718_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4cf6ac4fb23f6718_jf_alpha.ogg",
-        "jm_kumo": "/audio/ed6c16c1cf72b8e7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 2501,
@@ -7585,13 +7759,7 @@
       "reading": "かど",
       "script": "角",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/7baef2aad71fc474_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7baef2aad71fc474_jf_alpha.ogg",
-        "jm_kumo": "/audio/51169540bb56845c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 2501,
@@ -7600,13 +7768,7 @@
       "reading": "うんちん",
       "script": "運賃",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/e930808449fde5e9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e930808449fde5e9_jf_alpha.ogg",
-        "jm_kumo": "/audio/3359e74df35f76fe_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 3001,
@@ -7615,13 +7777,7 @@
       "reading": "いま",
       "script": "今",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/59fd887c609e6914_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/59fd887c609e6914_jf_alpha.ogg",
-        "jm_kumo": "/audio/4ff5987d60cb870b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 3001,
@@ -7630,13 +7786,7 @@
       "reading": "きつえん",
       "script": "喫煙",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/30b595be5dd4cd0d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/30b595be5dd4cd0d_jf_alpha.ogg",
-        "jm_kumo": "/audio/5c0dde50a25f8edc_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 3001,
@@ -7645,13 +7795,7 @@
       "reading": "おおきい",
       "script": "大きい",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/808b7a9e05aecc44_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/808b7a9e05aecc44_jf_alpha.ogg",
-        "jm_kumo": "/audio/adf3c7f542775442_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 3001,
@@ -7660,13 +7804,7 @@
       "reading": "べんとう",
       "script": "弁当",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/2e12149f071bff56_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2e12149f071bff56_jf_alpha.ogg",
-        "jm_kumo": "/audio/3457fe26d61dea74_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 3001,
@@ -7675,13 +7813,7 @@
       "reading": "あんない",
       "script": "案内",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/639d9f710b3498b3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/639d9f710b3498b3_jf_alpha.ogg",
-        "jm_kumo": "/audio/30462a0ca2a68c73_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 3001,
@@ -7690,13 +7822,7 @@
       "reading": "かいだん",
       "script": "階段",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/a39452531d6299ec_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a39452531d6299ec_jf_alpha.ogg",
-        "jm_kumo": "/audio/b889be51fd25a632_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 3501,
@@ -7705,13 +7831,7 @@
       "reading": "でぐち",
       "script": "出口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/817ea66961baa69d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/817ea66961baa69d_jf_alpha.ogg",
-        "jm_kumo": "/audio/6e028ce8747bc5d9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 3501,
@@ -7720,13 +7840,7 @@
       "reading": "とうちゃく",
       "script": "到着",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/1d3ef81d51c2ab85_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1d3ef81d51c2ab85_jf_alpha.ogg",
-        "jm_kumo": "/audio/cd5e74ac92fbf867_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 3501,
@@ -7735,13 +7849,7 @@
       "reading": "うる",
       "script": "売る",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/25dda66109acdfcd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/25dda66109acdfcd_jf_alpha.ogg",
-        "jm_kumo": "/audio/9ad8867b3a71a1d9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 3501,
@@ -7750,13 +7858,7 @@
       "reading": "ちょうしょく",
       "script": "朝食",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/a4661eb4f004f0ef_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a4661eb4f004f0ef_jf_alpha.ogg",
-        "jm_kumo": "/audio/c0873f7fe956556f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 3501,
@@ -7765,13 +7867,7 @@
       "reading": "きんえん",
       "script": "禁煙",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/0c51860f4b48e035_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0c51860f4b48e035_jf_alpha.ogg",
-        "jm_kumo": "/audio/e4b75864afe8ee72_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 3501,
@@ -7780,13 +7876,7 @@
       "reading": "ふくろ",
       "script": "袋",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/fe3cca6169c95191_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fe3cca6169c95191_jf_alpha.ogg",
-        "jm_kumo": "/audio/5f6c13d5df841d89_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 3501,
@@ -7795,13 +7885,7 @@
       "reading": "へんじ",
       "script": "返事",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/6538cad8d1fbd7e3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6538cad8d1fbd7e3_jf_alpha.ogg",
-        "jm_kumo": "/audio/a3b59b0b9cea5b89_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 3501,
@@ -7810,13 +7894,7 @@
       "reading": "たかい",
       "script": "高い",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/bd8e60cecac40401_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/bd8e60cecac40401_jf_alpha.ogg",
-        "jm_kumo": "/audio/5ff5c1588d101b8c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 4001,
@@ -7825,13 +7903,7 @@
       "reading": "わりびき",
       "script": "割引",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/b5274ff8db08d07c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b5274ff8db08d07c_jf_alpha.ogg",
-        "jm_kumo": "/audio/09e88e6fe63ece3d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 4001,
@@ -7840,13 +7912,7 @@
       "reading": "そうじ",
       "script": "掃除",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/0f3ce99fff60c81d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0f3ce99fff60c81d_jf_alpha.ogg",
-        "jm_kumo": "/audio/80863eca5e373c81_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 4001,
@@ -7855,13 +7921,7 @@
       "reading": "りょかん",
       "script": "旅館",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/9e75a68a5a117806_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9e75a68a5a117806_jf_alpha.ogg",
-        "jm_kumo": "/audio/de5c55b1791fc5b2_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 4001,
@@ -7870,13 +7930,7 @@
       "reading": "あさ",
       "script": "朝",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/3668175b0e0859c8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3668175b0e0859c8_jf_alpha.ogg",
-        "jm_kumo": "/audio/b5012934449b6401_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 4001,
@@ -7885,13 +7939,7 @@
       "reading": "くだもの",
       "script": "果物",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/fcd915e24cdfb399_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fcd915e24cdfb399_jf_alpha.ogg",
-        "jm_kumo": "/audio/60d848da16417298_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 4001,
@@ -7900,13 +7948,7 @@
       "reading": "せんたく",
       "script": "洗濯",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/33658289beb2e9dd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/33658289beb2e9dd_jf_alpha.ogg",
-        "jm_kumo": "/audio/d68a695903a1d743_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 4001,
@@ -7915,13 +7957,7 @@
       "reading": "にもつ",
       "script": "荷物",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/8fb7db5b79821af0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8fb7db5b79821af0_jf_alpha.ogg",
-        "jm_kumo": "/audio/efec1c95288ec7ca_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 4001,
@@ -7936,13 +7972,7 @@
       "reading": "かぜ",
       "script": "風邪",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/cf1b4a8c4511f657_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/cf1b4a8c4511f657_jf_alpha.ogg",
-        "jm_kumo": "/audio/f947f2e4c2753243_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 4501,
@@ -7951,13 +7981,7 @@
       "reading": "いいえ",
       "script": "いいえ",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/3cbe967fae0e6d2b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3cbe967fae0e6d2b_jf_alpha.ogg",
-        "jm_kumo": "/audio/4c5b36958569c7e7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 4501,
@@ -7966,13 +7990,7 @@
       "reading": "きっぷ",
       "script": "切符",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/b3674795c66ebb8d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b3674795c66ebb8d_jf_alpha.ogg",
-        "jm_kumo": "/audio/4881daf84e45fe31_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 4501,
@@ -7981,13 +7999,7 @@
       "reading": "ふとん",
       "script": "布団",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/04be30f1bc82877a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/04be30f1bc82877a_jf_alpha.ogg",
-        "jm_kumo": "/audio/20483f93eb858cc2_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 4501,
@@ -7996,13 +8008,7 @@
       "reading": "きゅうきゅうしゃ",
       "script": "救急車",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/fd7e0da3d24fb66f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fd7e0da3d24fb66f_jf_alpha.ogg",
-        "jm_kumo": "/audio/090e1844416eb7d1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 4501,
@@ -8011,13 +8017,7 @@
       "reading": "きのう",
       "script": "昨日",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/7a5b6d76e798f5cc_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7a5b6d76e798f5cc_jf_alpha.ogg",
-        "jm_kumo": "/audio/fb5b6305c7c6908c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 4501,
@@ -8031,13 +8031,7 @@
       "reading": "おうだん",
       "script": "横断",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/381cb051a93fc5fd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/381cb051a93fc5fd_jf_alpha.ogg",
-        "jm_kumo": "/audio/a385aa27305f0233_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 4501,
@@ -8046,13 +8040,7 @@
       "reading": "かじ",
       "script": "火事",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/3e6ca8861b7854f7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3e6ca8861b7854f7_jf_alpha.ogg",
-        "jm_kumo": "/audio/132a10a1e1110942_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 4501,
@@ -8061,13 +8049,7 @@
       "reading": "とっきゅう",
       "script": "特急",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/f8eaafbfdc5726e0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f8eaafbfdc5726e0_jf_alpha.ogg",
-        "jm_kumo": "/audio/f014bc8d638942e1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 4501,
@@ -8076,13 +8058,7 @@
       "reading": "さいふ",
       "script": "財布",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/ebf46d6e7d9cdf56_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ebf46d6e7d9cdf56_jf_alpha.ogg",
-        "jm_kumo": "/audio/df695f5b5525af47_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 4501,
@@ -8091,13 +8067,7 @@
       "reading": "かう",
       "script": "買う",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/697ea09d6460bb08_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/697ea09d6460bb08_jf_alpha.ogg",
-        "jm_kumo": "/audio/510fe0129b647201_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 4501,
@@ -8106,13 +8076,7 @@
       "reading": "おりる",
       "script": "降りる",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/6a0693f118662445_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6a0693f118662445_jf_alpha.ogg",
-        "jm_kumo": "/audio/5fd2ef9cff54b97d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 5001,
@@ -8121,13 +8085,7 @@
       "reading": "こうさてん",
       "script": "交差点",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/7e1ceb221583cee2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7e1ceb221583cee2_jf_alpha.ogg",
-        "jm_kumo": "/audio/82b0205ac85d0bad_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 5501,
@@ -8136,13 +8094,7 @@
       "reading": "にしぐち",
       "script": "西口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/45718e973a2ac5ca_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/45718e973a2ac5ca_jf_alpha.ogg",
-        "jm_kumo": "/audio/db410062dc860807_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 6001,
@@ -8151,13 +8103,7 @@
       "reading": "かいさつ",
       "script": "改札",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/1c88333caeee50a8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1c88333caeee50a8_jf_alpha.ogg",
-        "jm_kumo": "/audio/ae1e46c426a4dabd_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 6001,
@@ -8166,13 +8112,7 @@
       "reading": "とまる",
       "script": "止まる",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/82387061e2a98788_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/82387061e2a98788_jf_alpha.ogg",
-        "jm_kumo": "/audio/3c5fb012b88aad0b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 6001,
@@ -8181,13 +8121,7 @@
       "reading": "もうふ",
       "script": "毛布",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/fd61c46a140055a3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fd61c46a140055a3_jf_alpha.ogg",
-        "jm_kumo": "/audio/dcf03c95c012a682_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 6001,
@@ -8196,13 +8130,7 @@
       "reading": "とうなん",
       "script": "盗難",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/4e1f6b8bbfeb549c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4e1f6b8bbfeb549c_jf_alpha.ogg",
-        "jm_kumo": "/audio/743aef1e018ae59a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 6001,
@@ -8211,13 +8139,7 @@
       "reading": "こうちゃ",
       "script": "紅茶",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/25573053773d4c9e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/25573053773d4c9e_jf_alpha.ogg",
-        "jm_kumo": "/audio/08b06d572609a254_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 6001,
@@ -8226,13 +8148,7 @@
       "reading": "しんさつ",
       "script": "診察",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/4699663f8c52309f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4699663f8c52309f_jf_alpha.ogg",
-        "jm_kumo": "/audio/9c6cc621fcecee23_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 6501,
@@ -8241,13 +8157,7 @@
       "reading": "あつい",
       "script": "熱い",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/8ada6b57b01eb04b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8ada6b57b01eb04b_jf_alpha.ogg",
-        "jm_kumo": "/audio/26ca00883c1accd6_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 7001,
@@ -8256,13 +8166,7 @@
       "reading": "どろぼう",
       "script": "泥棒",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/fcc741368681ff2e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fcc741368681ff2e_jf_alpha.ogg",
-        "jm_kumo": "/audio/b39395d43f0a1f2c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 7001,
@@ -8271,13 +8175,7 @@
       "reading": "りょうしゅうしょ",
       "script": "領収書",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/5f817d3d3829e2c9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5f817d3d3829e2c9_jf_alpha.ogg",
-        "jm_kumo": "/audio/543ca17dd8266a5a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 7501,
@@ -8286,13 +8184,7 @@
       "reading": "じゅうでん",
       "script": "充電",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/1aa647ce69d8e7a4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1aa647ce69d8e7a4_jf_alpha.ogg",
-        "jm_kumo": "/audio/80b082853e5da1db_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 7501,
@@ -8301,13 +8193,7 @@
       "reading": "めんぜい",
       "script": "免税",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/23937ac79847cb30_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/23937ac79847cb30_jf_alpha.ogg",
-        "jm_kumo": "/audio/046a60026a3071b9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 7501,
@@ -8316,13 +8202,7 @@
       "reading": "いざかや",
       "script": "居酒屋",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/4b95746b0c7b4f1d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4b95746b0c7b4f1d_jf_alpha.ogg",
-        "jm_kumo": "/audio/5d77337dcf5024df_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 7501,
@@ -8331,13 +8211,7 @@
       "reading": "はやい",
       "script": "早い",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/1117743ea1863031_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1117743ea1863031_jf_alpha.ogg",
-        "jm_kumo": "/audio/a7932a13425f43de_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 7501,
@@ -8346,13 +8220,7 @@
       "reading": "いたい",
       "script": "痛い",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/cb4bfd33c45ab5f5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/cb4bfd33c45ab5f5_jf_alpha.ogg",
-        "jm_kumo": "/audio/4e6c1587d0da0aad_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 7501,
@@ -8361,13 +8229,7 @@
       "reading": "やっきょく",
       "script": "薬局",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/585575fefdc8a0f3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/585575fefdc8a0f3_jf_alpha.ogg",
-        "jm_kumo": "/audio/6756f9b346a4f1b3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 8001,
@@ -8376,13 +8238,7 @@
       "reading": "はきけ",
       "script": "吐き気",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/1284786620a9027f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1284786620a9027f_jf_alpha.ogg",
-        "jm_kumo": "/audio/8a20f7983d086f02_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 8001,
@@ -8391,13 +8247,7 @@
       "reading": "ゆかた",
       "script": "浴衣",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/7251d300a2915755_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7251d300a2915755_jf_alpha.ogg",
-        "jm_kumo": "/audio/2da4c4796919c20e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 8001,
@@ -8406,13 +8256,7 @@
       "reading": "ちえん",
       "script": "遅延",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/4fbd3e08236310c6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4fbd3e08236310c6_jf_alpha.ogg",
-        "jm_kumo": "/audio/f5da52a1407c4ba7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 8501,
@@ -8421,13 +8265,7 @@
       "reading": "こうばん",
       "script": "交番",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/6395cae4c0a50ae8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6395cae4c0a50ae8_jf_alpha.ogg",
-        "jm_kumo": "/audio/c9930d5d8c4003e8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 8501,
@@ -8436,13 +8274,7 @@
       "reading": "しはつ",
       "script": "始発",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/076350676f84c4a2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/076350676f84c4a2_jf_alpha.ogg",
-        "jm_kumo": "/audio/e16d1985fb9deb15_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 8501,
@@ -8451,13 +8283,7 @@
       "reading": "ひがしぐち",
       "script": "東口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/0e095941fe522721_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0e095941fe522721_jf_alpha.ogg",
-        "jm_kumo": "/audio/818cc934d6c03888_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 8501,
@@ -8466,13 +8292,7 @@
       "reading": "おそい",
       "script": "遅い",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/ea51f99a575fcbfa_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ea51f99a575fcbfa_jf_alpha.ogg",
-        "jm_kumo": "/audio/16142b78d4d60e99_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 8501,
@@ -8481,13 +8301,7 @@
       "reading": "かぎ",
       "script": "鍵",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/192235b73c29bfc7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/192235b73c29bfc7_jf_alpha.ogg",
-        "jm_kumo": "/audio/26673cbb74c5a38a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 9001,
@@ -8496,13 +8310,7 @@
       "reading": "りょうがえ",
       "script": "両替",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/66e0130616d13900_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/66e0130616d13900_jf_alpha.ogg",
-        "jm_kumo": "/audio/7e9174f187e54eed_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 9001,
@@ -8511,13 +8319,7 @@
       "reading": "ていきけん",
       "script": "定期券",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/254a8ee087d130cf_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/254a8ee087d130cf_jf_alpha.ogg",
-        "jm_kumo": "/audio/87e5980c14749883_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 9001,
@@ -8526,13 +8328,7 @@
       "reading": "あまい",
       "script": "甘い",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/ba20e65f94382c67_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ba20e65f94382c67_jf_alpha.ogg",
-        "jm_kumo": "/audio/d2c1f2bc3c566a4d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 9001,
@@ -8541,13 +8337,7 @@
       "reading": "はし",
       "script": "箸",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/0b1e0210d8b6449d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0b1e0210d8b6449d_jf_alpha.ogg",
-        "jm_kumo": "/audio/a0987d41509176ae_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 9501,
@@ -8556,13 +8346,7 @@
       "reading": "のりかえ",
       "script": "乗り換え",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/aae3ec6afcf281e2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/aae3ec6afcf281e2_jf_alpha.ogg",
-        "jm_kumo": "/audio/4e823fb655b30fb1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 9501,
@@ -8571,13 +8355,7 @@
       "reading": "きゅうこう",
       "script": "急行",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/6eee5ce350033b63_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6eee5ce350033b63_jf_alpha.ogg",
-        "jm_kumo": "/audio/25b01e4865b02016_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 10001,
@@ -8592,13 +8370,7 @@
       "reading": "のる",
       "script": "乗る",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/9224912f09be5098_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9224912f09be5098_jf_alpha.ogg",
-        "jm_kumo": "/audio/546fed4d826ea6f4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 10001,
@@ -8607,13 +8379,7 @@
       "reading": "みなみぐち",
       "script": "南口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/35b3f23098a8216e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/35b3f23098a8216e_jf_alpha.ogg",
-        "jm_kumo": "/audio/5b8ce144c1a54b68_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 10001,
@@ -8628,13 +8394,7 @@
       "reading": "あずける",
       "script": "預ける",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/46dc1752cbb03d30_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/46dc1752cbb03d30_jf_alpha.ogg",
-        "jm_kumo": "/audio/c51cf5bfd5a36542_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 11001,
@@ -8643,13 +8403,7 @@
       "reading": "いっぱく",
       "script": "一泊",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/30e3bafa2ef5ac6e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/30e3bafa2ef5ac6e_jf_alpha.ogg",
-        "jm_kumo": "/audio/c70fa3249464c27b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 11001,
@@ -8658,13 +8412,7 @@
       "reading": "きたぐち",
       "script": "北口",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/87b805c75cfc7246_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/87b805c75cfc7246_jf_alpha.ogg",
-        "jm_kumo": "/audio/5505556ca4c23987_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 11001,
@@ -8673,13 +8421,7 @@
       "reading": "まくら",
       "script": "枕",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/cd334285570c5ccd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/cd334285570c5ccd_jf_alpha.ogg",
-        "jm_kumo": "/audio/cac918c431801d58_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 11001,
@@ -8688,13 +8430,7 @@
       "reading": "ふろ",
       "script": "風呂",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/1c86b661b1905d16_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1c86b661b1905d16_jf_alpha.ogg",
-        "jm_kumo": "/audio/d8d64b9b38e78993_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 11501,
@@ -8703,13 +8439,7 @@
       "reading": "ちいさい",
       "script": "小さい",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/f4c078650bc05513_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f4c078650bc05513_jf_alpha.ogg",
-        "jm_kumo": "/audio/1ea2970269be1da5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 11501,
@@ -8718,13 +8448,7 @@
       "reading": "はみがき",
       "script": "歯磨き",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/ba5201b7d301076b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ba5201b7d301076b_jf_alpha.ogg",
-        "jm_kumo": "/audio/4c96e264ff5d7090_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 11501,
@@ -8733,13 +8457,7 @@
       "reading": "からい",
       "script": "辛い",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/1ca08caa500e03e3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1ca08caa500e03e3_jf_alpha.ogg",
-        "jm_kumo": "/audio/ec7853c3ab208183_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 11501,
@@ -8748,13 +8466,7 @@
       "reading": "すすむ",
       "script": "進む",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/abfc14336c64c9e8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/abfc14336c64c9e8_jf_alpha.ogg",
-        "jm_kumo": "/audio/421297a4f86e87c5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 12001,
@@ -8763,13 +8475,7 @@
       "reading": "にほん",
       "script": "日本",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/437df6cf94adafa0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/437df6cf94adafa0_jf_alpha.ogg",
-        "jm_kumo": "/audio/c889a4d7cdaffc3d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 12001,
@@ -8778,13 +8484,7 @@
       "reading": "まよう",
       "script": "迷う",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/503237dc140a055e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/503237dc140a055e_jf_alpha.ogg",
-        "jm_kumo": "/audio/01366204a8660a3e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 12001,
@@ -8793,13 +8493,7 @@
       "reading": "たべる",
       "script": "食べる",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/d2089f48335912b1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d2089f48335912b1_jf_alpha.ogg",
-        "jm_kumo": "/audio/aa4ffb4e0b2a8a06_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 13501,
@@ -8808,13 +8502,7 @@
       "reading": "あちら",
       "script": "あちら",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/4064a7c7d32865d4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4064a7c7d32865d4_jf_alpha.ogg",
-        "jm_kumo": "/audio/117b852a68b3a96b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 13501,
@@ -8823,13 +8511,7 @@
       "reading": "つめたい",
       "script": "冷たい",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/f90eb0558afeac28_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f90eb0558afeac28_jf_alpha.ogg",
-        "jm_kumo": "/audio/b691db98d3a94e52_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 13501,
@@ -8838,13 +8520,7 @@
       "reading": "じこくひょう",
       "script": "時刻表",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/e91be8e80aced1a0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e91be8e80aced1a0_jf_alpha.ogg",
-        "jm_kumo": "/audio/799ccc76ac74ba25_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 13501,
@@ -8853,13 +8529,7 @@
       "reading": "まがる",
       "script": "曲がる",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/7aa95b9890119607_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7aa95b9890119607_jf_alpha.ogg",
-        "jm_kumo": "/audio/6a40f15079d86e8b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 14001,
@@ -8868,13 +8538,7 @@
       "reading": "いつ",
       "script": "いつ",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/01bd565aaf628f48_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/01bd565aaf628f48_jf_alpha.ogg",
-        "jm_kumo": "/audio/7ae3126ad5471a1d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 14001,
@@ -8883,13 +8547,7 @@
       "reading": "こぜに",
       "script": "小銭",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/94f90e4024eab53b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/94f90e4024eab53b_jf_alpha.ogg",
-        "jm_kumo": "/audio/f945e2175e25cc07_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 14001,
@@ -8898,13 +8556,7 @@
       "reading": "とまる",
       "script": "泊まる",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/871d5b8fb92c9713_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/871d5b8fb92c9713_jf_alpha.ogg",
-        "jm_kumo": "/audio/91a980cefbe21ec8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 14001,
@@ -8913,13 +8565,7 @@
       "reading": "しゅうでん",
       "script": "終電",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/ce18a27d1cb5a756_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ce18a27d1cb5a756_jf_alpha.ogg",
-        "jm_kumo": "/audio/f4651c5f58c16e3e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 14001,
@@ -8928,13 +8574,7 @@
       "reading": "へんぴん",
       "script": "返品",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/f220ecf4b1f432ad_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f220ecf4b1f432ad_jf_alpha.ogg",
-        "jm_kumo": "/audio/1694021a32e78e66_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 15501,
@@ -8943,13 +8583,7 @@
       "reading": "のど",
       "script": "のど",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/32e877ad8905b7d4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/32e877ad8905b7d4_jf_alpha.ogg",
-        "jm_kumo": "/audio/6d91497124c86f95_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 15501,
@@ -8958,13 +8592,7 @@
       "reading": "せっけん",
       "script": "石鹸",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/bab04e9f61f703cb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/bab04e9f61f703cb_jf_alpha.ogg",
-        "jm_kumo": "/audio/15b88c882432a688_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 16001,
@@ -8973,13 +8601,7 @@
       "reading": "いち",
       "script": "一",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/23542510062141de_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/23542510062141de_jf_alpha.ogg",
-        "jm_kumo": "/audio/d75ecc99df80231f_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 16001,
@@ -8996,13 +8618,7 @@
       "reading": "のりば",
       "script": "乗り場",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/1151e9872ff32573_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1151e9872ff32573_jf_alpha.ogg",
-        "jm_kumo": "/audio/3321582aa5741f0d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 16001,
@@ -9011,13 +8627,7 @@
       "reading": "びょう",
       "script": "秒",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/31a331455c8e9514_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/31a331455c8e9514_jf_alpha.ogg",
-        "jm_kumo": "/audio/d56d43e59b7df7cc_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 16501,
@@ -9026,13 +8636,7 @@
       "reading": "とおい",
       "script": "遠い",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/daa4cd03851b51f5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/daa4cd03851b51f5_jf_alpha.ogg",
-        "jm_kumo": "/audio/e5342a0b9b86eeab_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 17001,
@@ -9044,13 +8648,7 @@
       "reading": "すし",
       "script": "寿司",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/1fe41922a70db8e3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1fe41922a70db8e3_jf_alpha.ogg",
-        "jm_kumo": "/audio/9b5de37ba92a3310_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 17001,
@@ -9059,13 +8657,7 @@
       "reading": "のむ",
       "script": "飲む",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/0c293c854fbad0d3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0c293c854fbad0d3_jf_alpha.ogg",
-        "jm_kumo": "/audio/326a550e6d1a8674_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 18001,
@@ -9074,13 +8666,7 @@
       "reading": "いくら",
       "script": "いくら",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/ae10bc5da23dcdfb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ae10bc5da23dcdfb_jf_alpha.ogg",
-        "jm_kumo": "/audio/fc79fa828a1ed084_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 18001,
@@ -9089,13 +8675,7 @@
       "reading": "たいおんけい",
       "script": "体温計",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/6270af8a9cb96a37_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6270af8a9cb96a37_jf_alpha.ogg",
-        "jm_kumo": "/audio/e75ad4b53d26f50b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 18001,
@@ -9104,13 +8684,7 @@
       "reading": "ひじょうぐち",
       "script": "非常口",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/726b7361b31ccd36_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/726b7361b31ccd36_jf_alpha.ogg",
-        "jm_kumo": "/audio/6180a09a88d47517_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 19001,
@@ -9119,13 +8693,7 @@
       "reading": "しょほうせん",
       "script": "処方箋",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/fb911ca7e3465fb0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fb911ca7e3465fb0_jf_alpha.ogg",
-        "jm_kumo": "/audio/1f69fa8da6e94bd2_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 19501,
@@ -9134,13 +8702,7 @@
       "reading": "せき",
       "script": "咳",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/daa8b093cde7a183_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/daa8b093cde7a183_jf_alpha.ogg",
-        "jm_kumo": "/audio/a02ab6e547e768f0_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 19501,
@@ -9149,13 +8711,7 @@
       "reading": "おとしもの",
       "script": "落し物",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/580d1a43edb133f5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/580d1a43edb133f5_jf_alpha.ogg",
-        "jm_kumo": "/audio/80a043efeeb1caf3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 21501,
@@ -9164,13 +8720,7 @@
       "reading": "もどる",
       "script": "戻る",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/c3102e47d73901bf_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c3102e47d73901bf_jf_alpha.ogg",
-        "jm_kumo": "/audio/ee6122f151b4f96c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 23001,
@@ -9179,13 +8729,7 @@
       "reading": "ごはん",
       "script": "ご飯",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/2c439bf6da7a20c9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2c439bf6da7a20c9_jf_alpha.ogg",
-        "jm_kumo": "/audio/e65cb9b7a712abaf_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 23001,
@@ -9194,13 +8738,7 @@
       "reading": "どこ",
       "script": "どこ",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/772b090d1882c1e3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/772b090d1882c1e3_jf_alpha.ogg",
-        "jm_kumo": "/audio/de2eef89491855ef_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 23001,
@@ -9209,13 +8747,7 @@
       "reading": "やすい",
       "script": "安い",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/8dd532ddc830a589_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8dd532ddc830a589_jf_alpha.ogg",
-        "jm_kumo": "/audio/a03dedbf18bcdef5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 50024,
@@ -9224,13 +8756,7 @@
       "reading": "あそこ",
       "script": "あそこ",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/19288ccedc5dc0eb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/19288ccedc5dc0eb_jf_alpha.ogg",
-        "jm_kumo": "/audio/d8025d2a49e9571e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 50135,
@@ -9239,13 +8765,7 @@
       "reading": "おねがいします",
       "script": "お願いします",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/ef458d5c4d85b4a4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ef458d5c4d85b4a4_jf_alpha.ogg",
-        "jm_kumo": "/audio/166309f30df32749_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 50141,
@@ -9254,13 +8774,7 @@
       "reading": "おやすみなさい",
       "script": "おやすみなさい",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/2032a9f4b540e39c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2032a9f4b540e39c_jf_alpha.ogg",
-        "jm_kumo": "/audio/347b476c88d72b47_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 50178,
@@ -9269,13 +8783,7 @@
       "reading": "おすすめ",
       "script": "おすすめ",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/8e32fef03cfbb642_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8e32fef03cfbb642_jf_alpha.ogg",
-        "jm_kumo": "/audio/798f59757507be5c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 50197,
@@ -9284,13 +8792,7 @@
       "reading": "おはようございます",
       "script": "おはようございます",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/4cdc997e2fb7136b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4cdc997e2fb7136b_jf_alpha.ogg",
-        "jm_kumo": "/audio/423e0401c49eb43b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 50211,
@@ -9299,13 +8801,7 @@
       "reading": "おみやげ",
       "script": "お土産",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/79354b0f5a70b7a7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/79354b0f5a70b7a7_jf_alpha.ogg",
-        "jm_kumo": "/audio/e29f3a46a6548b51_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 50220,
@@ -9314,13 +8810,7 @@
       "reading": "おなか",
       "script": "お腹",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/380f47b4d2af814d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/380f47b4d2af814d_jf_alpha.ogg",
-        "jm_kumo": "/audio/9e7e77b164645d8a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 50382,
@@ -9329,13 +8819,7 @@
       "reading": "こちら",
       "script": "こちら",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/1e8a4ca1a294e83b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1e8a4ca1a294e83b_jf_alpha.ogg",
-        "jm_kumo": "/audio/fbcc869df52fdcfe_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 50572,
@@ -9344,13 +8828,7 @@
       "reading": "そこ",
       "script": "そこ",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/98ddc07bb3678ec4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/98ddc07bb3678ec4_jf_alpha.ogg",
-        "jm_kumo": "/audio/23990f7c834a1357_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 50582,
@@ -9359,13 +8837,7 @@
       "reading": "そちら",
       "script": "そちら",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/d53503eb6615f6b4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d53503eb6615f6b4_jf_alpha.ogg",
-        "jm_kumo": "/audio/e61250acfad3410c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 50779,
@@ -9374,13 +8846,7 @@
       "reading": "どういたしまして",
       "script": "どういたしまして",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/796065636c109e56_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/796065636c109e56_jf_alpha.ogg",
-        "jm_kumo": "/audio/8fb55a997743c307_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 50871,
@@ -9389,13 +8855,7 @@
       "reading": "はい",
       "script": "はい",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/84468fae52ecdc89_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/84468fae52ecdc89_jf_alpha.ogg",
-        "jm_kumo": "/audio/bb7fab572bf59be8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 51097,
@@ -9404,13 +8864,7 @@
       "reading": "もしもし",
       "script": "もしもし",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/69ee974b2bd05059_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/69ee974b2bd05059_jf_alpha.ogg",
-        "jm_kumo": "/audio/dbb92d814f4c4de5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 51729,
@@ -9419,13 +8873,7 @@
       "reading": "アレルギー",
       "script": "アレルギー",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/a071e7022a402884_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a071e7022a402884_jf_alpha.ogg",
-        "jm_kumo": "/audio/9df5ca2ee68edd7a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 52350,
@@ -9434,13 +8882,7 @@
       "reading": "エアコン",
       "script": "エアコン",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/c5650ecbc6cce3dd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/c5650ecbc6cce3dd_jf_alpha.ogg",
-        "jm_kumo": "/audio/6a8491fdd15c23ac_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 52658,
@@ -9449,13 +8891,7 @@
       "reading": "エレベーター",
       "script": "エレベーター",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/6267821886143845_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6267821886143845_jf_alpha.ogg",
-        "jm_kumo": "/audio/d525ccf6f0be52e5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 53178,
@@ -9464,13 +8900,7 @@
       "reading": "カード",
       "script": "カード",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/31050c13e5daf6b2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/31050c13e5daf6b2_jf_alpha.ogg",
-        "jm_kumo": "/audio/5a75c56ebaa09e30_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 53325,
@@ -9479,13 +8909,7 @@
       "reading": "カフェ",
       "script": "カフェ",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/46e08a90d5e1c58b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/46e08a90d5e1c58b_jf_alpha.ogg",
-        "jm_kumo": "/audio/c6a494a28a37816c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 53976,
@@ -9494,13 +8918,7 @@
       "reading": "クレジットカード",
       "script": "クレジットカード",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/fe691b55187492de_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/fe691b55187492de_jf_alpha.ogg",
-        "jm_kumo": "/audio/5e1c4e8518c0b198_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 54323,
@@ -9509,13 +8927,7 @@
       "reading": "コーヒー",
       "script": "コーヒー",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/0a252c2f615e9a6c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0a252c2f615e9a6c_jf_alpha.ogg",
-        "jm_kumo": "/audio/ada31d97a4d6dbed_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 54614,
@@ -9524,13 +8936,7 @@
       "reading": "コンセント",
       "script": "コンセント",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/7ff9567f54186f79_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7ff9567f54186f79_jf_alpha.ogg",
-        "jm_kumo": "/audio/35e820ad9cd46df8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 54694,
@@ -9539,13 +8945,7 @@
       "reading": "コンビニ",
       "script": "コンビニ",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/54e1cde04d85c8d7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/54e1cde04d85c8d7_jf_alpha.ogg",
-        "jm_kumo": "/audio/00fd7d8b19add87e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 54916,
@@ -9554,13 +8954,7 @@
       "reading": "サイズ",
       "script": "サイズ",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/1616f05b4bdc6170_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1616f05b4bdc6170_jf_alpha.ogg",
-        "jm_kumo": "/audio/8ac47381b725c5d0_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 55465,
@@ -9569,13 +8963,7 @@
       "reading": "シャワー",
       "script": "シャワー",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/3285752e39418715_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3285752e39418715_jf_alpha.ogg",
-        "jm_kumo": "/audio/e7ae7a0abb1515e8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 55474,
@@ -9584,13 +8972,7 @@
       "reading": "シャンプー",
       "script": "シャンプー",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/528988ca2f25dc1b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/528988ca2f25dc1b_jf_alpha.ogg",
-        "jm_kumo": "/audio/c7b2726e5153d477_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 55829,
@@ -9599,13 +8981,7 @@
       "reading": "ジュース",
       "script": "ジュース",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/d7cdebd631a53b14_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d7cdebd631a53b14_jf_alpha.ogg",
-        "jm_kumo": "/audio/2f5c0f31299a9ed3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 55895,
@@ -9614,13 +8990,7 @@
       "reading": "スーツケース",
       "script": "スーツケース",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/36cf74527fe87a5d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/36cf74527fe87a5d_jf_alpha.ogg",
-        "jm_kumo": "/audio/3877237330016d5c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 55896,
@@ -9629,13 +8999,7 @@
       "reading": "スーパー",
       "script": "スーパー",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/7a9c79d5a6044225_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7a9c79d5a6044225_jf_alpha.ogg",
-        "jm_kumo": "/audio/878327ab39649ee7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 56432,
@@ -9644,13 +9008,7 @@
       "reading": "スプーン",
       "script": "スプーン",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/ad53c72eae481992_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ad53c72eae481992_jf_alpha.ogg",
-        "jm_kumo": "/audio/ddab284fcc3106fa_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 56595,
@@ -9659,13 +9017,7 @@
       "reading": "セール",
       "script": "セール",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/dc06ebb4cded11f4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/dc06ebb4cded11f4_jf_alpha.ogg",
-        "jm_kumo": "/audio/dd697ed35ba2bb08_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 56748,
@@ -9674,13 +9026,7 @@
       "reading": "タオル",
       "script": "タオル",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/1ba7912a343d0fd1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1ba7912a343d0fd1_jf_alpha.ogg",
-        "jm_kumo": "/audio/ff678eb964a35e3a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 56750,
@@ -9689,13 +9035,7 @@
       "reading": "タクシー",
       "script": "タクシー",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/2ad68e7af8595b6d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2ad68e7af8595b6d_jf_alpha.ogg",
-        "jm_kumo": "/audio/bc07269688f945bc_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 56866,
@@ -9704,13 +9044,7 @@
       "reading": "チェックアウト",
       "script": "チェックアウト",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/a03bbd12f02ac2a6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a03bbd12f02ac2a6_jf_alpha.ogg",
-        "jm_kumo": "/audio/83e938ac05beb072_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 56867,
@@ -9719,13 +9053,7 @@
       "reading": "チェックイン",
       "script": "チェックイン",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/ad4a8be0d14db1a4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ad4a8be0d14db1a4_jf_alpha.ogg",
-        "jm_kumo": "/audio/01bbd8cc129a0882_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 57113,
@@ -9734,13 +9062,7 @@
       "reading": "テレビ",
       "script": "テレビ",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/78aea5c9e5faa9eb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/78aea5c9e5faa9eb_jf_alpha.ogg",
-        "jm_kumo": "/audio/a5be1ba978f3ec21_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 57380,
@@ -9749,13 +9071,7 @@
       "reading": "デパート",
       "script": "デパート",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/d2874850902c5eea_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d2874850902c5eea_jf_alpha.ogg",
-        "jm_kumo": "/audio/c54b39c35642675c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 57490,
@@ -9764,13 +9080,7 @@
       "reading": "トイレ",
       "script": "トイレ",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/89cac177bba96adb_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/89cac177bba96adb_jf_alpha.ogg",
-        "jm_kumo": "/audio/bf34aa54d3a5e55d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 58695,
@@ -9779,13 +9089,7 @@
       "reading": "バス",
       "script": "バス",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/43069e97ee23bf01_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/43069e97ee23bf01_jf_alpha.ogg",
-        "jm_kumo": "/audio/c1f27c18da134b89_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 58981,
@@ -9794,13 +9098,7 @@
       "reading": "パスポート",
       "script": "パスポート",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/bbca8d4a9f19fc9d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/bbca8d4a9f19fc9d_jf_alpha.ogg",
-        "jm_kumo": "/audio/9c51dddaebdd309e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 58982,
@@ -9809,13 +9107,7 @@
       "reading": "パスワード",
       "script": "パスワード",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/9b3114121c2c383f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9b3114121c2c383f_jf_alpha.ogg",
-        "jm_kumo": "/audio/c6fe9513e00ac737_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 59129,
@@ -9824,13 +9116,7 @@
       "reading": "パン",
       "script": "パン",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/2f59cf3e8b099a48_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2f59cf3e8b099a48_jf_alpha.ogg",
-        "jm_kumo": "/audio/6b21c9cd1ac7f0a9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 59762,
@@ -9839,13 +9125,7 @@
       "reading": "フォーク",
       "script": "フォーク",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/d896f2f6c35ddab6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/d896f2f6c35ddab6_jf_alpha.ogg",
-        "jm_kumo": "/audio/9c5dbbbdada6c1b3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 60026,
@@ -9854,13 +9134,7 @@
       "reading": "フロント",
       "script": "フロント",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/ca8c64cd482d0237_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ca8c64cd482d0237_jf_alpha.ogg",
-        "jm_kumo": "/audio/0132abc6bfa60f3c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 60619,
@@ -9869,13 +9143,7 @@
       "reading": "ベッド",
       "script": "ベッド",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/714b17c6eb7102bf_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/714b17c6eb7102bf_jf_alpha.ogg",
-        "jm_kumo": "/audio/bd1da496b2ddded6_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 60805,
@@ -9884,13 +9152,7 @@
       "reading": "ホーム",
       "script": "ホーム",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/1de4d46326ecf44b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1de4d46326ecf44b_jf_alpha.ogg",
-        "jm_kumo": "/audio/bc1084dad8f850b4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 60892,
@@ -9899,13 +9161,7 @@
       "reading": "ホテル",
       "script": "ホテル",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/aa3e40700a4b1f4d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/aa3e40700a4b1f4d_jf_alpha.ogg",
-        "jm_kumo": "/audio/f14f0b71b65bdfc8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 61364,
@@ -9914,13 +9170,7 @@
       "reading": "マスク",
       "script": "マスク",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/82255268b2de4235_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/82255268b2de4235_jf_alpha.ogg",
-        "jm_kumo": "/audio/66136d0cbbc011be_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 61873,
@@ -9929,13 +9179,7 @@
       "reading": "メニュー",
       "script": "メニュー",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/6cb182a3dc43a0ee_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6cb182a3dc43a0ee_jf_alpha.ogg",
-        "jm_kumo": "/audio/5e0f2b3c4ccd590a_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 62197,
@@ -9944,13 +9188,7 @@
       "reading": "ラーメン",
       "script": "ラーメン",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/56ae5284154206cc_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/56ae5284154206cc_jf_alpha.ogg",
-        "jm_kumo": "/audio/a54d5c574c8bf3a7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 62842,
@@ -9959,13 +9197,7 @@
       "reading": "レシート",
       "script": "レシート",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/869e47f74047b9f6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/869e47f74047b9f6_jf_alpha.ogg",
-        "jm_kumo": "/audio/38c41b7bc42a4abc_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 62848,
@@ -9974,13 +9206,7 @@
       "reading": "レジ",
       "script": "レジ",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/f8775589cefda514_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/f8775589cefda514_jf_alpha.ogg",
-        "jm_kumo": "/audio/a8e5a1c898912fc3_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 62864,
@@ -9989,13 +9215,7 @@
       "reading": "レストラン",
       "script": "レストラン",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/e43e18428fbf0db5_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/e43e18428fbf0db5_jf_alpha.ogg",
-        "jm_kumo": "/audio/d28d9517833ed581_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 63082,
@@ -10004,13 +9224,7 @@
       "reading": "ロビー",
       "script": "ロビー",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/b8690943c39fa408_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b8690943c39fa408_jf_alpha.ogg",
-        "jm_kumo": "/audio/c8d789c518ec45ee_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 64578,
@@ -10019,13 +9233,7 @@
       "reading": "ちょっと",
       "script": "ちょっと",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/83e45c1186e7ed6b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/83e45c1186e7ed6b_jf_alpha.ogg",
-        "jm_kumo": "/audio/596820e310fc1ad5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 65490,
@@ -10034,13 +9242,7 @@
       "reading": "えいぎょうじかん",
       "script": "営業時間",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/5d2d13b20c410687_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5d2d13b20c410687_jf_alpha.ogg",
-        "jm_kumo": "/audio/251d5ce770bd1020_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 65492,
@@ -10049,13 +9251,7 @@
       "reading": "えいぎょうちゅう",
       "script": "営業中",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/3988a5f7b06cbacd_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3988a5f7b06cbacd_jf_alpha.ogg",
-        "jm_kumo": "/audio/b2b7a5796a174e13_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 66491,
@@ -10064,13 +9260,7 @@
       "reading": "した",
       "script": "下",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/88fbb8b3c9c49d03_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/88fbb8b3c9c49d03_jf_alpha.ogg",
-        "jm_kumo": "/audio/eaf4b29522b8a801_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 68042,
@@ -10079,13 +9269,7 @@
       "reading": "けが",
       "script": "怪我",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/1b0afa61c19a59b6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/1b0afa61c19a59b6_jf_alpha.ogg",
-        "jm_kumo": "/audio/d4bbb7f122b8604c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 68490,
@@ -10094,13 +9278,7 @@
       "reading": "かくえきていしゃ",
       "script": "各駅停車",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/6662325c13d8d909_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6662325c13d8d909_jf_alpha.ogg",
-        "jm_kumo": "/audio/6f2ed5c97b0a229b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 70282,
@@ -10109,13 +9287,7 @@
       "reading": "あなた",
       "script": "あなた",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/b8e751e98c96aa0a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b8e751e98c96aa0a_jf_alpha.ogg",
-        "jm_kumo": "/audio/dce3063186121160_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 70408,
@@ -10124,13 +9296,7 @@
       "reading": "よろしく",
       "script": "よろしく",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/332a70270510c7f3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/332a70270510c7f3_jf_alpha.ogg",
-        "jm_kumo": "/audio/371d4d3b28d31eaf_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 72067,
@@ -10139,13 +9305,7 @@
       "reading": "ちかく",
       "script": "近く",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/845cda53390a16dc_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/845cda53390a16dc_jf_alpha.ogg",
-        "jm_kumo": "/audio/b2747542f3d55e19_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 73345,
@@ -10154,13 +9314,7 @@
       "reading": "つき",
       "script": "月",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/182e7c17d100a99c_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/182e7c17d100a99c_jf_alpha.ogg",
-        "jm_kumo": "/audio/9d5c430f84e818d8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 74789,
@@ -10169,13 +9323,7 @@
       "reading": "ごちそうさま",
       "script": "ごちそうさま",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/5339b367f5b4f323_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5339b367f5b4f323_jf_alpha.ogg",
-        "jm_kumo": "/audio/dba4f45a4ae2f641_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 74792,
@@ -10184,13 +9332,7 @@
       "reading": "おつり",
       "script": "お釣り",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/54cb4003b5f58bd6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/54cb4003b5f58bd6_jf_alpha.ogg",
-        "jm_kumo": "/audio/8888e785d1e35dc1_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 74804,
@@ -10199,13 +9341,7 @@
       "reading": "ごめんなさい",
       "script": "ごめんなさい",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/679a919b419b980f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/679a919b419b980f_jf_alpha.ogg",
-        "jm_kumo": "/audio/288e6491c928fc99_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 76534,
@@ -10214,13 +9350,7 @@
       "reading": "ここ",
       "script": "ここ",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/4f16db4e410841df_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/4f16db4e410841df_jf_alpha.ogg",
-        "jm_kumo": "/audio/75a025af5f82299d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 76589,
@@ -10229,13 +9359,7 @@
       "reading": "こんにちは",
       "script": "こんにちは",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/8093558d326b714a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8093558d326b714a_jf_alpha.ogg",
-        "jm_kumo": "/audio/c9c37041064de230_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 76597,
@@ -10244,13 +9368,7 @@
       "reading": "こんばんは",
       "script": "こんばんは",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/5d4244a990cd784d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/5d4244a990cd784d_jf_alpha.ogg",
-        "jm_kumo": "/audio/8959426963363db5_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 76745,
@@ -10259,13 +9377,7 @@
       "reading": "さようなら",
       "script": "さようなら",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/ececad8a4389b3da_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/ececad8a4389b3da_jf_alpha.ogg",
-        "jm_kumo": "/audio/73b837cf8565b5aa_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 77136,
@@ -10274,13 +9386,7 @@
       "reading": "すみません",
       "script": "すみません",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/bdaeeeb60038cac3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/bdaeeeb60038cac3_jf_alpha.ogg",
-        "jm_kumo": "/audio/bfd99e591975bcd9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 77515,
@@ -10289,13 +9395,7 @@
       "reading": "さつ",
       "script": "札",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/6202c7357d3da71f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6202c7357d3da71f_jf_alpha.ogg",
-        "jm_kumo": "/audio/f0b373b685668588_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 78570,
@@ -10304,13 +9404,7 @@
       "reading": "していせき",
       "script": "指定席",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/b979307e1a161026_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b979307e1a161026_jf_alpha.ogg",
-        "jm_kumo": "/audio/92b587d92546db49_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 78818,
@@ -10319,13 +9413,7 @@
       "reading": "しちゃく",
       "script": "試着",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/51224716a892c001_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/51224716a892c001_jf_alpha.ogg",
-        "jm_kumo": "/audio/bfb9942065006208_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 79427,
@@ -10334,13 +9422,7 @@
       "reading": "じゆうせき",
       "script": "自由席",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/65bc4b129bc471b6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/65bc4b129bc471b6_jf_alpha.ogg",
-        "jm_kumo": "/audio/606df3da36cc618c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 80418,
@@ -10349,13 +9431,7 @@
       "reading": "おさけ",
       "script": "お酒",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/aa066b8aca9f15a2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/aa066b8aca9f15a2_jf_alpha.ogg",
-        "jm_kumo": "/audio/063d74bc3475488e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 81898,
@@ -10364,13 +9440,7 @@
       "reading": "たすけて",
       "script": "助けて",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/dfb9e8b84aa5387d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/dfb9e8b84aa5387d_jf_alpha.ogg",
-        "jm_kumo": "/audio/c23f6ef56a57877d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 82633,
@@ -10379,13 +9449,7 @@
       "reading": "うえ",
       "script": "上",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/13cbacf503d39fd1_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/13cbacf503d39fd1_jf_alpha.ogg",
-        "jm_kumo": "/audio/fcf655b8540d2f68_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 86509,
@@ -10394,13 +9458,7 @@
       "reading": "まえ",
       "script": "前",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/6104328bb3e075e0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6104328bb3e075e0_jf_alpha.ogg",
-        "jm_kumo": "/audio/74a49eed791e3999_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 88267,
@@ -10409,13 +9467,7 @@
       "reading": "いただきます",
       "script": "いただきます",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/b41e128cdf2c3ac4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b41e128cdf2c3ac4_jf_alpha.ogg",
-        "jm_kumo": "/audio/803d62e57d64d33d_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 89465,
@@ -10424,13 +9476,7 @@
       "reading": "なか",
       "script": "中",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/480acd896c924952_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/480acd896c924952_jf_alpha.ogg",
-        "jm_kumo": "/audio/d4f8d8f9432736ca_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 90386,
@@ -10439,13 +9485,7 @@
       "reading": "とおり",
       "script": "通り",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/27d964aec187eb09_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/27d964aec187eb09_jf_alpha.ogg",
-        "jm_kumo": "/audio/16ec52c9af7f0d50_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 94314,
@@ -10454,13 +9494,7 @@
       "reading": "うりきれ",
       "script": "売り切れ",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/de74ead851e4e29d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/de74ead851e4e29d_jf_alpha.ogg",
-        "jm_kumo": "/audio/5fa63b6d23c2f43c_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 95528,
@@ -10469,13 +9503,7 @@
       "reading": "おいしい",
       "script": "おいしい",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/6b150f61968ceac4_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6b150f61968ceac4_jf_alpha.ogg",
-        "jm_kumo": "/audio/1b1f95df96526e95_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 97098,
@@ -10484,13 +9512,7 @@
       "reading": "ふん",
       "script": "分",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/0529b045157bff4a_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0529b045157bff4a_jf_alpha.ogg",
-        "jm_kumo": "/audio/df9600b5cef8ca58_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 98206,
@@ -10499,13 +9521,7 @@
       "reading": "あるく",
       "script": "歩く",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/7765434a9829f210_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7765434a9829f210_jf_alpha.ogg",
-        "jm_kumo": "/audio/29b4aa8c2a2fc7ef_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 100768,
@@ -10514,13 +9530,7 @@
       "reading": "ありがとうございます",
       "script": "ありがとうございます",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/3b776c99d35f894b_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3b776c99d35f894b_jf_alpha.ogg",
-        "jm_kumo": "/audio/8ae6270420b82faf_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 103451,
@@ -10529,13 +9539,7 @@
       "reading": "めまい",
       "script": "めまい",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/acdd13625f105651_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/acdd13625f105651_jf_alpha.ogg",
-        "jm_kumo": "/audio/13413088c0df8a22_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 103510,
@@ -10544,13 +9548,7 @@
       "reading": "ばんそうこう",
       "script": "絆創膏",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/b55dac1799f3dea0_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/b55dac1799f3dea0_jf_alpha.ogg",
-        "jm_kumo": "/audio/5cb18930a852203b_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 103868,
@@ -10559,13 +9557,7 @@
       "reading": "うどん",
       "script": "うどん",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/8b2a4ac2e4b8a0e6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/8b2a4ac2e4b8a0e6_jf_alpha.ogg",
-        "jm_kumo": "/audio/9ff2557eb527f7cb_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 104449,
@@ -10574,13 +9566,7 @@
       "reading": "まっすぐ",
       "script": "まっすぐ",
       "source": "jmdict-e",
-      "unit": "directions",
-      "audioUrl": "/audio/604734f3058f2a4d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/604734f3058f2a4d_jf_alpha.ogg",
-        "jm_kumo": "/audio/494c25979ed679f8_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "directions"
     },
     {
       "freqRank": 104603,
@@ -10589,13 +9575,7 @@
       "reading": "みせ",
       "script": "店",
       "source": "jmdict-e",
-      "unit": "shopping-and-money",
-      "audioUrl": "/audio/cffaef85f03993ff_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/cffaef85f03993ff_jf_alpha.ogg",
-        "jm_kumo": "/audio/f88c3881c49dbd77_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "shopping-and-money"
     },
     {
       "freqRank": 104624,
@@ -10604,13 +9584,7 @@
       "reading": "あたま",
       "script": "頭",
       "source": "jmdict-e",
-      "unit": "health-and-emergencies",
-      "audioUrl": "/audio/a9b14f5b0e25f5ac_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a9b14f5b0e25f5ac_jf_alpha.ogg",
-        "jm_kumo": "/audio/9ecf7f31a0257642_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "health-and-emergencies"
     },
     {
       "freqRank": 104831,
@@ -10619,13 +9593,7 @@
       "reading": "まん",
       "script": "万",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/9a543d9e9284f1d8_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9a543d9e9284f1d8_jf_alpha.ogg",
-        "jm_kumo": "/audio/2e5923d5addaa5f7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 105004,
@@ -10634,13 +9602,7 @@
       "reading": "あさごはん",
       "script": "朝ごはん",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/45ff7b63d3612ea6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/45ff7b63d3612ea6_jf_alpha.ogg",
-        "jm_kumo": "/audio/edf5f6bc2fcef361_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 105049,
@@ -10649,13 +9611,7 @@
       "reading": "ありがとう",
       "script": "ありがとう",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/2d1b85da669b593f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/2d1b85da669b593f_jf_alpha.ogg",
-        "jm_kumo": "/audio/21d8e343d9ecbdde_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 106476,
@@ -10664,13 +9620,7 @@
       "reading": "ばんごはん",
       "script": "晩ごはん",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/9b18e6dcaeeab65e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/9b18e6dcaeeab65e_jf_alpha.ogg",
-        "jm_kumo": "/audio/c3ead0afa86be482_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 106574,
@@ -10679,13 +9629,7 @@
       "reading": "ひるごはん",
       "script": "昼ご飯",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/12a5a9c8b6ee8a8e_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/12a5a9c8b6ee8a8e_jf_alpha.ogg",
-        "jm_kumo": "/audio/d2d035f20e96d0b7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 107556,
@@ -10694,13 +9638,7 @@
       "reading": "おはよう",
       "script": "おはよう",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/920f187f46cdfb29_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/920f187f46cdfb29_jf_alpha.ogg",
-        "jm_kumo": "/audio/512686e27cec3aa4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 108700,
@@ -10709,13 +9647,7 @@
       "reading": "はじめまして",
       "script": "はじめまして",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/6345d4df5a9699e2_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/6345d4df5a9699e2_jf_alpha.ogg",
-        "jm_kumo": "/audio/b1e8a22ec5aa5bc9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 143728,
@@ -10724,13 +9656,7 @@
       "reading": "またね",
       "script": "またね",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/a1c20dc239c9e5ce_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/a1c20dc239c9e5ce_jf_alpha.ogg",
-        "jm_kumo": "/audio/34f7f9701cc11ed9_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 157960,
@@ -10739,13 +9665,7 @@
       "reading": "ろせんず",
       "script": "路線図",
       "source": "jmdict-e",
-      "unit": "transit",
-      "audioUrl": "/audio/21fba3dc60778c4f_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/21fba3dc60778c4f_jf_alpha.ogg",
-        "jm_kumo": "/audio/53b7bd3cda53bd4e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "transit"
     },
     {
       "freqRank": 167064,
@@ -10754,13 +9674,7 @@
       "reading": "おげんきですか",
       "script": "お元気ですか",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/743d40d875ed99c9_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/743d40d875ed99c9_jf_alpha.ogg",
-        "jm_kumo": "/audio/5e6e542e8f614719_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 167389,
@@ -10769,13 +9683,7 @@
       "reading": "しつれいします",
       "script": "失礼します",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/36044e5d4c1723b3_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/36044e5d4c1723b3_jf_alpha.ogg",
-        "jm_kumo": "/audio/5cda07af0d577bab_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     },
     {
       "freqRank": 188155,
@@ -10784,13 +9692,7 @@
       "reading": "おかいけい",
       "script": "お会計",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/035975f4bfe04ed7_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/035975f4bfe04ed7_jf_alpha.ogg",
-        "jm_kumo": "/audio/87f294920b96c063_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 214516,
@@ -10799,13 +9701,7 @@
       "reading": "ビール",
       "script": "ビール",
       "source": "jmdict-e",
-      "unit": "food-and-ordering",
-      "audioUrl": "/audio/0362c57fadf0baf6_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0362c57fadf0baf6_jf_alpha.ogg",
-        "jm_kumo": "/audio/1b87dc53cbbc7f54_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "food-and-ordering"
     },
     {
       "freqRank": 229995,
@@ -10814,13 +9710,7 @@
       "reading": "カードキー",
       "script": "カードキー",
       "source": "jmdict-e",
-      "unit": "lodging",
-      "audioUrl": "/audio/3ae1c4a203ceb6ed_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/3ae1c4a203ceb6ed_jf_alpha.ogg",
-        "jm_kumo": "/audio/a982aac090083dd7_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "lodging"
     },
     {
       "freqRank": 230568,
@@ -10829,13 +9719,7 @@
       "reading": "ゼロ",
       "script": "ゼロ",
       "source": "jmdict-e",
-      "unit": "numbers-prices-time",
-      "audioUrl": "/audio/7b3d43f9b21c8a95_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/7b3d43f9b21c8a95_jf_alpha.ogg",
-        "jm_kumo": "/audio/9a624c5780b5ace4_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "numbers-prices-time"
     },
     {
       "freqRank": 236865,
@@ -10844,13 +9728,7 @@
       "reading": "なん",
       "script": "何",
       "source": "jmdict-e",
-      "unit": "basics-and-greetings",
-      "audioUrl": "/audio/0057ae0953a1348d_jf_alpha.ogg",
-      "audioUrls": {
-        "jf_alpha": "/audio/0057ae0953a1348d_jf_alpha.ogg",
-        "jm_kumo": "/audio/d31c3a7a7ff3779e_jm_kumo.ogg"
-      },
-      "noAudioReason": null
+      "unit": "basics-and-greetings"
     }
   ],
   "format": "hanji-seed/1",
@@ -12761,26 +11639,6 @@
       "name": "KANJIDIC2 (EDRDG)",
       "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
       "version": "2026-12-24"
-    },
-    {
-      "id": "kokoro-82m",
-      "kind": "dataset",
-      "name": "Kokoro-82M TTS (jf_alpha, jm_kumo)",
-      "version": "v1.0",
-      "date": "2026-12-25",
-      "licence": "Apache-2.0 (voices include CC BY: kumonoito for jm_kumo)",
-      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
-      "attribution": "Pronunciation audio generated offline with Kokoro-82M (Apache-2.0) by hexgrad. Voice jm_kumo uses training audio from kumonoito (CC BY)."
-    },
-    {
-      "id": "voicevox-nemo",
-      "kind": "dataset",
-      "name": "VOICEVOX Nemo (女声3, 男声3)",
-      "version": "0.17.0",
-      "date": "2026-12-25",
-      "licence": "VOICEVOX Nemo Terms of Use (credit required)",
-      "url": "https://voicevox.hiroshiba.jp/nemo/term/",
-      "attribution": "Hiragana pronunciation audio generated offline with VOICEVOX Nemo (女声3, 男声3). Credit: VOICEVOX Nemo."
     }
   ],
   "units": [
