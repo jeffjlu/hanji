@@ -22,86 +22,6 @@ import { AppHeader } from '@/components/layout/AppHeader';
 
 const SESSION_PATH = '/app/session';
 
-const MOCK_PROGRESS_OVERVIEW = {
-  level: 4,
-  xp: 620,
-  streak: 7,
-  knownCount: 318,
-  tripReadiness: {
-    ratio: 318 / 840,
-    hasScenarios: true,
-    known: 318,
-    total: 840,
-    percent: 38,
-  },
-  units: [
-    {
-      id: '1',
-      slug: 'basics-and-greetings',
-      title: 'Basics and greetings',
-      known: 82,
-      total: 97,
-      percent: 85,
-      ratio: 82 / 97,
-    },
-    {
-      id: '2',
-      slug: 'directions',
-      title: 'Directions',
-      known: 54,
-      total: 105,
-      percent: 51,
-      ratio: 54 / 105,
-    },
-    {
-      id: '3',
-      slug: 'food-and-ordering',
-      title: 'Food and ordering',
-      known: 90,
-      total: 90,
-      percent: 100,
-      ratio: 1,
-    },
-    {
-      id: '4',
-      slug: 'health-and-emergencies',
-      title: 'Health and emergencies',
-      known: 12,
-      total: 114,
-      percent: 11,
-      ratio: 12 / 114,
-    },
-    {
-      id: '5',
-      slug: 'lodging',
-      title: 'Lodging',
-      known: 35,
-      total: 88,
-      percent: 40,
-      ratio: 35 / 88,
-    },
-    {
-      id: '6',
-      slug: 'numbers-prices-time',
-      title: 'Numbers, prices and time',
-      known: 45,
-      total: 115,
-      percent: 39,
-      ratio: 45 / 115,
-    },
-    {
-      id: '7',
-      slug: 'shopping-and-money',
-      title: 'Shopping and money',
-      known: 0,
-      total: 112,
-      percent: 0,
-      ratio: 0,
-    },
-    { id: '8', slug: 'transit', title: 'Transit', known: 0, total: 119, percent: 0, ratio: 0 },
-  ],
-};
-
 export default function AppPage() {
   useDocumentTitle('Today | Hanji');
   const home = useHomeData();
@@ -124,7 +44,7 @@ export default function AppPage() {
           {home.status === 'pending' || progress.status === 'pending' ? (
             <HomeProgressChipsSkeleton />
           ) : (
-            <HomeProgressChips overview={MOCK_PROGRESS_OVERVIEW} />
+            <HomeProgressChips overview={progress.overview} />
           )}
         </div>
 
@@ -145,7 +65,7 @@ export default function AppPage() {
             {progress.status === 'pending' ? (
               <HomeProgressSkeleton />
             ) : (
-              <HomeProgress overview={MOCK_PROGRESS_OVERVIEW} isOffline={isOffline} />
+              <HomeProgress overview={progress.overview} isOffline={isOffline} />
             )}
           </>
         )}
