@@ -36,6 +36,7 @@ export type Store = {
   setMeta<K extends MetaKey>(key: K, value: MetaValues[K]): Promise<void>;
   replaceContent(download: ContentDownload): Promise<void>;
   readContent(): Promise<ContentSnapshot | undefined>;
+  readCardUnitIds(): Promise<Record<string, string>>;
   readUserCards(): Promise<UserCardState[]>;
   readSyncedUserCards(): Promise<UserCardState[] | undefined>;
   dirtyCardsWithoutPending(): Promise<string[]>;

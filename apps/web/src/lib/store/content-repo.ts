@@ -44,5 +44,13 @@ export function contentRepo(db: HanjiDb) {
         return { version: version.value as string, units, cards };
       });
     },
+
+    /** Maps each cached card id to its unit id without changing `readContent()`. */
+    async readCardUnitIds(): Promise<Record<string, string>> {
+      const rows = await db.cards.toArray();
+      const map: Record<string, string> = {};
+      for (const row of rows) map[row.id] = row.unitId;
+      return map;
+    },
   };
 }
