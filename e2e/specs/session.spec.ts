@@ -32,11 +32,11 @@ test('a learner completes a session and the card state persists', async ({ page 
 
   // --- Register and land on Home ---
   await page.goto('/register');
-  await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Create an account' })).toBeVisible();
   await page.getByRole('textbox', { name: 'Email' }).fill(email);
   await page.getByRole('textbox', { name: 'Password' }).fill(PASSWORD);
   await page.getByRole('textbox', { name: 'Invite code' }).fill(INVITE_CODE);
-  await page.getByRole('button', { name: 'Register' }).click();
+  await page.getByRole('button', { name: 'Create an account' }).click();
   await expect(page).toHaveURL(/\/app$/);
 
   // --- Home: capture the counts before the session ---
@@ -56,7 +56,7 @@ test('a learner completes a session and the card state persists', async ({ page 
   expect(wrongCardReturned).toBe(true);
 
   // --- The session outbox syncs at the end ---
-  await expect(page.getByText(/Your reviews are saved\./)).toBeVisible({ timeout: 15_000 });
+  await expect(page.getByText('Up to date')).toBeVisible({ timeout: 15_000 });
 
   // --- Reload Home: the counts changed ---
   await page.getByRole('button', { name: 'Back to Today' }).click();

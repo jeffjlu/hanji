@@ -7,7 +7,7 @@ test('registration and authentication flow', async ({ page }) => {
 
   await page.goto('/register');
 
-  await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Create an account' })).toBeVisible();
 
   await expect(page.getByRole('textbox', { name: 'Email', exact: true })).toBeVisible();
   await expect(page.getByRole('textbox', { name: 'Password', exact: true })).toBeVisible();
@@ -27,8 +27,8 @@ test('registration and authentication flow', async ({ page }) => {
       inviteCode
     );
 
-    await expect(page.getByRole('button', { name: 'Register', exact: true })).toBeVisible();
-    await page.getByRole('button', { name: 'Register', exact: true }).click();
+    await expect(page.getByRole('button', { name: 'Create an account', exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Create an account', exact: true }).click();
   });
 
   // Requirement 1: should redirect to /app after successful registration

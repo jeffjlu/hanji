@@ -30,10 +30,23 @@ function promptKey(card: SeedCard): string | null {
   return null;
 }
 
+function shortLabel(label: string, maxSenses = 3): string {
+  const parts = label
+    .split(',')
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length <= maxSenses) return label;
+  return `${parts.slice(0, maxSenses).join(', ')}…`;
+}
+
 function correctLabels(key: string): Set<string> {
   const labels = new Set<string>();
-  for (const entry of seed.entries) if (entry.script === key) labels.add(entry.gloss.join(', '));
-  for (const kanji of seed.kanji) if (kanji.glyph === key) labels.add(kanji.gloss.join(', '));
+  for (const entry of seed.entries) {
+    if (entry.script === key) labels.add(shortLabel(entry.gloss.join(', ')));
+  }
+  for (const kanji of seed.kanji) {
+    if (kanji.glyph === key) labels.add(shortLabel(kanji.gloss.join(', ')));
+  }
   return labels;
 }
 
