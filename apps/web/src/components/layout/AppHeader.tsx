@@ -1,7 +1,9 @@
+import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router';
+import { ChevronDown } from 'lucide-react';
 import { SignOut } from '@/components/auth/SignOut';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
-import { buttonVariants } from '@/components/ui/Button';
+import { Button, buttonVariants } from '@/components/ui/Button';
 import { readIdentity } from '@/lib/auth/identity';
 import { useCurrentUser } from '@/lib/queries/auth';
 
@@ -15,13 +17,48 @@ type AppHeaderProps = {
 const NAV_ITEMS = [
   { to: '/app', label: 'Today' },
   { to: '/app/seen', label: 'Seen cards' },
-  { to: '/app/offline', label: 'Offline audio' },
+  { to: '/app/stats', label: 'Stats' },
 ] as const;
 
 export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderProps) {
   const { pathname } = useLocation();
   const { data: user } = useCurrentUser();
   const email = user?.email ?? readIdentity()?.email;
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuContainerRef = useRef<HTMLDivElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    function handlePointerDown(event: PointerEvent) {
+      if (
+        menuContainerRef.current &&
+        event.target instanceof Node &&
+        !menuContainerRef.current.contains(event.target)
+      ) {
+        setMenuOpen(false);
+      }
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+        triggerRef.current?.focus();
+      }
+    }
+
+    document.addEventListener('pointerdown', handlePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [menuOpen]);
 
   return (
     <header className="mx-auto flex w-full max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
@@ -54,26 +91,58 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
               {label}
             </Link>
           ))}
-          <details className="relative">
-            <summary
-              className={buttonVariants({
-                variant: 'ghost',
-                className: 'min-h-11 cursor-pointer list-none px-3',
-              })}
+
+          <div ref={menuContainerRef} className="relative">
+            <Button
+              ref={triggerRef}
+              type="button"
+              variant="ghost"
+              aria-haspopup="menu"
+              aria-expanded={menuOpen}
+              aria-controls="account-menu"
+              onClick={() => setMenuOpen((open) => !open)}
+              className={`min-h-11 gap-1.5 px-3 ${menuOpen ? 'bg-muted text-foreground' : ''}`}
             >
-              Account
-            </summary>
-            <div className="absolute right-0 z-20 mt-1 flex min-w-52 flex-col gap-1 rounded-lg border bg-background p-2 shadow-sm">
-              {email && (
-                <p className="truncate border-b px-2 pt-1 pb-2 text-xs text-muted-foreground">
-                  {email}
-                </p>
-              )}
-              <div className="flex flex-col items-stretch">
-                <SignOut />
+              <span>Account</span>
+              <ChevronDown
+                aria-hidden="true"
+                className={`size-4 text-muted-foreground transition-transform duration-150 ${
+                  menuOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </Button>
+
+            {menuOpen && (
+              <div
+                id="account-menu"
+                role="menu"
+                aria-label="Account menu"
+                className="absolute right-0 top-full z-20 w-48 overflow-hidden rounded-lg border bg-background p-1 shadow-xs"
+              >
+                {email && (
+                  <div className="border-b px-3 py-2">
+                    <p className="text-[11px] text-muted-foreground">Signed in as</p>
+                    <p className="truncate text-xs font-medium text-foreground">{email}</p>
+                  </div>
+                )}
+
+                <Link
+                  role="menuitem"
+                  to="/app/offline"
+                  onClick={() => setMenuOpen(false)}
+                  className={buttonVariants({
+                    variant: 'ghost',
+                    className:
+                      'mt-1 min-h-10 w-full justify-start rounded-md px-3 text-sm font-normal',
+                  })}
+                >
+                  Offline audio
+                </Link>
+
+                <SignOut menuItem />
               </div>
-            </div>
-          </details>
+            )}
+          </div>
         </nav>
       )}
     </header>
