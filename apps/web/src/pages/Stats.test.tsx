@@ -162,4 +162,66 @@ describe('StatsPage', () => {
       screen.getByRole('table', { name: 'Scheduled reviews for the next 30 days' })
     ).toBeTruthy();
   });
+
+  it('shows an error alert with retry when study data fails to load', () => {
+    const retry = vi.fn();
+    mockUseHomeProgress.mockReturnValue({ status: 'pending' });
+    mockUseStudyData.mockReturnValue({
+      status: 'error',
+      message: 'Connect once to download your progress.',
+      retry,
+    });
+
+    renderStats();
+
+    expect(screen.getByRole('alert').textContent).toContain(
+      'Connect once to download your progress.'
+    );
+    fireEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    expect(retry).toHaveBeenCalledTimes(1);
+  });
+
+  it('clamps overdue cards into Today, excludes cards beyond 29 days, and shows Max level', () => {
+    const now = new Date();
+    const overdue = new Date(
+      Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 3, 12, 0, 0)
+    ).toISOString();
+    const dueIn30Days = new Date(
+      Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 30, 12, 0, 0)
+    ).toISOString();
+
+    mockUseHomeProgress.mockReturnValue({
+      status: 'ready',
+      overview: {
+        knownCount: 10000,
+        streak: 1,
+        level: 30,
+        tripReadiness: {
+          percent: 100,
+          known: 840,
+          total: 840,
+          ratio: 1,
+          byUnit: [],
+          projectedDate: null,
+        },
+      },
+    } as unknown as ReturnType<typeof useHomeProgress>);
+    mockUseStudyData.mockReturnValue({
+      status: 'ready',
+      userCards: [
+        { state: 'Review', due: overdue },
+        { state: 'Review', due: dueIn30Days },
+      ],
+    } as unknown as ReturnType<typeof useStudyData>);
+
+    renderStats();
+
+    expect(screen.getByText('1 day')).toBeTruthy();
+    expect(screen.getByText('Max level')).toBeTruthy();
+    expect(screen.getByText('1 scheduled')).toBeTruthy();
+    const chart = screen.getByRole('group', { name: /Bar chart of scheduled reviews/ });
+    const bars = Array.from(chart.querySelectorAll('button'));
+    fireEvent.focus(bars[0]!);
+    expect(screen.getByText('Today: 1 review')).toBeTruthy();
+  });
 });

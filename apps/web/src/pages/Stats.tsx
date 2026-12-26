@@ -4,52 +4,17 @@ import {
   KNOWN_MIN_RETRIEVABILITY,
   KNOWN_MIN_STABILITY_DAYS,
   MAX_LEVEL,
-  MS_PER_DAY,
+  buildReviewForecast,
   levelThreshold,
 } from '@hanji/core';
 import { PageShell } from '@/components/layout/PageShell';
-import { buttonVariants } from '@/components/ui/Button';
+import { Button, buttonVariants } from '@/components/ui/Button';
 import { Card, CardContent } from '@/components/ui/Card';
 import { useHomeProgress } from '@/lib/queries/home-progress';
 import { useStudyData } from '@/lib/queries/study-data';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 
-type ForecastDay = {
-  dayOffset: number;
-  label: string;
-  count: number;
-};
-
 const WEEKLY_TICK_OFFSETS = [0, 7, 14, 21, 29] as const;
-
-function buildReviewForecast(
-  userCards: readonly { state: string; due: string }[],
-  now: Date
-): ForecastDay[] {
-  const startOfToday = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-  const counts = Array.from({ length: 30 }, () => 0);
-
-  for (const card of userCards) {
-    if (card.state === 'New') continue;
-    const dueMs = Date.parse(card.due);
-    if (Number.isNaN(dueMs)) continue;
-    const diffDays = Math.floor((dueMs - startOfToday) / MS_PER_DAY);
-    if (diffDays <= 0) {
-      counts[0] = (counts[0] ?? 0) + 1;
-    } else if (diffDays < 30) {
-      counts[diffDays] = (counts[diffDays] ?? 0) + 1;
-    }
-  }
-
-  return counts.map((count, dayOffset) => {
-    const date = new Date(startOfToday + dayOffset * MS_PER_DAY);
-    const label =
-      dayOffset === 0
-        ? 'Today'
-        : date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' });
-    return { dayOffset, label, count };
-  });
-}
 
 function formatStreak(days: number | null): string {
   if (days === null) return '—';
@@ -86,7 +51,8 @@ export default function StatsPage() {
 
   const activeDay = selectedDay === null ? null : (forecast[selectedDay] ?? null);
 
-  const loading = progress.status === 'pending' || study.status === 'pending';
+  const error = study.status === 'error' ? study : null;
+  const loading = !error && (study.status === 'pending' || progress.status === 'pending');
   const overview = progress.status === 'ready' ? progress.overview : null;
 
   function moveFocus(nextOffset: number) {
@@ -98,9 +64,18 @@ export default function StatsPage() {
 
   return (
     <PageShell title="Stats" showStorageNotice>
+      {error && (
+        <div role="alert" className="mt-10 border-t pt-8">
+          <p className="text-base">We couldn&apos;t load your stats.</p>
+          <p className="mt-1 text-sm text-muted-foreground">{error.message}</p>
+          <Button variant="outline" size="xl" className="mt-6" onClick={error.retry}>
+            Try again
+          </Button>
+        </div>
+      )}
       {loading && <StatsSkeleton />}
 
-      {!loading && overview && (
+      {!error && !loading && overview && (
         <>
           <dl className="mt-8 grid grid-cols-2 rounded-xl border sm:grid-cols-4">
             <div className="rounded-tl-xl border-r border-b p-4 sm:rounded-bl-xl sm:border-b-0 sm:p-5">
