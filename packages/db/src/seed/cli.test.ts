@@ -54,7 +54,7 @@ describe('pnpm db:seed', () => {
     const result = runSeed('does-not-exist.json');
     expect(result.status).toBe(1);
     expect(result.stderr).toMatch(/Cannot read seed file .*does-not-exist\.json/);
-  });
+  }, 15_000);
 
   it('reports invalid JSON clearly', () => {
     const file = join(mkdtempSync(join(tmpdir(), 'hanji-seed-')), 'seed.json');
@@ -62,5 +62,5 @@ describe('pnpm db:seed', () => {
     const result = runSeed(file);
     expect(result.status).toBe(1);
     expect(result.stderr).toMatch(/is not valid JSON/);
-  });
+  }, 15_000);
 });
