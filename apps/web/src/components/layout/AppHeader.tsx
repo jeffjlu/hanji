@@ -20,6 +20,8 @@ const NAV_ITEMS = [
   { to: '/app/stats', label: 'Stats' },
 ] as const;
 
+const ACCOUNT_PATHS = ['/app/settings', '/app/offline'];
+
 export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderProps) {
   const { pathname } = useLocation();
   const { data: user } = useCurrentUser();
@@ -101,7 +103,11 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
               aria-expanded={menuOpen}
               aria-controls="account-menu"
               onClick={() => setMenuOpen((open) => !open)}
-              className={`min-h-11 gap-1.5 px-3 ${menuOpen ? 'bg-muted text-foreground' : ''}`}
+              className={`min-h-11 gap-1.5 px-3 ${menuOpen ? 'bg-muted text-foreground' : ''} ${
+                ACCOUNT_PATHS.includes(pathname)
+                  ? 'font-medium text-foreground underline underline-offset-4'
+                  : ''
+              }`}
             >
               <span>Account</span>
               <ChevronDown
@@ -142,10 +148,12 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
                 <Link
                   role="menuitem"
                   to="/app/settings"
+                  aria-current={pathname === '/app/settings' ? 'page' : undefined}
                   onClick={() => setMenuOpen(false)}
                   className={buttonVariants({
                     variant: 'ghost',
-                    className: 'min-h-10 w-full justify-start rounded-md px-3 text-sm font-normal',
+                    className:
+                      'min-h-10 w-full justify-start rounded-md px-3 text-sm font-normal aria-[current=page]:bg-muted aria-[current=page]:font-medium aria-[current=page]:text-foreground',
                   })}
                 >
                   Settings
