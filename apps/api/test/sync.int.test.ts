@@ -1,5 +1,12 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { findCardEvents, findStoredEventsByUserId, findUserByEmail, findUserById } from '@hanji/db';
+import {
+  findCardEvents,
+  findStoredEventsByUserId,
+  findUserByEmail,
+  findUserById,
+  findUserCardStatesByUserId,
+  listCardProgressionRefs,
+} from '@hanji/db';
 import {
   FIXTURE,
   id,
@@ -13,7 +20,8 @@ import {
 } from '@hanji/db/testing';
 import { createTestApp, type TestApp } from './app.js';
 import { TestClient } from './test-client.js';
-import { replayCard } from '@hanji/core';
+import { computeProgress, replayCard, toProgressSnapshot } from '@hanji/core';
+import { toCardState, toReviewEventIn } from '../src/sync/mappers.js';
 import { MAX_FUTURE_SKEW, syncResponseSchema, type ReviewEventIn } from '@hanji/schemas';
 import { type InjectOptions } from 'fastify';
 
@@ -496,6 +504,135 @@ describe('POST /api/v1/sync', () => {
       expect(retry.statusCode).toBe(200);
       expect(await lastSeq()).toBe(2);
       expect(await ctx.sql`SELECT * FROM user_card WHERE user_id = ${userId}`).toHaveLength(1);
+    });
+  });
+
+  describe('server-computed progress', () => {
+    it('returns baseline progress for a user with no reviews', async () => {
+      const res = await sync([]);
+      expect(res.statusCode).toBe(200);
+      expect(res.json().progress).toEqual({
+        xp: 0,
+        level: 1,
+        streak: 0,
+        knownCount: 0,
+        tripReadiness: 0,
+      });
+    });
+
+    it('replaying the same batch twice yields identical progress and zero double-counted XP', async () => {
+      const firstReview = makeEvent(1, {
+        reviewedAt: '2026-02-20T12:00:00.000Z',
+        rating: 3,
+        correct: true,
+      });
+      const seededState = (await replayCard([firstReview]))!;
+      const dueReview = makeEvent(2, {
+        reviewedAt: seededState.due,
+        rating: 3,
+        correct: true,
+      });
+
+      const first = await sync([firstReview, dueReview], 0);
+      expect(first.statusCode).toBe(200);
+      expect(first.json().progress.xp).toBeGreaterThan(0);
+
+      // Re-send exact same batch, and also with a cursor past all cards
+      const second = await sync([firstReview, dueReview], 0);
+      const third = await sync([firstReview, dueReview], first.json().serverSeq);
+
+      expect(second.json().progress).toEqual(first.json().progress);
+      expect(third.json().progress).toEqual(first.json().progress);
+      expect(third.json().cardStates).toEqual([]);
+    });
+
+    it('ignores client-sent progression fields on both envelope and events', async () => {
+      const tamperedEvent = {
+        ...makeEvent(1, { reviewedAt: '2026-02-20T12:00:00.000Z' }),
+        xp: 5000,
+        level: 30,
+        streak: 100,
+      };
+      const res = await post(client, {
+        deviceId: DEVICE_ID,
+        sinceSeq: 0,
+        events: [tamperedEvent],
+        progress: {
+          xp: 999_999,
+          level: 30,
+          streak: 365,
+          knownCount: 999,
+          tripReadiness: 1,
+        },
+        xp: 999_999,
+        level: 30,
+      });
+
+      expect(res.statusCode).toBe(200);
+      expect(res.json().accepted).toEqual([tamperedEvent.id]);
+      // First review of a new card earns 0 XP regardless of client payload
+      expect(res.json().progress).toEqual({
+        xp: 0,
+        level: 1,
+        streak: 0,
+        knownCount: 0,
+        tripReadiness: 0,
+      });
+    });
+
+    it('matches progress replayed directly over authoritative Postgres rows', async () => {
+      const first = makeEvent(1, {
+        reviewedAt: '2026-02-20T12:00:00.000Z',
+        rating: 3,
+        correct: true,
+        tz: 'America/New_York',
+      });
+      const afterFirst = (await replayCard([first]))!;
+      const second = makeEvent(2, {
+        reviewedAt: afterFirst.due,
+        rating: 4,
+        correct: true,
+        tz: 'America/New_York',
+      });
+
+      // Push events from two different devices
+      const resA = await post(client, {
+        deviceId: id(801),
+        sinceSeq: 0,
+        events: [first],
+      });
+      const resB = await post(client, {
+        deviceId: id(802),
+        sinceSeq: resA.json().serverSeq,
+        events: [second],
+      });
+      expect(resA.statusCode).toBe(200);
+      expect(resB.statusCode).toBe(200);
+
+      const [dbEvents, dbCards, cardRefs] = await Promise.all([
+        findStoredEventsByUserId(ctx.db, userId),
+        findUserCardStatesByUserId(ctx.db, userId),
+        listCardProgressionRefs(ctx.db),
+      ]);
+      const expectedReport = await computeProgress({
+        events: dbEvents.map(toReviewEventIn),
+        userCards: dbCards.map(toCardState),
+        now: NOW,
+        tz: 'America/New_York',
+        cardKinds: new Map(cardRefs.map((ref) => [ref.cardId, ref.kind])),
+        scenarioCards: cardRefs.map((ref) => ({ cardId: ref.cardId, unitSlug: ref.unitSlug })),
+      });
+      const expected = toProgressSnapshot(expectedReport);
+
+      expect(resB.json().progress).toEqual(expected);
+
+      // Device A pulling with its cursor gets the exact same progress
+      const pullA = await post(client, {
+        deviceId: id(801),
+        sinceSeq: resA.json().serverSeq,
+        events: [],
+      });
+      expect(pullA.json().progress).toEqual(expected);
     });
   });
 });

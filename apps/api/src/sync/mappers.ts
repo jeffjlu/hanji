@@ -37,6 +37,24 @@ export function toUserCardRow(userId: string, state: CardState, lastSeq: number)
   };
 }
 
+/** DB user_card row -> core CardState. */
+export function toCardState(row: UserCard): CardState {
+  return {
+    cardId: row.cardId,
+    state: row.state,
+    due: row.due.toISOString(),
+    stability: row.stability,
+    difficulty: row.difficulty,
+    reps: row.reps,
+    lapses: row.lapses,
+    lastReview: row.lastReview.toISOString(),
+    correctReps: row.correctReps,
+    firstReview: row.firstReview.toISOString(),
+    scheduledDays: row.scheduledDays,
+    learningStep: row.learningStep,
+  };
+}
+
 /** DB user_card row -> wire UserCardState. */
 export function toUserCardState(row: UserCard): UserCardState {
   return {

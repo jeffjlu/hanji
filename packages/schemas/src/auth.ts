@@ -46,7 +46,6 @@ export type LoginRequest = z.infer<typeof loginRequestSchema>;
 export const userSettingsSchema = z.object({
   retention: z.number().min(MIN_RETENTION).max(MAX_RETENTION),
   newPerDay: z.int().min(MIN_NEW_PER_DAY).max(MAX_NEW_PER_DAY),
-  travelMode: z.boolean(),
   timeZone: timeZoneSchema,
 });
 export type UserSettings = z.infer<typeof userSettingsSchema>;

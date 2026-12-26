@@ -17,7 +17,6 @@ import {
 const baseSettings = {
   retention: 0.9,
   newPerDay: 20,
-  travelMode: false,
   timeZone: 'America/New_York',
 };
 
@@ -37,7 +36,6 @@ describe('userSettingsSchema', () => {
     { name: 'retention max boundary', input: makeSettings({ retention: MAX_RETENTION }) },
     { name: 'newPerDay min boundary', input: makeSettings({ newPerDay: MIN_NEW_PER_DAY }) },
     { name: 'newPerDay max boundary', input: makeSettings({ newPerDay: MAX_NEW_PER_DAY }) },
-    { name: 'travelMode enabled', input: makeSettings({ travelMode: true }) },
     { name: 'UTC time zone', input: makeSettings({ timeZone: 'UTC' }) },
   ] as const;
 
@@ -66,11 +64,6 @@ describe('userSettingsSchema', () => {
       name: 'fractional newPerDay',
       input: makeSettings({ newPerDay: 12.5 }),
       path: 'newPerDay',
-    },
-    {
-      name: 'non-boolean travelMode',
-      input: makeSettings({ travelMode: 'yes' }),
-      path: 'travelMode',
     },
     {
       name: 'unknown time zone',
@@ -118,7 +111,6 @@ describe('updateMeRequestSchema', () => {
     { name: 'full settings update', input: baseSettings },
     { name: 'retention only', input: { retention: 0.85 } },
     { name: 'newPerDay only', input: { newPerDay: 15 } },
-    { name: 'travelMode only', input: { travelMode: true } },
     { name: 'timeZone only', input: { timeZone: 'Asia/Tokyo' } },
   ] as const;
 
