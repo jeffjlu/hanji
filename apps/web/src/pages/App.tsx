@@ -36,7 +36,7 @@ export default function AppPage() {
         <StorageNotice />
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h1 className="flex items-baseline gap-3">
-            <span lang="ja" className="text-3xl font-light">
+            <span lang="ja" className="text-3xl font-normal">
               今日
             </span>
             <span className="text-sm text-muted-foreground">Today</span>
