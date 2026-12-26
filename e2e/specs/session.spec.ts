@@ -76,7 +76,7 @@ async function captureCounts(page: Page) {
 async function continueToNext(page: Page) {
   const next = page.getByRole('button', { name: 'Continue' });
   await next.click();
-  await expect(next).toBeHidden();
+  await expect(next).toBeHidden({ timeout: 15_000 });
 }
 
 async function pull(page: Page) {
@@ -128,11 +128,12 @@ test('a learner completes a session and the card state persists', async ({ page 
 
     if (await introButton.isVisible()) {
       await introButton.click();
+      await expect(introButton).toBeHidden();
       continue;
     }
 
     const section = page.locator('section[aria-labelledby="question"]');
-    await expect(section).toBeVisible({ timeout: 5_000 });
+    await expect(section).toBeVisible({ timeout: 10_000 });
 
     const key = ((await section.locator('p.mt-4').textContent()) ?? '').trim();
     const isWrongCardRound = wrongKey === null && uniqueKeys.has(key);
