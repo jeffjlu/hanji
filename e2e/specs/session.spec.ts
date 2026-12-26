@@ -65,9 +65,10 @@ function countsLocator(page: Page, label: string) {
 
 async function captureCounts(page: Page) {
   const due = Number(await countsLocator(page, 'Reviews due').textContent());
-  const newCards = Number(await countsLocator(page, 'New cards available').textContent());
-  const introducedText = await countsLocator(page, 'Introduced today').textContent();
-  const introduced = Number(introducedText?.match(/[0-9]+/)?.[0] ?? '0');
+  const newTodayText = await countsLocator(page, 'New today').textContent();
+  const newCards = Number(newTodayText?.match(/[0-9]+/)?.[0] ?? '0');
+  const doneText = await page.getByText(/^[0-9]+ done$/).textContent();
+  const introduced = Number(doneText?.match(/[0-9]+/)?.[0] ?? '0');
   return { due, newCards, introducedToday: introduced };
 }
 

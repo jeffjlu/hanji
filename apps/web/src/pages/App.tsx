@@ -170,37 +170,37 @@ function HomeContent({ summary }: { summary: HomeSummary }) {
             <dt className="text-sm text-muted-foreground">Reviews due</dt>
             <dd className="mt-1 text-2xl leading-none font-medium tabular-nums">{counts.due}</dd>
           </div>
-          <div className="flex flex-col border-t pt-4 md:border-t-0 md:pt-0 md:pl-6">
-            <div className="flex items-baseline justify-between md:flex-col md:justify-start">
-              <dt className="text-sm text-muted-foreground">New today</dt>
-              <dd className="mt-1 text-2xl leading-none font-medium tabular-nums">
-                {newLeft}
-                <span className="text-base font-normal text-muted-foreground">
-                  {' '}
-                  left of {newPerDay}
-                </span>
-              </dd>
-            </div>
-            <div className="mt-2.5 flex items-center gap-2.5">
-              <div
-                role="progressbar"
-                aria-label="Daily new cards introduced"
-                aria-valuenow={Math.round(introducedPct)}
-                aria-valuemin={0}
-                aria-valuemax={100}
-                className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"
-              >
-                <div
-                  className="h-full rounded-full bg-emerald-700 transition-[width] duration-300 dark:bg-emerald-400"
-                  style={{ width: `${introducedPct}%` }}
-                />
-              </div>
-              <span className="shrink-0 text-xs leading-none text-muted-foreground tabular-nums">
-                {counts.introducedToday} done
+          <div className="flex items-baseline justify-between border-t pt-4 md:flex-col md:justify-start md:border-t-0 md:pt-0 md:pl-6">
+            <dt className="text-sm text-muted-foreground">New today</dt>
+            <dd className="mt-1 text-2xl leading-none font-medium tabular-nums">
+              {newLeft}
+              <span className="text-base font-normal text-muted-foreground">
+                {' '}
+                left of {newPerDay}
               </span>
-            </div>
+            </dd>
           </div>
         </dl>
+        <div className="mt-2.5 grid grid-cols-1 md:grid-cols-2">
+          <div className="flex items-center gap-2.5 md:col-start-2 md:pl-6">
+            <div
+              role="progressbar"
+              aria-label="Daily new cards introduced"
+              aria-valuenow={Math.round(introducedPct)}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              className="h-1.5 flex-1 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"
+            >
+              <div
+                className="h-full rounded-full bg-emerald-700 transition-[width] duration-300 dark:bg-emerald-400"
+                style={{ width: `${introducedPct}%` }}
+              />
+            </div>
+            <span className="shrink-0 text-xs leading-none text-muted-foreground tabular-nums">
+              {counts.introducedToday} done
+            </span>
+          </div>
+        </div>
 
         <Button
           size="xl"
