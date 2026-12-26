@@ -47,9 +47,16 @@ export function startSession(input: StartSessionInput): SessionState {
     if (card) queue.push({ card, isNew: item.isNew });
   }
 
+  const introSeenIds = new Set<string>();
+  for (const state of userCards) {
+    const card = byId.get(state.cardId);
+    if (card) introSeenIds.add(card.entry?.id ?? card.kanji?.id ?? card.id);
+  }
+
   return createSession(
     queue,
     new Map(userCards.map((state) => [state.cardId, state])),
-    input.responseHistory
+    input.responseHistory,
+    introSeenIds
   );
 }
