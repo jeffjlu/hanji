@@ -12763,6 +12763,16 @@
       "version": "2026-12-24"
     },
     {
+      "id": "kokoro-82m",
+      "kind": "dataset",
+      "name": "Kokoro-82M TTS (jf_alpha, jm_kumo)",
+      "version": "v1.0",
+      "date": "2026-12-25",
+      "licence": "Apache-2.0 (voices include CC BY: kumonoito for jm_kumo)",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "attribution": "Pronunciation audio generated offline with Kokoro-82M (Apache-2.0) by hexgrad. Voice jm_kumo uses training audio from kumonoito (CC BY)."
+    },
+    {
       "id": "voicevox-nemo",
       "kind": "dataset",
       "name": "VOICEVOX Nemo (女声3, 男声3)",
