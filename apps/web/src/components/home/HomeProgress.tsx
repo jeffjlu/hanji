@@ -1,30 +1,12 @@
 import { Check } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/Card';
 import type { HomeProgressOverview } from '@/lib/home-progress';
+import { formatUnitTitle } from '@/lib/format-unit-title';
 
 type HomeProgressProps = {
   overview: HomeProgressOverview;
   isOffline: boolean;
 };
-
-const UNIT_TITLE_OVERRIDES: Record<string, string> = {
-  'basics-and-greetings': 'Basics and greetings',
-  directions: 'Directions',
-  'food-and-ordering': 'Food and ordering',
-  'health-and-emergencies': 'Health and emergencies',
-  lodging: 'Lodging',
-  'numbers-prices-time': 'Numbers, prices and time',
-  'shopping-and-money': 'Shopping and money',
-  transit: 'Transit',
-};
-
-function formatUnitTitle(slug: string, fallbackTitle: string): string {
-  const override = UNIT_TITLE_OVERRIDES[slug];
-  if (override) return override;
-  const trimmed = fallbackTitle.trim();
-  if (!trimmed) return fallbackTitle;
-  return trimmed.charAt(0).toUpperCase() + trimmed.slice(1).toLowerCase();
-}
 
 const formatStreakChip = (streak: number | null) => {
   if (streak === null) return '—';
