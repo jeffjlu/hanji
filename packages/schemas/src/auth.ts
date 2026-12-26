@@ -1,10 +1,16 @@
 import { z } from 'zod';
 import {
+  DELETE_ACCOUNT_CONFIRMATION,
   EMAIL_MAX_LENGTH,
   INVITE_CODE_MAX_LENGTH,
+  MAX_NEW_PER_DAY,
+  MAX_RETENTION,
+  MIN_NEW_PER_DAY,
+  MIN_RETENTION,
   PASSWORD_MAX_LENGTH,
   PASSWORD_MIN_LENGTH,
 } from './constants.js';
+import { timeZoneSchema } from './sync.js';
 
 /** Emails are trimmed and lower-cased before validation, matching the unique index on lower(email). */
 export const emailSchema = z.string().trim().toLowerCase().max(EMAIL_MAX_LENGTH).pipe(z.email());
@@ -36,14 +42,43 @@ export const loginRequestSchema = z.object({
 });
 export type LoginRequest = z.infer<typeof loginRequestSchema>;
 
+/** User study preferences persisted on the account. */
+export const userSettingsSchema = z.object({
+  retention: z.number().min(MIN_RETENTION).max(MAX_RETENTION),
+  newPerDay: z.int().min(MIN_NEW_PER_DAY).max(MAX_NEW_PER_DAY),
+  travelMode: z.boolean(),
+  timeZone: timeZoneSchema,
+});
+export type UserSettings = z.infer<typeof userSettingsSchema>;
+
 /**
  * GET /api/v1/me, and the body returned by register and login.
- * Phase 0 exposes only identity. Settings fields (tz, tripDate, travelMode,
- * dailyGoal, newPerDay, targetRetention) are added in Phase 4 as an additive change.
+ * Settings are optional so Phase 0–3 payloads with only identity still validate.
  * Never include password_hash or last_seq.
  */
 export const currentUserResponseSchema = z.object({
   id: z.uuid(),
   email: emailSchema,
+  settings: userSettingsSchema.optional(),
 });
 export type CurrentUserResponse = z.infer<typeof currentUserResponseSchema>;
+
+/** PATCH /api/v1/me request body: partial update of user settings. */
+export const updateMeRequestSchema = userSettingsSchema
+  .partial()
+  .refine((data) => Object.keys(data).length > 0, 'At least one setting must be provided');
+export type UpdateMeRequest = z.infer<typeof updateMeRequestSchema>;
+
+/** PATCH /api/v1/me response body: user identity plus persisted settings. */
+export const updateMeResponseSchema = z.object({
+  id: z.uuid(),
+  email: emailSchema,
+  settings: userSettingsSchema,
+});
+export type UpdateMeResponse = z.infer<typeof updateMeResponseSchema>;
+
+/** DELETE /api/v1/me request body: explicit confirmation required. */
+export const deleteMeRequestSchema = z.object({
+  confirmation: z.literal(DELETE_ACCOUNT_CONFIRMATION),
+});
+export type DeleteMeRequest = z.infer<typeof deleteMeRequestSchema>;

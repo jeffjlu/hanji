@@ -12,6 +12,13 @@ export const INVITE_CODE_MAX_LENGTH = 256;
 export const MIN_RETENTION = 0.7;
 export const MAX_RETENTION = 0.97;
 
+/** Limits for daily new-card cap. 0 pauses new cards; upper bound prevents runaway load. */
+export const MIN_NEW_PER_DAY = 0;
+export const MAX_NEW_PER_DAY = 200;
+
+/** Literal confirmation string required for DELETE /api/v1/me. */
+export const DELETE_ACCOUNT_CONFIRMATION = 'DELETE' as const;
+
 /** Maximum number of events sent in a sync request. */
 export const MAX_EVENTS_PER_REQUEST = 500;
 

@@ -6,6 +6,7 @@ import {
   MIN_RETENTION,
   Rating,
 } from './constants.js';
+import { progressSnapshotSchema } from './progress.js';
 
 export const CARD_STATES = ['New', 'Learning', 'Review', 'Relearning'] as const;
 
@@ -85,6 +86,7 @@ export const syncResponseSchema = z.object({
   rejected: rejectedSchema,
   cardStates: userCardStateSchema.array(),
   serverSeq: z.int().nonnegative(),
+  progress: progressSnapshotSchema.optional(),
 });
 
 export type SyncResponse = z.infer<typeof syncResponseSchema>;
