@@ -19,21 +19,49 @@ export default function SeenCardsPage() {
   const items = useMemo(() => {
     if (study.status !== 'ready') return [];
     const byId = new Map(study.userCards.map((u) => [u.cardId, u]));
-    return study.content.cards
-      .filter((card) => byId.has(card.id))
-      .map((card) => {
-        const state = byId.get(card.id)!;
-        const script = card.entry ? card.entry.script : (card.kanji?.glyph ?? '');
-        const reading = card.entry
-          ? card.entry.reading
-          : [card.kanji?.onReadings.join('、'), card.kanji?.kunReadings.join('、')]
-              .filter(Boolean)
-              .join(' · ');
-        const gloss = card.entry ? card.entry.gloss : (card.kanji?.gloss ?? []);
-        const pos = card.entry?.pos ?? null;
-        const romaji = card.entry ? readingToRomaji(card.entry.reading) : '';
-        return { card, state, script, reading, romaji, gloss, pos };
+    const grouped = new Map<
+      string,
+      {
+        key: string;
+        entry: (typeof study.content.cards)[number]['entry'];
+        kinds: string[];
+        script: string;
+        reading: string;
+        romaji: string;
+        gloss: string[];
+        pos: string | null;
+      }
+    >();
+
+    for (const card of study.content.cards) {
+      if (!byId.has(card.id)) continue;
+      const key = card.entry ? `entry:${card.entry.id}` : `kanji:${card.kanji?.id ?? card.id}`;
+      const existing = grouped.get(key);
+      if (existing) {
+        if (!existing.kinds.includes(card.kind)) existing.kinds.push(card.kind);
+        continue;
+      }
+      const script = card.entry ? card.entry.script : (card.kanji?.glyph ?? '');
+      const reading = card.entry
+        ? card.entry.reading
+        : [card.kanji?.onReadings.join('、'), card.kanji?.kunReadings.join('、')]
+            .filter(Boolean)
+            .join(' · ');
+      const gloss = card.entry ? card.entry.gloss : (card.kanji?.gloss ?? []);
+      const pos = card.entry?.pos ?? null;
+      const romaji = card.entry ? readingToRomaji(card.entry.reading) : '';
+      grouped.set(key, {
+        key,
+        entry: card.entry,
+        kinds: [card.kind],
+        script,
+        reading,
+        romaji,
+        gloss,
+        pos,
       });
+    }
+    return [...grouped.values()];
   }, [study]);
 
   const filtered = useMemo(() => {
@@ -56,7 +84,7 @@ export default function SeenCardsPage() {
         <h1 className="text-3xl font-light">Seen cards</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Read-only list of cards you've already seen on this device. Viewing them here does not
-          affect your FSRS schedule or XP.
+          affect your review schedule or XP.
         </p>
 
         {study.status === 'pending' && (
@@ -117,8 +145,8 @@ export default function SeenCardsPage() {
               <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
             ) : (
               <ul className="divide-y rounded-xl border bg-card">
-                {filtered.map(({ card, script, reading, romaji, gloss, pos }) => (
-                  <li key={card.id} className="flex items-center justify-between gap-4 px-4 py-3">
+                {filtered.map(({ key, entry, kinds, script, reading, romaji, gloss, pos }) => (
+                  <li key={key} className="flex items-center justify-between gap-4 px-4 py-3">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-x-2.5">
                         <span lang="ja" className="text-xl font-medium">
@@ -136,16 +164,25 @@ export default function SeenCardsPage() {
                       <p className="mt-0.5 text-sm text-foreground/90">{gloss.join(', ')}</p>
                     </div>
                     <div className="flex shrink-0 items-center gap-4">
-                      {card.entry && (
+                      {entry && (
                         <AudioButton
-                          entry={card.entry}
+                          entry={entry}
                           variant="icon"
                           voice={voice}
                           enableShortcut={false}
                         />
                       )}
-                      <div className="flex w-20 shrink-0 flex-col items-end gap-0.5 text-right text-xs text-muted-foreground">
-                        <span className="capitalize">{card.kind}</span>
+                      <div className="flex shrink-0 flex-col items-end gap-1 text-right text-xs text-muted-foreground">
+                        <div className="flex flex-wrap justify-end gap-1">
+                          {kinds.map((kind) => (
+                            <span
+                              key={kind}
+                              className="rounded-md border px-2 py-0.5 text-[11px] font-medium capitalize text-muted-foreground"
+                            >
+                              {kind}
+                            </span>
+                          ))}
+                        </div>
                         {pos && <span className="capitalize">{pos}</span>}
                       </div>
                     </div>

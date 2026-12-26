@@ -85,7 +85,7 @@ export function UnitOfflineControl({ store, unitSlug, unitTitle }: UnitOfflineCo
     return (
       <div className="flex flex-wrap items-center gap-2 text-xs">
         <span className="tabular-nums text-neutral-500">
-          Offline · {formatBytes(state.cachedBytes)}
+          Downloaded · {formatBytes(state.cachedBytes)}
         </span>
         <button
           type="button"
@@ -103,7 +103,7 @@ export function UnitOfflineControl({ store, unitSlug, unitTitle }: UnitOfflineCo
     <div className="flex flex-wrap items-center gap-2 text-xs">
       {state.status === 'error' && state.error ? (
         <span role="alert" className="text-red-700">
-          {state.error}
+          Failed: {state.error}
         </span>
       ) : (
         <span className="tabular-nums text-neutral-500">{state.totalFiles} clips</span>
