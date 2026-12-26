@@ -30,6 +30,7 @@ export function syncRoutes(deps: Deps): FastifyPluginAsync {
         rejected: [...invalid, ...outcome.rejected],
         cardStates: outcome.cardStates,
         serverSeq: outcome.serverSeq,
+        progress: outcome.progress,
       });
     });
   };

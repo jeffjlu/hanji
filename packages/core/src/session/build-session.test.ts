@@ -181,7 +181,7 @@ describe('new cards', () => {
     expect(newIds(result)).toEqual([kanjiCard(2).id]);
   });
 
-  it('lets a custom ordering replace frequency order (Travel mode seam)', () => {
+  it('lets a custom ordering replace frequency order', () => {
     const content = [kanjiCard(1), kanjiCard(2), kanjiCard(3)];
     const result = build({
       content,

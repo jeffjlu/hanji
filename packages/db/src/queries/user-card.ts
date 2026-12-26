@@ -28,3 +28,14 @@ export async function findUserCardStatesSince(
     .where(and(eq(userCard.userId, userId), gt(userCard.lastSeq, sinceSeq)))
     .orderBy(userCard.lastSeq);
 }
+
+/**
+ * Returns all user cards for a user, ordered by card_id.
+ */
+export async function findUserCardStatesByUserId(executor: Executor, userId: string) {
+  return executor
+    .select()
+    .from(userCard)
+    .where(eq(userCard.userId, userId))
+    .orderBy(userCard.cardId);
+}
