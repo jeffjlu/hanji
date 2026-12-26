@@ -59,10 +59,9 @@ describe('SyncStatusView', () => {
     expect(chip.querySelector('button, a, input, [tabindex]')).toBeNull();
   });
 
-  it('shows the pending count in tabular numerals, on a 1px border', () => {
+  it('shows the pending count in tabular numerals', () => {
     render(<SyncStatusView status={status({ pending: 12 })} />);
     expect(screen.getByText('12 to sync').className).toContain('tabular-nums');
-    expect(screen.getByRole('status').className).toMatch(/\bborder\b/);
   });
 });
 

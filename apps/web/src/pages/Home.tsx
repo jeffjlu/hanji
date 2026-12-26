@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { Link, Navigate } from 'react-router';
 import { buttonVariants } from '@/components/ui/Button';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { readIdentity } from '@/lib/auth/identity';
@@ -32,7 +32,7 @@ const highlights = [
   },
   {
     label: 'Scheduling',
-    value: 'FSRS spaced repetition with immediate feedback after every attempt.',
+    value: 'Spaced repetition with immediate feedback after every attempt.',
   },
   {
     label: 'Offline access',
@@ -47,6 +47,9 @@ export default function HomePage() {
   const email = user?.email ?? readIdentity()?.email;
   const isSignedIn = Boolean(user ?? email);
 
+  if (isSignedIn) {
+    return <Navigate to="/app" replace />;
+  }
   return (
     <div className="min-h-screen">
       <AppHeader showNav={isSignedIn} showSyncStatus={false} />
@@ -90,7 +93,7 @@ export default function HomePage() {
                       className: 'min-h-12',
                     })}
                   >
-                    Register
+                    Create an account
                   </Link>
                 </>
               )}

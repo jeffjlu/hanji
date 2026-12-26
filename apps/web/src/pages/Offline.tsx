@@ -4,6 +4,7 @@ import { UnitOfflineControl } from '@/components/UnitOfflineControl';
 import { useStore } from '@/lib/store/store-context';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { AppHeader } from '@/components/layout/AppHeader';
+import { formatUnitTitle } from '@/lib/format-unit-title';
 
 type UnitSummary = {
   slug: string;
@@ -117,8 +118,14 @@ export default function OfflinePage() {
                 key={`${unit.slug}-${refreshKey}`}
                 className="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between"
               >
-                <span className="text-sm font-medium">{unit.title}</span>
-                <UnitOfflineControl store={store} unitSlug={unit.slug} unitTitle={unit.title} />
+                <span className="text-sm font-medium">
+                  {formatUnitTitle(unit.slug, unit.title)}
+                </span>
+                <UnitOfflineControl
+                  store={store}
+                  unitSlug={unit.slug}
+                  unitTitle={formatUnitTitle(unit.slug, unit.title)}
+                />
               </li>
             ))}
           </ul>

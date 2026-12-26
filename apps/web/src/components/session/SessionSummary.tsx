@@ -1,97 +1,155 @@
 import { useNavigate } from 'react-router';
-import type { SessionSummary as Summary } from '@hanji/core';
+import { STREAK_MIN_REVIEWS_PER_DAY, type SessionSummary as Summary } from '@hanji/core';
 import { Button } from '@/components/ui/Button';
-import { Card, CardContent, CardDescription, CardHeader } from '@/components/ui/Card';
 import type { SyncState } from '@/lib/session/use-review-session';
 
 export type SessionSummaryProps = {
   summary: Summary;
   sessionXp: number;
   streak: number | null;
+  remainingDue: number;
+  nextDue: Date | null;
+  isOffline: boolean;
   sync: SyncState;
   onRetry: () => void;
+  onKeepReviewing?: () => void;
 };
 
 const percent = (ratio: number) => `${Math.round(ratio * 100)}%`;
 
-const formatStreak = (streak: number | null) => {
-  if (streak === null) return '—';
-  return `${streak} ${streak === 1 ? 'day' : 'days'}`;
-};
+function formatStreak(streak: number | null, cardsReviewed: number): string {
+  if (streak !== null && streak > 0) {
+    return `${streak}-${streak === 1 ? 'day' : 'days'} streak`;
+  }
+  const remaining = Math.max(0, STREAK_MIN_REVIEWS_PER_DAY - cardsReviewed);
+  if (remaining === 0) {
+    return 'Streak goal reached today';
+  }
+  return `${remaining} more ${remaining === 1 ? 'card' : 'cards'} today to start a streak`;
+}
 
-export function SessionSummary({ summary, sessionXp, streak, sync, onRetry }: SessionSummaryProps) {
+function formatNextDue(remainingDue: number, nextDue: Date | null): string {
+  if (remainingDue > 0) {
+    return `${remainingDue} ${remainingDue === 1 ? 'card' : 'cards'} still due`;
+  }
+  if (!nextDue) return 'All caught up for now';
+  const now = new Date();
+  const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+  const dueDay = new Date(nextDue.getFullYear(), nextDue.getMonth(), nextDue.getDate());
+  if (dueDay.getTime() === tomorrow.getTime()) return 'Next review tomorrow';
+  if (dueDay.getTime() <= now.getTime()) return 'More reviews later today';
+  return `Next review ${dueDay.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`;
+}
+
+export function SessionSummary({
+  summary,
+  sessionXp,
+  streak,
+  remainingDue,
+  nextDue,
+  isOffline,
+  sync,
+  onRetry,
+  onKeepReviewing,
+}: SessionSummaryProps) {
   const navigate = useNavigate();
+  const isEmpty = summary.cardsReviewed === 0;
+  const hasMore = remainingDue > 0 && Boolean(onKeepReviewing);
+
   return (
     <>
       <h1 className="flex items-baseline gap-3">
-        <span lang="ja" className="text-3xl font-light">
-          完了
+        <span lang="ja" className="text-3xl font-normal">
+          {isEmpty ? '中断' : '完了'}
         </span>
-        <span className="text-sm text-muted-foreground">Session complete</span>
+        <span className="text-sm text-muted-foreground">
+          {isEmpty ? 'No cards reviewed' : 'Session complete'}
+        </span>
       </h1>
 
-      <Card className="mt-8">
-        <CardHeader>
-          <CardDescription>Cards reviewed</CardDescription>
-        </CardHeader>
-        <CardContent>
-          <p className="text-6xl leading-none font-extralight tabular-nums sm:text-7xl">
+      <dl className="mt-8 grid grid-cols-2 overflow-hidden rounded-xl border sm:grid-cols-4">
+        <div className="border-r border-b p-4 sm:border-b-0 sm:p-5">
+          <dt className="text-xs text-muted-foreground">Cards reviewed</dt>
+          <dd className="mt-1.5 text-2xl leading-none font-light tabular-nums">
             {summary.cardsReviewed}
-          </p>
-        </CardContent>
-      </Card>
+          </dd>
+        </div>
 
-      <dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <dt className="text-sm text-muted-foreground">XP earned</dt>
-          </CardHeader>
-          <CardContent>
-            <dd className="text-3xl leading-none font-extralight tabular-nums">+{sessionXp}</dd>
-          </CardContent>
-        </Card>
+        <div className="border-b p-4 sm:border-r sm:border-b-0 sm:p-5">
+          <dt className="text-xs text-muted-foreground">XP earned</dt>
+          <dd className="mt-1.5 text-2xl leading-none font-light tabular-nums">
+            {isEmpty ? '—' : `+${sessionXp}`}
+          </dd>
+        </div>
 
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <dt className="text-sm text-muted-foreground">Accuracy</dt>
-          </CardHeader>
-          <CardContent>
-            <dd className="text-3xl leading-none font-extralight tabular-nums">
-              {percent(summary.accuracy)}
-            </dd>
-          </CardContent>
-        </Card>
+        <div className="border-r p-4 sm:p-5">
+          <dt className="text-xs text-muted-foreground">Accuracy</dt>
+          <dd className="mt-1.5 text-2xl leading-none font-light tabular-nums">
+            {isEmpty ? '—' : percent(summary.accuracy)}
+          </dd>
+        </div>
 
-        <Card size="sm" className="min-w-0">
-          <CardHeader>
-            <dt className="text-sm text-muted-foreground">Streak</dt>
-          </CardHeader>
-          <CardContent>
-            <dd className="text-3xl leading-none font-extralight tabular-nums">
-              {formatStreak(streak)}
-            </dd>
-          </CardContent>
-        </Card>
+        <div className="p-4 sm:p-5">
+          <dt className="text-xs text-muted-foreground">New cards</dt>
+          <dd className="mt-1.5 text-2xl leading-none font-light tabular-nums">
+            {summary.newCardsIntroduced}
+          </dd>
+        </div>
       </dl>
 
-      <p className="mt-4 text-sm text-muted-foreground tabular-nums">
-        New cards introduced: {summary.newCardsIntroduced}
-      </p>
+      <div className="mt-6 space-y-1 text-sm tabular-nums">
+        <p className="font-medium text-foreground">{formatNextDue(remainingDue, nextDue)}</p>
+        <p className="text-muted-foreground">{formatStreak(streak, summary.cardsReviewed)}</p>
+      </div>
 
-      <SyncNote sync={sync} onRetry={onRetry} />
+      <SyncNote sync={sync} isOffline={isOffline} isEmpty={isEmpty} onRetry={onRetry} />
 
-      <Button
-        size="xl"
-        className="mt-10 min-h-12 w-full md:w-auto md:min-w-56"
-        onClick={() => navigate('/app')}
-      >
-        Back to Today
-      </Button>
+      <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        {hasMore ? (
+          <>
+            <Button
+              size="xl"
+              className="min-h-12 w-full md:w-auto md:min-w-48"
+              onClick={onKeepReviewing}
+            >
+              {isEmpty ? 'Resume session' : 'Keep reviewing'}
+            </Button>
+            <Button
+              variant="outline"
+              size="xl"
+              className="min-h-12 w-full md:w-auto md:min-w-48"
+              onClick={() => navigate('/app')}
+            >
+              Back to Today
+            </Button>
+          </>
+        ) : (
+          <Button
+            size="xl"
+            className="min-h-12 w-full md:w-auto md:min-w-56"
+            onClick={() => navigate('/app')}
+          >
+            Back to Today
+          </Button>
+        )}
+      </div>
     </>
   );
 }
 
-function SyncNote({ sync, onRetry }: { sync: SyncState; onRetry: () => void }) {
+function SyncNote({
+  sync,
+  isOffline,
+  isEmpty,
+  onRetry,
+}: {
+  sync: SyncState;
+  isOffline: boolean;
+  isEmpty: boolean;
+  onRetry: () => void;
+}) {
+  if (isEmpty) return null;
+
   if (sync.status === 'failed') {
     return (
       <div role="alert" className="mt-6">
@@ -106,16 +164,30 @@ function SyncNote({ sync, onRetry }: { sync: SyncState; onRetry: () => void }) {
     );
   }
 
-  const text =
-    sync.status === 'synced'
-      ? sync.rejected > 0
-        ? `Saved, except ${sync.rejected} ${sync.rejected === 1 ? 'review' : 'reviews'} the server turned down. If your device clock is wrong, fix it and they will not be repeated.`
-        : 'Your reviews are saved.'
-      : 'Saving your reviews…';
+  if (isOffline) {
+    return (
+      <p role="status" className="mt-6 text-sm leading-relaxed text-muted-foreground">
+        Saved on this device. Will sync when you're online.
+      </p>
+    );
+  }
 
-  return (
-    <p role="status" className="mt-6 text-sm leading-relaxed text-muted-foreground">
-      {text}
-    </p>
-  );
+  if (sync.status === 'synced' && sync.rejected > 0) {
+    return (
+      <p role="status" className="mt-6 text-sm leading-relaxed text-muted-foreground">
+        Saved, except {sync.rejected} {sync.rejected === 1 ? 'review' : 'reviews'} the server turned
+        down. If your device clock is wrong, fix it and they will not be repeated.
+      </p>
+    );
+  }
+
+  if (sync.status === 'syncing') {
+    return (
+      <p role="status" className="mt-6 text-sm leading-relaxed text-muted-foreground">
+        Saving your reviews…
+      </p>
+    );
+  }
+
+  return null;
 }

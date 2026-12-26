@@ -29,6 +29,7 @@ import { StorageNotice } from '@/components/StorageNotice';
 import { useCurrentUser } from '@/lib/queries/auth';
 import { useCachedProgress } from '@/lib/queries/progress';
 import { useStudyData } from '@/lib/queries/study-data';
+import { useOptionalSyncStatus } from '@/lib/sync/use-sync-status';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
 import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
 import { CardIntro } from '@/components/session/CardIntro';
@@ -39,6 +40,7 @@ const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 export default function SessionPage() {
   useDocumentTitle('Session | Hanji');
+  const [sessionKey, setSessionKey] = useState(0);
   const study = useStudyData();
   const { data: user } = useCurrentUser();
   const retention = user?.settings?.retention ?? DEFAULT_RETENTION;
@@ -62,12 +64,17 @@ export default function SessionPage() {
   if (study.status === 'ready' && schedulers.data && !history.isPending) {
     return (
       <SessionLoaded
+        key={sessionKey}
         content={study.content}
         userCards={study.userCards}
         getScheduler={schedulers.data}
         responseHistory={history.data ?? {}}
         retention={retention}
         newPerDay={newPerDay}
+        onRestart={() => {
+          void history.refetch();
+          setSessionKey((k) => k + 1);
+        }}
       />
     );
   }
@@ -126,6 +133,7 @@ function SessionLoaded({
   responseHistory,
   retention,
   newPerDay,
+  onRestart,
 }: {
   content: ContentMap;
   userCards: UserCardState[];
@@ -133,6 +141,7 @@ function SessionLoaded({
   responseHistory: Readonly<Record<string, readonly number[]>>;
   retention: number;
   newPerDay: number;
+  onRestart: () => void;
 }) {
   const [start] = useState(() => {
     const now = new Date();
@@ -185,6 +194,7 @@ function SessionLoaded({
       content={content}
       getScheduler={getScheduler}
       retention={start.retention}
+      onRestart={onRestart}
     />
   );
 }
@@ -196,6 +206,7 @@ function ActiveSession({
   content,
   getScheduler,
   retention,
+  onRestart,
 }: {
   initial: SessionState;
   tz: string;
@@ -203,6 +214,7 @@ function ActiveSession({
   content: ContentMap;
   getScheduler: SessionDeps['getScheduler'];
   retention: number;
+  onRestart: () => void;
 }) {
   const manager = useSyncManager();
   const coarse = useCoarsePointer();
@@ -220,6 +232,8 @@ function ActiveSession({
   const store = useStore();
   const { outbox } = store;
   const cachedProgress = useCachedProgress();
+  const syncStatus = useOptionalSyncStatus();
+  const isOffline = syncStatus?.state === 'offline';
 
   const review = useReviewSession({
     initial,
@@ -258,14 +272,30 @@ function ActiveSession({
   );
 
   if (review.done) {
+    const nowMs = Date.now();
+    const cardStatesArray = [...session.cardStates.values()];
+    const remainingDue =
+      session.queue.length > 0
+        ? session.queue.length
+        : cardStatesArray.filter((c) => c.state !== 'New' && Date.parse(c.due) <= nowMs).length;
+    const nextDueMs = cardStatesArray.reduce<number | null>((soonest, c) => {
+      if (c.state === 'New') return soonest;
+      const due = Date.parse(c.due);
+      if (due > nowMs && (soonest === null || due < soonest)) return due;
+      return soonest;
+    }, null);
     return (
       <Shell>
         <SessionSummary
           summary={review.summary}
           sessionXp={sessionXp}
           streak={cachedProgress.progress?.streak ?? null}
+          remainingDue={remainingDue}
+          nextDue={nextDueMs === null ? null : new Date(nextDueMs)}
+          isOffline={isOffline}
           sync={review.sync}
           onRetry={review.retrySync}
+          onKeepReviewing={onRestart}
         />
       </Shell>
     );
@@ -274,9 +304,8 @@ function ActiveSession({
   const live =
     runner &&
     (runner.state === 'intro' || runner.state === 'answering' || runner.state === 'feedback');
-  const totalInRun = session.stats.presented + session.queue.length;
-  const progress =
-    totalInRun > 0 ? Math.min(1, Math.max(0, session.stats.presented / totalInRun)) : 0;
+  const totalInRun = Math.max(initial.queue.length, 1);
+  const progress = Math.min(1, Math.max(0, (totalInRun - session.queue.length) / totalInRun));
 
   return (
     <Shell
@@ -421,7 +450,7 @@ function Shell({
           </div>
         </div>
       )}
-      <main className="mx-auto w-full max-w-3xl px-6 pt-4 pb-16 sm:pt-8">
+      <main className="mx-auto w-full max-w-3xl px-6 pt-3 pb-10 sm:pt-5">
         <StorageNotice />
         {children}
       </main>

@@ -22,7 +22,16 @@ export type ReviewCardProps = {
 };
 
 const OPTION_CLASS =
-  'h-auto min-h-[68px] w-full justify-start gap-3 py-3 text-left whitespace-normal';
+  'flex h-auto min-h-[68px] w-full items-center justify-start gap-3 rounded-lg border px-4 py-3 text-left text-base whitespace-normal';
+
+function shortLabel(label: string, maxSenses = 3): string {
+  const parts = label
+    .split(',')
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length <= maxSenses) return label;
+  return `${parts.slice(0, maxSenses).join(', ')}…`;
+}
 
 export function ReviewCard({
   card,
@@ -95,19 +104,28 @@ export function ReviewCard({
 
   return (
     <div>
-      <section aria-labelledby="question" className="border-t py-8 sm:py-10 sm:text-center">
+      <section aria-labelledby="question" className="border-t py-5 sm:py-6 sm:text-center">
         <p id="question" className="text-sm text-muted-foreground">
           {questionFor(card, choices !== null)}
         </p>
         <Prompt card={card} />
-        {feedback && isKanaOnlyRecognition && card.entry && (
+        {feedback && card.kind === 'recognition' && card.entry && (
           <p className="mt-2 text-sm text-muted-foreground">
-            {readingToRomaji(card.entry.reading)}
+            {isKanaOnlyRecognition ? (
+              readingToRomaji(card.entry.reading)
+            ) : (
+              <>
+                <span lang="ja" className="text-foreground">
+                  {card.entry.reading}
+                </span>{' '}
+                ({readingToRomaji(card.entry.reading)})
+              </>
+            )}
           </p>
         )}
       </section>
 
-      {!feedback && choices && (
+      {choices && (
         <div
           role="group"
           aria-labelledby="question"
@@ -116,31 +134,66 @@ export function ReviewCard({
           {choices.options.map((option, index) => {
             const removed = eliminated?.has(option.id) ?? false;
             const firstOpen = choices.options.findIndex((o) => !eliminated?.has(o.id)) === index;
-            return (
-              <Button
-                key={option.id}
-                ref={
-                  firstOpen
-                    ? (node: HTMLButtonElement | null) => {
-                        answerRef.current = node;
-                      }
-                    : undefined
-                }
-                variant="outline"
-                size="xl"
-                className={OPTION_CLASS}
-                disabled={removed}
-                lang={card.kind === 'production' ? 'ja' : undefined}
-                onClick={() => choose(option.id)}
-              >
-                <span
-                  aria-hidden="true"
-                  className="w-4 text-sm text-muted-foreground tabular-nums pointer-coarse:hidden"
+            if (!feedback) {
+              return (
+                <Button
+                  key={option.id}
+                  ref={
+                    firstOpen
+                      ? (node: HTMLButtonElement | null) => {
+                          answerRef.current = node;
+                        }
+                      : undefined
+                  }
+                  variant="outline"
+                  size="xl"
+                  className={OPTION_CLASS}
+                  disabled={removed}
+                  lang={card.kind === 'production' ? 'ja' : undefined}
+                  onClick={() => choose(option.id)}
                 >
-                  {index + 1}
+                  <span
+                    aria-hidden="true"
+                    className="w-4 text-sm text-muted-foreground tabular-nums pointer-coarse:hidden"
+                  >
+                    {index + 1}
+                  </span>
+                  <span className={removed ? 'line-through' : undefined}>
+                    {card.kind === 'production' ? option.label : shortLabel(option.label)}
+                  </span>
+                </Button>
+              );
+            }
+
+            const isAnswer = option.id === choices.correctId;
+            const isPicked = option.id === picked;
+            return (
+              <div
+                key={option.id}
+
+                lang={card.kind === 'production' ? 'ja' : undefined}
+                className={`${OPTION_CLASS} ${
+                  isAnswer
+                    ? 'border-green-600 text-foreground dark:border-green-500'
+                    : isPicked
+                      ? 'border-destructive text-destructive'
+                      : 'text-muted-foreground'
+                }`}
+              >
+                {isAnswer ? (
+                  <Check
+                    aria-hidden="true"
+                    className="size-4 shrink-0 text-green-700 dark:text-green-400"
+                  />
+                ) : isPicked ? (
+                  <X aria-hidden="true" className="size-4 shrink-0 text-destructive" />
+                ) : (
+                  <span aria-hidden="true" className="size-4 shrink-0" />
+                )}
+                <span className="min-w-0 flex-1">
+                  {card.kind === 'production' ? option.label : shortLabel(option.label)}
                 </span>
-                <span className={removed ? 'line-through' : undefined}>{option.label}</span>
-              </Button>
+              </div>
             );
           })}
         </div>
@@ -208,13 +261,9 @@ export function ReviewCard({
                 Two wrong options removed. This card will count as Hard.
               </p>
             ) : (
-              <Button
-                variant="ghost"
-                className="min-h-11 px-3 text-muted-foreground"
-                onClick={onHint}
-              >
+              <Button variant="outline" className="min-h-11 px-3" onClick={onHint}>
                 Hint
-                <span className="font-normal"> (counts as Hard)</span>
+                <span className="font-normal text-muted-foreground"> (counts as Hard)</span>
               </Button>
             )}
           </div>
@@ -235,7 +284,7 @@ export function ReviewCard({
       </div>
 
       {feedback && (
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button
               ref={continueRef}
@@ -244,6 +293,12 @@ export function ReviewCard({
               onClick={onContinue}
             >
               Continue
+              <span
+                aria-hidden="true"
+                className="ml-2 rounded border border-current/25 px-1.5 py-0.5 text-xs font-normal opacity-80 pointer-coarse:hidden"
+              >
+                Enter
+              </span>
             </Button>
             {easyAllowed && (
               <Button
@@ -308,52 +363,39 @@ function FeedbackBody({
   typed: string;
 }) {
   const correct = runner.event.correct;
+  const answerOption = choices?.options.find((o) => o.id === choices.correctId);
+  const pickedOption = choices?.options.find((o) => o.id === picked);
   return (
-    <div className="mt-6 border-t pt-6">
+    <div className="mt-4 border-t pt-4">
       <p
         className={
           correct
             ? 'flex items-center gap-2 text-lg font-medium text-green-700 dark:text-green-400'
-            : 'text-lg font-medium text-destructive'
+            : 'flex items-center gap-2 text-lg font-medium text-destructive'
         }
       >
-        {correct && <Check aria-hidden="true" className="size-5 shrink-0" />}
+        {correct ? (
+          <Check aria-hidden="true" className="size-5 shrink-0" />
+        ) : (
+          <X aria-hidden="true" className="size-5 shrink-0" />
+        )}
         <span>{correct ? 'Correct' : 'Not quite'}</span>
       </p>
 
-      {choices && (
-        <ul aria-label="Options" className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {choices.options.map((option) => {
-            const isAnswer = option.id === choices.correctId;
-            const isPicked = option.id === picked;
-            return (
-              <li
-                key={option.id}
-                lang={card.kind === 'production' ? 'ja' : undefined}
-                className={`flex min-h-12 items-center gap-3 rounded-lg border px-3 py-2 text-base ${
-                  isAnswer
-                    ? 'border-green-400 dark:border-green-300'
-                    : isPicked
-                      ? 'border-destructive text-destructive'
-                      : 'text-muted-foreground'
-                }`}
-              >
-                {isAnswer ? (
-                  <Check
-                    aria-hidden="true"
-                    className="size-4 shrink-0 text-green-600 dark:text-green-500"
-                  />
-                ) : isPicked ? (
-                  <X aria-hidden="true" className="size-4 shrink-0 text-destructive" />
-                ) : (
-                  <span aria-hidden="true" className="size-4 shrink-0" />
-                )}
-                <span className="min-w-0 flex-1">{option.label}</span>
-                {isAnswer && <span className="sr-only">Correct answer</span>}
-                {isPicked && !isAnswer && <span className="sr-only">Your answer</span>}
-              </li>
-            );
-          })}
+      {choices && (answerOption || pickedOption) && (
+        <ul className="sr-only">
+          {answerOption && (
+            <li>
+              <span>Correct answer</span>
+              <span>{answerOption.label}</span>
+            </li>
+          )}
+          {!correct && pickedOption && (
+            <li>
+              <span>Your answer</span>
+              <span>{pickedOption.label}</span>
+            </li>
+          )}
         </ul>
       )}
 
@@ -372,8 +414,8 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
   const rows: [string, string, boolean, string?][] = [];
 
   if (card.kind === 'recognition' && card.entry) {
-    if (card.entry.script !== card.entry.reading) {
-      rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
+    if (card.entry.gloss.length > 3) {
+      rows.push(['All meanings', card.entry.gloss.join(', '), false]);
     }
   } else if (card.kind === 'production' && card.entry) {
     rows.push(['Word', card.entry.script, true]);
@@ -385,6 +427,9 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
     const kun = formatReadings(card.kanji.kunReadings);
     if (on) rows.push(['On reading', on.kana, true, on.romaji]);
     if (kun) rows.push(['Kun reading', kun.kana, true, kun.romaji]);
+    if (card.kanji.gloss.length > 3) {
+      rows.push(['All meanings', card.kanji.gloss.join(', '), false]);
+    }
   }
 
   if (rows.length === 0) return null;

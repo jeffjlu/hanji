@@ -25,11 +25,11 @@ export async function goOnline(context: BrowserContext) {
 
 export async function registerUser(page: Page, email: string) {
   await page.goto('/register');
-  await expect(page.getByRole('heading', { name: 'Register' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Create an account' })).toBeVisible();
   await page.getByLabel('Email', { exact: true }).fill(email);
   await page.getByLabel('Password', { exact: true }).fill(PASSWORD);
   await page.getByLabel('Invite code', { exact: true }).fill(INVITE_CODE);
-  await page.getByRole('button', { name: 'Register', exact: true }).click();
+  await page.getByRole('button', { name: 'Create an account', exact: true }).click();
   await expect(page).toHaveURL(/\/app$/);
 }
 

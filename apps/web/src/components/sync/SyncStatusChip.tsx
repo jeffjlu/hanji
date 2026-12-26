@@ -15,7 +15,7 @@ export function SyncStatusView({ status }: { status: SyncStatus }) {
     <span
       role="status"
       aria-live="polite"
-      className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1 text-sm whitespace-nowrap ${
+      className={`inline-flex shrink-0 items-center gap-1.5 text-sm whitespace-nowrap ${
         attention ? 'text-foreground' : 'text-muted-foreground'
       }`}
     >

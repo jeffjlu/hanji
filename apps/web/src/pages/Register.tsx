@@ -17,7 +17,7 @@ const linkClass =
   'rounded-sm text-foreground underline underline-offset-4 outline-none hover:text-muted-foreground focus-visible:ring-3 focus-visible:ring-ring/50';
 
 export default function RegisterPage() {
-  useDocumentTitle('Register | Hanji');
+  useDocumentTitle('Create an account | Hanji');
   const register = useRegister();
   const navigate = useNavigate();
 
@@ -99,8 +99,8 @@ export default function RegisterPage() {
 
   return (
     <AuthShell
-      title="Register"
-      subtitle="Create an account with your invite code."
+      title="Create an account"
+      subtitle="Use your invite code to get started."
       footer={
         <p>
           Already have an account?{' '}
@@ -214,7 +214,7 @@ export default function RegisterPage() {
           className="mt-2 min-h-12 w-full"
           disabled={register.isPending}
         >
-          {register.isPending ? 'Registering…' : 'Register'}
+          {register.isPending ? 'Creating account…' : 'Create an account'}
         </Button>
       </form>
     </AuthShell>
