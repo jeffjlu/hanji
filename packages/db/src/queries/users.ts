@@ -1,11 +1,13 @@
 import { type Executor } from './executor.js';
-import { appUser, type User } from '../schema/index.js';
+import { appUser, reviewEvent, session, userCard, type User } from '../schema/index.js';
 import { eq } from 'drizzle-orm';
 
 export type CreateUserInput = {
   email: string;
   passwordHash: string;
 };
+
+export type UpdateUserSettingsInput = Partial<Pick<User, 'retention' | 'newPerDay' | 'timeZone'>>;
 
 export type CreateUserResult =
   { success: true; user: User } | { success: false; reason: 'duplicate_email' };
@@ -71,4 +73,34 @@ export async function lockUserById(executor: Executor, id: string): Promise<User
  */
 export async function setLastSeq(executor: Executor, id: string, lastSeq: number) {
   return await executor.update(appUser).set({ lastSeq }).where(eq(appUser.id, id)).returning();
+}
+
+/**
+ * Updates persisted study settings for the user with the given id.
+ * Returns the updated user, or undefined if no user exists with that id.
+ */
+export async function updateUserSettings(
+  executor: Executor,
+  id: string,
+  settings: UpdateUserSettingsInput
+): Promise<User | undefined> {
+  const [updated] = await executor
+    .update(appUser)
+    .set(settings)
+    .where(eq(appUser.id, id))
+    .returning();
+  return updated;
+}
+
+/**
+ * Permanently deletes a user and all user-scoped rows.
+ * Intended to be called inside a database transaction.
+ * Returns the deleted user, or undefined if no user exists with that id.
+ */
+export async function deleteUserAndData(executor: Executor, id: string): Promise<User | undefined> {
+  await executor.delete(reviewEvent).where(eq(reviewEvent.userId, id));
+  await executor.delete(userCard).where(eq(userCard.userId, id));
+  await executor.delete(session).where(eq(session.userId, id));
+  const [deleted] = await executor.delete(appUser).where(eq(appUser.id, id)).returning();
+  return deleted;
 }
