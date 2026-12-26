@@ -2,7 +2,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes } from 'react-router';
-import type { CardDto, SyncRequest, SyncResponse, UserCardState } from '@hanji/schemas';
+import type {
+  CardDto,
+  SyncRequest,
+  SyncResponse,
+  UserCardState,
+  UserSettings,
+} from '@hanji/schemas';
 import * as api from '@/lib/api/client';
 import { StoreProvider } from '@/lib/store/store-context';
 import { DAY, kanjiCards, unitOf, userCardState, wordCards } from '@/test/fixtures';
@@ -11,7 +17,12 @@ import SessionPage from './Session';
 import { openStore } from '@/lib/store';
 import { stopAudio } from '@/lib/audio/audio-playback';
 
-vi.mock('@/lib/api/client', () => ({ getManifest: vi.fn(), getUnit: vi.fn(), sync: vi.fn() }));
+vi.mock('@/lib/api/client', () => ({
+  getMe: vi.fn(),
+  getManifest: vi.fn(),
+  getUnit: vi.fn(),
+  sync: vi.fn(),
+}));
 
 const NOW = new Date();
 const mocked = vi.mocked(api);
@@ -19,6 +30,7 @@ const mocked = vi.mocked(api);
 type Setup = {
   cards: CardDto[];
   states?: UserCardState[];
+  settings?: UserSettings;
   /** Answers every sync that carries events. The full pull is answered separately. */
   onSync?: (request: SyncRequest) => Promise<SyncResponse> | SyncResponse;
 };
@@ -33,10 +45,15 @@ const ackAll = (request: SyncRequest): SyncResponse => ({
 /** Events sent to the server, one array per request that carried any. */
 let batches: SyncRequest['events'][] = [];
 
-function renderSession({ cards, states = [], onSync = ackAll }: Setup) {
+function renderSession({ cards, states = [], settings, onSync = ackAll }: Setup) {
   const userId = crypto.randomUUID();
   batches = [];
   const unit = unitOf(1, cards);
+  mocked.getMe.mockResolvedValue({
+    id: userId,
+    email: 'learner@example.com',
+    ...(settings ? { settings } : {}),
+  });
   mocked.getManifest.mockResolvedValue({
     contentVersion: 'v1',
     units: [{ ...unit.unit, cardCount: cards.length }],
