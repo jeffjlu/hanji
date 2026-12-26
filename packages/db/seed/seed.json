@@ -5326,9 +5326,12 @@
       "script": "あ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/773a5e44625b0fc8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/773a5e44625b0fc8_jf_alpha.ogg",
+        "jm_kumo": "/audio/dd8f7f984bb2e7ba_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 1,
@@ -5818,9 +5821,12 @@
       "script": "い",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b7f227691b893517_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b7f227691b893517_jf_alpha.ogg",
+        "jm_kumo": "/audio/7a6783eb9849e59b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 3,
@@ -5830,9 +5836,12 @@
       "script": "う",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/e33ae1513ea9d4a4_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e33ae1513ea9d4a4_jf_alpha.ogg",
+        "jm_kumo": "/audio/0afd28398a3c993d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 4,
@@ -5842,9 +5851,12 @@
       "script": "え",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b9848e7e723a554f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b9848e7e723a554f_jf_alpha.ogg",
+        "jm_kumo": "/audio/168f72aeb35dc422_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 5,
@@ -5854,9 +5866,12 @@
       "script": "お",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b7471ee3ec62b6de_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b7471ee3ec62b6de_jf_alpha.ogg",
+        "jm_kumo": "/audio/48a8a45d032c2053_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 6,
@@ -5866,9 +5881,12 @@
       "script": "か",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ede32d087f348ee9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ede32d087f348ee9_jf_alpha.ogg",
+        "jm_kumo": "/audio/3a3ba20811aed89e_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 7,
@@ -5878,9 +5896,12 @@
       "script": "き",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d9ee180e68173981_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d9ee180e68173981_jf_alpha.ogg",
+        "jm_kumo": "/audio/abf1c9b062d1b216_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 8,
@@ -5890,9 +5911,12 @@
       "script": "く",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/068b0209a1251a88_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/068b0209a1251a88_jf_alpha.ogg",
+        "jm_kumo": "/audio/92fcb3bec44aaa20_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 9,
@@ -5902,9 +5926,12 @@
       "script": "け",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/cb618bce85740903_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/cb618bce85740903_jf_alpha.ogg",
+        "jm_kumo": "/audio/35acf2fa0dd6bf36_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 10,
@@ -5914,9 +5941,12 @@
       "script": "こ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6383cedd8827320d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6383cedd8827320d_jf_alpha.ogg",
+        "jm_kumo": "/audio/8b0e505e36d33af9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 11,
@@ -5926,9 +5956,12 @@
       "script": "さ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b9525718c23fafe0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b9525718c23fafe0_jf_alpha.ogg",
+        "jm_kumo": "/audio/d5ab9f47ca7ebf22_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 12,
@@ -5938,9 +5971,12 @@
       "script": "し",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/7c25f72ad0b7ed28_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/7c25f72ad0b7ed28_jf_alpha.ogg",
+        "jm_kumo": "/audio/ff01511344d45146_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 13,
@@ -5950,9 +5986,12 @@
       "script": "す",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5e14af2e1d2a6ed0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5e14af2e1d2a6ed0_jf_alpha.ogg",
+        "jm_kumo": "/audio/49755cbdd3f8f878_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 14,
@@ -5962,9 +6001,12 @@
       "script": "せ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/186dccc2f64675a8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/186dccc2f64675a8_jf_alpha.ogg",
+        "jm_kumo": "/audio/44671989978604bf_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 15,
@@ -5974,9 +6016,12 @@
       "script": "そ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/9e5a8151eb0d1491_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9e5a8151eb0d1491_jf_alpha.ogg",
+        "jm_kumo": "/audio/6e4eadd662642600_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 16,
@@ -5986,9 +6031,12 @@
       "script": "た",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/4a65d8a0a18e7cda_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4a65d8a0a18e7cda_jf_alpha.ogg",
+        "jm_kumo": "/audio/efe84d9361140e37_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 17,
@@ -5998,9 +6046,12 @@
       "script": "ち",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ee93d627ba085734_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ee93d627ba085734_jf_alpha.ogg",
+        "jm_kumo": "/audio/cac6c5eac9be004c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 18,
@@ -6010,9 +6061,12 @@
       "script": "つ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/20884db78fa70de9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/20884db78fa70de9_jf_alpha.ogg",
+        "jm_kumo": "/audio/5bed154dde891435_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 19,
@@ -6022,9 +6076,12 @@
       "script": "て",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5109a9021b0afa19_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5109a9021b0afa19_jf_alpha.ogg",
+        "jm_kumo": "/audio/e5cfda1f5331a74c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 20,
@@ -6034,9 +6091,12 @@
       "script": "と",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/2f3749966b7354bb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2f3749966b7354bb_jf_alpha.ogg",
+        "jm_kumo": "/audio/1e23db62299c43a5_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 21,
@@ -6046,9 +6106,12 @@
       "script": "な",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5fcafd248855e1c6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5fcafd248855e1c6_jf_alpha.ogg",
+        "jm_kumo": "/audio/4715641ee4670bce_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 22,
@@ -6058,9 +6121,12 @@
       "script": "に",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0e9978a7d838552f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0e9978a7d838552f_jf_alpha.ogg",
+        "jm_kumo": "/audio/6d980767a0bddff9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 23,
@@ -6070,9 +6136,12 @@
       "script": "ぬ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/74a732869192d018_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/74a732869192d018_jf_alpha.ogg",
+        "jm_kumo": "/audio/d0458ad7f2b1217b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 24,
@@ -6082,9 +6151,12 @@
       "script": "ね",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/81997d7fefc82259_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/81997d7fefc82259_jf_alpha.ogg",
+        "jm_kumo": "/audio/6aae1648158fc90a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 25,
@@ -6094,9 +6166,12 @@
       "script": "の",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ae54493afa10d6dc_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ae54493afa10d6dc_jf_alpha.ogg",
+        "jm_kumo": "/audio/3e7e7e3d32bfbec9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 26,
@@ -6106,9 +6181,12 @@
       "script": "は",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f3f88410ba091db5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f3f88410ba091db5_jf_alpha.ogg",
+        "jm_kumo": "/audio/a85c42c0948a278a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 27,
@@ -6118,9 +6196,12 @@
       "script": "ひ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/578f49fe2eea08c6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/578f49fe2eea08c6_jf_alpha.ogg",
+        "jm_kumo": "/audio/277f2cdfd9e25f85_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 28,
@@ -6130,9 +6211,12 @@
       "script": "ふ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f0b58224d0a43abf_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f0b58224d0a43abf_jf_alpha.ogg",
+        "jm_kumo": "/audio/bc3537495018880f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 29,
@@ -6142,9 +6226,12 @@
       "script": "へ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/58c3506eb110afe8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/58c3506eb110afe8_jf_alpha.ogg",
+        "jm_kumo": "/audio/d5c3670d5b6ad509_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 30,
@@ -6154,9 +6241,12 @@
       "script": "ほ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0f4c79824dfb4401_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0f4c79824dfb4401_jf_alpha.ogg",
+        "jm_kumo": "/audio/632f5483e6d926a3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 31,
@@ -6166,9 +6256,12 @@
       "script": "ま",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0d6d789ebdece4e7_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0d6d789ebdece4e7_jf_alpha.ogg",
+        "jm_kumo": "/audio/04359cf8312556a6_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 32,
@@ -6178,9 +6271,12 @@
       "script": "み",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/871b564e83c6ff33_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/871b564e83c6ff33_jf_alpha.ogg",
+        "jm_kumo": "/audio/f6a2a5ba0a669653_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 33,
@@ -6190,9 +6286,12 @@
       "script": "む",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5db4612b14c20acb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5db4612b14c20acb_jf_alpha.ogg",
+        "jm_kumo": "/audio/f137ece74e8ee59d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 34,
@@ -6202,9 +6301,12 @@
       "script": "め",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d58e52328cbf6aff_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d58e52328cbf6aff_jf_alpha.ogg",
+        "jm_kumo": "/audio/756bd4a2d93634de_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 35,
@@ -6214,9 +6316,12 @@
       "script": "も",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d533361bfbbdcb24_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d533361bfbbdcb24_jf_alpha.ogg",
+        "jm_kumo": "/audio/11424d045ea5adca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 36,
@@ -6226,9 +6331,12 @@
       "script": "や",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/25902fc5ac235f8d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/25902fc5ac235f8d_jf_alpha.ogg",
+        "jm_kumo": "/audio/cea985bcc4885107_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 37,
@@ -6238,9 +6346,12 @@
       "script": "ゆ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6566dedcb7a17b46_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6566dedcb7a17b46_jf_alpha.ogg",
+        "jm_kumo": "/audio/317e30b841e54894_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 38,
@@ -6250,9 +6361,12 @@
       "script": "よ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/a8c9aeaef6beaff2_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a8c9aeaef6beaff2_jf_alpha.ogg",
+        "jm_kumo": "/audio/4212a97444db99d8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 39,
@@ -6262,9 +6376,12 @@
       "script": "ら",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/a4c626de40bc2e5f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a4c626de40bc2e5f_jf_alpha.ogg",
+        "jm_kumo": "/audio/db2c64b3ed98190b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 40,
@@ -6274,9 +6391,12 @@
       "script": "り",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/9290aff9b239810b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9290aff9b239810b_jf_alpha.ogg",
+        "jm_kumo": "/audio/d19227ba6fba20b8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 41,
@@ -6286,9 +6406,12 @@
       "script": "る",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0f1633457cb85c4c_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0f1633457cb85c4c_jf_alpha.ogg",
+        "jm_kumo": "/audio/2003bb05342c66ff_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 42,
@@ -6298,9 +6421,12 @@
       "script": "れ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/baf92a8afd6b1a7a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/baf92a8afd6b1a7a_jf_alpha.ogg",
+        "jm_kumo": "/audio/c57c8d9fff410252_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 43,
@@ -6310,9 +6436,12 @@
       "script": "ろ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f73ac4dd5e5a985d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f73ac4dd5e5a985d_jf_alpha.ogg",
+        "jm_kumo": "/audio/11bf725e5f8e9635_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 44,
@@ -6322,9 +6451,12 @@
       "script": "わ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/bebb2b92cf2aa49e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/bebb2b92cf2aa49e_jf_alpha.ogg",
+        "jm_kumo": "/audio/0a4b9a7e0bda428c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 45,
@@ -6334,9 +6466,12 @@
       "script": "を",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6927341423c46b61_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6927341423c46b61_jf_alpha.ogg",
+        "jm_kumo": "/audio/c75883d63e260ab4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 46,
@@ -6346,9 +6481,12 @@
       "script": "ん",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/c23b5f496c7750e0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/c23b5f496c7750e0_jf_alpha.ogg",
+        "jm_kumo": "/audio/5bd79d32b713a82e_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 501,
@@ -12623,6 +12761,16 @@
       "name": "KANJIDIC2 (EDRDG)",
       "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
       "version": "2026-12-24"
+    },
+    {
+      "id": "voicevox-nemo",
+      "kind": "dataset",
+      "name": "VOICEVOX Nemo (女声3, 男声3)",
+      "version": "0.17.0",
+      "date": "2026-12-25",
+      "licence": "VOICEVOX Nemo Terms of Use (credit required)",
+      "url": "https://voicevox.hiroshiba.jp/nemo/term/",
+      "attribution": "VOICEVOX Nemo"
     }
   ],
   "units": [
