@@ -25,6 +25,7 @@ export function buildChoicePools(cards: readonly CardDto[]): ChoicePools {
         freqRank: entry.freqRank,
         pos: entry.pos,
         reading: entry.reading,
+        script: entry.script,
       });
     }
     if (k) kanji.set(k.id, { id: k.id, gloss: k.gloss, freqRank: k.freqRank });
@@ -58,6 +59,7 @@ export function choicesFor(
       freqRank: entry.freqRank,
       pos: entry.pos,
       reading: entry.reading,
+      script: entry.script,
     };
     const picked = pickReadingChoices(target, pools.words, rng);
     return {
@@ -74,6 +76,7 @@ export function choicesFor(
       freqRank: entry.freqRank,
       pos: entry.pos,
       reading: entry.reading,
+      script: entry.script,
     };
     const picked = pickMeaningChoices<MeaningItem>(target, pools.words, rng);
     return {

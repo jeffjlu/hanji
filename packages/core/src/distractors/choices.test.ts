@@ -212,3 +212,93 @@ describe('pickReadingChoices: reading rule', () => {
     expect(ids(choices).some((id) => id.startsWith('homophone-'))).toBe(false);
   });
 });
+
+describe('confusable kana distractors', () => {
+  const kana = (id: string, script: string, reading: string, freqRank: number): ReadingItem => ({
+    id,
+    script,
+    reading,
+    gloss: [reading],
+    freqRank,
+    pos: 'kana',
+  });
+
+  it('prioritizes visually confusable kana before falling back to the general pool', () => {
+    const target = kana('sa', 'さ', 'sa', 11);
+    const ki = kana('ki', 'き', 'ki', 7);
+    const chi = kana('chi', 'ち', 'chi', 17);
+    const a = kana('a', 'あ', 'a', 1);
+    const i = kana('i', 'い', 'i', 2);
+    const u = kana('u', 'う', 'u', 3);
+    const e = kana('e', 'え', 'e', 4);
+    const pool = [target, ki, chi, a, i, u, e];
+
+    const picked = pickMeaningChoices(target, pool, createRng(1));
+    const ids = picked.map((item) => item.id);
+
+    expect(picked).toHaveLength(4);
+    expect(ids).toContain('sa');
+    expect(ids).toContain('ki');
+    expect(ids).toContain('chi');
+  });
+
+  it('prioritizes confusable kana for pickReadingChoices as well', () => {
+    const target = kana('ne', 'ね', 'ne', 24);
+    const re = kana('re', 'れ', 're', 42);
+    const wa = kana('wa', 'わ', 'wa', 44);
+    const a = kana('a', 'あ', 'a', 1);
+    const i = kana('i', 'い', 'i', 2);
+    const u = kana('u', 'う', 'u', 3);
+    const pool = [target, re, wa, a, i, u];
+
+    const picked = pickReadingChoices(target, pool, createRng(2));
+    const ids = picked.map((item) => item.id);
+
+    expect(picked).toHaveLength(4);
+    expect(ids).toContain('ne');
+    expect(ids).toContain('re');
+    expect(ids).toContain('wa');
+  });
+
+  it('does not apply confusable-kana prioritization to non-kana entries', () => {
+    const target: ReadingItem = {
+      id: 'word-ki',
+      script: 'き',
+      reading: 'き',
+      gloss: ['tree'],
+      freqRank: 10,
+      pos: 'noun',
+    };
+    const sa = kana('sa', 'さ', 'sa', 11);
+    const other1: ReadingItem = {
+      id: 'word-1',
+      script: '水',
+      reading: 'みず',
+      gloss: ['water'],
+      freqRank: 12,
+      pos: 'noun',
+    };
+    const other2: ReadingItem = {
+      id: 'word-2',
+      script: '山',
+      reading: 'やま',
+      gloss: ['mountain'],
+      freqRank: 13,
+      pos: 'noun',
+    };
+    const other3: ReadingItem = {
+      id: 'word-3',
+      script: '川',
+      reading: 'かわ',
+      gloss: ['river'],
+      freqRank: 14,
+      pos: 'noun',
+    };
+
+    const picked = pickMeaningChoices(target, [target, sa, other1, other2, other3], createRng(3));
+    const ids = picked.map((item) => item.id);
+
+    expect(ids).not.toContain('sa');
+    expect(ids).toEqual(expect.arrayContaining(['word-ki', 'word-1', 'word-2', 'word-3']));
+  });
+});
