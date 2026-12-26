@@ -1,10 +1,43 @@
 import { shuffle } from '../random/rng.js';
 
-export type MeaningItem = { id: string; gloss: string[]; freqRank: number; pos?: string }; // entry or kanji
+export type MeaningItem = {
+  id: string;
+  gloss: string[];
+  freqRank: number;
+  pos?: string;
+  script?: string;
+};
 export type ReadingItem = MeaningItem & { reading: string; pos: string }; // entry only
 
 export const MAX_RANK_DISTANCE = 300;
 export const NUM_DISTRACTORS = 3;
+const KANA_CONFUSABLE_GROUPS: readonly (readonly string[])[] = [
+  ['さ', 'き'],
+  ['ね', 'れ', 'わ'],
+  ['ぬ', 'め'],
+  ['る', 'ろ'],
+  ['は', 'ほ', 'ま'],
+  ['い', 'り'],
+  ['な', 'た'],
+  ['あ', 'お'],
+  ['う', 'ら'],
+  ['ち', 'さ'],
+  ['つ', 'し'],
+];
+
+const KANA_CONFUSABLE_MAP = new Map<string, Set<string>>();
+for (const group of KANA_CONFUSABLE_GROUPS) {
+  for (const ch of group) {
+    let peers = KANA_CONFUSABLE_MAP.get(ch);
+    if (!peers) {
+      peers = new Set();
+      KANA_CONFUSABLE_MAP.set(ch, peers);
+    }
+    for (const other of group) {
+      if (other !== ch) peers.add(other);
+    }
+  }
+}
 
 const TIERS: Tier[] = [
   { maxDistance: MAX_RANK_DISTANCE, requireSamePos: true },
@@ -33,6 +66,21 @@ function pickChoices<T extends MeaningItem>(
     rng
   );
   const distractors: T[] = [];
+
+  if (target.pos === 'kana' && target.script) {
+    const confusable = KANA_CONFUSABLE_MAP.get(target.script);
+    if (confusable && confusable.size > 0) {
+      for (const candidate of ordered) {
+        if (distractors.length === NUM_DISTRACTORS) break;
+        if (!candidate.script || !confusable.has(candidate.script)) continue;
+        if (distractors.some((d) => d.id === candidate.id)) continue;
+        if (candidate.id === target.id || glossesOverlap(target, candidate)) continue;
+        if (distractors.some((d) => glossesOverlap(d, candidate))) continue;
+        if (!accepts(candidate, distractors)) continue;
+        distractors.push(candidate);
+      }
+    }
+  }
 
   for (const tier of TIERS) {
     for (const candidate of ordered) {

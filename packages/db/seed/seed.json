@@ -2467,249 +2467,477 @@
       "unit": "hiragana-basics"
     },
     {
-      "entry": "か|か",
+      "entry": "あい|あい",
       "kind": "recognition",
       "position": 6,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "き|き",
+      "entry": "いえ|いえ",
       "kind": "recognition",
       "position": 7,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "く|く",
+      "entry": "うえ|うえ",
       "kind": "recognition",
       "position": 8,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "け|け",
+      "entry": "あお|あお",
       "kind": "recognition",
       "position": 9,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "こ|こ",
+      "entry": "か|か",
       "kind": "recognition",
       "position": 10,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "さ|さ",
+      "entry": "き|き",
       "kind": "recognition",
       "position": 11,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "し|し",
+      "entry": "く|く",
       "kind": "recognition",
       "position": 12,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "す|す",
+      "entry": "け|け",
       "kind": "recognition",
       "position": 13,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "せ|せ",
+      "entry": "こ|こ",
       "kind": "recognition",
       "position": 14,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "そ|そ",
+      "entry": "えき|えき",
       "kind": "recognition",
       "position": 15,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "た|た",
+      "entry": "かお|かお",
       "kind": "recognition",
       "position": 16,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ち|ち",
+      "entry": "あき|あき",
       "kind": "recognition",
       "position": 17,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "つ|つ",
+      "entry": "いけ|いけ",
       "kind": "recognition",
       "position": 18,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "て|て",
+      "entry": "さ|さ",
       "kind": "recognition",
       "position": 19,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "と|と",
+      "entry": "し|し",
       "kind": "recognition",
       "position": 20,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "な|な",
+      "entry": "す|す",
       "kind": "recognition",
       "position": 21,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "に|に",
+      "entry": "せ|せ",
       "kind": "recognition",
       "position": 22,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ぬ|ぬ",
+      "entry": "そ|そ",
       "kind": "recognition",
       "position": 23,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ね|ね",
+      "entry": "かさ|かさ",
       "kind": "recognition",
       "position": 24,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "の|の",
+      "entry": "あさ|あさ",
       "kind": "recognition",
       "position": 25,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "は|は",
+      "entry": "すし|すし",
       "kind": "recognition",
       "position": 26,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ひ|ひ",
+      "entry": "いす|いす",
       "kind": "recognition",
       "position": 27,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ふ|ふ",
+      "entry": "た|た",
       "kind": "recognition",
       "position": 28,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "へ|へ",
+      "entry": "ち|ち",
       "kind": "recognition",
       "position": 29,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ほ|ほ",
+      "entry": "つ|つ",
       "kind": "recognition",
       "position": 30,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ま|ま",
+      "entry": "て|て",
       "kind": "recognition",
       "position": 31,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "み|み",
+      "entry": "と|と",
       "kind": "recognition",
       "position": 32,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "む|む",
+      "entry": "くつ|くつ",
       "kind": "recognition",
       "position": 33,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "め|め",
+      "entry": "たこ|たこ",
       "kind": "recognition",
       "position": 34,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "も|も",
+      "entry": "とけい|とけい",
       "kind": "recognition",
       "position": 35,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "や|や",
+      "entry": "そと|そと",
       "kind": "recognition",
       "position": 36,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ゆ|ゆ",
+      "entry": "な|な",
       "kind": "recognition",
       "position": 37,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "よ|よ",
+      "entry": "に|に",
       "kind": "recognition",
       "position": 38,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ら|ら",
+      "entry": "ぬ|ぬ",
       "kind": "recognition",
       "position": 39,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "り|り",
+      "entry": "ね|ね",
       "kind": "recognition",
       "position": 40,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "る|る",
+      "entry": "の|の",
       "kind": "recognition",
       "position": 41,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "れ|れ",
+      "entry": "いぬ|いぬ",
       "kind": "recognition",
       "position": 42,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ろ|ろ",
+      "entry": "ねこ|ねこ",
       "kind": "recognition",
       "position": 43,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "わ|わ",
+      "entry": "なつ|なつ",
       "kind": "recognition",
       "position": 44,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "を|を",
+      "entry": "この|この",
       "kind": "recognition",
       "position": 45,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ん|ん",
+      "entry": "は|は",
       "kind": "recognition",
       "position": 46,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひ|ひ",
+      "kind": "recognition",
+      "position": 47,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ふ|ふ",
+      "kind": "recognition",
+      "position": 48,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "へ|へ",
+      "kind": "recognition",
+      "position": 49,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほ|ほ",
+      "kind": "recognition",
+      "position": 50,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "はな|はな",
+      "kind": "recognition",
+      "position": 51,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひと|ひと",
+      "kind": "recognition",
+      "position": 52,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ふね|ふね",
+      "kind": "recognition",
+      "position": 53,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほし|ほし",
+      "kind": "recognition",
+      "position": 54,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ま|ま",
+      "kind": "recognition",
+      "position": 55,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "み|み",
+      "kind": "recognition",
+      "position": 56,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "む|む",
+      "kind": "recognition",
+      "position": 57,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "め|め",
+      "kind": "recognition",
+      "position": 58,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "も|も",
+      "kind": "recognition",
+      "position": 59,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "みみ|みみ",
+      "kind": "recognition",
+      "position": 60,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "もの|もの",
+      "kind": "recognition",
+      "position": 61,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "まち|まち",
+      "kind": "recognition",
+      "position": 62,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "うみ|うみ",
+      "kind": "recognition",
+      "position": 63,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "や|や",
+      "kind": "recognition",
+      "position": 64,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ゆ|ゆ",
+      "kind": "recognition",
+      "position": 65,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "よ|よ",
+      "kind": "recognition",
+      "position": 66,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "やま|やま",
+      "kind": "recognition",
+      "position": 67,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ゆめ|ゆめ",
+      "kind": "recognition",
+      "position": 68,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "よる|よる",
+      "kind": "recognition",
+      "position": 69,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ら|ら",
+      "kind": "recognition",
+      "position": 70,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "り|り",
+      "kind": "recognition",
+      "position": 71,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "る|る",
+      "kind": "recognition",
+      "position": 72,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "れ|れ",
+      "kind": "recognition",
+      "position": 73,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ろ|ろ",
+      "kind": "recognition",
+      "position": 74,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "とり|とり",
+      "kind": "recognition",
+      "position": 75,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "くろ|くろ",
+      "kind": "recognition",
+      "position": 76,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ひる|ひる",
+      "kind": "recognition",
+      "position": 77,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "はる|はる",
+      "kind": "recognition",
+      "position": 78,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "わ|わ",
+      "kind": "recognition",
+      "position": 79,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "を|を",
+      "kind": "recognition",
+      "position": 80,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ん|ん",
+      "kind": "recognition",
+      "position": 81,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "かわ|かわ",
+      "kind": "recognition",
+      "position": 82,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "にわ|にわ",
+      "kind": "recognition",
+      "position": 83,
+      "unit": "hiragana-basics"
+    },
+    {
+      "entry": "ほん|ほん",
+      "kind": "recognition",
+      "position": 84,
       "unit": "hiragana-basics"
     },
     {
@@ -5326,9 +5554,12 @@
       "script": "あ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/773a5e44625b0fc8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/773a5e44625b0fc8_jf_alpha.ogg",
+        "jm_kumo": "/audio/dd8f7f984bb2e7ba_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 1,
@@ -5818,9 +6049,12 @@
       "script": "い",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b7f227691b893517_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b7f227691b893517_jf_alpha.ogg",
+        "jm_kumo": "/audio/7a6783eb9849e59b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 3,
@@ -5830,9 +6064,12 @@
       "script": "う",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/e33ae1513ea9d4a4_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e33ae1513ea9d4a4_jf_alpha.ogg",
+        "jm_kumo": "/audio/0afd28398a3c993d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 4,
@@ -5842,9 +6079,12 @@
       "script": "え",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b9848e7e723a554f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b9848e7e723a554f_jf_alpha.ogg",
+        "jm_kumo": "/audio/168f72aeb35dc422_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 5,
@@ -5854,501 +6094,1197 @@
       "script": "お",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b7471ee3ec62b6de_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b7471ee3ec62b6de_jf_alpha.ogg",
+        "jm_kumo": "/audio/48a8a45d032c2053_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 6,
+      "gloss": ["love"],
+      "pos": "noun",
+      "reading": "あい",
+      "script": "あい",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/b565de4815ac17f9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b565de4815ac17f9_jf_alpha.ogg",
+        "jm_kumo": "/audio/7d69d120ea8ed06f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 7,
+      "gloss": ["house"],
+      "pos": "noun",
+      "reading": "いえ",
+      "script": "いえ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/dc19ce5dceeb6fa5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/dc19ce5dceeb6fa5_jf_alpha.ogg",
+        "jm_kumo": "/audio/32d92ffced79153a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 8,
+      "gloss": ["up, above"],
+      "pos": "noun",
+      "reading": "うえ",
+      "script": "うえ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/30e176445a0f4eaa_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/30e176445a0f4eaa_jf_alpha.ogg",
+        "jm_kumo": "/audio/0694fe06cab0fa45_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 9,
+      "gloss": ["blue"],
+      "pos": "noun",
+      "reading": "あお",
+      "script": "あお",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/518f3def8a1d20e1_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/518f3def8a1d20e1_jf_alpha.ogg",
+        "jm_kumo": "/audio/7d0364dab098a732_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 10,
       "gloss": ["ka"],
       "pos": "kana",
       "reading": "か",
       "script": "か",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ede32d087f348ee9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ede32d087f348ee9_jf_alpha.ogg",
+        "jm_kumo": "/audio/3a3ba20811aed89e_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 7,
+      "freqRank": 11,
       "gloss": ["ki"],
       "pos": "kana",
       "reading": "き",
       "script": "き",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d9ee180e68173981_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d9ee180e68173981_jf_alpha.ogg",
+        "jm_kumo": "/audio/abf1c9b062d1b216_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 8,
+      "freqRank": 12,
       "gloss": ["ku"],
       "pos": "kana",
       "reading": "く",
       "script": "く",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/068b0209a1251a88_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/068b0209a1251a88_jf_alpha.ogg",
+        "jm_kumo": "/audio/92fcb3bec44aaa20_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 9,
+      "freqRank": 13,
       "gloss": ["ke"],
       "pos": "kana",
       "reading": "け",
       "script": "け",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/cb618bce85740903_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/cb618bce85740903_jf_alpha.ogg",
+        "jm_kumo": "/audio/35acf2fa0dd6bf36_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 10,
+      "freqRank": 14,
       "gloss": ["ko"],
       "pos": "kana",
       "reading": "こ",
       "script": "こ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6383cedd8827320d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6383cedd8827320d_jf_alpha.ogg",
+        "jm_kumo": "/audio/8b0e505e36d33af9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 11,
+      "freqRank": 15,
+      "gloss": ["station"],
+      "pos": "noun",
+      "reading": "えき",
+      "script": "えき",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a3bd1f2cf4b0c54a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a3bd1f2cf4b0c54a_jf_alpha.ogg",
+        "jm_kumo": "/audio/7bf473718a3525ca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 16,
+      "gloss": ["face"],
+      "pos": "noun",
+      "reading": "かお",
+      "script": "かお",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/4ae8ad5faa0f755e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4ae8ad5faa0f755e_jf_alpha.ogg",
+        "jm_kumo": "/audio/6a270c9e428f590f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 17,
+      "gloss": ["autumn"],
+      "pos": "noun",
+      "reading": "あき",
+      "script": "あき",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/4a32e1a3d739b67e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4a32e1a3d739b67e_jf_alpha.ogg",
+        "jm_kumo": "/audio/5fab6c0d9ad6dba8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 18,
+      "gloss": ["pond"],
+      "pos": "noun",
+      "reading": "いけ",
+      "script": "いけ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/7b5c9e5719970327_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/7b5c9e5719970327_jf_alpha.ogg",
+        "jm_kumo": "/audio/c79137a141b2bda9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 19,
       "gloss": ["sa"],
       "pos": "kana",
       "reading": "さ",
       "script": "さ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/b9525718c23fafe0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b9525718c23fafe0_jf_alpha.ogg",
+        "jm_kumo": "/audio/d5ab9f47ca7ebf22_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 12,
+      "freqRank": 20,
       "gloss": ["shi"],
       "pos": "kana",
       "reading": "し",
       "script": "し",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/7c25f72ad0b7ed28_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/7c25f72ad0b7ed28_jf_alpha.ogg",
+        "jm_kumo": "/audio/ff01511344d45146_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 13,
+      "freqRank": 21,
       "gloss": ["su"],
       "pos": "kana",
       "reading": "す",
       "script": "す",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5e14af2e1d2a6ed0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5e14af2e1d2a6ed0_jf_alpha.ogg",
+        "jm_kumo": "/audio/49755cbdd3f8f878_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 14,
+      "freqRank": 22,
       "gloss": ["se"],
       "pos": "kana",
       "reading": "せ",
       "script": "せ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/186dccc2f64675a8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/186dccc2f64675a8_jf_alpha.ogg",
+        "jm_kumo": "/audio/44671989978604bf_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 15,
+      "freqRank": 23,
       "gloss": ["so"],
       "pos": "kana",
       "reading": "そ",
       "script": "そ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/9e5a8151eb0d1491_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9e5a8151eb0d1491_jf_alpha.ogg",
+        "jm_kumo": "/audio/6e4eadd662642600_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 16,
+      "freqRank": 24,
+      "gloss": ["umbrella"],
+      "pos": "noun",
+      "reading": "かさ",
+      "script": "かさ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/1fa1e4009fcc75b9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/1fa1e4009fcc75b9_jf_alpha.ogg",
+        "jm_kumo": "/audio/c19ad858bba6c1cb_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 25,
+      "gloss": ["morning"],
+      "pos": "noun",
+      "reading": "あさ",
+      "script": "あさ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a9c0fb3ba9288915_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a9c0fb3ba9288915_jf_alpha.ogg",
+        "jm_kumo": "/audio/e13da164b4e24a6b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 26,
+      "gloss": ["sushi"],
+      "pos": "noun",
+      "reading": "すし",
+      "script": "すし",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/ea955e75a0a45240_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ea955e75a0a45240_jf_alpha.ogg",
+        "jm_kumo": "/audio/c139490d1a563382_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 27,
+      "gloss": ["chair"],
+      "pos": "noun",
+      "reading": "いす",
+      "script": "いす",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/b95f53f6e629c015_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/b95f53f6e629c015_jf_alpha.ogg",
+        "jm_kumo": "/audio/c0062eb396ed41dd_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 28,
       "gloss": ["ta"],
       "pos": "kana",
       "reading": "た",
       "script": "た",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/4a65d8a0a18e7cda_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/4a65d8a0a18e7cda_jf_alpha.ogg",
+        "jm_kumo": "/audio/efe84d9361140e37_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 17,
+      "freqRank": 29,
       "gloss": ["chi"],
       "pos": "kana",
       "reading": "ち",
       "script": "ち",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ee93d627ba085734_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ee93d627ba085734_jf_alpha.ogg",
+        "jm_kumo": "/audio/cac6c5eac9be004c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 18,
+      "freqRank": 30,
       "gloss": ["tsu"],
       "pos": "kana",
       "reading": "つ",
       "script": "つ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/20884db78fa70de9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/20884db78fa70de9_jf_alpha.ogg",
+        "jm_kumo": "/audio/5bed154dde891435_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 19,
+      "freqRank": 31,
       "gloss": ["te"],
       "pos": "kana",
       "reading": "て",
       "script": "て",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5109a9021b0afa19_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5109a9021b0afa19_jf_alpha.ogg",
+        "jm_kumo": "/audio/e5cfda1f5331a74c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 20,
+      "freqRank": 32,
       "gloss": ["to"],
       "pos": "kana",
       "reading": "と",
       "script": "と",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/2f3749966b7354bb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2f3749966b7354bb_jf_alpha.ogg",
+        "jm_kumo": "/audio/1e23db62299c43a5_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 21,
+      "freqRank": 33,
+      "gloss": ["shoes"],
+      "pos": "noun",
+      "reading": "くつ",
+      "script": "くつ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/64547e35c7a83bbf_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/64547e35c7a83bbf_jf_alpha.ogg",
+        "jm_kumo": "/audio/c639194944f4db22_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 34,
+      "gloss": ["octopus"],
+      "pos": "noun",
+      "reading": "たこ",
+      "script": "たこ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/a3300673bbece3d1_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a3300673bbece3d1_jf_alpha.ogg",
+        "jm_kumo": "/audio/fdbc5ec302d10ad4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 35,
+      "gloss": ["clock"],
+      "pos": "noun",
+      "reading": "とけい",
+      "script": "とけい",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/91413941f0343870_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/91413941f0343870_jf_alpha.ogg",
+        "jm_kumo": "/audio/63aae0ac832f31c4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 36,
+      "gloss": ["outside"],
+      "pos": "noun",
+      "reading": "そと",
+      "script": "そと",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/757e379ef81f4270_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/757e379ef81f4270_jf_alpha.ogg",
+        "jm_kumo": "/audio/ffe43f8868c419c3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 37,
       "gloss": ["na"],
       "pos": "kana",
       "reading": "な",
       "script": "な",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5fcafd248855e1c6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5fcafd248855e1c6_jf_alpha.ogg",
+        "jm_kumo": "/audio/4715641ee4670bce_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 22,
+      "freqRank": 38,
       "gloss": ["ni"],
       "pos": "kana",
       "reading": "に",
       "script": "に",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0e9978a7d838552f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0e9978a7d838552f_jf_alpha.ogg",
+        "jm_kumo": "/audio/6d980767a0bddff9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 23,
+      "freqRank": 39,
       "gloss": ["nu"],
       "pos": "kana",
       "reading": "ぬ",
       "script": "ぬ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/74a732869192d018_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/74a732869192d018_jf_alpha.ogg",
+        "jm_kumo": "/audio/d0458ad7f2b1217b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 24,
+      "freqRank": 40,
       "gloss": ["ne"],
       "pos": "kana",
       "reading": "ね",
       "script": "ね",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/81997d7fefc82259_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/81997d7fefc82259_jf_alpha.ogg",
+        "jm_kumo": "/audio/6aae1648158fc90a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 25,
+      "freqRank": 41,
       "gloss": ["no"],
       "pos": "kana",
       "reading": "の",
       "script": "の",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/ae54493afa10d6dc_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ae54493afa10d6dc_jf_alpha.ogg",
+        "jm_kumo": "/audio/3e7e7e3d32bfbec9_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 26,
+      "freqRank": 42,
+      "gloss": ["dog"],
+      "pos": "noun",
+      "reading": "いぬ",
+      "script": "いぬ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/61d41f5ddb6feda6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/61d41f5ddb6feda6_jf_alpha.ogg",
+        "jm_kumo": "/audio/08d8b4d36b37d2a5_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 43,
+      "gloss": ["cat"],
+      "pos": "noun",
+      "reading": "ねこ",
+      "script": "ねこ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/67d6c9781da18689_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/67d6c9781da18689_jf_alpha.ogg",
+        "jm_kumo": "/audio/716e0af59024db6d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 44,
+      "gloss": ["summer"],
+      "pos": "noun",
+      "reading": "なつ",
+      "script": "なつ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/cc5e7f9e1b636a34_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/cc5e7f9e1b636a34_jf_alpha.ogg",
+        "jm_kumo": "/audio/fb89e9afe504aca2_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 45,
+      "gloss": ["this"],
+      "pos": "expression",
+      "reading": "この",
+      "script": "この",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/e30cfd0bf5656202_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e30cfd0bf5656202_jf_alpha.ogg",
+        "jm_kumo": "/audio/aa5a07f671a954e1_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 46,
       "gloss": ["ha"],
       "pos": "kana",
       "reading": "は",
       "script": "は",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f3f88410ba091db5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f3f88410ba091db5_jf_alpha.ogg",
+        "jm_kumo": "/audio/a85c42c0948a278a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 27,
+      "freqRank": 47,
       "gloss": ["hi"],
       "pos": "kana",
       "reading": "ひ",
       "script": "ひ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/578f49fe2eea08c6_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/578f49fe2eea08c6_jf_alpha.ogg",
+        "jm_kumo": "/audio/277f2cdfd9e25f85_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 28,
+      "freqRank": 48,
       "gloss": ["fu"],
       "pos": "kana",
       "reading": "ふ",
       "script": "ふ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f0b58224d0a43abf_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f0b58224d0a43abf_jf_alpha.ogg",
+        "jm_kumo": "/audio/bc3537495018880f_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 29,
+      "freqRank": 49,
       "gloss": ["he"],
       "pos": "kana",
       "reading": "へ",
       "script": "へ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/58c3506eb110afe8_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/58c3506eb110afe8_jf_alpha.ogg",
+        "jm_kumo": "/audio/d5c3670d5b6ad509_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 30,
+      "freqRank": 50,
       "gloss": ["ho"],
       "pos": "kana",
       "reading": "ほ",
       "script": "ほ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0f4c79824dfb4401_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0f4c79824dfb4401_jf_alpha.ogg",
+        "jm_kumo": "/audio/632f5483e6d926a3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 31,
+      "freqRank": 51,
+      "gloss": ["flower"],
+      "pos": "noun",
+      "reading": "はな",
+      "script": "はな",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/6d5a2f4a5531c751_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6d5a2f4a5531c751_jf_alpha.ogg",
+        "jm_kumo": "/audio/50d4ed79b60e6c2d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 52,
+      "gloss": ["person"],
+      "pos": "noun",
+      "reading": "ひと",
+      "script": "ひと",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/01f5ab649f53330b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/01f5ab649f53330b_jf_alpha.ogg",
+        "jm_kumo": "/audio/b9e7dcece94f2ded_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 53,
+      "gloss": ["boat"],
+      "pos": "noun",
+      "reading": "ふね",
+      "script": "ふね",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/9f23f68abcfe33dd_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9f23f68abcfe33dd_jf_alpha.ogg",
+        "jm_kumo": "/audio/bea47731e0dd0e89_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 54,
+      "gloss": ["star"],
+      "pos": "noun",
+      "reading": "ほし",
+      "script": "ほし",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/e7e9b70c37f0e66a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/e7e9b70c37f0e66a_jf_alpha.ogg",
+        "jm_kumo": "/audio/62d01de46bae5ce3_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 55,
       "gloss": ["ma"],
       "pos": "kana",
       "reading": "ま",
       "script": "ま",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0d6d789ebdece4e7_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0d6d789ebdece4e7_jf_alpha.ogg",
+        "jm_kumo": "/audio/04359cf8312556a6_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 32,
+      "freqRank": 56,
       "gloss": ["mi"],
       "pos": "kana",
       "reading": "み",
       "script": "み",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/871b564e83c6ff33_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/871b564e83c6ff33_jf_alpha.ogg",
+        "jm_kumo": "/audio/f6a2a5ba0a669653_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 33,
+      "freqRank": 57,
       "gloss": ["mu"],
       "pos": "kana",
       "reading": "む",
       "script": "む",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/5db4612b14c20acb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5db4612b14c20acb_jf_alpha.ogg",
+        "jm_kumo": "/audio/f137ece74e8ee59d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 34,
+      "freqRank": 58,
       "gloss": ["me"],
       "pos": "kana",
       "reading": "め",
       "script": "め",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d58e52328cbf6aff_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d58e52328cbf6aff_jf_alpha.ogg",
+        "jm_kumo": "/audio/756bd4a2d93634de_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 35,
+      "freqRank": 59,
       "gloss": ["mo"],
       "pos": "kana",
       "reading": "も",
       "script": "も",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/d533361bfbbdcb24_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/d533361bfbbdcb24_jf_alpha.ogg",
+        "jm_kumo": "/audio/11424d045ea5adca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 36,
+      "freqRank": 60,
+      "gloss": ["ear"],
+      "pos": "noun",
+      "reading": "みみ",
+      "script": "みみ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/9f30c6ec95034bac_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9f30c6ec95034bac_jf_alpha.ogg",
+        "jm_kumo": "/audio/4a847c75bb2e0b38_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 61,
+      "gloss": ["thing"],
+      "pos": "noun",
+      "reading": "もの",
+      "script": "もの",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/22e88637d5a72923_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/22e88637d5a72923_jf_alpha.ogg",
+        "jm_kumo": "/audio/eff77df2f1643f83_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 62,
+      "gloss": ["town"],
+      "pos": "noun",
+      "reading": "まち",
+      "script": "まち",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/2acb2a764697a727_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2acb2a764697a727_jf_alpha.ogg",
+        "jm_kumo": "/audio/d86bf035f5b2355a_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 63,
+      "gloss": ["sea"],
+      "pos": "noun",
+      "reading": "うみ",
+      "script": "うみ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/1e1f6e306fdfe36f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/1e1f6e306fdfe36f_jf_alpha.ogg",
+        "jm_kumo": "/audio/4a874150dab7f510_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 64,
       "gloss": ["ya"],
       "pos": "kana",
       "reading": "や",
       "script": "や",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/25902fc5ac235f8d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/25902fc5ac235f8d_jf_alpha.ogg",
+        "jm_kumo": "/audio/cea985bcc4885107_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 37,
+      "freqRank": 65,
       "gloss": ["yu"],
       "pos": "kana",
       "reading": "ゆ",
       "script": "ゆ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6566dedcb7a17b46_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6566dedcb7a17b46_jf_alpha.ogg",
+        "jm_kumo": "/audio/317e30b841e54894_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 38,
+      "freqRank": 66,
       "gloss": ["yo"],
       "pos": "kana",
       "reading": "よ",
       "script": "よ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/a8c9aeaef6beaff2_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a8c9aeaef6beaff2_jf_alpha.ogg",
+        "jm_kumo": "/audio/4212a97444db99d8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 39,
+      "freqRank": 67,
+      "gloss": ["mountain"],
+      "pos": "noun",
+      "reading": "やま",
+      "script": "やま",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/c7da579a4d70f17b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/c7da579a4d70f17b_jf_alpha.ogg",
+        "jm_kumo": "/audio/49bf58266bf859a0_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 68,
+      "gloss": ["dream"],
+      "pos": "noun",
+      "reading": "ゆめ",
+      "script": "ゆめ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/274be97c09159adb_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/274be97c09159adb_jf_alpha.ogg",
+        "jm_kumo": "/audio/4fdc088ab40f50ee_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 69,
+      "gloss": ["night"],
+      "pos": "noun",
+      "reading": "よる",
+      "script": "よる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
+        "jm_kumo": "/audio/4067ddaa8153b0a7_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 70,
       "gloss": ["ra"],
       "pos": "kana",
       "reading": "ら",
       "script": "ら",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/a4c626de40bc2e5f_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/a4c626de40bc2e5f_jf_alpha.ogg",
+        "jm_kumo": "/audio/db2c64b3ed98190b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 40,
+      "freqRank": 71,
       "gloss": ["ri"],
       "pos": "kana",
       "reading": "り",
       "script": "り",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/9290aff9b239810b_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/9290aff9b239810b_jf_alpha.ogg",
+        "jm_kumo": "/audio/d19227ba6fba20b8_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 41,
+      "freqRank": 72,
       "gloss": ["ru"],
       "pos": "kana",
       "reading": "る",
       "script": "る",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/0f1633457cb85c4c_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0f1633457cb85c4c_jf_alpha.ogg",
+        "jm_kumo": "/audio/2003bb05342c66ff_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 42,
+      "freqRank": 73,
       "gloss": ["re"],
       "pos": "kana",
       "reading": "れ",
       "script": "れ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/baf92a8afd6b1a7a_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/baf92a8afd6b1a7a_jf_alpha.ogg",
+        "jm_kumo": "/audio/c57c8d9fff410252_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 43,
+      "freqRank": 74,
       "gloss": ["ro"],
       "pos": "kana",
       "reading": "ろ",
       "script": "ろ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/f73ac4dd5e5a985d_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/f73ac4dd5e5a985d_jf_alpha.ogg",
+        "jm_kumo": "/audio/11bf725e5f8e9635_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 44,
+      "freqRank": 75,
+      "gloss": ["bird"],
+      "pos": "noun",
+      "reading": "とり",
+      "script": "とり",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/2542560add4546c9_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/2542560add4546c9_jf_alpha.ogg",
+        "jm_kumo": "/audio/0a4273835ccf6129_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 76,
+      "gloss": ["black"],
+      "pos": "noun",
+      "reading": "くろ",
+      "script": "くろ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/70914644a62d15f5_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/70914644a62d15f5_jf_alpha.ogg",
+        "jm_kumo": "/audio/a4532759c2f41fca_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 77,
+      "gloss": ["daytime"],
+      "pos": "noun",
+      "reading": "ひる",
+      "script": "ひる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/3bc0e55532e34d7e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/3bc0e55532e34d7e_jf_alpha.ogg",
+        "jm_kumo": "/audio/86e30276bf885fe4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 78,
+      "gloss": ["spring"],
+      "pos": "noun",
+      "reading": "はる",
+      "script": "はる",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/0a05060cab747a31_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/0a05060cab747a31_jf_alpha.ogg",
+        "jm_kumo": "/audio/82d2aebbb62351f2_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 79,
       "gloss": ["wa"],
       "pos": "kana",
       "reading": "わ",
       "script": "わ",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/bebb2b92cf2aa49e_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/bebb2b92cf2aa49e_jf_alpha.ogg",
+        "jm_kumo": "/audio/0a4b9a7e0bda428c_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 45,
+      "freqRank": 80,
       "gloss": ["wo"],
       "pos": "kana",
       "reading": "を",
       "script": "を",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/6927341423c46b61_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/6927341423c46b61_jf_alpha.ogg",
+        "jm_kumo": "/audio/c75883d63e260ab4_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
-      "freqRank": 46,
+      "freqRank": 81,
       "gloss": ["n"],
       "pos": "kana",
       "reading": "ん",
       "script": "ん",
       "source": "jmdict-e",
       "unit": "hiragana-basics",
-      "audioUrl": null,
-      "audioUrls": {},
-      "noAudioReason": "skipped_unit:hiragana-basics"
+      "audioUrl": "/audio/c23b5f496c7750e0_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/c23b5f496c7750e0_jf_alpha.ogg",
+        "jm_kumo": "/audio/5bd79d32b713a82e_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 82,
+      "gloss": ["river"],
+      "pos": "noun",
+      "reading": "かわ",
+      "script": "かわ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/aff7877bc327f212_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/aff7877bc327f212_jf_alpha.ogg",
+        "jm_kumo": "/audio/8af731342700989d_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 83,
+      "gloss": ["garden, yard"],
+      "pos": "noun",
+      "reading": "にわ",
+      "script": "にわ",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/050d6984177ace60_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/050d6984177ace60_jf_alpha.ogg",
+        "jm_kumo": "/audio/1012c75d8d7d47e7_jm_kumo.ogg"
+      },
+      "noAudioReason": null
+    },
+    {
+      "freqRank": 84,
+      "gloss": ["book"],
+      "pos": "noun",
+      "reading": "ほん",
+      "script": "ほん",
+      "source": "jmdict-e",
+      "unit": "hiragana-basics",
+      "audioUrl": "/audio/ce4c3985eafe1577_jf_alpha.ogg",
+      "audioUrls": {
+        "jf_alpha": "/audio/ce4c3985eafe1577_jf_alpha.ogg",
+        "jm_kumo": "/audio/18a541e97e1ef17b_jm_kumo.ogg"
+      },
+      "noAudioReason": null
     },
     {
       "freqRank": 501,

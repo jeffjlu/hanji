@@ -311,7 +311,8 @@ function ActiveSession({
               onContinue={() => review.act({ type: 'continue' })}
               audioControl={
                 runner.card.entry &&
-                (runner.card.kind !== 'production' || runner.state === 'feedback') ? (
+                ((runner.card.kind !== 'production' && runner.card.entry.pos !== 'kana') ||
+                  runner.state === 'feedback') ? (
                   <AudioButton entry={runner.card.entry} />
                 ) : undefined
               }

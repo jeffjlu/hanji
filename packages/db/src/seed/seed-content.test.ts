@@ -25,12 +25,12 @@ const EXPECTED_SCENARIOS = [
 ];
 
 describe('curated seed', () => {
-  it('has hiragana-basics plus 8 scenario units with 40 entries each, 200 kanji, and 886 cards', () => {
+  it('has hiragana-basics plus 8 scenario units with 40 entries each, 200 kanji, and 924 cards', () => {
     expect(seed.units.map((u) => u.slug)).toEqual(['hiragana-basics', ...EXPECTED_SCENARIOS]);
-    expect(seed.entries).toHaveLength(366);
+    expect(seed.entries).toHaveLength(404);
     expect(seed.kanji).toHaveLength(200);
-    expect(seed.cards).toHaveLength(886);
-    expect(seed.entries.filter((e) => e.unit === 'hiragana-basics')).toHaveLength(46);
+    expect(seed.cards).toHaveLength(924);
+    expect(seed.entries.filter((e) => e.unit === 'hiragana-basics')).toHaveLength(84);
     for (const slug of EXPECTED_SCENARIOS) {
       expect(seed.entries.filter((e) => e.unit === slug)).toHaveLength(40);
     }
@@ -38,7 +38,10 @@ describe('curated seed', () => {
       const kinds = seed.cards
         .filter((c) => c.entry === `${e.script}|${e.reading}`)
         .map((c) => c.kind);
-      const expectedKinds = e.pos === 'kana' ? ['recognition'] : ['production', 'recognition'];
+      const expectedKinds =
+        e.unit === 'hiragana-basics' || e.pos === 'kana'
+          ? ['recognition']
+          : ['production', 'recognition'];
       expect(kinds.sort()).toEqual(expectedKinds);
     }
     expect(seed.cards.filter((c) => c.kind === 'kanji')).toHaveLength(200);

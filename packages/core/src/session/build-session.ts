@@ -22,22 +22,25 @@ export type BuildSessionOutput = {
 };
 
 /**
- * Builds a review session: due reviews plus a capped set of new cards, shuffled together.
+ * Builds a review session: shuffled due reviews followed by a capped set of
+ * new cards in fixed order.
  *
  * Due reviews are user cards not in the `New` state whose `due` is at or
- * before `now`. New cards come from `content` (cards without user state),
- * kept in incoming `content` order by default (unit position, then card
- * position), with an optional `newCardOrder` comparator override, and are
- * capped at `newPerDay` minus cards already introduced today. When more than
- * `MAX_OVERDUE_CARDS` reviews are due strictly before `now`, the backlog
- * guard trips and no new cards are offered. Production cards are eligible
- * only once their word's recognition card has `correctReps > 0`, evaluated
- * at build time so a same-session unlock waits for the next session.
+ * before `now`, shuffled with `seed`. New cards come from `content` (cards
+ * without user state), kept in incoming `content` order by default (unit
+ * position, then card position), with an optional `newCardOrder` comparator
+ * override, and are capped at `newPerDay` minus cards already introduced
+ * today. When more than `MAX_OVERDUE_CARDS` reviews are due strictly before
+ * `now`, the backlog guard trips and no new cards are offered. Production
+ * cards are eligible only once their word's recognition card has
+ * `correctReps > 0`, evaluated at build time so a same-session unlock waits
+ * for the next session.
  *
  * @param input - `now`, `tz`, `seed`, `content`, `userCards`, `newPerDay`,
  *   and an optional `newCardOrder` comparator.
- * @returns The RNG-shuffled queue (no card appears twice), counts, and a
- *   `blockedReason` of `'backlog'` or `'cap'` when no new cards are offered.
+ * @returns The queue (shuffled due reviews followed by ordered new cards,
+ *   no card appears twice), counts, and a `blockedReason` of `'backlog'` or
+ *   `'cap'` when no new cards are offered.
  */
 export function buildSession(input: BuildSessionInput): BuildSessionOutput {
   const nowMs = input.now.getTime();
@@ -64,13 +67,14 @@ export function buildSession(input: BuildSessionInput): BuildSessionOutput {
   if (backlog) blockedReason = 'backlog';
   else if (cap === 0 && candidates.length > 0) blockedReason = 'cap';
 
-  const items = [
-    ...due.map((c) => ({ cardId: c.cardId, isNew: false })),
-    ...newCards.map((c) => ({ cardId: c.id, isNew: true })),
-  ];
-
   return {
-    queue: shuffle(items, createRng(input.seed)),
+    queue: [
+      ...shuffle(
+        due.map((c) => ({ cardId: c.cardId, isNew: false })),
+        createRng(input.seed)
+      ),
+      ...newCards.map((c) => ({ cardId: c.id, isNew: true })),
+    ],
     counts: { due: due.length, newCards: newCards.length, introducedToday },
     blockedReason,
   };
