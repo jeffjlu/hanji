@@ -35,6 +35,7 @@ import { requestPersistenceOnce } from '@/lib/storage/request-persistence';
 import { CardIntro } from '@/components/session/CardIntro';
 import { AudioButton } from '@/components/session/AudioButton';
 import { unlockAudio } from '@/lib/audio/unlock-audio';
+import { PageShell } from '@/components/layout/PageShell';
 
 const deviceTimeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
@@ -285,7 +286,19 @@ function ActiveSession({
       return soonest;
     }, null);
     return (
-      <Shell>
+      <PageShell
+        showStorageNotice
+        title={
+          <span className="flex items-baseline gap-3">
+            <span lang="ja" className="font-normal">
+              {review.summary.cardsReviewed === 0 ? '中断' : '完了'}
+            </span>
+            <span className="text-sm text-muted-foreground">
+              {review.summary.cardsReviewed === 0 ? 'No cards reviewed' : 'Session complete'}
+            </span>
+          </span>
+        }
+      >
         <SessionSummary
           summary={review.summary}
           sessionXp={sessionXp}
@@ -297,7 +310,7 @@ function ActiveSession({
           onRetry={review.retrySync}
           onKeepReviewing={onRestart}
         />
-      </Shell>
+      </PageShell>
     );
   }
 

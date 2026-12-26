@@ -58,16 +58,7 @@ export function SessionSummary({
 
   return (
     <>
-      <h1 className="flex items-baseline gap-3">
-        <span lang="ja" className="text-3xl font-normal">
-          {isEmpty ? '中断' : '完了'}
-        </span>
-        <span className="text-sm text-muted-foreground">
-          {isEmpty ? 'No cards reviewed' : 'Session complete'}
-        </span>
-      </h1>
-
-      <dl className="mt-8 grid grid-cols-2 overflow-hidden rounded-xl border sm:grid-cols-4">
+      <dl className="mt-6 grid grid-cols-2 overflow-hidden rounded-xl border sm:grid-cols-4">
         <div className="border-r border-b p-4 sm:border-b-0 sm:p-5">
           <dt className="text-xs text-muted-foreground">Cards reviewed</dt>
           <dd className="mt-1.5 text-2xl leading-none font-light tabular-nums">

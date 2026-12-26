@@ -19,7 +19,7 @@ const unsynced = (n: number) =>
     : `${n} reviews haven’t synced. They stay on this device and send when you sign in again.`;
 
 /** Renders into a wrapping flex header: the button, then any message on its own row. */
-export function SignOut() {
+export function SignOut({ menuItem = false }: { menuItem?: boolean } = {}) {
   const store = useOptionalStore();
   const logout = useLogout();
   const online = useSyncExternalStore(subscribe, () => navigator.onLine);
@@ -48,8 +48,13 @@ export function SignOut() {
     <>
       <Button
         ref={trigger}
+        role={menuItem ? 'menuitem' : undefined}
         variant="ghost"
-        className="min-h-11 px-3"
+        className={
+          menuItem
+            ? 'min-h-10 w-full cursor-pointer justify-start rounded-md px-3 text-sm font-normal disabled:cursor-not-allowed'
+            : 'min-h-11 cursor-pointer px-3 disabled:cursor-not-allowed'
+        }
         onClick={() => void start()}
         disabled={offline || logout.isPending}
         aria-describedby={offline ? 'sign-out-note' : undefined}
@@ -58,13 +63,27 @@ export function SignOut() {
       </Button>
 
       {offline && (
-        <p id="sign-out-note" className="w-full text-right text-sm text-muted-foreground">
+        <p
+          id="sign-out-note"
+          className={
+            menuItem
+              ? 'w-full px-3 py-1 text-left text-xs text-muted-foreground'
+              : 'w-full text-right text-sm text-muted-foreground'
+          }
+        >
           You’re offline. Connect to sign out.
         </p>
       )}
 
       {!offline && logout.isError && (
-        <p role="alert" className="w-full text-right text-sm text-destructive">
+        <p
+          role="alert"
+          className={
+            menuItem
+              ? 'w-full px-3 py-1 text-left text-xs text-destructive'
+              : 'w-full text-right text-sm text-destructive'
+          }
+        >
           Couldn’t sign out. Try again.
         </p>
       )}
