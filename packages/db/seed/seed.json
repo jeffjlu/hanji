@@ -3901,507 +3901,231 @@
       "unit": "hiragana-basics"
     },
     {
-      "entry": "あ|あ",
+      "entry": "あい|あい",
       "kind": "listening",
       "position": 85,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "い|い",
+      "entry": "いえ|いえ",
       "kind": "listening",
       "position": 86,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "う|う",
+      "entry": "うえ|うえ",
       "kind": "listening",
       "position": 87,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "え|え",
+      "entry": "あお|あお",
       "kind": "listening",
       "position": 88,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "お|お",
+      "entry": "えき|えき",
       "kind": "listening",
       "position": 89,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "あい|あい",
+      "entry": "かお|かお",
       "kind": "listening",
       "position": 90,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "いえ|いえ",
+      "entry": "あき|あき",
       "kind": "listening",
       "position": 91,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "うえ|うえ",
+      "entry": "いけ|いけ",
       "kind": "listening",
       "position": 92,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "あお|あお",
+      "entry": "かさ|かさ",
       "kind": "listening",
       "position": 93,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "か|か",
+      "entry": "あさ|あさ",
       "kind": "listening",
       "position": 94,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "き|き",
+      "entry": "すし|すし",
       "kind": "listening",
       "position": 95,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "く|く",
+      "entry": "いす|いす",
       "kind": "listening",
       "position": 96,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "け|け",
+      "entry": "くつ|くつ",
       "kind": "listening",
       "position": 97,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "こ|こ",
+      "entry": "たこ|たこ",
       "kind": "listening",
       "position": 98,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "えき|えき",
+      "entry": "とけい|とけい",
       "kind": "listening",
       "position": 99,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "かお|かお",
+      "entry": "そと|そと",
       "kind": "listening",
       "position": 100,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "あき|あき",
+      "entry": "いぬ|いぬ",
       "kind": "listening",
       "position": 101,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "いけ|いけ",
+      "entry": "ねこ|ねこ",
       "kind": "listening",
       "position": 102,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "さ|さ",
+      "entry": "なつ|なつ",
       "kind": "listening",
       "position": 103,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "し|し",
+      "entry": "この|この",
       "kind": "listening",
       "position": 104,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "す|す",
+      "entry": "はな|はな",
       "kind": "listening",
       "position": 105,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "せ|せ",
+      "entry": "ひと|ひと",
       "kind": "listening",
       "position": 106,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "そ|そ",
+      "entry": "ふね|ふね",
       "kind": "listening",
       "position": 107,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "かさ|かさ",
+      "entry": "ほし|ほし",
       "kind": "listening",
       "position": 108,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "あさ|あさ",
+      "entry": "みみ|みみ",
       "kind": "listening",
       "position": 109,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "すし|すし",
+      "entry": "もの|もの",
       "kind": "listening",
       "position": 110,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "いす|いす",
+      "entry": "まち|まち",
       "kind": "listening",
       "position": 111,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "た|た",
+      "entry": "うみ|うみ",
       "kind": "listening",
       "position": 112,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "ち|ち",
+      "entry": "やま|やま",
       "kind": "listening",
       "position": 113,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "つ|つ",
+      "entry": "ゆめ|ゆめ",
       "kind": "listening",
       "position": 114,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "て|て",
+      "entry": "よる|よる",
       "kind": "listening",
       "position": 115,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "と|と",
+      "entry": "とり|とり",
       "kind": "listening",
       "position": 116,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "くつ|くつ",
+      "entry": "くろ|くろ",
       "kind": "listening",
       "position": 117,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "たこ|たこ",
+      "entry": "ひる|ひる",
       "kind": "listening",
       "position": 118,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "とけい|とけい",
+      "entry": "はる|はる",
       "kind": "listening",
       "position": 119,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "そと|そと",
+      "entry": "かわ|かわ",
       "kind": "listening",
       "position": 120,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "な|な",
+      "entry": "にわ|にわ",
       "kind": "listening",
       "position": 121,
       "unit": "hiragana-basics"
     },
     {
-      "entry": "に|に",
-      "kind": "listening",
-      "position": 122,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ぬ|ぬ",
-      "kind": "listening",
-      "position": 123,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ね|ね",
-      "kind": "listening",
-      "position": 124,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "の|の",
-      "kind": "listening",
-      "position": 125,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "いぬ|いぬ",
-      "kind": "listening",
-      "position": 126,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ねこ|ねこ",
-      "kind": "listening",
-      "position": 127,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "なつ|なつ",
-      "kind": "listening",
-      "position": 128,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "この|この",
-      "kind": "listening",
-      "position": 129,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "は|は",
-      "kind": "listening",
-      "position": 130,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ひ|ひ",
-      "kind": "listening",
-      "position": 131,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ふ|ふ",
-      "kind": "listening",
-      "position": 132,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "へ|へ",
-      "kind": "listening",
-      "position": 133,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ほ|ほ",
-      "kind": "listening",
-      "position": 134,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "はな|はな",
-      "kind": "listening",
-      "position": 135,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ひと|ひと",
-      "kind": "listening",
-      "position": 136,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ふね|ふね",
-      "kind": "listening",
-      "position": 137,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ほし|ほし",
-      "kind": "listening",
-      "position": 138,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ま|ま",
-      "kind": "listening",
-      "position": 139,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "み|み",
-      "kind": "listening",
-      "position": 140,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "む|む",
-      "kind": "listening",
-      "position": 141,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "め|め",
-      "kind": "listening",
-      "position": 142,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "も|も",
-      "kind": "listening",
-      "position": 143,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "みみ|みみ",
-      "kind": "listening",
-      "position": 144,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "もの|もの",
-      "kind": "listening",
-      "position": 145,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "まち|まち",
-      "kind": "listening",
-      "position": 146,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "うみ|うみ",
-      "kind": "listening",
-      "position": 147,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "や|や",
-      "kind": "listening",
-      "position": 148,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ゆ|ゆ",
-      "kind": "listening",
-      "position": 149,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "よ|よ",
-      "kind": "listening",
-      "position": 150,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "やま|やま",
-      "kind": "listening",
-      "position": 151,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ゆめ|ゆめ",
-      "kind": "listening",
-      "position": 152,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "よる|よる",
-      "kind": "listening",
-      "position": 153,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ら|ら",
-      "kind": "listening",
-      "position": 154,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "り|り",
-      "kind": "listening",
-      "position": 155,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "る|る",
-      "kind": "listening",
-      "position": 156,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "れ|れ",
-      "kind": "listening",
-      "position": 157,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ろ|ろ",
-      "kind": "listening",
-      "position": 158,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "とり|とり",
-      "kind": "listening",
-      "position": 159,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "くろ|くろ",
-      "kind": "listening",
-      "position": 160,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ひる|ひる",
-      "kind": "listening",
-      "position": 161,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "はる|はる",
-      "kind": "listening",
-      "position": 162,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "わ|わ",
-      "kind": "listening",
-      "position": 163,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "を|を",
-      "kind": "listening",
-      "position": 164,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "ん|ん",
-      "kind": "listening",
-      "position": 165,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "かわ|かわ",
-      "kind": "listening",
-      "position": 166,
-      "unit": "hiragana-basics"
-    },
-    {
-      "entry": "にわ|にわ",
-      "kind": "listening",
-      "position": 167,
-      "unit": "hiragana-basics"
-    },
-    {
       "entry": "ほん|ほん",
       "kind": "listening",
-      "position": 168,
+      "position": 122,
       "unit": "hiragana-basics"
     },
     {

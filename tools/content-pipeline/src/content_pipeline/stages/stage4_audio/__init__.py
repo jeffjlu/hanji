@@ -219,6 +219,8 @@ def _append_listening_cards(
     for entry in entries:
         if not _entry_has_audio(entry):
             continue
+        if entry.get("pos") == "kana":
+            continue
         unit_slug = str(entry["unit"])
         entry_ref = f"{entry['script']}|{entry['reading']}"
         if entry_ref in existing_listening:
