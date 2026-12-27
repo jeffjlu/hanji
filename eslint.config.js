@@ -10,6 +10,7 @@ export default tseslint.config(
       '**/*.config.*',
       'playwright-report',
       'tools/content-pipeline',
+      'test-results',
     ],
   },
   ...tseslint.configs.recommended,
