@@ -98,6 +98,12 @@ function newCandidates(content: CardDto[], userCards: CardState[]): CardDto[] {
     if (byCardId.has(card.id)) return false;
     if (card.kind !== 'production' && card.kind !== 'listening') return true;
     if (!card.entry) return false;
+    if (card.kind === 'listening') {
+      const hasAudio =
+        Boolean(card.entry.audioUrl) ||
+        Boolean(card.entry.audioUrls && Object.values(card.entry.audioUrls).some(Boolean));
+      if (!hasAudio) return false;
+    }
     const recId = card.entry && recognitionByEntry.get(card.entry.id);
     return recId !== undefined && (byCardId.get(recId)?.correctReps ?? 0) > 0;
   });

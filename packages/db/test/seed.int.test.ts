@@ -145,7 +145,14 @@ describe('loadSeed', () => {
 
     const result = await loadSeed(db, withoutLastKanji);
 
-    const removedId = contentId(contentKeys.card('kanji', contentKeys.kanji('ja', removed.kanji!)));
+    const removedId = contentId(
+      contentKeys.card(
+        removed.kind,
+        removed.kanji !== undefined
+          ? contentKeys.kanji('ja', removed.kanji)
+          : contentKeys.entry('ja', ...(removed.entry!.split('|') as [string, string]))
+      )
+    );
     expect(result.orphans).toEqual({ units: [], entries: [], kanji: [], cards: [removedId] });
     expect(await db.select().from(card).where(eq(card.id, removedId))).toHaveLength(1);
     expect((await snapshot()).cards).toHaveLength(seed.cards.length);

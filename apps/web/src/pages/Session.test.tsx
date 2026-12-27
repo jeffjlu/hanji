@@ -408,7 +408,7 @@ describe('review session screen', () => {
 
         clickOption('water');
         expect(await screen.findByText('Correct')).toBeTruthy();
-        expect(screen.getByText('水')).toBeTruthy();
+        expect(screen.getAllByText('水').length).toBeGreaterThanOrEqual(1);
         expect(screen.getByText('みず')).toBeTruthy();
       });
     });
