@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router';
 import { ChevronDown } from 'lucide-react';
 import { SignOut } from '@/components/auth/SignOut';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
-import { Button, buttonVariants } from '@/components/ui/Button';
+import { Button, buttonVariants } from '@/components/ui/button';
 import { readIdentity } from '@/lib/auth/identity';
 import { useCurrentUser } from '@/lib/queries/auth';
 
@@ -19,6 +19,8 @@ const NAV_ITEMS = [
   { to: '/app/seen', label: 'Seen cards' },
   { to: '/app/stats', label: 'Stats' },
 ] as const;
+
+const ACCOUNT_PATHS = ['/app/settings', '/app/offline'];
 
 export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderProps) {
   const { pathname } = useLocation();
@@ -101,7 +103,11 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
               aria-expanded={menuOpen}
               aria-controls="account-menu"
               onClick={() => setMenuOpen((open) => !open)}
-              className={`min-h-11 gap-1.5 px-3 ${menuOpen ? 'bg-muted text-foreground' : ''}`}
+              className={`min-h-11 gap-1.5 px-3 ${menuOpen ? 'bg-muted text-foreground' : ''} ${
+                ACCOUNT_PATHS.includes(pathname)
+                  ? 'font-medium text-foreground underline underline-offset-4'
+                  : ''
+              }`}
             >
               <span>Account</span>
               <ChevronDown
@@ -137,6 +143,20 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
                   })}
                 >
                   Offline audio
+                </Link>
+
+                <Link
+                  role="menuitem"
+                  to="/app/settings"
+                  aria-current={pathname === '/app/settings' ? 'page' : undefined}
+                  onClick={() => setMenuOpen(false)}
+                  className={buttonVariants({
+                    variant: 'ghost',
+                    className:
+                      'min-h-10 w-full justify-start rounded-md px-3 text-sm font-normal aria-[current=page]:bg-muted aria-[current=page]:font-medium aria-[current=page]:text-foreground',
+                  })}
+                >
+                  Settings
                 </Link>
 
                 <SignOut menuItem />

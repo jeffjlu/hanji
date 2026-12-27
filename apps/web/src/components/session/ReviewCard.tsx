@@ -2,9 +2,9 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'rea
 import { Check, X } from 'lucide-react';
 import { checkReading, type RunnerState } from '@hanji/core';
 import { Rating, type CardDto } from '@hanji/schemas';
-import { Button } from '@/components/ui/Button';
-import { Input } from '@/components/ui/Input';
-import { Label } from '@/components/ui/Label';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 import { hintEliminated, type ChoiceSet } from '@/lib/session/choices';
 import { readingToRomaji, formatReadings } from '@/lib/romaji';
 

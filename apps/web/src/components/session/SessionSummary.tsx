@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router';
 import { STREAK_MIN_REVIEWS_PER_DAY, type SessionSummary as Summary } from '@hanji/core';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import type { SyncState } from '@/lib/session/use-review-session';
 
 export type SessionSummaryProps = {

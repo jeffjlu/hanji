@@ -72,7 +72,7 @@ describe('create session', () => {
 });
 
 describe('findSessionByTokenHash', () => {
-  it('should return the session and user (id and email only) when the token hash exists', async () => {
+  it('should return the session and safe user fields when the token hash exists', async () => {
     const user = await createTestUser(db);
     const tokenHash = 'hashed-token';
     const expiresAt = new Date(Date.now() + 1000 * 60 * 60);
@@ -88,7 +88,13 @@ describe('findSessionByTokenHash', () => {
     expect(result?.id).toBe(createdSession.id);
     expect(result?.userId).toBe(user.id);
     expect(result?.expiresAt.getTime()).toBe(expiresAt.getTime());
-    expect(result?.user).toEqual({ id: user.id, email: user.email });
+    expect(result?.user).toEqual({
+      id: user.id,
+      email: user.email,
+      retention: user.retention,
+      newPerDay: user.newPerDay,
+      timeZone: user.timeZone,
+    });
 
     // The token hash must never be leaked by the returned object.
     expect(result).not.toHaveProperty('tokenHash');
