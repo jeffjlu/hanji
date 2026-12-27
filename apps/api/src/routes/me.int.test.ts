@@ -57,6 +57,11 @@ describe('GET /api/v1/me', () => {
     expect(body.user).toEqual({
       id: user.id,
       email: user.email,
+      settings: {
+        retention: user.retention,
+        newPerDay: user.newPerDay,
+        timeZone: user.timeZone,
+      },
     });
 
     const bodyText = JSON.stringify(body);

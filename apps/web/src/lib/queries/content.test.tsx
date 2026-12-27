@@ -45,9 +45,7 @@ describe('useContent', () => {
 
     const { result } = renderHook(() => useContent(), { wrapper: wrapperFor(userId) });
     await waitFor(() => expect(mocked.getManifest).toHaveBeenCalledTimes(1));
-    await act(async () => {});
-
-    expect(result.current.data?.cards).toHaveLength(3);
+    await waitFor(() => expect(result.current.data?.cards).toHaveLength(3));
     expect(result.current.isError).toBe(false);
   });
 

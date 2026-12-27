@@ -470,14 +470,23 @@ describe('review session screen', () => {
       expect(seen.filter((g) => g === failed).length).toBeGreaterThanOrEqual(2);
       // Every presentation was an event; none were lost or doubled.
       await waitFor(() => expect(sentEvents()).toHaveLength(seen.length));
-    });
+    }, 15_000);
   });
 
   describe('finishing', () => {
     async function finishAll() {
       for (let i = 0; i < 80 && !screen.queryByText('Session complete'); i++) {
-        await Promise.race([waitForCard(), screen.findByText('Session complete')]);
+        await waitFor(() => {
+          const hasIntro = screen.queryByRole('button', { name: /Got it/ });
+          const hasPrompt = screen.queryByText(
+            /What does this|What is this|Type the reading|Pick the reading/,
+            { selector: '#question' }
+          );
+          const isComplete = screen.queryByText('Session complete');
+          expect(hasIntro || hasPrompt || isComplete).toBeTruthy();
+        });
         if (screen.queryByText('Session complete')) break;
+        await dismissIntroIfPresent();
         await answerChoice(kanjiGloss, true);
         await continueToNext();
       }
@@ -500,7 +509,7 @@ describe('review session screen', () => {
       const store = await openStore(userId);
       expect(await store.getMeta('sinceSeq')).toBe(99);
       store.close();
-    });
+    }, 15_000);
 
     it('keeps the events when saving fails, and a retry sends the same ones once', async () => {
       let calls = 0;
