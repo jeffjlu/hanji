@@ -8,7 +8,7 @@ export function startNote(summary: HomeSummary): string | null {
       return `More than ${MAX_OVERDUE_CARDS} reviews are overdue, so new cards are paused until you catch up.`;
     }
     if (summary.notice === 'cap') {
-      return `You've reached today's limit of ${summary.newPerDay} new cards. This session has reviews only.`;
+      return `You've reached today's limit of ${summary.newPerDay} new ${summary.newPerDay === 1 ? 'card' : 'cards'}. This session has reviews only.`;
     }
     return null;
   }
@@ -17,7 +17,7 @@ export function startNote(summary: HomeSummary): string | null {
     case 'no-content':
       return 'No lessons are loaded yet. Run pnpm db:seed to load the starter set.';
     case 'cap':
-      return `You've reached today's limit of ${summary.newPerDay} new cards and nothing is due. Come back tomorrow.`;
+      return `You've reached today's limit of ${summary.newPerDay} new ${summary.newPerDay === 1 ? 'card' : 'cards'} and nothing is due. Come back tomorrow.`;
     default:
       return summary.nextDue
         ? `Nothing is due right now. Your next review is ${formatWhen(summary.nextDue, summary.now)}.`
