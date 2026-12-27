@@ -8,7 +8,7 @@ Hanji is an evidence-based Chinese and Japanese learning app for English-speakin
 
 ## Status
 
-Phase 3 delivers the curated travel scenarios (`basics-and-greetings`, `numbers-prices-time`, `food-and-ordering`, `transit`, `lodging`, `shopping-and-money`, `directions`, and `health-and-emergencies`), per-unit offline audio caching, and `/credits`. XP, levels, streaks, and the reader are later phases.
+Phase 4 delivers the pure progression engine (XP, levels, daily streaks, known-word count, and trip readiness), server-computed `progress` in `/sync`, Travel mode ordering, session summaries, `/app/stats` (known-word count, streak, and 30-day review forecast; word-count/day history and actual retention rate deferred to Phase 6), `/app/settings` (`PATCH /me`, `DELETE /me` with full local wipe), and `GET /me/export.csv`. The reader and pitch-accent ear training are later phases.
 
 ## Architecture
 
@@ -50,6 +50,7 @@ Open `http://localhost:5173` in your browser. The web app runs there and proxies
 - **Safari storage eviction:** On iOS/Safari, IndexedDB data may be evicted under storage pressure or inactivity.
 - **No offline sign-out:** Signing in offline uses a cached identity; signing out requires a network connection.
 - **iOS audio & offline verification (P3-12 pending):** `unlockAudio()`, silent-mode switch behaviour, home-screen PWA installation, and Airplane Mode unit audio playback have not yet been verified on a real iPhone.
+- **Stats history deferred (P4-08):** Known-word count over time (word count/day history) and actual retention rate on `/app/stats` are deferred to Phase 6.
 
 ## Auth notes
 

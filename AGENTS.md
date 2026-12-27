@@ -128,3 +128,11 @@ uv run ruff format --check src test
 uv run pytest
 uv run hanji-pipeline --input-dir data/raw --output ../../packages/db/seed/seed.json
 ```
+
+## Phase 4 conventions
+
+- Progression math (XP, level, streak, known count, trip readiness) lives in packages/core and is computed from the append-only review_event log and user_card states; the server never trusts client-computed progression fields.
+- SyncResponse.progress is optional for backwards compatibility with Phase 1–3 payloads.
+- Account settings (retention 0.70–0.97, newPerDay, travelMode, timeZone) are validated via packages/schemas and applied in buildSession via newCardOrder and user settings.
+- wipeUserStorage(userId) in @/lib/store deletes hanji-<userId> and clears hanji-audio-v1 on account deletion (DELETE /me). Normal sign-out keeps hanji-<userId>.
+- GET /me/export.csv streams RFC 4180 CSV with formula-injection escaping.
