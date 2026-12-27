@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
 import {
   VOICES,
@@ -15,6 +15,7 @@ type AudioButtonProps = {
   variant?: 'default' | 'icon';
   voice?: AudioVoice;
   enableShortcut?: boolean;
+  autoPlay?: boolean;
 };
 
 const VOICE_LABEL: Record<AudioVoice, string> = {
@@ -34,11 +35,13 @@ export function AudioButton({
   variant = 'default',
   voice: controlledVoice,
   enableShortcut = true,
+  autoPlay = false,
 }: AudioButtonProps) {
   const [internalVoice, setInternalVoice] = useState<AudioVoice>('jf_alpha');
   const voice = controlledVoice ?? internalVoice;
   const [playing, setPlaying] = useState(false);
   const [offlineError, setOfflineError] = useState<string | null>(null);
+  const autoPlayedUrlRef = useRef<string | null>(null);
 
   const { url, voice: resolvedVoice, availableVoices } = resolveAudioUrl(entry, voice);
   const canToggleVoice = !controlledVoice && availableVoices.length > 1;
@@ -60,6 +63,13 @@ export function AudioButton({
       setPlaying(false);
     }
   }, [url]);
+
+  useEffect(() => {
+    if (!autoPlay || !url) return;
+    if (autoPlayedUrlRef.current === url) return;
+    autoPlayedUrlRef.current = url;
+    void handlePlay();
+  }, [autoPlay, url, handlePlay]);
 
   useEffect(() => {
     if (!enableShortcut || !url) return;
