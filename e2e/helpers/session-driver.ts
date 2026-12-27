@@ -22,7 +22,7 @@ function promptKey(card: SeedCard): string | null {
     const entry = entryOf(card.entry);
     return entry ? entry.gloss.join(', ') : null;
   }
-  if (card.kind === 'recognition' && card.entry) {
+  if ((card.kind === 'recognition' || card.kind === 'listening') && card.entry) {
     const entry = entryOf(card.entry);
     return entry ? entry.script : null;
   }
@@ -93,18 +93,29 @@ export async function driveSession(
     const section = questionSection;
     await expect(section).toBeVisible({ timeout: 5_000 });
 
-    const key = ((await section.locator('p.mt-4').textContent()) ?? '').trim();
-    const isWrongCardRound = answerOneWrong && wrongKey === null && uniqueKeys.has(key);
-    const isComeback = wrongKey !== null && key === wrongKey;
+    const input = page.locator('#reading');
+    const promptEl = section.locator('p.mt-4');
+    const hasPromptText = (await promptEl.count()) > 0;
+    const key = hasPromptText ? ((await promptEl.textContent()) ?? '').trim() : '';
+    const isWrongCardRound =
+      hasPromptText && answerOneWrong && wrongKey === null && uniqueKeys.has(key);
+    const isComeback = hasPromptText && wrongKey !== null && key === wrongKey;
     if (isComeback) wrongCardReturned = true;
     if (isWrongCardRound) wrongKey = key;
 
-    const input = page.locator('#reading');
     if ((await input.count()) > 0) {
       const expected = readingByPrompt.get(key);
       if (!expected) throw new Error(`Unknown production prompt: ${key}`);
       await input.fill(isWrongCardRound ? 'xxxxx' : expected);
       await page.getByRole('button', { name: 'Check' }).click();
+    } else if (!hasPromptText) {
+      const buttons = page.locator('[role="group"] button');
+      const labels = (await buttons.allTextContents()).map((l) =>
+        l.replace(/^[0-9]+ */, '').trim()
+      );
+      const target = labels[0];
+      if (!target) throw new Error('No options available for listening card');
+      await page.getByRole('button', { name: target, exact: true }).click();
     } else {
       const correct = correctLabels(key);
       if (correct.size === 0) throw new Error(`Unknown prompt: ${key}`);

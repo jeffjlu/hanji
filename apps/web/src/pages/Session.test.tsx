@@ -128,7 +128,7 @@ const waitForCard = async () => {
   await waitFor(() => {
     const hasIntro = screen.queryByRole('button', { name: /Got it/ });
     const hasPrompt = screen.queryByText(
-      /What does this|What is this|Type the reading|Pick the reading/,
+      /What does this|What is this|What did you hear|Type the reading|Pick the reading/,
       {
         selector: '#question',
       }
@@ -136,9 +136,12 @@ const waitForCard = async () => {
     expect(hasIntro || hasPrompt).toBeTruthy();
   });
   await dismissIntroIfPresent();
-  return screen.findByText(/What does this|What is this|Type the reading|Pick the reading/, {
-    selector: '#question',
-  });
+  return screen.findByText(
+    /What does this|What is this|What did you hear|Type the reading|Pick the reading/,
+    {
+      selector: '#question',
+    }
+  );
 };
 const optionButtons = () =>
   within(screen.getByRole('group')).getAllByRole('button') as HTMLButtonElement[];
@@ -338,6 +341,75 @@ describe('review session screen', () => {
 
         await screen.findByRole('button', { name: 'Continue' });
         expect(screen.getByRole('button', { name: /Play audio/ })).toBeTruthy();
+      });
+    });
+
+    describe('listening', () => {
+      it('hides the Japanese script while answering, shows audio, and reveals the word in feedback', async () => {
+        const entry = {
+          id: '00000000-0000-4000-8000-000000000002',
+          script: '水',
+          reading: 'みず',
+          gloss: ['water'],
+          pos: 'noun',
+          freqRank: 1,
+          audioUrl: '/audio/mizu-jf_alpha.opus',
+          audioUrls: { jf_alpha: '/audio/mizu-jf_alpha.opus' },
+        };
+        const distractorEntries = ['火', '木', '金'].map((script, i) => ({
+          id: `00000000-0000-4000-8000-00000000001${i}`,
+          script,
+          reading: `よみ${i}`,
+          gloss: [`distractor ${i}`],
+          pos: 'noun',
+          freqRank: i + 2,
+        }));
+        const recognitionCard: CardDto = {
+          id: '00000000-0000-4000-8000-000000000000',
+          kind: 'recognition',
+          position: 0,
+          entry,
+          kanji: null,
+        };
+        const listeningCard: CardDto = {
+          id: '00000000-0000-4000-8000-000000000001',
+          kind: 'listening',
+          position: 1,
+          entry,
+          kanji: null,
+        };
+        const distractors: CardDto[] = distractorEntries.map((d, i) => ({
+          id: `00000000-0000-4000-8000-00000000002${i}`,
+          kind: 'recognition',
+          position: i + 2,
+          entry: d,
+          kanji: null,
+        }));
+
+        renderSession({
+          cards: [recognitionCard, listeningCard, ...distractors],
+          states: [
+            userCardState(recognitionCard, NOW, {
+              due: new Date(NOW.getTime() + 30 * DAY).toISOString(),
+            }),
+            ...distractors.map((c) =>
+              userCardState(c, NOW, {
+                due: new Date(NOW.getTime() + 30 * DAY).toISOString(),
+              })
+            ),
+          ],
+        });
+        await waitForCard();
+
+        expect(screen.getByText('What did you hear?')).toBeTruthy();
+        expect(screen.getByRole('button', { name: /Play audio/ })).toBeTruthy();
+        expect(screen.queryByText('水')).toBeNull();
+        expect(optionButtons()).toHaveLength(4);
+
+        clickOption('water');
+        expect(await screen.findByText('Correct')).toBeTruthy();
+        expect(screen.getByText('水')).toBeTruthy();
+        expect(screen.getByText('みず')).toBeTruthy();
       });
     });
   });

@@ -108,7 +108,7 @@ export function ReviewCard({
         <p id="question" className="text-sm text-muted-foreground">
           {questionFor(card, choices !== null)}
         </p>
-        <Prompt card={card} />
+        <Prompt card={card} feedback={feedback} audioControl={audioControl} />
         {feedback && card.kind === 'recognition' && card.entry && (
           <p className="mt-2 text-sm text-muted-foreground">
             {isKanaOnlyRecognition ? (
@@ -267,7 +267,7 @@ export function ReviewCard({
               </Button>
             )}
           </div>
-          {audioControl}
+          {card.kind !== 'listening' && audioControl}
         </div>
       )}
 
@@ -322,16 +322,32 @@ export function ReviewCard({
 function questionFor(card: CardDto, hasChoices: boolean): string {
   if (card.kind === 'kanji') return 'What does this kanji mean?';
   if (card.kind === 'production') return hasChoices ? 'Pick the reading' : 'Type the reading';
+  if (card.kind === 'listening') return 'What did you hear?';
   if (card.entry?.pos === 'kana') return 'What is this character?';
   return 'What does this mean?';
 }
 
-function Prompt({ card }: { card: CardDto }) {
+function Prompt({
+  card,
+  feedback,
+  audioControl,
+}: {
+  card: CardDto;
+  feedback: boolean;
+  audioControl?: ReactNode;
+}) {
   if (card.kind === 'kanji' && card.kanji) {
     return (
       <p lang="ja" className="mt-4 text-7xl leading-tight font-light">
         {card.kanji.glyph}
       </p>
+    );
+  }
+  if (card.kind === 'listening' && !feedback) {
+    return (
+      <div className="mt-4 flex justify-center">
+        {audioControl ?? <p className="text-sm text-muted-foreground">Audio unavailable</p>}
+      </div>
     );
   }
   if (card.kind === 'production' && card.entry) {
@@ -414,6 +430,12 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
   const rows: [string, string, boolean, string?][] = [];
 
   if (card.kind === 'recognition' && card.entry) {
+    if (card.entry.gloss.length > 3) {
+      rows.push(['All meanings', card.entry.gloss.join(', '), false]);
+    }
+  } else if (card.kind === 'listening' && card.entry) {
+    rows.push(['Word', card.entry.script, true]);
+    rows.push(['Reading', card.entry.reading, true, readingToRomaji(card.entry.reading)]);
     if (card.entry.gloss.length > 3) {
       rows.push(['All meanings', card.entry.gloss.join(', '), false]);
     }

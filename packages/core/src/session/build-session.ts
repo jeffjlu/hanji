@@ -33,10 +33,10 @@ export type BuildSessionOutput = {
  * position, then card position), with an optional `newCardOrder` comparator
  * override, and are capped at `newPerDay` minus cards already introduced
  * today. When more than `MAX_OVERDUE_CARDS` reviews are due strictly before
- * `now`, the backlog guard trips and no new cards are offered. Production
- * cards are eligible only once their word's recognition card has
- * `correctReps > 0`, evaluated at build time so a same-session unlock waits
- * for the next session.
+ * now, the backlog guard trips and no new cards are offered. Production
+ * and listening cards are eligible only once their word's recognition card
+ * has `correctReps > 0`, evaluated at build time so a same-session unlock
+ * waits for the next session.
  *
  * @param input - `now`, `tz`, `seed`, `content`, `userCards`, `newPerDay`,
  *   and an optional `newCardOrder` comparator.
@@ -84,10 +84,10 @@ export function buildSession(input: BuildSessionInput): BuildSessionOutput {
 
 /**
  * Returns content cards eligible to be offered as new cards, excluding any
- * card the user already has state for. Production cards are included only
- * when their word's recognition card has `correctReps > 0`; eligibility is
- * evaluated when the session is built, so a same-session unlock waits for
- * the next session.
+ * card the user already has state for. Production and listening cards are
+ * included only when their word's recognition card has `correctReps > 0`;
+ * eligibility is evaluated when the session is built, so a same-session
+ * unlock waits for the next session.
  */
 function newCandidates(content: CardDto[], userCards: CardState[]): CardDto[] {
   const byCardId = new Map(userCards.map((c) => [c.cardId, c]));
@@ -96,7 +96,7 @@ function newCandidates(content: CardDto[], userCards: CardState[]): CardDto[] {
   );
   return content.filter((card) => {
     if (byCardId.has(card.id)) return false;
-    if (card.kind !== 'production') return true;
+    if (card.kind !== 'production' && card.kind !== 'listening') return true;
     if (!card.entry) return false;
     const recId = card.entry && recognitionByEntry.get(card.entry.id);
     return recId !== undefined && (byCardId.get(recId)?.correctReps ?? 0) > 0;
