@@ -184,7 +184,7 @@ export default function SettingsPage() {
       setNewPerDay(String(nextSaved.newPerDay));
       setTimeZone(nextSaved.timeZone);
       setSaveMessage('Settings saved');
-      await queryClient.invalidateQueries();
+      void queryClient.invalidateQueries();
     } catch (err) {
       setSaveError(err instanceof Error ? err.message : 'Unable to save settings.');
     } finally {
