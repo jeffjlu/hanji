@@ -20,7 +20,7 @@ export type SessionWithUser = {
   rememberMe: Session['rememberMe'];
   createdAt: Session['createdAt'];
   expiresAt: Session['expiresAt'];
-  user: Pick<User, 'id' | 'email'>;
+  user: Pick<User, 'id' | 'email' | 'retention' | 'newPerDay' | 'timeZone'>;
 };
 
 /**
@@ -64,6 +64,9 @@ export async function findSessionByTokenHash(
       user: {
         id: appUser.id,
         email: appUser.email,
+        retention: appUser.retention,
+        newPerDay: appUser.newPerDay,
+        timeZone: appUser.timeZone,
       },
     })
     .from(session)

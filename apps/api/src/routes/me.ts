@@ -119,8 +119,17 @@ function* buildExportCsvLines(
 export function meRoute(deps: Deps): FastifyPluginAsync {
   return async (app: FastifyInstance) => {
     app.get('/me', async (request, reply) => {
+      if (!request.user) throw new HttpError(401, 'Unauthorized');
       return reply.code(200).send({
-        user: request.user,
+        user: {
+          id: request.user.id,
+          email: request.user.email,
+          settings: {
+            retention: request.user.retention,
+            newPerDay: request.user.newPerDay,
+            timeZone: request.user.timeZone,
+          },
+        },
       });
     });
 
