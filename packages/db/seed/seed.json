@@ -3805,7 +3805,7 @@
       "unit": "hiragana-basics"
     },
     {
-      "entry": "よる|よる",
+      "entry": "へや|へや",
       "kind": "recognition",
       "position": 69,
       "unit": "hiragana-basics"
@@ -4081,7 +4081,7 @@
       "unit": "hiragana-basics"
     },
     {
-      "entry": "よる|よる",
+      "entry": "へや|へや",
       "kind": "listening",
       "position": 115,
       "unit": "hiragana-basics"
@@ -9195,17 +9195,17 @@
       "unit": "hiragana-basics"
     },
     {
-      "audioUrl": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
+      "audioUrl": "/audio/cadf693084476fc6_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/5f00f8ff470ab6e2_jf_alpha.ogg",
-        "jm_kumo": "/audio/4067ddaa8153b0a7_jm_kumo.ogg"
+        "jf_alpha": "/audio/cadf693084476fc6_jf_alpha.ogg",
+        "jm_kumo": "/audio/83bebe1ad2e5c123_jm_kumo.ogg"
       },
       "freqRank": 69,
-      "gloss": ["night"],
+      "gloss": ["room"],
       "noAudioReason": null,
       "pos": "noun",
-      "reading": "よる",
-      "script": "よる",
+      "reading": "へや",
+      "script": "へや",
       "source": "jmdict-e",
       "unit": "hiragana-basics"
     },
