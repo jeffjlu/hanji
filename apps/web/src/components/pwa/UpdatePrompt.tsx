@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import { useAppUpdate } from '@/lib/pwa/use-app-update';
 
 export type UpdatePromptViewProps = {

@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import type { HomeProgressOverview } from '@/lib/home-progress';
 import { formatUnitTitle } from '@/lib/format-unit-title';
 

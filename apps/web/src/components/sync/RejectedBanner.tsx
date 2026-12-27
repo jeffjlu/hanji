@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import { downloadText } from '@/lib/download-text';
 import { useStore } from '@/lib/store/store-context';
 import { describeRejected, reviewNoun } from '@/lib/sync/describe-rejected';

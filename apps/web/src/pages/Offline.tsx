@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import { UnitOfflineControl } from '@/components/UnitOfflineControl';
 import { useStore } from '@/lib/store/store-context';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';

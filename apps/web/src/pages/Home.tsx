@@ -1,5 +1,5 @@
 import { Link, Navigate } from 'react-router';
-import { buttonVariants } from '@/components/ui/Button';
+import { buttonVariants } from '@/components/ui/button';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { readIdentity } from '@/lib/auth/identity';
 import { useCurrentUser } from '@/lib/queries/auth';

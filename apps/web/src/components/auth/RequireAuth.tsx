@@ -1,5 +1,5 @@
 import { Navigate, Outlet } from 'react-router';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import { readIdentity } from '@/lib/auth/identity';
 import { useCurrentUser } from '@/lib/queries/auth';
 import { StoreProvider } from '@/lib/store/store-context';

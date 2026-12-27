@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router';
-import { Button } from '@/components/ui/Button';
-import { Card, CardContent } from '@/components/ui/Card';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
 import { type HomeSummary } from '@/lib/home-summary';
 import { startNote } from '@/lib/home-message';
 import { useHomeData } from '@/lib/queries/home';

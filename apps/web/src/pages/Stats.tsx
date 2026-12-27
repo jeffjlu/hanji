@@ -8,8 +8,8 @@ import {
   levelThreshold,
 } from '@hanji/core';
 import { PageShell } from '@/components/layout/PageShell';
-import { Button, buttonVariants } from '@/components/ui/Button';
-import { Card, CardContent } from '@/components/ui/Card';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
 import { useHomeProgress } from '@/lib/queries/home-progress';
 import { useStudyData } from '@/lib/queries/study-data';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';

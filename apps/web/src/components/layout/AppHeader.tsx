@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router';
 import { ChevronDown } from 'lucide-react';
 import { SignOut } from '@/components/auth/SignOut';
 import { SyncStatusChip } from '@/components/sync/SyncStatusChip';
-import { Button, buttonVariants } from '@/components/ui/Button';
+import { Button, buttonVariants } from '@/components/ui/button';
 import { readIdentity } from '@/lib/auth/identity';
 import { useCurrentUser } from '@/lib/queries/auth';
 

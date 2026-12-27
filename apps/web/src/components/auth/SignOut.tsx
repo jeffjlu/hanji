@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
 import { useLogout } from '@/lib/queries/auth';
 import { useOptionalStore } from '@/lib/store/store-context';
 import { useOptionalSyncStatus } from '@/lib/sync/use-sync-status';
