@@ -11,6 +11,7 @@ from content_pipeline.canonical import SEED_FORMAT
 class PipelineContext:
     input_dir: Path
     output_path: Path
+    audio_dir: Path | None = None
     data: dict[str, Any] = field(
         default_factory=lambda: {
             "format": SEED_FORMAT,

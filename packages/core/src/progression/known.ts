@@ -1,9 +1,10 @@
+import { type CARD_KINDS } from '@hanji/schemas';
 import { type CardState } from '../fsrs/card-state.js';
 import { createScheduler, type Scheduler } from '../fsrs/scheduler.js';
 import { DEFAULT_RETENTION } from '../constants.js';
 import { KNOWN_MIN_RETRIEVABILITY, KNOWN_MIN_STABILITY_DAYS, MS_PER_DAY } from './constants.js';
 
-export type ProgressionCardKind = 'recognition' | 'production' | 'kanji';
+export type ProgressionCardKind = (typeof CARD_KINDS)[number];
 
 export type KnownThresholds = {
   minStabilityDays?: number;

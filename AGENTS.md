@@ -126,7 +126,7 @@ cd tools/content-pipeline
 uv run ruff check src test
 uv run ruff format --check src test
 uv run pytest
-uv run hanji-pipeline --input-dir data/raw --output ../../packages/db/seed/seed.json
+uv run hanji-pipeline --input-dir data/raw --output ../../packages/db/seed/seed.json --audio-dir ../../apps/web/public/audio
 ```
 
 ## Phase 4 conventions

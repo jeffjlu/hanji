@@ -6,7 +6,18 @@ from typing import Any
 from content_pipeline.canonical import SEED_FORMAT, canonical_json_bytes
 from content_pipeline.context import PipelineContext
 
-ALLOWED_ENTRY_KEYS = ("freqRank", "gloss", "pos", "reading", "script", "source", "unit")
+ALLOWED_ENTRY_KEYS = (
+    "freqRank",
+    "gloss",
+    "noAudioReason",
+    "pos",
+    "reading",
+    "script",
+    "source",
+    "unit",
+    "audioUrl",
+    "audioUrls",
+)
 
 
 def _strip_entry(item: dict[str, Any]) -> dict[str, Any]:

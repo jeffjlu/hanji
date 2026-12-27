@@ -192,13 +192,17 @@ export const seedSchema = z
       }
     });
 
-    // The session builder unlocks a production card from its word's recognition card.
+    // The session builder unlocks production and listening cards from their word's recognition card.
     const recognised = new Set(
       seed.cards.filter((c) => c.kind === 'recognition').map((c) => c.entry)
     );
     seed.cards.forEach((c, i) => {
-      if (c.kind === 'production' && c.entry !== undefined && !recognised.has(c.entry)) {
-        issue(['cards', i], `production card for "${c.entry}" has no recognition card`);
+      if (
+        (c.kind === 'production' || c.kind === 'listening') &&
+        c.entry !== undefined &&
+        !recognised.has(c.entry)
+      ) {
+        issue(['cards', i], `${c.kind} card for "${c.entry}" has no recognition card`);
       }
     });
   });

@@ -87,7 +87,7 @@ HIRAGANA_BASICS_SEQUENCE: tuple[tuple[str, str, str, str], ...] = (
     ("よ", "よ", "yo", "kana"),
     ("やま", "やま", "mountain", "noun"),
     ("ゆめ", "ゆめ", "dream", "noun"),
-    ("よる", "よる", "night", "noun"),
+    ("へや", "へや", "room", "noun"),
     ("ら", "ら", "ra", "kana"),
     ("り", "り", "ri", "kana"),
     ("る", "る", "ru", "kana"),
