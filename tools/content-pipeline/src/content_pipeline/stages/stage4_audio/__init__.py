@@ -262,9 +262,16 @@ def run(
     use_kokoro: bool = False,
 ) -> PipelineContext:
     entries: list[dict[str, Any]] = ctx.data.get("entries", [])
-    default_web_audio = ctx.output_path.parents[3] / "apps" / "web" / "public" / "audio"
+    resolved_output = ctx.output_path.resolve()
+    default_web_audio = (
+        resolved_output.parents[3] / "apps" / "web" / "public" / "audio"
+        if len(resolved_output.parents) > 3
+        else None
+    )
     target_dir = audio_dir or (
-        default_web_audio if default_web_audio.is_dir() else ctx.output_path.parent / "audio"
+        default_web_audio
+        if default_web_audio is not None and default_web_audio.is_dir()
+        else ctx.output_path.parent / "audio"
     )
     existing_audio_map = _load_existing_audio(ctx.output_path)
 
