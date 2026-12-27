@@ -21,7 +21,8 @@ import { DEFAULT_RETENTION, DEFAULT_NEW_PER_DAY } from '@hanji/core';
 function getSupportedTimeZones(): string[] {
   const intl = Intl as typeof Intl & { supportedValuesOf?: (key: string) => string[] };
   if (typeof intl.supportedValuesOf === 'function') {
-    return intl.supportedValuesOf('timeZone');
+    const zones = intl.supportedValuesOf('timeZone');
+    return zones.includes('UTC') ? zones : ['UTC', ...zones];
   }
   return [Intl.DateTimeFormat().resolvedOptions().timeZone, 'UTC'];
 }
@@ -233,7 +234,9 @@ export default function SettingsPage() {
     try {
       const res = await fetch('/api/v1/me', {
         method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
         credentials: 'same-origin',
+        body: JSON.stringify({ confirmation: confirmDelete.trim() }),
       });
       if (!res.ok) {
         throw new Error(`Could not delete account (${res.status}).`);
