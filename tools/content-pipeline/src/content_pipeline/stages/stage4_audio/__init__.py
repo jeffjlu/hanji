@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import shutil
 import subprocess
 from collections.abc import Callable
@@ -9,6 +10,7 @@ from typing import Any
 
 from content_pipeline.canonical import nfc_normalize
 from content_pipeline.context import PipelineContext
+from content_pipeline.stages.stage3_structure import CARD_KIND_ORDER, validate_card_positions
 
 DEFAULT_VOICES: tuple[str, str] = ("jf_alpha", "jm_kumo")
 DEFAULT_AUDIO_URL_PREFIX = "/audio"
@@ -90,6 +92,30 @@ def _build_kokoro_synthesizer() -> Synthesizer:
     return _synthesize
 
 
+def _load_existing_audio(seed_path: Path) -> dict[tuple[str, str], dict[str, Any]]:
+    if not seed_path.is_file():
+        return {}
+    try:
+        data = json.loads(seed_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    existing: dict[tuple[str, str], dict[str, Any]] = {}
+    for entry in data.get("entries", []):
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("audioUrl") or entry.get("audioUrls"):
+            key = (
+                nfc_normalize(str(entry.get("script", ""))),
+                nfc_normalize(str(entry.get("reading", ""))),
+            )
+            existing[key] = {
+                "audioUrl": entry.get("audioUrl"),
+                "audioUrls": entry.get("audioUrls") or {},
+                "noAudioReason": entry.get("noAudioReason"),
+            }
+    return existing
+
+
 def generate_entry_audio(
     entry: dict[str, Any],
     *,
@@ -100,6 +126,7 @@ def generate_entry_audio(
     synthesizer: Synthesizer | None = None,
     no_audio_units: frozenset[str] = NO_AUDIO_UNITS,
     no_audio_reason: str | None = None,
+    existing_audio: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     updated = dict(entry)
     script = nfc_normalize(str(entry["script"]))
@@ -112,27 +139,49 @@ def generate_entry_audio(
         updated["noAudioReason"] = no_audio_reason
         return updated
 
+    found_urls: dict[str, str] = {}
+    for voice in voices:
+        filename = audio_filename(script, reading, voice, ext=ext)
+        if (audio_dir / filename).exists():
+            found_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
+
     if unit in no_audio_units:
+        if found_urls:
+            updated["audioUrl"] = found_urls.get(voices[0]) or next(iter(found_urls.values()))
+            updated["audioUrls"] = found_urls
+            updated["noAudioReason"] = None
+            return updated
+        if existing_audio:
+            updated["audioUrl"] = existing_audio["audioUrl"]
+            updated["audioUrls"] = dict(existing_audio["audioUrls"])
+            updated["noAudioReason"] = existing_audio["noAudioReason"]
+            return updated
         updated["audioUrl"] = None
         updated["audioUrls"] = {}
         updated["noAudioReason"] = f"skipped_unit:{unit}"
         return updated
 
     audio_dir.mkdir(parents=True, exist_ok=True)
-    audio_urls: dict[str, str] = {}
+    audio_urls: dict[str, str] = dict(found_urls)
     missing_voices: list[str] = []
 
     for voice in voices:
+        if voice in audio_urls:
+            continue
         filename = audio_filename(script, reading, voice, ext=ext)
         out_path = audio_dir / filename
-        if not out_path.exists():
-            if synthesizer is None:
-                missing_voices.append(voice)
-                continue
-            synthesizer(reading, voice, out_path)
+        if synthesizer is None:
+            missing_voices.append(voice)
+            continue
+        synthesizer(reading, voice, out_path)
         audio_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
 
     if missing_voices:
+        if existing_audio and not audio_urls:
+            updated["audioUrl"] = existing_audio["audioUrl"]
+            updated["audioUrls"] = dict(existing_audio["audioUrls"])
+            updated["noAudioReason"] = existing_audio["noAudioReason"]
+            return updated
         updated["audioUrl"] = None
         updated["audioUrls"] = audio_urls
         updated["noAudioReason"] = f"missing_audio_backend:{','.join(sorted(missing_voices))}"
@@ -143,6 +192,60 @@ def generate_entry_audio(
     updated["audioUrls"] = audio_urls
     updated["noAudioReason"] = None
     return updated
+
+
+def _entry_has_audio(entry: dict[str, Any]) -> bool:
+    audio_url = entry.get("audioUrl")
+    audio_urls = entry.get("audioUrls")
+    return bool(audio_url) or (isinstance(audio_urls, dict) and bool(audio_urls))
+
+
+def _append_listening_cards(
+    entries: list[dict[str, Any]],
+    cards: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    if not cards:
+        return cards
+
+    existing_listening = {
+        str(card["entry"])
+        for card in cards
+        if card.get("kind") == "listening" and card.get("entry")
+    }
+    by_unit: dict[str, list[dict[str, Any]]] = {}
+    for card in cards:
+        by_unit.setdefault(str(card["unit"]), []).append(dict(card))
+
+    for entry in entries:
+        if not _entry_has_audio(entry):
+            continue
+        unit_slug = str(entry["unit"])
+        entry_ref = f"{entry['script']}|{entry['reading']}"
+        if entry_ref in existing_listening:
+            continue
+        by_unit.setdefault(unit_slug, []).append(
+            {
+                "kind": "listening",
+                "unit": unit_slug,
+                "entry": entry_ref,
+            }
+        )
+        existing_listening.add(entry_ref)
+
+    updated_cards: list[dict[str, Any]] = []
+    for unit_slug in sorted(by_unit):
+        unit_cards = sorted(
+            by_unit[unit_slug],
+            key=lambda c: (
+                int(c.get("position", 999999)),
+                CARD_KIND_ORDER.get(str(c.get("kind", "")), 99),
+            ),
+        )
+        for position, card in enumerate(unit_cards, start=1):
+            updated_cards.append({**card, "position": position})
+
+    validate_card_positions(updated_cards)
+    return updated_cards
 
 
 def run(
@@ -157,7 +260,11 @@ def run(
     use_kokoro: bool = False,
 ) -> PipelineContext:
     entries: list[dict[str, Any]] = ctx.data.get("entries", [])
-    target_dir = audio_dir or (ctx.output_path.parent / "audio")
+    default_web_audio = ctx.output_path.parents[3] / "apps" / "web" / "public" / "audio"
+    target_dir = audio_dir or (
+        default_web_audio if default_web_audio.is_dir() else ctx.output_path.parent / "audio"
+    )
+    existing_audio_map = _load_existing_audio(ctx.output_path)
 
     needs_kokoro = any(nfc_normalize(str(e.get("unit", ""))) not in no_audio_units for e in entries)
 
@@ -174,8 +281,16 @@ def run(
             url_prefix=url_prefix,
             synthesizer=active_synth,
             no_audio_units=no_audio_units,
+            existing_audio=existing_audio_map.get(
+                (
+                    nfc_normalize(str(entry["script"])),
+                    nfc_normalize(str(entry["reading"])),
+                )
+            ),
         )
         for entry in entries
     ]
+    if "cards" in ctx.data:
+        ctx.data["cards"] = _append_listening_cards(ctx.data["entries"], list(ctx.data["cards"]))
     ctx.completed_stages.append("stage4_audio")
     return ctx
