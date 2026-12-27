@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   currentUserResponseSchema,
   deleteMeRequestSchema,
+  registerRequestSchema,
   updateMeRequestSchema,
   updateMeResponseSchema,
   userSettingsSchema,
@@ -158,5 +159,37 @@ describe('deleteMeRequestSchema', () => {
     { name: 'missing field', input: {} },
   ])('rejects $name', ({ input }) => {
     expect(deleteMeRequestSchema.safeParse(input).success).toBe(false);
+  });
+});
+
+describe('registerRequestSchema', () => {
+  const baseRegister = {
+    email: 'learner@example.com',
+    password: 'thisIsALongEnoughPassword',
+    inviteCode: 'test-invite-code',
+  };
+
+  it('accepts omitted timeZone', () => {
+    const result = registerRequestSchema.safeParse(baseRegister);
+    expect(result.success).toBe(true);
+    expect(result.data?.timeZone).toBeUndefined();
+  });
+
+  it('accepts valid IANA timeZone', () => {
+    const result = registerRequestSchema.safeParse({
+      ...baseRegister,
+      timeZone: 'America/Vancouver',
+    });
+    expect(result.success).toBe(true);
+    expect(result.data?.timeZone).toBe('America/Vancouver');
+  });
+
+  it('rejects invalid timeZone', () => {
+    const result = registerRequestSchema.safeParse({
+      ...baseRegister,
+      timeZone: 'Mars/Olympus',
+    });
+    expect(result.success).toBe(false);
+    expect(result.error?.issues.map((i) => i.path[0])).toContain('timeZone');
   });
 });

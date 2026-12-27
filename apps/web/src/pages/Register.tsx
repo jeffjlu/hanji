@@ -39,7 +39,13 @@ export default function RegisterPage() {
     event.preventDefault();
     setFieldErrors({});
     setFormError(null);
-    const result = registerRequestSchema.safeParse({ email, password, inviteCode });
+    const deviceTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const result = registerRequestSchema.safeParse({
+      email,
+      password,
+      inviteCode,
+      timeZone: deviceTimeZone,
+    });
 
     if (!result.success) {
       const errors: Partial<Record<RegisterField, string>> = {};

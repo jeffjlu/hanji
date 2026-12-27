@@ -30,6 +30,7 @@ export const registerRequestSchema = z.object({
   email: emailSchema,
   password: newPasswordSchema,
   inviteCode: z.string().trim().min(1).max(INVITE_CODE_MAX_LENGTH),
+  timeZone: timeZoneSchema.optional(),
 });
 export type RegisterRequest = z.infer<typeof registerRequestSchema>;
 

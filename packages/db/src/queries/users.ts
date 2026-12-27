@@ -5,6 +5,7 @@ import { eq } from 'drizzle-orm';
 export type CreateUserInput = {
   email: string;
   passwordHash: string;
+  timeZone?: string;
 };
 
 export type UpdateUserSettingsInput = Partial<Pick<User, 'retention' | 'newPerDay' | 'timeZone'>>;

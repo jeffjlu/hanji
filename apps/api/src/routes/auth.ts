@@ -23,7 +23,7 @@ export function authRoutes(deps: Deps): FastifyPluginAsync {
         },
       },
       async (request, reply) => {
-        const { email, password, inviteCode } = registerRequestSchema.parse(request.body);
+        const { email, password, inviteCode, timeZone } = registerRequestSchema.parse(request.body);
 
         if (!safeCompare(inviteCode, deps.config.REGISTRATION_CODE))
           throw new HttpError(403, 'Forbidden', [
@@ -38,6 +38,7 @@ export function authRoutes(deps: Deps): FastifyPluginAsync {
           const createUserResult = await createUser(tx, {
             email,
             passwordHash,
+            ...(timeZone !== undefined ? { timeZone } : {}),
           });
           if (!createUserResult.success)
             throw new HttpError(409, 'Conflict', [

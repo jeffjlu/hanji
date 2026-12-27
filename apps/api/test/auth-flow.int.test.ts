@@ -59,6 +59,25 @@ describe('authentication flow', () => {
     expect(afterLogoutRes.statusCode).toBe(401);
   });
 
+  it('persists the provided timeZone on registration', async () => {
+    const registerRes = await testClient.registerAndLogin({
+      email: 'tz-user@example.com',
+      password: TEST_PASSWORD,
+      inviteCode: REGISTRATION_CODE,
+      timeZone: 'America/Vancouver',
+    });
+    expect(registerRes.statusCode).toBe(201);
+
+    const meRes = await testClient.request({
+      method: 'GET',
+      url: ME_URL,
+    });
+    expect(meRes.statusCode).toBe(200);
+    expect(meRes.json<{ user: { settings: { timeZone: string } } }>().user.settings.timeZone).toBe(
+      'America/Vancouver'
+    );
+  });
+
   it('rejects DELETE /me without valid confirmation and deletes the account when confirmed', async () => {
     const deleteEmail = 'delete-me@example.com';
     const registerRes = await testClient.registerAndLogin({
