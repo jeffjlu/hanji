@@ -58,7 +58,7 @@ export const card = pgTable(
   'card',
   {
     id: uuid('id').primaryKey(),
-    kind: text('kind', { enum: ['recognition', 'production', 'kanji'] }).notNull(),
+    kind: text('kind', { enum: ['recognition', 'production', 'listening', 'kanji'] }).notNull(),
     position: integer('position').notNull(),
     entryId: uuid('entry_id').references(() => entry.id),
     kanjiId: uuid('kanji_id').references(() => kanji.id),
