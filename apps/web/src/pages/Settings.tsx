@@ -12,6 +12,7 @@ import {
   ComboboxList,
 } from '@/components/ui/combobox';
 import { clearIdentity, readIdentity, writeIdentity } from '@/lib/auth/identity';
+import { currentUserQueryKey } from '@/lib/queries/auth';
 import { wipeUserStorage } from '@/lib/store';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { MIN_RETENTION, MAX_RETENTION, MAX_NEW_PER_DAY } from '@hanji/schemas';
@@ -37,13 +38,16 @@ export default function SettingsPage() {
 
   const identity = readIdentity();
   const deviceTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const savedRetentionPct = Math.round((identity?.settings?.retention ?? DEFAULT_RETENTION) * 100);
-  const savedNewPerDay = identity?.settings?.newPerDay ?? DEFAULT_NEW_PER_DAY;
-  const savedTimeZone = identity?.settings?.timeZone ?? deviceTimeZone;
+  const initialSaved = {
+    retentionPct: Math.round((identity?.settings?.retention ?? DEFAULT_RETENTION) * 100),
+    newPerDay: identity?.settings?.newPerDay ?? DEFAULT_NEW_PER_DAY,
+    timeZone: identity?.settings?.timeZone ?? deviceTimeZone,
+  };
 
-  const [retentionPct, setRetentionPct] = useState(String(savedRetentionPct));
-  const [newPerDay, setNewPerDay] = useState(String(savedNewPerDay));
-  const [timeZone, setTimeZone] = useState(savedTimeZone);
+  const [saved, setSaved] = useState(initialSaved);
+  const [retentionPct, setRetentionPct] = useState(String(initialSaved.retentionPct));
+  const [newPerDay, setNewPerDay] = useState(String(initialSaved.newPerDay));
+  const [timeZone, setTimeZone] = useState(initialSaved.timeZone);
   const [saving, setSaving] = useState(false);
   const [saveMessage, setSaveMessage] = useState<string | null>(null);
   const [saveError, setSaveError] = useState<string | null>(null);
@@ -56,17 +60,49 @@ export default function SettingsPage() {
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
   useEffect(() => {
-    const current = readIdentity();
-    if (!current?.settings) return;
-    setRetentionPct(String(Math.round(current.settings.retention * 100)));
-    setNewPerDay(String(current.settings.newPerDay));
-    setTimeZone(current.settings.timeZone);
+    let cancelled = false;
+
+    async function loadCurrentSettings() {
+      try {
+        const res = await fetch('/api/v1/me', {
+          method: 'GET',
+          credentials: 'same-origin',
+        });
+        if (!res.ok || cancelled) return;
+        const current = await res.json();
+        if (cancelled || !current?.settings) return;
+
+        const nextSaved = {
+          retentionPct: Math.round(current.settings.retention * 100),
+          newPerDay: current.settings.newPerDay,
+          timeZone: current.settings.timeZone,
+        };
+        if (
+          nextSaved.retentionPct !== initialSaved.retentionPct ||
+          nextSaved.newPerDay !== initialSaved.newPerDay ||
+          nextSaved.timeZone !== initialSaved.timeZone
+        ) {
+          writeIdentity(current);
+        }
+        setSaved(nextSaved);
+        setRetentionPct(String(nextSaved.retentionPct));
+        setNewPerDay(String(nextSaved.newPerDay));
+        setTimeZone(nextSaved.timeZone);
+      } catch {
+        // Keep cached identity values if /api/v1/me is unavailable.
+      }
+    }
+
+    void loadCurrentSettings();
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const isDirty =
-    Number(retentionPct) !== savedRetentionPct ||
-    Number(newPerDay) !== savedNewPerDay ||
-    timeZone.trim() !== savedTimeZone;
+    Number(retentionPct) !== saved.retentionPct ||
+    Number(newPerDay) !== saved.newPerDay ||
+    timeZone.trim() !== saved.timeZone;
 
   const parsedNewPerDayNum = Number(newPerDay);
   const newPerDayInvalid =
@@ -130,6 +166,22 @@ export default function SettingsPage() {
 
       const updated = await res.json();
       writeIdentity(updated);
+      queryClient.setQueryData(currentUserQueryKey, updated);
+      const nextSaved = updated?.settings
+        ? {
+            retentionPct: Math.round(updated.settings.retention * 100),
+            newPerDay: updated.settings.newPerDay,
+            timeZone: updated.settings.timeZone,
+          }
+        : {
+            retentionPct: parsedRetentionPct,
+            newPerDay: parsedNewPerDay,
+            timeZone: trimmedTimeZone,
+          };
+      setSaved(nextSaved);
+      setRetentionPct(String(nextSaved.retentionPct));
+      setNewPerDay(String(nextSaved.newPerDay));
+      setTimeZone(nextSaved.timeZone);
       setSaveMessage('Settings saved');
       await queryClient.invalidateQueries();
     } catch (err) {
