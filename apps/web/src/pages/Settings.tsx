@@ -77,10 +77,11 @@ export default function SettingsPage() {
           newPerDay: current.settings.newPerDay,
           timeZone: current.settings.timeZone,
         };
+        const cached = readIdentity();
         if (
-          nextSaved.retentionPct !== initialSaved.retentionPct ||
-          nextSaved.newPerDay !== initialSaved.newPerDay ||
-          nextSaved.timeZone !== initialSaved.timeZone
+          cached?.settings?.retention !== current.settings.retention ||
+          cached?.settings?.newPerDay !== current.settings.newPerDay ||
+          cached?.settings?.timeZone !== current.settings.timeZone
         ) {
           writeIdentity(current);
         }
