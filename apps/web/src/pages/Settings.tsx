@@ -2,12 +2,33 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router';
 import { useQueryClient } from '@tanstack/react-query';
 import { PageShell } from '@/components/layout/PageShell';
-import { Button } from '@/components/ui/Button';
+import { Button } from '@/components/ui/button';
+import {
+  Combobox,
+  ComboboxContent,
+  ComboboxEmpty,
+  ComboboxInput,
+  ComboboxItem,
+  ComboboxList,
+} from '@/components/ui/combobox';
 import { clearIdentity, readIdentity, writeIdentity } from '@/lib/auth/identity';
 import { wipeUserStorage } from '@/lib/store';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
-import { MIN_RETENTION, MAX_RETENTION } from '@hanji/schemas';
+import { MIN_RETENTION, MAX_RETENTION, MAX_NEW_PER_DAY } from '@hanji/schemas';
 import { DEFAULT_RETENTION, DEFAULT_NEW_PER_DAY } from '@hanji/core';
+
+function getSupportedTimeZones(): string[] {
+  const intl = Intl as typeof Intl & { supportedValuesOf?: (key: string) => string[] };
+  if (typeof intl.supportedValuesOf === 'function') {
+    return intl.supportedValuesOf('timeZone');
+  }
+  return [Intl.DateTimeFormat().resolvedOptions().timeZone, 'UTC'];
+}
+
+const TIME_ZONES = getSupportedTimeZones();
+const TIME_ZONE_SET = new Set(TIME_ZONES);
+const MIN_RETENTION_PCT = Math.round(MIN_RETENTION * 100);
+const MAX_RETENTION_PCT = Math.round(MAX_RETENTION * 100);
 
 export default function SettingsPage() {
   useDocumentTitle('Settings | Hanji');
@@ -15,14 +36,14 @@ export default function SettingsPage() {
   const queryClient = useQueryClient();
 
   const identity = readIdentity();
-  const initialRetention = identity?.settings?.retention ?? DEFAULT_RETENTION;
-  const initialNewPerDay = identity?.settings?.newPerDay ?? DEFAULT_NEW_PER_DAY;
-  const initialTimeZone =
-    identity?.settings?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const deviceTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const savedRetentionPct = Math.round((identity?.settings?.retention ?? DEFAULT_RETENTION) * 100);
+  const savedNewPerDay = identity?.settings?.newPerDay ?? DEFAULT_NEW_PER_DAY;
+  const savedTimeZone = identity?.settings?.timeZone ?? deviceTimeZone;
 
-  const [retention, setRetention] = useState(String(initialRetention));
-  const [newPerDay, setNewPerDay] = useState(String(initialNewPerDay));
-  const [timeZone, setTimeZone] = useState(initialTimeZone);
+  const [retentionPct, setRetentionPct] = useState(String(savedRetentionPct));
+  const [newPerDay, setNewPerDay] = useState(String(savedNewPerDay));
+  const [timeZone, setTimeZone] = useState(savedTimeZone);
   const [saving, setSaving] = useState(false);
   const [saveMessage, setSaveMessage] = useState<string | null>(null);
   const [saveError, setSaveError] = useState<string | null>(null);
@@ -37,32 +58,56 @@ export default function SettingsPage() {
   useEffect(() => {
     const current = readIdentity();
     if (!current?.settings) return;
-    setRetention(String(current.settings.retention));
+    setRetentionPct(String(Math.round(current.settings.retention * 100)));
     setNewPerDay(String(current.settings.newPerDay));
     setTimeZone(current.settings.timeZone);
   }, []);
+
+  const isDirty =
+    Number(retentionPct) !== savedRetentionPct ||
+    Number(newPerDay) !== savedNewPerDay ||
+    timeZone.trim() !== savedTimeZone;
+
+  const parsedNewPerDayNum = Number(newPerDay);
+  const newPerDayInvalid =
+    newPerDay.trim() === '' ||
+    !Number.isInteger(parsedNewPerDayNum) ||
+    parsedNewPerDayNum < 0 ||
+    parsedNewPerDayNum > MAX_NEW_PER_DAY;
+
+  const canDelete = confirmDelete.trim() === 'DELETE' && !deleting;
 
   async function handleSave(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSaveMessage(null);
     setSaveError(null);
 
-    const parsedRetention = Number(retention);
+    const parsedRetentionPct = Number(retentionPct);
     const parsedNewPerDay = Number(newPerDay);
 
     if (
-      !Number.isFinite(parsedRetention) ||
-      parsedRetention < MIN_RETENTION ||
-      parsedRetention > MAX_RETENTION
+      !Number.isFinite(parsedRetentionPct) ||
+      parsedRetentionPct < MIN_RETENTION_PCT ||
+      parsedRetentionPct > MAX_RETENTION_PCT
     ) {
       setSaveError(
-        `Target retention must be between ${MIN_RETENTION.toFixed(2)} and ${MAX_RETENTION.toFixed(2)}.`
+        `Target retention must be between ${MIN_RETENTION_PCT}% and ${MAX_RETENTION_PCT}%.`
       );
       return;
     }
 
-    if (!Number.isInteger(parsedNewPerDay) || parsedNewPerDay < 0) {
-      setSaveError('New cards per day must be a whole number of 0 or greater.');
+    if (
+      !Number.isInteger(parsedNewPerDay) ||
+      parsedNewPerDay < 0 ||
+      parsedNewPerDay > MAX_NEW_PER_DAY
+    ) {
+      setSaveError(`New cards per day must be a whole number between 0 and ${MAX_NEW_PER_DAY}.`);
+      return;
+    }
+
+    const trimmedTimeZone = timeZone.trim();
+    if (!TIME_ZONE_SET.has(trimmedTimeZone)) {
+      setSaveError('Choose a valid IANA time zone from the list.');
       return;
     }
 
@@ -73,9 +118,9 @@ export default function SettingsPage() {
         headers: { 'Content-Type': 'application/json' },
         credentials: 'same-origin',
         body: JSON.stringify({
-          retention: parsedRetention,
+          retention: Number((parsedRetentionPct / 100).toFixed(2)),
           newPerDay: parsedNewPerDay,
-          timeZone: timeZone.trim() || Intl.DateTimeFormat().resolvedOptions().timeZone,
+          timeZone: trimmedTimeZone,
         }),
       });
 
@@ -85,8 +130,8 @@ export default function SettingsPage() {
 
       const updated = await res.json();
       writeIdentity(updated);
+      setSaveMessage('Settings saved');
       await queryClient.invalidateQueries();
-      setSaveMessage('Settings saved.');
     } catch (err) {
       setSaveError(err instanceof Error ? err.message : 'Unable to save settings.');
     } finally {
@@ -164,49 +209,85 @@ export default function SettingsPage() {
           <h2 id="study-settings-heading" className="text-lg font-medium">
             Study preferences
           </h2>
-          <form onSubmit={(e) => void handleSave(e)} className="mt-4 max-w-md space-y-4">
+          <form noValidate onSubmit={(e) => void handleSave(e)} className="mt-4 max-w-md space-y-4">
             <div>
               <label htmlFor="settings-retention" className="block text-sm font-medium">
-                Target retention ({MIN_RETENTION.toFixed(2)}–{MAX_RETENTION.toFixed(2)})
+                Target retention ({MIN_RETENTION_PCT}–{MAX_RETENTION_PCT}%)
               </label>
-              <input
-                id="settings-retention"
-                type="number"
-                step="0.01"
-                min={MIN_RETENTION}
-                max={MAX_RETENTION}
-                value={retention}
-                onChange={(e) => setRetention(e.target.value)}
-                className="mt-1 w-full rounded-md border bg-background px-3 py-2 text-sm tabular-nums"
-              />
+              <div className="mt-1 flex items-center gap-2">
+                <input
+                  id="settings-retention"
+                  type="number"
+                  step="1"
+                  min={MIN_RETENTION_PCT}
+                  max={MAX_RETENTION_PCT}
+                  value={retentionPct}
+                  onChange={(e) => setRetentionPct(e.target.value)}
+                  className="w-full rounded-md border bg-background px-3 py-2 text-sm tabular-nums"
+                />
+                <span className="text-sm text-muted-foreground">%</span>
+              </div>
+              <p className="mt-1 text-xs text-muted-foreground">
+                Higher means you remember more but review more often.
+              </p>
             </div>
 
             <div>
               <label htmlFor="settings-new-per-day" className="block text-sm font-medium">
-                New cards per day
+                New cards per day (0–{MAX_NEW_PER_DAY})
               </label>
               <input
                 id="settings-new-per-day"
                 type="number"
                 step="1"
                 min={0}
+                max={MAX_NEW_PER_DAY}
                 value={newPerDay}
                 onChange={(e) => setNewPerDay(e.target.value)}
+                aria-invalid={newPerDayInvalid}
                 className="mt-1 w-full rounded-md border bg-background px-3 py-2 text-sm tabular-nums"
               />
+              {newPerDayInvalid && (
+                <p className="mt-1 text-xs text-red-600">
+                  Enter a whole number between 0 and {MAX_NEW_PER_DAY}.
+                </p>
+              )}
             </div>
 
             <div>
-              <label htmlFor="settings-timezone" className="block text-sm font-medium">
-                Time zone
-              </label>
-              <input
-                id="settings-timezone"
-                type="text"
-                value={timeZone}
-                onChange={(e) => setTimeZone(e.target.value)}
-                className="mt-1 w-full rounded-md border bg-background px-3 py-2 text-sm"
-              />
+              <div className="flex items-center justify-between gap-2">
+                <label htmlFor="time-zone" className="block text-sm font-medium">
+                  Time zone
+                </label>
+                <button
+                  type="button"
+                  onClick={() => setTimeZone(deviceTimeZone)}
+                  className="text-xs underline underline-offset-2 text-muted-foreground hover:text-foreground"
+                >
+                  Use this device&apos;s time zone
+                </button>
+              </div>
+              <div className="mt-1">
+                <Combobox
+                  items={TIME_ZONES}
+                  value={timeZone}
+                  onValueChange={(zone) => zone && setTimeZone(zone)}
+                  itemToStringLabel={(zone: string) => zone.replaceAll('_', ' ')}
+                  autoHighlight
+                >
+                  <ComboboxInput id="time-zone" placeholder="Search by city" className="w-full" />
+                  <ComboboxContent>
+                    <ComboboxEmpty>No matching time zone. Try a nearby city.</ComboboxEmpty>
+                    <ComboboxList>
+                      {(zone: string) => (
+                        <ComboboxItem key={zone} value={zone}>
+                          {zone.replaceAll('_', ' ')}
+                        </ComboboxItem>
+                      )}
+                    </ComboboxList>
+                  </ComboboxContent>
+                </Combobox>
+              </div>
             </div>
 
             {saveError && (
@@ -220,7 +301,7 @@ export default function SettingsPage() {
               </p>
             )}
 
-            <Button type="submit" disabled={saving}>
+            <Button type="submit" disabled={saving || !isDirty || newPerDayInvalid}>
               {saving ? 'Saving…' : 'Save settings'}
             </Button>
           </form>
@@ -258,8 +339,8 @@ export default function SettingsPage() {
             Delete account
           </h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            Permanently deletes your account and wipes all local study data and cached audio on this
-            device.
+            Permanently deletes your account and study history, including data and audio saved on
+            this device. This can&apos;t be undone.
           </p>
           <form onSubmit={(e) => void handleDeleteAccount(e)} className="mt-4 max-w-md space-y-4">
             <div>
@@ -282,7 +363,16 @@ export default function SettingsPage() {
               </p>
             )}
 
-            <Button type="submit" variant="destructive" disabled={deleting}>
+            <Button
+              type="submit"
+              variant="destructive"
+              disabled={!canDelete}
+              className={
+                canDelete
+                  ? 'bg-red-600 text-white hover:bg-red-700'
+                  : 'cursor-not-allowed bg-neutral-200 text-neutral-500 opacity-100 hover:bg-neutral-200'
+              }
+            >
               {deleting ? 'Deleting account…' : 'Delete account'}
             </Button>
           </form>
