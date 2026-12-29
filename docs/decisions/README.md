@@ -19,3 +19,4 @@ Each record is numbered `NNNN-slug.md` and explains one choice, the alternatives
 - `0011-audio-pipeline-and-audio-caching.md` — Kokoro-82M + VOICEVOX Nemo fallback, static single-origin .ogg audio, per-unit `hanji-audio-v1` Cache Storage (accepted)
 - `0012-xp-streak-and-readiness.md` — XP only for due and new cards, daily streak by timezone, trip readiness by  (accepted)
 - `0013-account-deletion-and-export.md` — full data wipe on account deletion, RFC 4180 CSV export (accepted)
+- `0014-pitch-accent-data-and-v1-scope.md` — Kanjium pitch-accent table only (CC BY-SA 4.0) (accepted)
