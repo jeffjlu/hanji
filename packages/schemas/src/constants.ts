@@ -33,5 +33,15 @@ export const MAX_RATING = Rating.Easy;
 
 export const CARD_KINDS = ['recognition', 'production', 'listening', 'kanji'] as const;
 
+/**
+ * Pitch-accent pattern names derived from drop position and mora count:
+ * - heiban: flat (0) — rises after mora 1 and stays high with no drop
+ * - atamadaka: head-high (1) — starts high on mora 1, then drops
+ * - nakadaka: middle-high (2..n-1) — rises after mora 1, drops before the final mora
+ * - odaka: tail-high (n) — rises after mora 1, drops after the final mora
+ */
+export const PITCH_ACCENT_PATTERNS = ['heiban', 'atamadaka', 'nakadaka', 'odaka'] as const;
+export type PitchAccentPattern = (typeof PITCH_ACCENT_PATTERNS)[number];
+
 /** Maximum future skew for a review event's reviewedAt, in milliseconds */
 export const MAX_FUTURE_SKEW = 5 * 60 * 1000;
