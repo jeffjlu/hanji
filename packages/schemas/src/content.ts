@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CARD_KINDS } from './constants.js';
+import { CARD_KINDS, PITCH_ACCENT_PATTERNS } from './constants.js';
 
 export const entryDtoSchema = z.object({
   id: z.uuid(),
@@ -11,6 +11,8 @@ export const entryDtoSchema = z.object({
   audioUrl: z.string().min(1).nullable().optional(),
   audioUrls: z.record(z.string(), z.string().min(1)).optional(),
   noAudioReason: z.string().min(1).nullable().optional(),
+  pitchAccent: z.int().nonnegative().nullable().optional(),
+  pitchPattern: z.enum(PITCH_ACCENT_PATTERNS).nullable().optional(),
 });
 
 export const kanjiDtoSchema = z.object({
@@ -52,7 +54,38 @@ export const manifestSchema = z.object({
   units: unitDtoSchema.extend({ cardCount: z.int().nonnegative() }).array(),
 });
 
+export const textTokenDtoSchema = z.object({
+  surface: z.string().min(1),
+  reading: z.string().min(1).optional(),
+  gloss: z.string().min(1).optional(),
+  entryId: z.uuid().nullable().optional(),
+});
+
+export const textSentenceDtoSchema = z.object({
+  id: z.string().min(1),
+  tokens: textTokenDtoSchema.array().min(1),
+  translation: z.string().min(1).optional(),
+});
+
+export const textDocDtoSchema = z.object({
+  id: z.uuid(),
+  slug: z.string().min(1),
+  titleJa: z.string().min(1),
+  titleEn: z.string().min(1),
+  unitSlug: z.string().min(1),
+  sentences: textSentenceDtoSchema.array().min(1),
+  audioUrl: z.string().min(1).nullable().optional(),
+  audioUrls: z.record(z.string(), z.string().min(1)).optional(),
+  noAudioReason: z.string().min(1).nullable().optional(),
+  machineDrafted: z.literal(true),
+  pipelineCoverageCount: z.int().nonnegative(),
+  wordCount: z.int().positive(),
+});
+
 export type EntryDto = z.infer<typeof entryDtoSchema>;
 export type KanjiDto = z.infer<typeof kanjiDtoSchema>;
 export type CardDto = z.infer<typeof cardDtoSchema>;
 export type UnitDto = z.infer<typeof unitDtoSchema>;
+export type TextTokenDto = z.infer<typeof textTokenDtoSchema>;
+export type TextSentenceDto = z.infer<typeof textSentenceDtoSchema>;
+export type TextDocDto = z.infer<typeof textDocDtoSchema>;

@@ -6,6 +6,9 @@ import {
   unitDtoSchema,
   unitContentSchema,
   manifestSchema,
+  textTokenDtoSchema,
+  textSentenceDtoSchema,
+  textDocDtoSchema,
 } from './content.js';
 
 const baseEntry = {
@@ -55,8 +58,52 @@ function makeCard(kind: 'recognition' | 'kanji' = 'recognition') {
   };
 }
 
+const baseTextToken = {
+  surface: '駅',
+  reading: 'えき',
+  gloss: 'station',
+  entryId: 'f47ac10b-58cc-4372-a567-0e02b2c3d479',
+};
+
+function makeTextToken(overrides: Record<string, unknown>) {
+  return { ...baseTextToken, ...overrides };
+}
+
+const baseTextDoc = {
+  id: 'f47ac10b-58cc-4372-a567-0e02b2c3d479',
+  slug: 'rainy-station-tea',
+  titleJa: '雨の日の駅',
+  titleEn: 'The station on a rainy day',
+  unitSlug: 'transit',
+  sentences: [
+    {
+      id: 's1',
+      tokens: [baseTextToken],
+      translation: 'At the station.',
+    },
+  ],
+  audioUrl: '/audio/texts/rainy-station-tea.mp3',
+  machineDrafted: true,
+  pipelineCoverageCount: 38,
+  wordCount: 40,
+};
+
+function makeTextDoc(overrides: Record<string, unknown>) {
+  return { ...baseTextDoc, ...overrides };
+}
+
 describe('entryDtoSchema', () => {
-  const validCases = [{ name: 'valid entry', input: makeEntry({}) }];
+  const validCases = [
+    { name: 'valid entry', input: makeEntry({}) },
+    {
+      name: 'entry with pitch accent fields',
+      input: makeEntry({ pitchAccent: 2, pitchPattern: 'nakadaka' }),
+    },
+    {
+      name: 'entry with null pitch accent fields',
+      input: makeEntry({ pitchAccent: null, pitchPattern: null }),
+    },
+  ];
 
   const invalidCases = [
     { name: 'invalid id rejected', input: makeEntry({ id: 'not-a-uuid' }), path: 'id' },
@@ -68,6 +115,21 @@ describe('entryDtoSchema', () => {
     { name: 'empty pos rejected', input: makeEntry({ pos: '' }), path: 'pos' },
     { name: 'negative freqRank rejected', input: makeEntry({ freqRank: -1 }), path: 'freqRank' },
     { name: 'fractional freqRank rejected', input: makeEntry({ freqRank: 2.5 }), path: 'freqRank' },
+    {
+      name: 'negative pitchAccent rejected',
+      input: makeEntry({ pitchAccent: -1 }),
+      path: 'pitchAccent',
+    },
+    {
+      name: 'fractional pitchAccent rejected',
+      input: makeEntry({ pitchAccent: 1.5 }),
+      path: 'pitchAccent',
+    },
+    {
+      name: 'invalid pitchPattern rejected',
+      input: makeEntry({ pitchPattern: 'rising' }),
+      path: 'pitchPattern',
+    },
   ];
 
   it.each(validCases)('accepts $name', ({ input }) => {
@@ -220,6 +282,91 @@ describe('manifestSchema', () => {
 
   it.each(invalidCases)('rejects $name', ({ input, path }) => {
     const result = manifestSchema.safeParse(input);
+    expect(result.success).toBe(false);
+    expect(result.error?.issues.map((i) => i.path[0])).toContain(path);
+  });
+});
+
+describe('textTokenDtoSchema', () => {
+  const validCases = [
+    { name: 'full token', input: makeTextToken({}) },
+    { name: 'punctuation/unlinked token', input: { surface: '。' } },
+    { name: 'null entryId', input: makeTextToken({ entryId: null }) },
+  ];
+
+  const invalidCases = [
+    { name: 'empty surface rejected', input: makeTextToken({ surface: '' }), path: 'surface' },
+    { name: 'empty reading rejected', input: makeTextToken({ reading: '' }), path: 'reading' },
+    { name: 'empty gloss rejected', input: makeTextToken({ gloss: '' }), path: 'gloss' },
+    { name: 'invalid entryId rejected', input: makeTextToken({ entryId: 'bad' }), path: 'entryId' },
+  ];
+
+  it.each(validCases)('accepts $name', ({ input }) => {
+    expect(textTokenDtoSchema.safeParse(input).success).toBe(true);
+  });
+
+  it.each(invalidCases)('rejects $name', ({ input, path }) => {
+    const result = textTokenDtoSchema.safeParse(input);
+    expect(result.success).toBe(false);
+    expect(result.error?.issues.map((i) => i.path[0])).toContain(path);
+  });
+});
+
+describe('textSentenceDtoSchema', () => {
+  it('accepts a sentence with tokens', () => {
+    expect(textSentenceDtoSchema.safeParse({ id: 's1', tokens: [baseTextToken] }).success).toBe(
+      true
+    );
+  });
+
+  it('rejects empty tokens array', () => {
+    const result = textSentenceDtoSchema.safeParse({ id: 's1', tokens: [] });
+    expect(result.success).toBe(false);
+    expect(result.error?.issues.map((i) => i.path[0])).toContain('tokens');
+  });
+});
+
+describe('textDocDtoSchema', () => {
+  const validCases = [
+    { name: 'valid graded text', input: makeTextDoc({}) },
+    { name: 'null audioUrl accepted', input: makeTextDoc({ audioUrl: null }) },
+  ];
+
+  const invalidCases = [
+    { name: 'invalid id rejected', input: makeTextDoc({ id: 'not-a-uuid' }), path: 'id' },
+    { name: 'empty slug rejected', input: makeTextDoc({ slug: '' }), path: 'slug' },
+    { name: 'empty titleJa rejected', input: makeTextDoc({ titleJa: '' }), path: 'titleJa' },
+    { name: 'empty titleEn rejected', input: makeTextDoc({ titleEn: '' }), path: 'titleEn' },
+    { name: 'empty unitSlug rejected', input: makeTextDoc({ unitSlug: '' }), path: 'unitSlug' },
+    { name: 'empty sentences rejected', input: makeTextDoc({ sentences: [] }), path: 'sentences' },
+    {
+      name: 'machineDrafted false rejected',
+      input: makeTextDoc({ machineDrafted: false }),
+      path: 'machineDrafted',
+    },
+    {
+      name: 'missing machineDrafted rejected',
+      input: makeTextDoc({ machineDrafted: undefined }),
+      path: 'machineDrafted',
+    },
+    {
+      name: 'negative pipelineCoverageCount rejected',
+      input: makeTextDoc({ pipelineCoverageCount: -1 }),
+      path: 'pipelineCoverageCount',
+    },
+    {
+      name: 'zero wordCount rejected',
+      input: makeTextDoc({ wordCount: 0 }),
+      path: 'wordCount',
+    },
+  ];
+
+  it.each(validCases)('accepts $name', ({ input }) => {
+    expect(textDocDtoSchema.safeParse(input).success).toBe(true);
+  });
+
+  it.each(invalidCases)('rejects $name', ({ input, path }) => {
+    const result = textDocDtoSchema.safeParse(input);
     expect(result.success).toBe(false);
     expect(result.error?.issues.map((i) => i.path[0])).toContain(path);
   });
