@@ -116,8 +116,45 @@ const cardSchema = z.strictObject({
   position,
 });
 
+const textTokenSchema = z.strictObject({
+  surface: text,
+  reading: text.optional(),
+  gloss: z.string().optional(),
+  entry: z.string().optional(),
+  isPunctuation: z.boolean().optional(),
+});
+
+const textSentenceSchema = z.strictObject({
+  text,
+  tokens: z.array(textTokenSchema).min(1),
+  translation: z.string().min(1).optional(),
+});
+
+const textCoverageSchema = z.strictObject({
+  totalTokens: z.int().nonnegative(),
+  knownTokens: z.int().nonnegative(),
+  unknownTokens: z.int().nonnegative(),
+  coverageRatio: z.number().min(0).max(1),
+  uniqueKnownCount: z.int().nonnegative(),
+  uniqueUnknownCount: z.int().nonnegative(),
+});
+
+const textDocSchema = z.strictObject({
+  slug,
+  titleJa: text,
+  titleEn: text,
+  unitSlug: slug,
+  machineDrafted: z.literal(true),
+  sentences: z.array(textSentenceSchema).min(1),
+  coverage: textCoverageSchema,
+  audioUrl: z.string().min(1).nullable().optional(),
+  audioUrls: z.record(z.string(), z.string().min(1)).optional(),
+  noAudioReason: z.string().min(1).nullable().optional(),
+});
+
 export type SeedEntry = z.infer<typeof entrySchema>;
 export type SeedCard = z.infer<typeof cardSchema>;
+export type SeedTextDoc = z.infer<typeof textDocSchema>;
 
 /** How cards refer to an entry. */
 export const entryRef = (e: Pick<SeedEntry, 'script' | 'reading'>) => `${e.script}|${e.reading}`;
@@ -131,6 +168,7 @@ export const seedSchema = z
     entries: z.array(entrySchema),
     kanji: z.array(kanjiSchema),
     cards: z.array(cardSchema).min(1),
+    texts: z.array(textDocSchema).optional(),
   })
   .superRefine((seed, ctx) => {
     const issue = (path: (string | number)[], message: string) =>
