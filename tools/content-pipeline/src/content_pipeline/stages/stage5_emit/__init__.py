@@ -31,9 +31,10 @@ def build_seed_payload(
     entries: list[dict[str, Any]],
     kanji: list[dict[str, Any]],
     cards: list[dict[str, Any]],
+    texts: list[dict[str, Any]] | None = None,
     language: str = "ja",
 ) -> dict[str, Any]:
-    return {
+    payload: dict[str, Any] = {
         "format": SEED_FORMAT,
         "language": language,
         "sources": sorted(sources, key=lambda item: item["id"]),
@@ -51,6 +52,12 @@ def build_seed_payload(
             key=lambda item: (item["unit"], item["position"], item["kind"]),
         ),
     }
+    if texts:
+        payload["texts"] = sorted(
+            texts,
+            key=lambda item: (item.get("unitSlug", ""), item.get("slug", "")),
+        )
+    return payload
 
 
 def write_seed_file(payload: dict[str, Any], output_path: Path) -> bytes:
@@ -67,6 +74,7 @@ def run(ctx: PipelineContext) -> PipelineContext:
         entries=ctx.data.get("entries", []),
         kanji=ctx.data.get("kanji", []),
         cards=ctx.data.get("cards", []),
+        texts=ctx.data.get("texts") or None,
     )
     write_seed_file(payload, ctx.output_path)
     ctx.completed_stages.append("stage5_emit")

@@ -18,13 +18,14 @@ FORBIDDEN_WALL_CLOCK_CALLS = {
 }
 
 
-def test_stage_order_reserves_stage_6() -> None:
+def test_stage_order_includes_stage_6() -> None:
     names = [name for name, _ in ORDERED_STAGES]
     assert names == [
         "stage1_ingest",
         "stage2_normalise",
         "stage3_structure",
         "stage4_audio",
+        "stage6_texts",
         "stage5_emit",
         "stage7_validate",
     ]
