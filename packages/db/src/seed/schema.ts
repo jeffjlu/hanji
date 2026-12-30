@@ -90,6 +90,8 @@ const entrySchema = z.strictObject({
   audioUrl: z.string().min(1).nullable().optional(),
   audioUrls: z.record(z.string(), z.string().min(1)).optional(),
   noAudioReason: z.string().min(1).nullable().optional(),
+  pitchAccent: z.int().nonnegative().nullable().optional(),
+  pitchPattern: z.enum(['heiban', 'atamadaka', 'nakadaka', 'odaka']).nullable().optional(),
 });
 
 const kanjiSchema = z

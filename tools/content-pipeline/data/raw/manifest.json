@@ -27,6 +27,44 @@
         "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
         "attribution": "This project uses the KANJIDIC2 dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html)."
       }
+    },
+    {
+      "metadata": {
+        "id": "kokoro-82m",
+        "kind": "dataset",
+        "name": "Kokoro-82M TTS (jf_alpha, jm_kumo)",
+        "version": "2026-12-25",
+        "date": "2026-12-25",
+        "licence": "Apache-2.0 (voices include CC BY: kumonoito for jm_kumo)",
+        "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+        "attribution": "Pronunciation audio generated offline with Kokoro-82M (Apache-2.0) by hexgrad. Voice jm_kumo uses training audio from kumonoito (CC BY)."
+      }
+    },
+    {
+      "metadata": {
+        "id": "voicevox-nemo",
+        "kind": "dataset",
+        "name": "VOICEVOX Nemo (女声3, 男声3)",
+        "version": "0.17.0",
+        "date": "2026-12-25",
+        "licence": "VOICEVOX Nemo Terms of Use (credit required)",
+        "url": "https://voicevox.hiroshiba.jp/nemo/term/",
+        "attribution": "Pronunciation audio generated offline with VOICEVOX Nemo (女声3, 男声3)."
+      }
+    },
+    {
+      "file": "accents.txt",
+      "sha256": "8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20",
+      "metadata": {
+        "id": "kanjium",
+        "kind": "dataset",
+        "name": "Kanjium Pitch Accent Dictionary",
+        "version": "2026-12-30",
+        "date": "2026-12-30",
+        "licence": "CC BY-SA 4.0",
+        "url": "https://github.com/mifunetoshiro/kanjium",
+        "attribution": "Pitch accent data from Kanjium (accents.txt), licensed under CC BY-SA 4.0."
+      }
     }
   ]
 }

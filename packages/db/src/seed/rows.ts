@@ -41,6 +41,8 @@ export function seedToRows(seed: Seed): SeedRows {
       audioUrl: e.audioUrl ?? null,
       audioUrls: e.audioUrls ?? {},
       noAudioReason: e.noAudioReason ?? null,
+      pitchAccent: e.pitchAccent ?? null,
+      pitchPattern: e.pitchPattern ?? null,
     })),
     kanji: seed.kanji.map((k) => ({
       id: contentId(kanjiKey(k.glyph)),

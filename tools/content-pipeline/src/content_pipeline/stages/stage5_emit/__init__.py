@@ -17,6 +17,8 @@ ALLOWED_ENTRY_KEYS = (
     "unit",
     "audioUrl",
     "audioUrls",
+    "pitchAccent",
+    "pitchPattern",
 )
 
 

@@ -34,6 +34,10 @@ export const entry = pgTable(
     audioUrl: text('audio_url'),
     audioUrls: jsonb('audio_urls').$type<Record<string, string>>().default({}).notNull(),
     noAudioReason: text('no_audio_reason'),
+    pitchAccent: integer('pitch_accent'),
+    pitchPattern: text('pitch_pattern', {
+      enum: ['heiban', 'atamadaka', 'nakadaka', 'odaka'],
+    }),
   },
   (t) => [
     index('entry_unit_id_idx').on(t.unitId),

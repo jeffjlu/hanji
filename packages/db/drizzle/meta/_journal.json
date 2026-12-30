@@ -43,6 +43,13 @@
       "when": 1798259811625,
       "tag": "0005_add_user_settings",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1798668022417,
+      "tag": "0006_graceful_black_widow",
+      "breakpoints": true
     }
   ]
 }
