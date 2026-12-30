@@ -25,6 +25,26 @@ REQUIRED_TEXT_FIELDS = (
     "unitSlug",
 )
 
+VALID_PITCH_PATTERNS = frozenset({"heiban", "atamadaka", "nakadaka", "odaka"})
+
+
+def validate_entry_pitch(entries: list[dict[str, Any]]) -> None:
+    for idx, entry in enumerate(entries):
+        label = entry.get("script") or f"entries[{idx}]"
+        pitch_accent = entry.get("pitchAccent")
+        pitch_pattern = entry.get("pitchPattern")
+        if pitch_accent is not None and (
+            isinstance(pitch_accent, bool) or not isinstance(pitch_accent, int) or pitch_accent < 0
+        ):
+            raise ValidationError(
+                f"entry '{label}' pitchAccent must be a non-negative integer or null"
+            )
+        if pitch_pattern is not None and pitch_pattern not in VALID_PITCH_PATTERNS:
+            raise ValidationError(
+                f"entry '{label}' pitchPattern '{pitch_pattern}' must be one of "
+                f"{sorted(VALID_PITCH_PATTERNS)} or null"
+            )
+
 
 def _is_non_empty_str(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
@@ -176,6 +196,7 @@ def validate_seed_payload(payload: dict[str, Any]) -> None:
     validate_source_references(entries, kind="entry", known_source_ids=known_source_ids)
     validate_source_references(kanji, kind="kanji", known_source_ids=known_source_ids)
     validate_entry_audio(entries)
+    validate_entry_pitch(entries)
     texts = payload.get("texts")
     if texts is not None:
         if not isinstance(texts, list):
@@ -206,6 +227,7 @@ def run(ctx: PipelineContext) -> PipelineContext:
         if not isinstance(payload.get(key), list):
             raise ValidationError(f"Expected {key!r} to be a list in emitted seed JSON")
     validate_entry_audio(ctx.data.get("entries", []))
+    validate_entry_pitch(payload.get("entries", []))
     texts = payload.get("texts")
     if texts is not None:
         if not isinstance(texts, list):

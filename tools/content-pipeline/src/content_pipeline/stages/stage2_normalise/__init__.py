@@ -232,6 +232,66 @@ def map_pos_tag(raw_pos: str) -> str | None:
     return None
 
 
+def count_morae(reading: str) -> int:
+    small_kana = set("ゃゅょぁぃぅぇぉャュョァィゥェォゎヮ")
+    return sum(1 for ch in reading if ch not in small_kana)
+
+
+def derive_pitch_pattern(drop: int, reading: str) -> str:
+    if drop == 0:
+        return "heiban"
+    if drop == 1:
+        return "atamadaka"
+    mora_count = count_morae(reading)
+    if drop >= mora_count:
+        return "odaka"
+    return "nakadaka"
+
+
+def parse_kanjium_accents(path: Path) -> dict[tuple[str, str], int]:
+    accents: dict[tuple[str, str], int] = {}
+    if not path.is_file():
+        return accents
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) < 3:
+            continue
+        script = normalise_text(parts[0])
+        reading = normalise_text(parts[1])
+        raw_pattern = parts[2].split(",")[0].strip()
+        if not raw_pattern.isdigit():
+            continue
+        drop = int(raw_pattern)
+        key = (script, reading)
+        if key not in accents:
+            accents[key] = drop
+        fallback_key = (reading, reading)
+        if fallback_key not in accents:
+            accents[fallback_key] = drop
+    return accents
+
+
+def attach_pitch_accents(
+    entries: list[dict[str, Any]],
+    accents: dict[tuple[str, str], int],
+) -> None:
+    for entry in entries:
+        script = str(entry["script"])
+        reading = str(entry["reading"])
+        drop = accents.get((script, reading))
+        if drop is None:
+            drop = accents.get((reading, reading))
+        if drop is None:
+            entry["pitchAccent"] = None
+            entry["pitchPattern"] = None
+        else:
+            entry["pitchAccent"] = drop
+            entry["pitchPattern"] = derive_pitch_pattern(drop, reading)
+
+
 def parse_nf_rank(priority_tags: list[str], *, fallback_rank: int = 99999) -> int:
     ranks: list[int] = []
     for tag in priority_tags:
@@ -455,6 +515,13 @@ def run(ctx: PipelineContext) -> PipelineContext:
     ingested = getattr(ctx, "ingested_sources", None)
     if ingested:
         entries, kanji_items = normalise_ingested_sources(ingested)
+        kanjium_source = next(
+            (source for sid, source in sorted(ingested.items()) if sid.startswith("kanjium")),
+            None,
+        )
+        if kanjium_source is not None:
+            accents = parse_kanjium_accents(kanjium_source.local_path)
+            attach_pitch_accents(entries, accents)
         ctx.data["entries"] = entries
         ctx.data["kanji"] = kanji_items
     ctx.data = nfc_normalize(ctx.data)
