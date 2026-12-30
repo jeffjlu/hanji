@@ -52,7 +52,7 @@ def stable_sort_seed(seed: dict[str, Any]) -> dict[str, Any]:
             item.get("entry", item.get("kanji", item.get("id", ""))),
         ),
     )
-    return {
+    result: dict[str, Any] = {
         "format": normalized.get("format", SEED_FORMAT),
         "language": normalized.get("language", SEED_LANGUAGE),
         "sources": sources,
@@ -61,6 +61,12 @@ def stable_sort_seed(seed: dict[str, Any]) -> dict[str, Any]:
         "kanji": kanji,
         "cards": cards,
     }
+    if "texts" in normalized and normalized["texts"] is not None:
+        result["texts"] = sorted(
+            normalized["texts"],
+            key=lambda item: (item.get("unitSlug", ""), item.get("slug", "")),
+        )
+    return result
 
 
 def canonical_json_bytes(payload: dict[str, Any]) -> bytes:
