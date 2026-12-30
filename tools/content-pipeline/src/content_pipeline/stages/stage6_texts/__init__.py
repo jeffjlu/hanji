@@ -222,6 +222,13 @@ def run(
     raw_texts: list[dict[str, Any]] = list(ctx.data.get("texts") or [])
     if not raw_texts:
         raw_texts = load_raw_texts(ctx.input_dir)
+        known_units = {
+            str(u.get("slug")).strip()
+            for u in ctx.data.get("units", [])
+            if isinstance(u, dict) and u.get("slug")
+        }
+        if known_units:
+            raw_texts = [t for t in raw_texts if str(t.get("unitSlug", "")).strip() in known_units]
 
     if raw_texts:
         target_dir = audio_dir or ctx.audio_dir or (ctx.output_path.parent / "audio")
