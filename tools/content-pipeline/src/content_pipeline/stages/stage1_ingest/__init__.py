@@ -90,6 +90,13 @@ def ingest_sources(
             raise IngestError(f"Duplicate source id in manifest: {source_id!r}")
 
         rel_file = raw.get("file")
+        if rel_file is None:
+            ingested[source_id] = IngestedSource(
+                metadata=metadata,
+                local_path=manifest_path,
+                sha256="",
+            )
+            continue
         if not isinstance(rel_file, str) or not rel_file.strip():
             raise IngestError(f"Missing 'file' path for source {source_id!r}")
 
