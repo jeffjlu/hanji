@@ -81,7 +81,7 @@ def _build_kokoro_synthesizer() -> Synthesizer:
             pipeline = KPipeline(lang_code="j")
             pipelines["j"] = pipeline
 
-        chunks = list(pipeline(text, voice=voice, speed=1.0))
+        chunks = list(pipeline(text, voice=voice, speed=0.80))
         if not chunks:
             raise RuntimeError(f"Kokoro returned no audio for text={text!r}, voice={voice!r}")
 
