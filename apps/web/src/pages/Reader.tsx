@@ -432,7 +432,7 @@ export default function ReaderPage() {
                               </span>
                             ) : queuedEntryIds.has(selected.token.entryId) ? (
                               <span className="text-xs font-medium text-emerald-700">
-                                Added to review queue
+                                Added. It will appear within your daily new-card limit.
                               </span>
                             ) : (
                               <Button
