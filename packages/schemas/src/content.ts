@@ -59,6 +59,7 @@ export const textTokenDtoSchema = z.object({
   reading: z.string().min(1).optional(),
   gloss: z.string().min(1).optional(),
   entryId: z.uuid().nullable().optional(),
+  excludeFromCoverage: z.boolean().optional(),
 });
 
 export const textSentenceDtoSchema = z.object({

@@ -292,6 +292,10 @@ describe('textTokenDtoSchema', () => {
     { name: 'full token', input: makeTextToken({}) },
     { name: 'punctuation/unlinked token', input: { surface: '。' } },
     { name: 'null entryId', input: makeTextToken({ entryId: null }) },
+    {
+      name: 'excluded token',
+      input: makeTextToken({ entryId: null, excludeFromCoverage: true }),
+    },
   ];
 
   const invalidCases = [

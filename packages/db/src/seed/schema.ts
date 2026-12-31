@@ -124,6 +124,7 @@ const textTokenSchema = z.strictObject({
   gloss: z.string().optional(),
   entry: z.string().optional(),
   isPunctuation: z.boolean().optional(),
+  excludeFromCoverage: z.boolean().optional(),
 });
 
 const textSentenceSchema = z.strictObject({
