@@ -321,7 +321,7 @@ export default function ReaderPage() {
             </div>
           )}
 
-          <article className="mt-8 space-y-6">
+          <article className={`mt-8 space-y-6 ${selected ? 'pb-40' : ''}`}>
             {doc.sentences.map((sentence) => (
               <div key={sentence.id} className="space-y-1.5">
                 <p lang="ja" className="text-2xl leading-loose tracking-wide">
@@ -385,67 +385,88 @@ export default function ReaderPage() {
             ))}
           </article>
 
-          {selected && (
-            <aside
-              aria-label="Word lookup"
-              className="mt-8 rounded-xl border bg-card p-4 shadow-xs"
-            >
-              <div className="flex items-start justify-between gap-4">
-                <div className="min-w-0">
-                  <div className="flex flex-wrap items-baseline gap-x-2.5">
-                    <span lang="ja" className="text-2xl font-medium">
-                      {selected.token.surface}
-                    </span>
-                    {(selected.token.reading ?? selected.entry?.reading) && (
-                      <span lang="ja" className="text-sm text-muted-foreground">
-                        {stripOkuriganaDot((selected.token.reading ?? selected.entry?.reading)!)} (
-                        {readingToRomaji((selected.token.reading ?? selected.entry?.reading)!)})
-                      </span>
-                    )}
+          {selected &&
+            (() => {
+              const rawReading = selected.token.reading ?? selected.entry?.reading;
+              const normalizedReading = rawReading ? stripOkuriganaDot(rawReading) : null;
+              const displayRomaji = normalizedReading ? readingToRomaji(normalizedReading) : null;
+              const showKanaReading =
+                Boolean(normalizedReading) && normalizedReading !== selected.token.surface;
+              const gloss =
+                selected.token.gloss ?? selected.entry?.gloss.join(', ') ?? 'No gloss available.';
+
+              return (
+                <aside
+                  aria-label="Word lookup"
+                  className="fixed inset-x-0 bottom-0 z-30 border-t bg-card px-4 pt-3 pb-[calc(1rem+env(safe-area-inset-bottom))] shadow-lg sm:px-6"
+                >
+                  <div className="mx-auto w-full max-w-4xl">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+                          <span lang="ja" className="text-xl font-medium">
+                            {selected.token.surface}
+                          </span>
+                          {displayRomaji && (
+                            <span className="text-sm text-muted-foreground">
+                              {showKanaReading ? (
+                                <>
+                                  <span lang="ja">{normalizedReading}</span> ({displayRomaji})
+                                </>
+                              ) : (
+                                displayRomaji
+                              )}
+                            </span>
+                          )}
+                          <span className="text-sm text-foreground/90">{gloss}</span>
+                        </div>
+
+                        {selected.token.entryId && (
+                          <div className="mt-1.5 flex items-center gap-2">
+                            {knownEntryIds.has(selected.token.entryId) ? (
+                              <span className="text-xs text-muted-foreground">
+                                Already in your reviews
+                              </span>
+                            ) : queuedEntryIds.has(selected.token.entryId) ? (
+                              <span className="text-xs font-medium text-emerald-700">
+                                Added to review queue
+                              </span>
+                            ) : (
+                              <Button
+                                type="button"
+                                size="sm"
+                                className="h-7 px-2.5 text-xs"
+                                onClick={() => void handleQueueForReview(selected.token.entryId!)}
+                              >
+                                Add to reviews
+                              </Button>
+                            )}
+                          </div>
+                        )}
+                      </div>
+
+                      <div className="flex shrink-0 items-center gap-2">
+                        {selected.entry && (
+                          <AudioButton
+                            enableShortcut={false}
+                            entry={selected.entry}
+                            variant="icon"
+                          />
+                        )}
+                        <button
+                          type="button"
+                          aria-label="Close lookup"
+                          onClick={() => setSelected(null)}
+                          className="inline-flex size-8 items-center justify-center rounded-lg border text-sm text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                        >
+                          ×
+                        </button>
+                      </div>
+                    </div>
                   </div>
-                  <p className="mt-1 text-sm text-foreground/90">
-                    {selected.token.gloss ??
-                      selected.entry?.gloss.join(', ') ??
-                      'No gloss available.'}
-                  </p>
-                </div>
-
-                <div className="flex shrink-0 items-center gap-2">
-                  {selected.entry && (
-                    <AudioButton enableShortcut={false} entry={selected.entry} variant="icon" />
-                  )}
-                  <button
-                    type="button"
-                    aria-label="Close lookup"
-                    onClick={() => setSelected(null)}
-                    className="inline-flex size-9 items-center justify-center rounded-lg border text-sm text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                  >
-                    ×
-                  </button>
-                </div>
-              </div>
-
-              {selected.token.entryId && (
-                <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3">
-                  {knownEntryIds.has(selected.token.entryId) ? (
-                    <span className="text-xs text-muted-foreground">Already in your reviews</span>
-                  ) : queuedEntryIds.has(selected.token.entryId) ? (
-                    <span className="text-xs font-medium text-emerald-700">
-                      Added to review queue
-                    </span>
-                  ) : (
-                    <Button
-                      type="button"
-                      size="sm"
-                      onClick={() => void handleQueueForReview(selected.token.entryId!)}
-                    >
-                      Add to reviews
-                    </Button>
-                  )}
-                </div>
-              )}
-            </aside>
-          )}
+                </aside>
+              );
+            })()}
         </>
       )}
     </PageShell>
