@@ -57,6 +57,9 @@ export default function ReaderPage() {
   useEffect(() => {
     let cancelled = false;
     setLocalDoc(undefined);
+    setSelected(null);
+    setAudioError(null);
+    setPlayingStory(false);
 
     if (!id) {
       setLocalDoc(null);
@@ -134,6 +137,11 @@ export default function ReaderPage() {
 
   const handlePlayStory = useCallback(async () => {
     if (!storyAudio.url) return;
+    if (playingStory) {
+      stopAudio();
+      setPlayingStory(false);
+      return;
+    }
     setAudioError(null);
     const check = await canPlayAudioOffline(storyAudio.url);
     if (!check.ok) {
@@ -141,15 +149,14 @@ export default function ReaderPage() {
       return;
     }
     setPlayingStory(true);
-    try {
-      const ok = await playAudioUrl(storyAudio.url, playbackRate);
-      if (!ok) {
-        setAudioError('Unable to play story audio.');
-      }
-    } finally {
+    const ok = await playAudioUrl(storyAudio.url, playbackRate, () => {
       setPlayingStory(false);
+    });
+    if (!ok) {
+      setPlayingStory(false);
+      setAudioError('Unable to play story audio.');
     }
-  }, [storyAudio.url, playbackRate]);
+  }, [playingStory, storyAudio.url, playbackRate]);
 
   const handleQueueForReview = useCallback(
     async (entryId: string) => {
@@ -249,7 +256,7 @@ export default function ReaderPage() {
                 onClick={() => void handlePlayStory()}
               >
                 <Volume2 aria-hidden="true" className="size-4" />
-                <span>Play story</span>
+                <span>{playingStory ? 'Stop' : 'Play story'}</span>
               </Button>
             ) : (
               <button
