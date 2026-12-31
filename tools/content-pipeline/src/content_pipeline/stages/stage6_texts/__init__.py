@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
+
+from sudachipy import Dictionary, Tokenizer
 
 from content_pipeline.canonical import nfc_normalize
 from content_pipeline.context import PipelineContext
@@ -16,6 +19,101 @@ from content_pipeline.stages.stage4_audio import (
 )
 
 TEXTS_FILENAME = "texts.json"
+SUDACHI_SPLIT_MODE = Tokenizer.SplitMode.C
+_EXCLUDED_POS_PREFIXES = (
+    ("補助記号",),
+    ("助詞",),
+    ("助動詞",),
+    ("名詞", "固有名詞"),
+)
+_EXCLUDED_NORMALIZED_FORMS = frozenset({"ください", "下さい", "くださる", "下さる"})
+_PURE_NUMERIC_UNIT_RE = re.compile(
+    r"^[0-9\uff10-\uff19一二三四五六七八九十百千万億兆\u3007零]+(?:[時分秒円年半番階回個枚本冊台匹杯]|時半)?$"
+)
+
+_TOKENIZER = Dictionary(dict="core").create()
+
+
+def _normalize_morpheme(surface: str) -> tuple[str, str, tuple[str, ...]]:
+    morphemes = _TOKENIZER.tokenize(nfc_normalize(surface), SUDACHI_SPLIT_MODE)
+    if not morphemes:
+        return (nfc_normalize(surface), "", ())
+    norm = "".join(m.normalized_form() for m in morphemes)
+    reading = "".join(m.reading_form() for m in morphemes)
+    pos = tuple(morphemes[0].part_of_speech())
+    return (nfc_normalize(norm), nfc_normalize(reading), pos)
+
+
+def _morpheme_spans(text: str) -> list[dict[str, Any]]:
+    spans: list[dict[str, Any]] = []
+    cursor = 0
+    for m in _TOKENIZER.tokenize(text, SUDACHI_SPLIT_MODE):
+        surface = m.surface()
+        start = cursor
+        end = cursor + len(surface)
+        cursor = end
+        spans.append(
+            {
+                "surface": surface,
+                "start": start,
+                "end": end,
+                "normalized": nfc_normalize(m.normalized_form()),
+                "reading": nfc_normalize(m.reading_form()),
+                "pos": tuple(m.part_of_speech()),
+            }
+        )
+    return spans
+
+
+def _is_excluded_morpheme(morphemes: list[dict[str, Any]], surface: str) -> bool:
+    if not morphemes:
+        return False
+    if all(m["pos"][:1] == ("補助記号",) for m in morphemes):
+        return True
+    if _PURE_NUMERIC_UNIT_RE.fullmatch(surface):
+        return True
+    for m in morphemes:
+        pos = m["pos"]
+        if m["normalized"] in _EXCLUDED_NORMALIZED_FORMS:
+            return True
+        if any(pos[: len(prefix)] == prefix for prefix in _EXCLUDED_POS_PREFIXES):
+            return True
+    return len(morphemes) == 1 and morphemes[0]["pos"][:2] == ("名詞", "数詞")
+
+
+def _lookup_entry(
+    surface: str,
+    reading: str,
+    overlapping: list[dict[str, Any]],
+    entry_index: dict[str, Any],
+) -> str | None:
+    by_surface = entry_index["by_surface"]
+    by_reading = entry_index["by_reading"]
+    by_norm_pos = entry_index["by_norm_pos"]
+    by_norm = entry_index["by_norm"]
+
+    if surface in by_surface:
+        return by_surface[surface]
+    if reading and reading in by_reading:
+        return by_reading[reading]
+
+    if overlapping:
+        norm = nfc_normalize("".join(m["normalized"] for m in overlapping))
+        pos0 = overlapping[0]["pos"][0] if overlapping[0]["pos"] else ""
+        if (norm, pos0) in by_norm_pos:
+            return by_norm_pos[(norm, pos0)]
+        if norm in by_norm:
+            return by_norm[norm]
+        for m in overlapping:
+            m_pos0 = m["pos"][0] if m["pos"] else ""
+            if m_pos0 in {"補助記号", "助詞", "助動詞"}:
+                continue
+            if (m["normalized"], m_pos0) in by_norm_pos:
+                return by_norm_pos[(m["normalized"], m_pos0)]
+            if m["normalized"] in by_norm:
+                return by_norm[m["normalized"]]
+
+    return None
 
 
 def _load_existing_text_audio(seed_path: Path) -> dict[str, dict[str, Any]]:
@@ -41,22 +139,35 @@ def _load_existing_text_audio(seed_path: Path) -> dict[str, dict[str, Any]]:
     return existing
 
 
-def _build_entry_index(entries: list[dict[str, Any]]) -> dict[str, str]:
-    index: dict[str, str] = {}
+def _build_entry_index(entries: list[dict[str, Any]]) -> dict[str, dict[Any, str]]:
+    by_surface: dict[str, str] = {}
+    by_reading: dict[str, str] = {}
+    by_norm_pos: dict[tuple[str, str], str] = {}
+    by_norm: dict[str, str] = {}
     for entry in entries:
         script = nfc_normalize(str(entry.get("script", "")))
         reading = nfc_normalize(str(entry.get("reading", "")))
         if not script or not reading:
             continue
         natural_key = f"{script}|{reading}"
-        index.setdefault(script, natural_key)
-        index.setdefault(reading, natural_key)
-    return index
+        by_surface.setdefault(script, natural_key)
+        by_reading.setdefault(reading, natural_key)
+        norm, _m_reading, pos = _normalize_morpheme(script)
+        if norm:
+            pos0 = pos[0] if pos else ""
+            by_norm_pos.setdefault((norm, pos0), natural_key)
+            by_norm.setdefault(norm, natural_key)
+    return {
+        "by_surface": by_surface,
+        "by_reading": by_reading,
+        "by_norm_pos": by_norm_pos,
+        "by_norm": by_norm,
+    }
 
 
 def _compute_text_coverage(
     sentences: list[dict[str, Any]],
-    entry_index: dict[str, str],
+    entry_index: dict[str, dict[Any, str]],
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     total_tokens = 0
     known_tokens = 0
@@ -65,22 +176,40 @@ def _compute_text_coverage(
 
     linked_sentences: list[dict[str, Any]] = []
     for sentence in sentences:
+        raw_tokens = list(sentence.get("tokens", []))
+        full_sentence = "".join(nfc_normalize(str(t.get("surface", ""))) for t in raw_tokens)
+        morphemes = _morpheme_spans(full_sentence)
+
         linked_tokens: list[dict[str, Any]] = []
-        for token in sentence.get("tokens", []):
+        cursor = 0
+        for token in raw_tokens:
             item = dict(token)
             surface = nfc_normalize(str(item.get("surface", "")))
             reading = nfc_normalize(str(item.get("reading", "")))
+            start = cursor
+            end = cursor + len(surface)
+            cursor = end
+            overlapping = [m for m in morphemes if m["start"] < end and m["end"] > start]
+
             if item.get("isPunctuation"):
+                item["excludeFromCoverage"] = True
                 linked_tokens.append(item)
                 continue
 
-            total_tokens += 1
-            entry_key = item.get("entry") or entry_index.get(surface) or entry_index.get(reading)
+            entry_key = item.get("entry") or _lookup_entry(
+                surface, reading, overlapping, entry_index
+            )
             if entry_key:
                 item["entry"] = entry_key
+                item.pop("excludeFromCoverage", None)
+                total_tokens += 1
                 known_tokens += 1
                 unique_known.add(entry_key)
+            elif _is_excluded_morpheme(overlapping, surface):
+                item["excludeFromCoverage"] = True
             else:
+                item.pop("excludeFromCoverage", None)
+                total_tokens += 1
                 unique_unknown.add(surface or reading)
             linked_tokens.append(item)
 
