@@ -334,13 +334,17 @@ export default function ReaderPage() {
                       !knownEntryIds.has(token.entryId!);
                     const isSelected =
                       selected?.sentenceId === sentence.id && selected.tokenIndex === idx;
-                    const showRuby =
-                      showFurigana && Boolean(token.reading) && token.reading !== token.surface;
+                    const hasRuby = Boolean(token.reading) && token.reading !== token.surface;
 
-                    const inner = showRuby ? (
+                    const inner = hasRuby ? (
                       <ruby>
                         {token.surface}
-                        <rt className="text-xs font-normal text-muted-foreground">
+                        <rt
+                          aria-hidden={!showFurigana}
+                          className={`text-xs font-normal text-muted-foreground ${
+                            showFurigana ? '' : 'invisible'
+                          }`}
+                        >
                           {token.reading}
                         </rt>
                       </ruby>
