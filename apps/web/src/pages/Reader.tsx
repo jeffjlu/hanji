@@ -324,7 +324,7 @@ export default function ReaderPage() {
           <article className={`mt-8 space-y-6 ${selected ? 'pb-40' : ''}`}>
             {doc.sentences.map((sentence) => (
               <div key={sentence.id} className="space-y-1.5">
-                <p lang="ja" className="text-2xl leading-loose tracking-wide">
+                <p lang="ja" className="text-2xl leading-[2.6] tracking-wide">
                   {sentence.tokens.map((token, idx) => {
                     const entry = token.entryId ? (entriesById.get(token.entryId) ?? null) : null;
                     const interactive = Boolean(token.entryId || token.reading || token.gloss);
@@ -364,7 +364,7 @@ export default function ReaderPage() {
                             entry,
                           })
                         }
-                        className={`inline rounded px-0.5 align-baseline outline-none transition-colors hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring ${
+                        className={`inline rounded px-1 py-0.5 align-baseline outline-none transition-colors hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring ${
                           isSelected
                             ? 'bg-muted ring-1 ring-foreground/40'
                             : isUnknown
