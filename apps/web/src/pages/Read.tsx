@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { useQuery } from '@tanstack/react-query';
 import {
   classifyReadingDifficulty,
   computeTextCoverage,
@@ -7,6 +8,7 @@ import {
 } from '@hanji/core';
 import type { TextDocDto } from '@hanji/schemas';
 import { PageShell } from '@/components/layout/PageShell';
+import { getTexts } from '@/lib/api/client';
 import { useContent } from '@/lib/queries/content';
 import { useStore } from '@/lib/store/store-context';
 
@@ -31,6 +33,12 @@ function difficultyTextClass(band: ReadingDifficultyBand): string {
 export default function ReadPage({ texts }: ReadPageProps) {
   const store = useStore();
   const content = useContent();
+  const textsQuery = useQuery({
+    queryKey: ['texts'],
+    queryFn: getTexts,
+    enabled: texts === undefined,
+  });
+  const resolvedTexts = texts ?? textsQuery.data;
 
   const [loadingCards, setLoadingCards] = useState(true);
   const [offline, setOffline] = useState(
@@ -93,7 +101,7 @@ export default function ReadPage({ texts }: ReadPageProps) {
   }, [content.data, knownCardIds]);
 
   const rankedTexts = useMemo<RankedText[]>(() => {
-    const source = texts ?? [];
+    const source = resolvedTexts ?? [];
     return source
       .map((doc) => {
         const coverage = computeTextCoverage(doc, knownEntryIds);
@@ -112,11 +120,20 @@ export default function ReadPage({ texts }: ReadPageProps) {
           a.newWordCount - b.newWordCount ||
           a.doc.titleEn.localeCompare(b.doc.titleEn)
       );
-  }, [texts, knownEntryIds]);
+  }, [resolvedTexts, knownEntryIds]);
 
-  const loading = loadingCards || (!content.data && !content.isError);
+  const loading =
+    loadingCards ||
+    (!content.data && !content.isError) ||
+    (texts === undefined && textsQuery.isPending);
   const displayError =
-    error ?? (content.isError ? (content.error?.message ?? 'Unable to load content.') : null);
+    error ??
+    (content.isError ? (content.error?.message ?? 'Unable to load content.') : null) ??
+    (texts === undefined && textsQuery.isError
+      ? textsQuery.error instanceof Error
+        ? textsQuery.error.message
+        : 'Unable to load graded stories.'
+      : null);
 
   return (
     <PageShell
