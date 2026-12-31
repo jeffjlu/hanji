@@ -1,5 +1,6 @@
 import { sql } from 'drizzle-orm';
 import {
+  boolean,
   check,
   index,
   integer,
@@ -85,3 +86,36 @@ export const contentVersion = pgTable('content_version', {
   versionHash: text('version_hash').primaryKey(),
   loadedAt: timestamp('loaded_at', { withTimezone: true }).notNull().defaultNow(),
 });
+
+export type TextDocToken = {
+  surface: string;
+  reading?: string;
+  gloss?: string;
+  entryId?: string | null;
+  excludeFromCoverage?: boolean;
+};
+
+export type TextDocSentence = {
+  id: string;
+  tokens: TextDocToken[];
+  translation?: string;
+};
+
+export const textDoc = pgTable(
+  'text_doc',
+  {
+    id: uuid('id').primaryKey(),
+    slug: text('slug').unique().notNull(),
+    titleJa: text('title_ja').notNull(),
+    titleEn: text('title_en').notNull(),
+    unitSlug: text('unit_slug').notNull(),
+    sentences: jsonb('sentences').$type<TextDocSentence[]>().default([]).notNull(),
+    audioUrl: text('audio_url'),
+    audioUrls: jsonb('audio_urls').$type<Record<string, string>>().default({}).notNull(),
+    noAudioReason: text('no_audio_reason'),
+    machineDrafted: boolean('machine_drafted').default(true).notNull(),
+    pipelineCoverageCount: integer('pipeline_coverage_count').notNull(),
+    wordCount: integer('word_count').notNull(),
+  },
+  (t) => [index('text_doc_unit_slug_idx').on(t.unitSlug)]
+);

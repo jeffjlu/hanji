@@ -1,5 +1,5 @@
 import { asc, count, eq } from 'drizzle-orm';
-import { card, entry, kanji, unit } from '../schema/content.js';
+import { card, entry, kanji, textDoc, unit } from '../schema/content.js';
 import { type Executor } from './executor.js';
 
 /** Units in position order, each with its card count. */
@@ -35,4 +35,15 @@ export async function listUnitCards(executor: Executor, unitId: string) {
     .leftJoin(kanji, eq(card.kanjiId, kanji.id))
     .where(eq(card.unitId, unitId))
     .orderBy(asc(card.position));
+}
+
+/** All graded reader texts ordered by unitSlug then slug. */
+export async function listTexts(executor: Executor) {
+  return executor.select().from(textDoc).orderBy(asc(textDoc.unitSlug), asc(textDoc.slug));
+}
+
+/** A single graded reader text by id, or null if not found. */
+export async function findTextById(executor: Executor, textId: string) {
+  const [row] = await executor.select().from(textDoc).where(eq(textDoc.id, textId));
+  return row ?? null;
 }

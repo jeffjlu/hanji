@@ -1,6 +1,6 @@
 import Dexie from 'dexie';
 import { type ContentDownload, contentRepo, type ContentSnapshot } from './content-repo';
-import { type UserCardState } from '@hanji/schemas';
+import { type TextDocDto, type UserCardState } from '@hanji/schemas';
 import { HanjiDb, type MetaKey, type MetaValues } from './db';
 import { userCardsRepo, type MergeResult, type ServerStates } from './user-cards-repo';
 import { outboxRepo, type Outbox } from './outbox-repo';
@@ -36,6 +36,9 @@ export type Store = {
   setMeta<K extends MetaKey>(key: K, value: MetaValues[K]): Promise<void>;
   replaceContent(download: ContentDownload): Promise<void>;
   readContent(): Promise<ContentSnapshot | undefined>;
+  replaceTexts(texts: TextDocDto[]): Promise<void>;
+  readTexts(): Promise<TextDocDto[]>;
+  readText(id: string): Promise<TextDocDto | undefined>;
   readCardUnitIds(): Promise<Record<string, string>>;
   readUserCards(): Promise<UserCardState[]>;
   readSyncedUserCards(): Promise<UserCardState[] | undefined>;
@@ -212,6 +215,20 @@ export async function openStore(userId: string): Promise<Store> {
     ...content,
     ...userCardsRepo(db),
     outbox,
+    async replaceTexts(texts) {
+      await db.transaction('rw', db.texts, async () => {
+        await db.texts.clear();
+        if (texts.length > 0) {
+          await db.texts.bulkPut(texts);
+        }
+      });
+    },
+    async readTexts() {
+      return db.texts.toArray();
+    },
+    async readText(id) {
+      return db.texts.get(id);
+    },
     getUnitAudioUrls,
     getUnitOfflineState,
     downloadUnitOffline,

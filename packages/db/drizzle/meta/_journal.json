@@ -50,6 +50,13 @@
       "when": 1798668022417,
       "tag": "0006_graceful_black_widow",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798742182708,
+      "tag": "0007_fixed_gamora",
+      "breakpoints": true
     }
   ]
 }

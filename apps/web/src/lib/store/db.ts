@@ -4,6 +4,7 @@ import type {
   CardDto,
   ProgressSnapshot,
   ReviewEventIn,
+  TextDocDto,
   UnitDto,
   UserSettings,
 } from '@hanji/schemas';
@@ -49,6 +50,11 @@ export const SCHEMA_V1 = {
   responseTimes: 'kind',
 } as const;
 
+export const SCHEMA_V2 = {
+  ...SCHEMA_V1,
+  texts: 'id, slug, unitSlug',
+} as const;
+
 type DexieOptions = ConstructorParameters<typeof Dexie>[1];
 
 export class HanjiDb extends Dexie {
@@ -59,9 +65,11 @@ export class HanjiDb extends Dexie {
   outbox!: Table<OutboxRow, number>;
   rejected!: Table<RejectedRow, string>;
   responseTimes!: Table<ResponseTimesRow, string>;
+  texts!: Table<TextDocDto, string>;
 
   constructor(name: string, options?: DexieOptions) {
     super(name, options);
     this.version(1).stores(SCHEMA_V1);
+    this.version(2).stores(SCHEMA_V2);
   }
 }

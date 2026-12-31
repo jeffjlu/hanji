@@ -18,6 +18,7 @@ const NAV_ITEMS = [
   { to: '/app', label: 'Today' },
   { to: '/app/seen', label: 'Seen cards' },
   { to: '/app/stats', label: 'Stats' },
+  { to: '/app/read', label: 'Read' },
 ] as const;
 
 const ACCOUNT_PATHS = ['/app/settings', '/app/offline'];

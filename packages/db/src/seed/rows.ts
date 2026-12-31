@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { type card, type entry, type kanji, type unit } from '../schema/content.js';
+import { type card, type entry, type kanji, type textDoc, type unit } from '../schema/content.js';
 import { CONTENT_ID_NAMESPACE, contentId, contentKeys } from './ids.js';
 import { entryRef, type Seed, type SeedCard } from './schema.js';
 
@@ -8,6 +8,7 @@ export type SeedRows = {
   entries: (typeof entry.$inferInsert & { id: string })[];
   kanji: (typeof kanji.$inferInsert & { id: string })[];
   cards: (typeof card.$inferInsert & { id: string })[];
+  texts: (typeof textDoc.$inferInsert & { id: string })[];
 };
 
 /** Maps a validated seed to database rows with deterministic ids. Pure. */
@@ -60,6 +61,32 @@ export function seedToRows(seed: Seed): SeedRows {
       kanjiId: c.kanji !== undefined ? contentId(kanjiKey(c.kanji)) : null,
       unitId: unitId(c.unit),
     })),
+    texts: (seed.texts ?? []).map((t) => ({
+      id: contentId(contentKeys.text(t.slug)),
+      slug: t.slug,
+      titleJa: t.titleJa,
+      titleEn: t.titleEn,
+      unitSlug: t.unitSlug,
+      sentences: t.sentences.map((s, idx) => ({
+        id: `s${idx + 1}`,
+        tokens: s.tokens.map((tok) => ({
+          surface: tok.surface,
+          ...(tok.reading !== undefined ? { reading: tok.reading } : {}),
+          ...(tok.gloss !== undefined && tok.gloss.length > 0 ? { gloss: tok.gloss } : {}),
+          entryId: tok.entry !== undefined ? contentId(entryKey(tok.entry)) : null,
+          ...(tok.excludeFromCoverage !== undefined
+            ? { excludeFromCoverage: tok.excludeFromCoverage }
+            : {}),
+        })),
+        ...(s.translation !== undefined ? { translation: s.translation } : {}),
+      })),
+      audioUrl: t.audioUrl ?? null,
+      audioUrls: t.audioUrls ?? {},
+      noAudioReason: t.noAudioReason ?? null,
+      machineDrafted: t.machineDrafted,
+      pipelineCoverageCount: t.coverage.knownTokens,
+      wordCount: Math.max(1, t.coverage.totalTokens),
+    })),
   };
 }
 
@@ -98,6 +125,7 @@ export function contentVersionHash(seed: Seed): string {
     entries: [...seed.entries].sort(byKey(entryRef)),
     kanji: [...seed.kanji].sort(byKey((k) => k.glyph)),
     cards: [...seed.cards].sort(byKey((c) => `${c.kind}:${c.entry ?? ''}:${c.kanji ?? ''}`)),
+    texts: [...(seed.texts ?? [])].sort(byKey((t) => `${t.unitSlug}:${t.slug}`)),
   };
   return createHash('sha256').update(canonicalJson(normalised), 'utf8').digest('hex');
 }
