@@ -9,3 +9,4 @@ export * from './session/build-session.js';
 export * from './constants.js';
 export * from './sync/merge.js';
 export * from './progression/index.js';
+export * from './reader/coverage.js';

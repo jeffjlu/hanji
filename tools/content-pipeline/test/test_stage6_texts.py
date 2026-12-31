@@ -48,11 +48,60 @@ def test_build_graded_texts_links_entries_and_computes_coverage(tmp_path: Path) 
     assert len(texts) == 1
     doc = texts[0]
     assert doc["machineDrafted"] is True
+    assert doc["coverage"]["totalTokens"] == 2
+    assert doc["coverage"]["knownTokens"] == 2
+    assert doc["coverage"]["coverageRatio"] == 1.0
+    assert doc["sentences"][0]["tokens"][0]["entry"] == "水|みず"
+    assert doc["sentences"][0]["tokens"][1]["excludeFromCoverage"] is True
+    assert doc["sentences"][0]["tokens"][3]["excludeFromCoverage"] is True
+    assert doc["noAudioReason"].startswith("missing_audio_backend:")
+
+
+def test_build_graded_texts_excludes_unmatched_grammar_and_numeric_compounds(
+    tmp_path: Path,
+) -> None:
+    entries = [
+        {"script": "行く", "reading": "いく", "gloss": ["to go"], "unit": "transit"},
+        {"script": "一", "reading": "いち", "gloss": ["one"], "unit": "numbers-prices-time"},
+    ]
+    text = {
+        "slug": "exclusion-rules",
+        "titleJa": "テスト",
+        "titleEn": "Test",
+        "unitSlug": "transit",
+        "machineDrafted": True,
+        "sentences": [
+            {
+                "text": "一で行きますください三百円博物館。",
+                "tokens": [
+                    {"surface": "一", "reading": "いち", "gloss": "one"},
+                    {"surface": "で", "reading": "で", "gloss": "by"},
+                    {"surface": "行きます", "reading": "いきます", "gloss": "go"},
+                    {"surface": "ください", "reading": "ください", "gloss": "please"},
+                    {"surface": "三百円", "reading": "さんびゃくえん", "gloss": "300 yen"},
+                    {"surface": "博物館", "reading": "はくぶつかん", "gloss": "museum"},
+                    {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+                ],
+            }
+        ],
+    }
+    doc = build_graded_texts([text], entries, audio_dir=tmp_path / "audio")[0]
+    tokens = doc["sentences"][0]["tokens"]
+
+    assert tokens[0]["entry"] == "一|いち"
+    assert "excludeFromCoverage" not in tokens[0]
+    assert tokens[1]["excludeFromCoverage"] is True
+    assert tokens[2]["entry"] == "行く|いく"
+    assert "excludeFromCoverage" not in tokens[2]
+    assert tokens[3]["excludeFromCoverage"] is True
+    assert tokens[4]["excludeFromCoverage"] is True
+    assert "excludeFromCoverage" not in tokens[5]
+    assert tokens[6]["excludeFromCoverage"] is True
+
     assert doc["coverage"]["totalTokens"] == 3
     assert doc["coverage"]["knownTokens"] == 2
-    assert doc["coverage"]["coverageRatio"] == 0.6667
-    assert doc["sentences"][0]["tokens"][0]["entry"] == "水|みず"
-    assert doc["noAudioReason"].startswith("missing_audio_backend:")
+    assert doc["coverage"]["unknownTokens"] == 1
+    assert doc["coverage"]["uniqueUnknownCount"] == 1
 
 
 def test_stage6_run_with_synthesizer_emits_audio_urls(tmp_path: Path) -> None:
