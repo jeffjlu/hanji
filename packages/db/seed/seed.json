@@ -16387,10 +16387,10 @@
         "jm_kumo": "/audio/fee3cd93f4238774_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8611,
-        "knownTokens": 31,
-        "totalTokens": 36,
-        "uniqueKnownCount": 23,
+        "coverageRatio": 0.8077,
+        "knownTokens": 21,
+        "totalTokens": 26,
+        "uniqueKnownCount": 19,
         "uniqueUnknownCount": 4,
         "unknownTokens": 5
       },
@@ -16438,7 +16438,7 @@
               "surface": "私"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -16499,7 +16499,7 @@
               "surface": "名前"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -16517,7 +16517,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -16541,7 +16541,7 @@
               "surface": "私"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -16607,7 +16607,7 @@
               "surface": "さん"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -16637,7 +16637,7 @@
               "surface": "です"
             },
             {
-              "entry": "ね|ね",
+              "excludeFromCoverage": true,
               "gloss": "right?",
               "reading": "ね",
               "surface": "ね"
@@ -16727,7 +16727,7 @@
               "surface": "して"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -16744,7 +16744,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -16798,7 +16798,7 @@
               "surface": "返事"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -16826,7 +16826,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -16907,10 +16907,10 @@
         "jm_kumo": "/audio/62edd093981766fd_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.775,
-        "knownTokens": 31,
-        "totalTokens": 40,
-        "uniqueKnownCount": 23,
+        "coverageRatio": 0.7097,
+        "knownTokens": 22,
+        "totalTokens": 31,
+        "uniqueKnownCount": 19,
         "uniqueUnknownCount": 8,
         "unknownTokens": 9
       },
@@ -17054,7 +17054,7 @@
               "surface": "昨日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17170,7 +17170,7 @@
               "surface": "明日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17211,7 +17211,7 @@
               "surface": "駅"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -17223,7 +17223,7 @@
               "surface": "前"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17251,7 +17251,7 @@
               "surface": "いい"
             },
             {
-              "entry": "ね|ね",
+              "excludeFromCoverage": true,
               "gloss": "right?",
               "reading": "ね",
               "surface": "ね"
@@ -17304,7 +17304,7 @@
               "surface": "今日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17340,7 +17340,7 @@
               "surface": "明日"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -17375,7 +17375,7 @@
               "surface": "する"
             },
             {
-              "entry": "ね|ね",
+              "excludeFromCoverage": true,
               "gloss": "right?",
               "reading": "ね",
               "surface": "ね"
@@ -17456,10 +17456,10 @@
         "jm_kumo": "/audio/58fb0e5428849f9b_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7407,
-        "knownTokens": 40,
-        "totalTokens": 54,
-        "uniqueKnownCount": 21,
+        "coverageRatio": 0.5484,
+        "knownTokens": 17,
+        "totalTokens": 31,
+        "uniqueKnownCount": 16,
         "uniqueUnknownCount": 12,
         "unknownTokens": 14
       },
@@ -17488,7 +17488,7 @@
               "surface": "家族"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17514,7 +17514,7 @@
               "surface": "」"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "quotation marker",
               "reading": "と",
               "surface": "と"
@@ -17549,7 +17549,7 @@
               "surface": "で"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17599,7 +17599,7 @@
               "surface": "昼ご飯"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -17611,13 +17611,13 @@
               "surface": "前"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17655,13 +17655,13 @@
               "surface": "後"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17687,7 +17687,7 @@
               "surface": "」"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "quotation marker",
               "reading": "と",
               "surface": "と"
@@ -17723,7 +17723,7 @@
               "surface": "で"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17749,7 +17749,7 @@
               "surface": "」"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -17808,7 +17808,7 @@
               "surface": "久しぶり"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17825,13 +17825,13 @@
               "surface": "人"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17857,7 +17857,7 @@
               "surface": "」"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "quotation marker",
               "reading": "と",
               "surface": "と"
@@ -17887,7 +17887,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -17903,7 +17903,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -17929,7 +17929,7 @@
               "surface": "」"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "quotation marker",
               "reading": "と",
               "surface": "と"
@@ -17959,7 +17959,7 @@
               "surface": "人"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -17975,7 +17975,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -18040,7 +18040,7 @@
               "surface": "別れ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18051,7 +18051,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -18077,7 +18077,7 @@
               "surface": "」"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "quotation marker",
               "reading": "と",
               "surface": "と"
@@ -18110,10 +18110,10 @@
         "jm_kumo": "/audio/91c70b4e2fe1b55f_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8182,
-        "knownTokens": 45,
-        "totalTokens": 55,
-        "uniqueKnownCount": 33,
+        "coverageRatio": 0.7436,
+        "knownTokens": 29,
+        "totalTokens": 39,
+        "uniqueKnownCount": 27,
         "uniqueUnknownCount": 10,
         "unknownTokens": 10
       },
@@ -18143,7 +18143,7 @@
               "surface": "道"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18179,7 +18179,7 @@
               "surface": "場所"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -18197,7 +18197,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -18221,7 +18221,7 @@
               "surface": "住所"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -18305,7 +18305,7 @@
               "surface": "通り"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -18346,7 +18346,7 @@
               "surface": "二つ目"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18358,7 +18358,7 @@
               "surface": "信号"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -18370,7 +18370,7 @@
               "surface": "右"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18406,7 +18406,7 @@
               "surface": "橋"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -18417,7 +18417,7 @@
               "surface": "渡る"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -18436,7 +18436,7 @@
               "surface": "左"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18518,7 +18518,7 @@
               "surface": "歩道"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -18554,7 +18554,7 @@
               "surface": "銀行"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18566,7 +18566,7 @@
               "surface": "隣"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18612,7 +18612,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -18726,7 +18726,7 @@
               "surface": "交番"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18771,10 +18771,10 @@
         "jm_kumo": "/audio/2e2df5cc175ae7da_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8667,
-        "knownTokens": 65,
-        "totalTokens": 75,
-        "uniqueKnownCount": 43,
+        "coverageRatio": 0.7826,
+        "knownTokens": 36,
+        "totalTokens": 46,
+        "uniqueKnownCount": 35,
         "uniqueUnknownCount": 10,
         "unknownTokens": 10
       },
@@ -18791,7 +18791,7 @@
               "surface": "駅"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18803,7 +18803,7 @@
               "surface": "北口"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18815,7 +18815,7 @@
               "surface": "前"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18870,7 +18870,7 @@
               "surface": "南口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -18909,7 +18909,7 @@
               "surface": "案内所"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -18921,7 +18921,7 @@
               "surface": "人"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18951,7 +18951,7 @@
               "surface": "トイレ"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -18969,7 +18969,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -18993,7 +18993,7 @@
               "surface": "あそこ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19005,7 +19005,7 @@
               "surface": "階段"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19069,7 +19069,7 @@
               "surface": "ロッカー"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19100,7 +19100,7 @@
               "surface": "レストラン"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19112,7 +19112,7 @@
               "surface": "上"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19124,7 +19124,7 @@
               "surface": "二階"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -19154,7 +19154,7 @@
               "surface": "東口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19179,7 +19179,7 @@
               "surface": "西口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19251,7 +19251,7 @@
               "surface": "で"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19268,7 +19268,7 @@
               "surface": "北"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19280,7 +19280,7 @@
               "surface": "出口"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -19316,7 +19316,7 @@
               "surface": "非常口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19328,7 +19328,7 @@
               "surface": "ここ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19340,7 +19340,7 @@
               "surface": "後ろ"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -19359,7 +19359,7 @@
               "surface": "そこ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19371,7 +19371,7 @@
               "surface": "店"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19407,7 +19407,7 @@
               "surface": "外"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19418,7 +19418,7 @@
               "surface": "雨"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "linking particle",
               "reading": "な",
               "surface": "な"
@@ -19443,7 +19443,7 @@
               "surface": "中"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19455,7 +19455,7 @@
               "surface": "道"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -19489,7 +19489,7 @@
               "surface": "です"
             },
             {
-              "entry": "よ|よ",
+              "excludeFromCoverage": true,
               "gloss": "emphasis particle",
               "reading": "よ",
               "surface": "よ"
@@ -19516,10 +19516,10 @@
         "jm_kumo": "/audio/b96e8df27ecc7606_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8636,
-        "knownTokens": 57,
-        "totalTokens": 66,
-        "uniqueKnownCount": 34,
+        "coverageRatio": 0.7805,
+        "knownTokens": 32,
+        "totalTokens": 41,
+        "uniqueKnownCount": 27,
         "uniqueUnknownCount": 7,
         "unknownTokens": 9
       },
@@ -19535,7 +19535,7 @@
               "surface": "友達"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -19547,7 +19547,7 @@
               "surface": "駅"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19559,7 +19559,7 @@
               "surface": "近く"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19571,7 +19571,7 @@
               "surface": "居酒屋"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -19614,7 +19614,7 @@
               "surface": "メニュー"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -19644,7 +19644,7 @@
               "surface": "おすすめ"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19662,7 +19662,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -19686,7 +19686,7 @@
               "surface": "今日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19716,7 +19716,7 @@
               "surface": "です"
             },
             {
-              "entry": "よ|よ",
+              "excludeFromCoverage": true,
               "gloss": "emphasis particle",
               "reading": "よ",
               "surface": "よ"
@@ -19753,7 +19753,7 @@
               "surface": "寿司"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -19765,7 +19765,7 @@
               "surface": "野菜"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19776,7 +19776,7 @@
               "surface": "てんぷら"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -19817,7 +19817,7 @@
               "surface": "飲み物"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19841,7 +19841,7 @@
               "surface": "私"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19865,7 +19865,7 @@
               "surface": "友達"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19877,7 +19877,7 @@
               "surface": "お茶"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -19907,7 +19907,7 @@
               "surface": "私"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19919,7 +19919,7 @@
               "surface": "卵"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -19960,7 +19960,7 @@
               "surface": "これ"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -19972,7 +19972,7 @@
               "surface": "卵"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -19984,7 +19984,7 @@
               "surface": "入っています"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -20007,13 +20007,13 @@
               "surface": "てんぷら"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20096,7 +20096,7 @@
               "surface": "それ"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -20203,7 +20203,7 @@
               "surface": "お会計"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20236,10 +20236,10 @@
         "jm_kumo": "/audio/a917f9e3b21d8376_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8919,
-        "knownTokens": 66,
-        "totalTokens": 74,
-        "uniqueKnownCount": 44,
+        "coverageRatio": 0.84,
+        "knownTokens": 42,
+        "totalTokens": 50,
+        "uniqueKnownCount": 37,
         "uniqueUnknownCount": 8,
         "unknownTokens": 8
       },
@@ -20256,7 +20256,7 @@
               "surface": "朝ごはん"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20280,7 +20280,7 @@
               "surface": "パン"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -20292,7 +20292,7 @@
               "surface": "果物"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20321,7 +20321,7 @@
               "surface": "飲み物"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20333,7 +20333,7 @@
               "surface": "コーヒー"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -20369,7 +20369,7 @@
               "surface": "旅館"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -20400,7 +20400,7 @@
               "surface": "ご飯"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -20442,7 +20442,7 @@
               "surface": "昼ご飯"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20472,7 +20472,7 @@
               "surface": "ラーメン"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20508,7 +20508,7 @@
               "surface": "ラーメン"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20584,7 +20584,7 @@
               "surface": "日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20609,7 +20609,7 @@
               "surface": "そば"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -20621,7 +20621,7 @@
               "surface": "うどん"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -20672,7 +20672,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20691,7 +20691,7 @@
               "surface": "フォーク"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -20703,7 +20703,7 @@
               "surface": "スプーン"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20733,7 +20733,7 @@
               "surface": "午後"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20762,7 +20762,7 @@
               "surface": "ケーキ"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -20780,7 +20780,7 @@
               "surface": "ジュース"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20810,7 +20810,7 @@
               "surface": "晩ごはん"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20829,7 +20829,7 @@
               "surface": "肉"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -20841,7 +20841,7 @@
               "surface": "弁当"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20889,7 +20889,7 @@
               "surface": "お酒"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -20914,7 +20914,7 @@
               "surface": "水"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -20947,10 +20947,10 @@
         "jm_kumo": "/audio/06e5e560b32c7fe7_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8627,
-        "knownTokens": 44,
-        "totalTokens": 51,
-        "uniqueKnownCount": 33,
+        "coverageRatio": 0.7941,
+        "knownTokens": 27,
+        "totalTokens": 34,
+        "uniqueKnownCount": 25,
         "uniqueUnknownCount": 7,
         "unknownTokens": 7
       },
@@ -21009,7 +21009,7 @@
               "surface": "頭"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -21057,7 +21057,7 @@
               "surface": "咳"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -21098,7 +21098,7 @@
               "surface": "測る"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -21177,7 +21177,7 @@
               "surface": "マスク"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21225,7 +21225,7 @@
               "surface": "医者"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -21237,7 +21237,7 @@
               "surface": "診察"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21267,7 +21267,7 @@
               "surface": "吐き気"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -21279,7 +21279,7 @@
               "surface": "めまい"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -21291,7 +21291,7 @@
               "surface": "あります"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -21387,7 +21387,7 @@
               "surface": "薬"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -21399,7 +21399,7 @@
               "surface": "アレルギー"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -21411,7 +21411,7 @@
               "surface": "あります"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -21466,7 +21466,7 @@
               "surface": "処方箋"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21508,7 +21508,7 @@
               "surface": "薬"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21544,7 +21544,7 @@
               "surface": "保険"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21598,7 +21598,7 @@
               "surface": "痛み"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -21609,7 +21609,7 @@
               "surface": "すぐ"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21676,10 +21676,10 @@
         "jm_kumo": "/audio/b94ea5f106f73a35_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.75,
-        "knownTokens": 18,
-        "totalTokens": 24,
-        "uniqueKnownCount": 15,
+        "coverageRatio": 0.625,
+        "knownTokens": 10,
+        "totalTokens": 16,
+        "uniqueKnownCount": 10,
         "uniqueUnknownCount": 6,
         "unknownTokens": 6
       },
@@ -21743,7 +21743,7 @@
               "surface": "自転車"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -21785,7 +21785,7 @@
               "surface": "怪我"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21855,7 +21855,7 @@
               "surface": "すぐ"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21879,7 +21879,7 @@
               "surface": "救急車"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21939,7 +21939,7 @@
               "surface": "傷"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -21975,13 +21975,13 @@
               "surface": "警察"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -21998,7 +21998,7 @@
               "surface": "しました"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -22025,10 +22025,10 @@
         "jm_kumo": "/audio/70ec64a39a572752_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.9032,
-        "knownTokens": 28,
-        "totalTokens": 31,
-        "uniqueKnownCount": 22,
+        "coverageRatio": 0.8421,
+        "knownTokens": 16,
+        "totalTokens": 19,
+        "uniqueKnownCount": 16,
         "uniqueUnknownCount": 2,
         "unknownTokens": 3
       },
@@ -22070,7 +22070,7 @@
               "surface": "絆創膏"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -22100,7 +22100,7 @@
               "surface": "地震"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -22112,7 +22112,7 @@
               "surface": "火事"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22123,7 +22123,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22197,7 +22197,7 @@
               "surface": "エレベーター"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22233,7 +22233,7 @@
               "surface": "落し物"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -22245,7 +22245,7 @@
               "surface": "盗難"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22256,7 +22256,7 @@
               "surface": "とき"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22305,7 +22305,7 @@
               "surface": "泥棒"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22317,7 +22317,7 @@
               "surface": "パスポート"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -22342,13 +22342,13 @@
               "surface": "大使館"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -22392,10 +22392,10 @@
         "jm_kumo": "/audio/d6e3e323510c95a0_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.871,
-        "knownTokens": 54,
-        "totalTokens": 62,
-        "uniqueKnownCount": 33,
+        "coverageRatio": 0.7778,
+        "knownTokens": 28,
+        "totalTokens": 36,
+        "uniqueKnownCount": 26,
         "uniqueUnknownCount": 8,
         "unknownTokens": 8
       },
@@ -22411,7 +22411,7 @@
               "surface": "今夜"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22428,7 +22428,7 @@
               "surface": "旅館"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22464,7 +22464,7 @@
               "surface": "明日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22476,7 +22476,7 @@
               "surface": "駅"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22488,7 +22488,7 @@
               "surface": "近く"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22500,7 +22500,7 @@
               "surface": "ホテル"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22561,7 +22561,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22573,7 +22573,7 @@
               "surface": "鍵"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -22603,7 +22603,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22634,7 +22634,7 @@
               "surface": "階段"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -22663,7 +22663,7 @@
               "surface": "夕食"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22675,7 +22675,7 @@
               "surface": "前"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22687,7 +22687,7 @@
               "surface": "温泉"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22716,13 +22716,13 @@
               "surface": "お風呂"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22734,7 +22734,7 @@
               "surface": "石鹸"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -22776,7 +22776,7 @@
               "surface": "タオル"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -22788,7 +22788,7 @@
               "surface": "歯磨き"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -22799,7 +22799,7 @@
               "surface": "セット"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22811,7 +22811,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22841,7 +22841,7 @@
               "surface": "浴衣"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -22889,7 +22889,7 @@
               "surface": "夜"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22931,7 +22931,7 @@
               "surface": "枕"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -22943,7 +22943,7 @@
               "surface": "毛布"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -22978,7 +22978,7 @@
               "surface": "朝食"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -22996,7 +22996,7 @@
               "surface": "で"
             },
             {
-              "entry": "七|なな",
+              "excludeFromCoverage": true,
               "gloss": "seven",
               "reading": "しち",
               "surface": "七"
@@ -23040,10 +23040,10 @@
         "jm_kumo": "/audio/0701252cf6ae92f4_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.88,
-        "knownTokens": 66,
-        "totalTokens": 75,
-        "uniqueKnownCount": 40,
+        "coverageRatio": 0.8043,
+        "knownTokens": 37,
+        "totalTokens": 46,
+        "uniqueKnownCount": 32,
         "uniqueUnknownCount": 9,
         "unknownTokens": 9
       },
@@ -23096,7 +23096,7 @@
               "surface": "禁煙"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23108,7 +23108,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -23151,7 +23151,7 @@
               "surface": "喫煙"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23163,7 +23163,7 @@
               "surface": "ロビー"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23277,7 +23277,7 @@
               "surface": "Wi-Fi"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23289,7 +23289,7 @@
               "surface": "パスワード"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23301,7 +23301,7 @@
               "surface": "あります"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -23325,7 +23325,7 @@
               "surface": "カード"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23336,7 +23336,7 @@
               "surface": "裏"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -23366,13 +23366,13 @@
               "surface": "部屋"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23384,7 +23384,7 @@
               "surface": "ベッド"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -23396,7 +23396,7 @@
               "surface": "テレビ"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -23438,7 +23438,7 @@
               "surface": "コンセント"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23450,7 +23450,7 @@
               "surface": "ベッド"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23461,7 +23461,7 @@
               "surface": "横"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "linking particle",
               "reading": "な",
               "surface": "な"
@@ -23516,7 +23516,7 @@
               "surface": "シャワー"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -23528,7 +23528,7 @@
               "surface": "トイレ"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -23563,7 +23563,7 @@
               "surface": "洗濯"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23575,7 +23575,7 @@
               "surface": "できます"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -23612,7 +23612,7 @@
               "surface": "地下"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -23653,7 +23653,7 @@
               "surface": "エレベーター"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -23689,7 +23689,7 @@
               "surface": "掃除"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23706,7 +23706,7 @@
               "surface": "午前中"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -23736,7 +23736,7 @@
               "surface": "チェックアウト"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -23760,7 +23760,7 @@
               "surface": "スーツケース"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -23777,7 +23777,7 @@
               "surface": "こと"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23789,7 +23789,7 @@
               "surface": "できます"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -23842,7 +23842,7 @@
               "surface": "荷物"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23893,10 +23893,10 @@
         "jm_kumo": "/audio/3095428505f797ae_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7561,
-        "knownTokens": 31,
-        "totalTokens": 41,
-        "uniqueKnownCount": 23,
+        "coverageRatio": 0.6552,
+        "knownTokens": 19,
+        "totalTokens": 29,
+        "uniqueKnownCount": 18,
         "uniqueUnknownCount": 6,
         "unknownTokens": 10
       },
@@ -23913,7 +23913,7 @@
               "surface": "今日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -23961,7 +23961,7 @@
               "surface": "今"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24013,7 +24013,7 @@
               "surface": "毎日"
             },
             {
-              "entry": "七|なな",
+              "excludeFromCoverage": true,
               "gloss": "seven",
               "reading": "しち",
               "surface": "七"
@@ -24024,7 +24024,7 @@
               "surface": "時"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24036,7 +24036,7 @@
               "surface": "電車"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24101,7 +24101,7 @@
               "surface": "昼"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24112,7 +24112,7 @@
               "surface": "休み"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24160,7 +24160,7 @@
               "surface": "午後"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24218,13 +24218,13 @@
               "surface": "夜"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
             },
             {
-              "entry": "九|きゅう",
+              "excludeFromCoverage": true,
               "gloss": "nine",
               "reading": "く",
               "surface": "九"
@@ -24264,7 +24264,7 @@
               "surface": "来週"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24312,7 +24312,7 @@
               "surface": "時間"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24345,12 +24345,12 @@
         "jm_kumo": "/audio/8b4d78d974aacae1_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.907,
-        "knownTokens": 39,
-        "totalTokens": 43,
-        "uniqueKnownCount": 29,
-        "uniqueUnknownCount": 4,
-        "unknownTokens": 4
+        "coverageRatio": 0.8333,
+        "knownTokens": 25,
+        "totalTokens": 30,
+        "uniqueKnownCount": 24,
+        "uniqueUnknownCount": 5,
+        "unknownTokens": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24384,7 +24384,7 @@
               "surface": "パン"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24402,7 +24402,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -24535,7 +24535,7 @@
               "surface": "先週"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24547,7 +24547,7 @@
               "surface": "半分"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24565,7 +24565,7 @@
               "surface": "でした"
             },
             {
-              "entry": "ね|ね",
+              "excludeFromCoverage": true,
               "gloss": "right?",
               "reading": "ね",
               "surface": "ね"
@@ -24602,7 +24602,7 @@
               "surface": "月"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24614,7 +24614,6 @@
               "surface": "一"
             },
             {
-              "entry": "日|ひ",
               "gloss": "day",
               "reading": "にち",
               "surface": "日"
@@ -24626,7 +24625,7 @@
               "surface": "だけ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24661,7 +24660,7 @@
               "surface": "次"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24673,7 +24672,7 @@
               "surface": "セール"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24697,7 +24696,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -24720,7 +24719,7 @@
               "surface": "来月"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -24773,7 +24772,7 @@
               "surface": "番号"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -24816,7 +24815,7 @@
               "surface": "日"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24849,10 +24848,10 @@
         "jm_kumo": "/audio/0b96adccc78c0b5e_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.75,
-        "knownTokens": 42,
-        "totalTokens": 56,
-        "uniqueKnownCount": 27,
+        "coverageRatio": 0.6316,
+        "knownTokens": 24,
+        "totalTokens": 38,
+        "uniqueKnownCount": 20,
         "uniqueUnknownCount": 11,
         "unknownTokens": 14
       },
@@ -24887,7 +24886,7 @@
               "surface": "時計"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -24917,7 +24916,7 @@
               "surface": "値段"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -24959,7 +24958,7 @@
               "surface": "時計"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25011,7 +25010,7 @@
               "surface": "時計"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25034,7 +25033,7 @@
               "surface": "ゼロ"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -25077,7 +25076,7 @@
               "surface": "店"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -25089,7 +25088,7 @@
               "surface": "営業時間"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25135,7 +25134,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25159,7 +25158,7 @@
               "surface": "明日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25228,7 +25227,7 @@
               "surface": "休み"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25246,7 +25245,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25293,7 +25292,7 @@
               "surface": "バス"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -25305,7 +25304,7 @@
               "surface": "時刻表"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -25316,7 +25315,7 @@
               "surface": "今年"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -25357,7 +25356,7 @@
               "surface": "一年"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25375,7 +25374,7 @@
               "surface": "です"
             },
             {
-              "entry": "ね|ね",
+              "excludeFromCoverage": true,
               "gloss": "right?",
               "reading": "ね",
               "surface": "ね"
@@ -25398,7 +25397,7 @@
               "surface": "帰り"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -25409,7 +25408,7 @@
               "surface": "ケーキ"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -25448,10 +25447,10 @@
         "jm_kumo": "/audio/ffac78259bf74175_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8113,
-        "knownTokens": 43,
-        "totalTokens": 53,
-        "uniqueKnownCount": 30,
+        "coverageRatio": 0.6875,
+        "knownTokens": 22,
+        "totalTokens": 32,
+        "uniqueKnownCount": 22,
         "uniqueUnknownCount": 10,
         "unknownTokens": 10
       },
@@ -25491,7 +25490,7 @@
               "surface": "シャツ"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -25503,7 +25502,7 @@
               "surface": "買い"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -25552,7 +25551,7 @@
               "surface": "して"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -25569,7 +25568,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25610,7 +25609,7 @@
               "surface": "サイズ"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25622,7 +25621,7 @@
               "surface": "いかがです"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25676,13 +25675,13 @@
               "surface": "小さい"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25694,7 +25693,7 @@
               "surface": "あります"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25735,7 +25734,7 @@
               "surface": "色"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25800,7 +25799,7 @@
               "surface": "値段"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25817,7 +25816,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25847,7 +25846,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -25884,7 +25883,7 @@
               "surface": "今"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -25896,7 +25895,7 @@
               "surface": "セール"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "linking particle",
               "reading": "な",
               "surface": "な"
@@ -25968,7 +25967,7 @@
               "surface": "これ"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -25998,7 +25997,7 @@
               "surface": "クレジットカード"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26010,7 +26009,7 @@
               "surface": "使えます"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -26052,7 +26051,7 @@
               "surface": "返品"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -26064,13 +26063,13 @@
               "surface": "交換"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26115,10 +26114,10 @@
         "jm_kumo": "/audio/1c3adf22b712ba8c_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8533,
-        "knownTokens": 64,
-        "totalTokens": 75,
-        "uniqueKnownCount": 44,
+        "coverageRatio": 0.7843,
+        "knownTokens": 40,
+        "totalTokens": 51,
+        "uniqueKnownCount": 36,
         "uniqueUnknownCount": 11,
         "unknownTokens": 11
       },
@@ -26140,7 +26139,7 @@
               "surface": "前"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -26159,7 +26158,7 @@
               "surface": "お土産"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -26219,7 +26218,7 @@
               "surface": "お金"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -26255,7 +26254,7 @@
               "surface": "預金"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26320,7 +26319,7 @@
               "surface": "コンビニ"
             },
             {
-              "entry": "や|や",
+              "excludeFromCoverage": true,
               "gloss": "and (among others)",
               "reading": "や",
               "surface": "や"
@@ -26357,7 +26356,7 @@
               "surface": "店"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -26432,7 +26431,7 @@
               "surface": "営業時間"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26478,7 +26477,7 @@
               "surface": "これ"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26496,7 +26495,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -26575,7 +26574,7 @@
               "surface": "消費税"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26587,7 +26586,7 @@
               "surface": "免税"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -26629,7 +26628,7 @@
               "surface": "支払い"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -26665,7 +26664,7 @@
               "surface": "で"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -26683,7 +26682,7 @@
               "surface": "で"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -26718,7 +26717,7 @@
               "surface": "お釣り"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26730,7 +26729,7 @@
               "surface": "小銭"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -26778,7 +26777,7 @@
               "surface": "財布"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -26808,7 +26807,7 @@
               "surface": "袋"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -26820,7 +26819,7 @@
               "surface": "領収書"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -26850,7 +26849,7 @@
               "surface": "カフェ"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -26862,7 +26861,7 @@
               "surface": "お会計"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -26910,7 +26909,7 @@
               "surface": "帰り"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -26922,7 +26921,7 @@
               "surface": "電車"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -26934,7 +26933,7 @@
               "surface": "運賃"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -26986,10 +26985,10 @@
         "jm_kumo": "/audio/61f398a46ad9a212_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.825,
-        "knownTokens": 33,
-        "totalTokens": 40,
-        "uniqueKnownCount": 26,
+        "coverageRatio": 0.75,
+        "knownTokens": 21,
+        "totalTokens": 28,
+        "uniqueKnownCount": 20,
         "uniqueUnknownCount": 7,
         "unknownTokens": 7
       },
@@ -27085,7 +27084,7 @@
               "surface": "指定席"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -27120,7 +27119,7 @@
               "surface": "当日"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27180,7 +27179,7 @@
               "surface": "改札"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -27204,7 +27203,7 @@
               "surface": "切符"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -27239,7 +27238,7 @@
               "surface": "ホーム"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27274,13 +27273,13 @@
               "surface": "出発"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
             },
             {
-              "entry": "九|きゅう",
+              "excludeFromCoverage": true,
               "gloss": "nine",
               "reading": "く",
               "surface": "九"
@@ -27304,7 +27303,7 @@
               "surface": "到着"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27345,7 +27344,7 @@
               "surface": "自由席"
             },
             {
-              "entry": "と|と",
+              "excludeFromCoverage": true,
               "gloss": "and, with; when",
               "reading": "と",
               "surface": "と"
@@ -27370,7 +27369,7 @@
               "surface": "席"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -27382,7 +27381,7 @@
               "surface": "探さなくて"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -27429,7 +27428,7 @@
               "surface": "電車"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -27493,10 +27492,10 @@
         "jm_kumo": "/audio/53f31877bf96798a_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8958,
-        "knownTokens": 43,
-        "totalTokens": 48,
-        "uniqueKnownCount": 32,
+        "coverageRatio": 0.8485,
+        "knownTokens": 28,
+        "totalTokens": 33,
+        "uniqueKnownCount": 27,
         "uniqueUnknownCount": 5,
         "unknownTokens": 5
       },
@@ -27526,7 +27525,7 @@
               "surface": "空港"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -27544,7 +27543,7 @@
               "surface": "電車"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27561,7 +27560,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -27596,7 +27595,7 @@
               "surface": "ホーム"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -27608,7 +27607,7 @@
               "surface": "急行"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -27644,7 +27643,7 @@
               "surface": "普通"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -27758,7 +27757,7 @@
               "surface": "終電"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27781,7 +27780,7 @@
               "surface": "です"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -27848,7 +27847,7 @@
               "surface": "乗り換え"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27860,7 +27859,7 @@
               "surface": "あります"
             },
             {
-              "entry": "か|か",
+              "excludeFromCoverage": true,
               "gloss": "question marker",
               "reading": "か",
               "surface": "か"
@@ -27884,7 +27883,7 @@
               "surface": "路線図"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -27956,7 +27955,7 @@
               "surface": "タクシー"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -27986,7 +27985,7 @@
               "surface": "飛行機"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -27998,7 +27997,7 @@
               "surface": "明日"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -28010,7 +28009,7 @@
               "surface": "朝"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "linking particle",
               "reading": "な",
               "surface": "な"
@@ -28074,10 +28073,10 @@
         "jm_kumo": "/audio/78b8d81b799eac61_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8235,
-        "knownTokens": 28,
-        "totalTokens": 34,
-        "uniqueKnownCount": 20,
+        "coverageRatio": 0.7143,
+        "knownTokens": 15,
+        "totalTokens": 21,
+        "uniqueKnownCount": 15,
         "uniqueUnknownCount": 6,
         "unknownTokens": 6
       },
@@ -28094,7 +28093,7 @@
               "surface": "私"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -28158,7 +28157,7 @@
               "surface": "まで"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -28170,7 +28169,7 @@
               "surface": "道"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -28206,7 +28205,7 @@
               "surface": "北口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -28242,7 +28241,7 @@
               "surface": "南口"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -28254,7 +28253,7 @@
               "surface": "入り口"
             },
             {
-              "entry": "を|を",
+              "excludeFromCoverage": true,
               "gloss": "object marker",
               "reading": "を",
               "surface": "を"
@@ -28283,7 +28282,7 @@
               "surface": "会社"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -28295,7 +28294,7 @@
               "surface": "近く"
             },
             {
-              "entry": "の|の",
+              "excludeFromCoverage": true,
               "gloss": "possessive particle",
               "reading": "の",
               "surface": "の"
@@ -28307,7 +28306,7 @@
               "surface": "出口"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -28342,7 +28341,7 @@
               "surface": "帰り"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"
@@ -28366,7 +28365,7 @@
               "surface": "バス"
             },
             {
-              "entry": "に|に",
+              "excludeFromCoverage": true,
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -28383,7 +28382,7 @@
               "surface": "こと"
             },
             {
-              "entry": "も|も",
+              "excludeFromCoverage": true,
               "gloss": "also, even",
               "reading": "も",
               "surface": "も"
@@ -28413,7 +28412,7 @@
               "surface": "運賃"
             },
             {
-              "entry": "は|は",
+              "excludeFromCoverage": true,
               "gloss": "topic marker",
               "reading": "は",
               "surface": "は"

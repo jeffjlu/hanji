@@ -98,6 +98,8 @@ def _lookup_entry(
     overlapping: list[dict[str, Any]],
     entry_index: dict[str, Any],
 ) -> str | None:
+    if overlapping and _pos(overlapping[0], 0) in _GRAMMAR:
+        return None
     key = entry_index["by_surface"].get(surface)
     if key and key.split("|")[1] == reading:
         return key
