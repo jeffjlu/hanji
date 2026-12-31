@@ -16387,12 +16387,12 @@
         "jm_kumo": "/audio/fee3cd93f4238774_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5849,
-        "knownTokens": 31,
-        "totalTokens": 53,
-        "uniqueKnownCount": 23,
-        "uniqueUnknownCount": 13,
-        "unknownTokens": 22
+        "coverageRatio": 0.8864,
+        "knownTokens": 39,
+        "totalTokens": 44,
+        "uniqueKnownCount": 25,
+        "uniqueUnknownCount": 4,
+        "unknownTokens": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -16407,6 +16407,7 @@
               "surface": "こんにちは"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16424,6 +16425,7 @@
               "surface": "はじめまして"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -16442,16 +16444,19 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Tanaka",
               "reading": "たなか",
               "surface": "たなか"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16463,16 +16468,19 @@
           "text": "失礼ですが、お名前は何ですか。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "excuse me for asking",
               "reading": "しつれいです",
               "surface": "失礼です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -16503,6 +16511,7 @@
               "surface": "何"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16514,6 +16523,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16537,16 +16547,19 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Emma",
               "reading": "エマ",
               "surface": "エマ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16570,6 +16583,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16581,6 +16595,7 @@
           "text": "エマさんは理解が早いですね。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "Emma",
               "reading": "エマ",
               "surface": "エマ"
@@ -16604,6 +16619,7 @@
               "surface": "理解"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -16615,6 +16631,7 @@
               "surface": "早い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16626,6 +16643,7 @@
               "surface": "ね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16643,6 +16661,7 @@
               "surface": "いいえ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -16660,16 +16679,19 @@
               "surface": "ちょっと"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "only",
               "reading": "だけ",
               "surface": "だけ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16687,6 +16709,7 @@
               "surface": "英語"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -16698,6 +16721,7 @@
               "surface": "質問"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
@@ -16714,6 +16738,7 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16725,6 +16750,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16742,6 +16768,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -16753,6 +16780,7 @@
               "surface": "どうぞ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16781,6 +16809,7 @@
               "surface": "ゆっくり"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "even by",
               "reading": "でも",
               "surface": "でも"
@@ -16791,6 +16820,7 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16802,6 +16832,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16819,6 +16850,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16836,6 +16868,7 @@
               "surface": "ありがとうございます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16853,6 +16886,7 @@
               "surface": "どういたしまして"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16873,12 +16907,12 @@
         "jm_kumo": "/audio/62edd093981766fd_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6122,
-        "knownTokens": 30,
-        "totalTokens": 49,
-        "uniqueKnownCount": 22,
-        "uniqueUnknownCount": 17,
-        "unknownTokens": 19
+        "coverageRatio": 0.7857,
+        "knownTokens": 33,
+        "totalTokens": 42,
+        "uniqueKnownCount": 25,
+        "uniqueUnknownCount": 8,
+        "unknownTokens": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -16893,17 +16927,20 @@
               "surface": "もしもし"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Ken",
               "reading": "けん",
               "surface": "けん"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -16921,6 +16958,7 @@
               "surface": "こんばんは"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16938,6 +16976,7 @@
               "surface": "こんばんは"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -16955,6 +16994,7 @@
               "surface": "元気"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -16971,6 +17011,7 @@
               "surface": "うん"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -16983,6 +17024,7 @@
               "surface": "元気"
             },
             {
+              "entry": "な|な",
               "gloss": "is (casual)",
               "reading": "だ",
               "surface": "だ"
@@ -16994,6 +17036,7 @@
               "surface": "よ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17023,6 +17066,7 @@
               "surface": "ありがとう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17040,16 +17084,19 @@
               "surface": "返事"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "entry": "遅い|おそい",
               "gloss": "late, and",
               "reading": "おそくて",
               "surface": "遅くて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17062,6 +17109,7 @@
               "surface": "ごめんなさい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17078,6 +17126,7 @@
               "surface": "ううん"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17090,6 +17139,7 @@
               "surface": "大丈夫"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17101,11 +17151,13 @@
           "text": "ところで、明日はどこで会う？",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "by the way",
               "reading": "ところで",
               "surface": "ところで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17130,6 +17182,7 @@
               "surface": "どこ"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17140,6 +17193,7 @@
               "surface": "会う"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -17180,6 +17234,7 @@
               "surface": "どう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -17202,6 +17257,7 @@
               "surface": "ね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17219,6 +17275,7 @@
               "surface": "いつ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -17229,6 +17286,7 @@
               "surface": "いい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -17257,16 +17315,19 @@
               "surface": "まだ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "don't know",
               "reading": "わからない",
               "surface": "わからない"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17291,6 +17352,7 @@
               "surface": "朝"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17319,6 +17381,7 @@
               "surface": "ね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17330,11 +17393,13 @@
           "text": "わかった。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "got it",
               "reading": "わかった",
               "surface": "わかった"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17352,6 +17417,7 @@
               "surface": "おやすみなさい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17369,6 +17435,7 @@
               "surface": "またね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17389,12 +17456,12 @@
         "jm_kumo": "/audio/58fb0e5428849f9b_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.597,
-        "knownTokens": 40,
-        "totalTokens": 67,
-        "uniqueKnownCount": 21,
-        "uniqueUnknownCount": 19,
-        "unknownTokens": 27
+        "coverageRatio": 0.7627,
+        "knownTokens": 45,
+        "totalTokens": 59,
+        "uniqueKnownCount": 23,
+        "uniqueUnknownCount": 12,
+        "unknownTokens": 14
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -17409,6 +17476,7 @@
               "surface": "朝"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17420,12 +17488,13 @@
               "surface": "家族"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17438,6 +17507,7 @@
               "surface": "おはよう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17450,11 +17520,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
               "surface": "言います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17471,6 +17543,7 @@
               "surface": "会社"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17482,6 +17555,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17494,17 +17568,20 @@
               "surface": "おはようございます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
               "surface": "」"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17534,7 +17611,7 @@
               "surface": "前"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17546,6 +17623,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17558,12 +17636,14 @@
               "surface": "いただきます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
               "surface": "」"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17575,7 +17655,7 @@
               "surface": "後"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17587,6 +17667,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17599,6 +17680,7 @@
               "surface": "ごちそうさま"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17611,11 +17693,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
               "surface": "言います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17633,6 +17717,7 @@
               "surface": "日本語"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17644,6 +17729,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17656,6 +17742,7 @@
               "surface": "あなた"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17673,11 +17760,13 @@
               "surface": "あまり"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "don't use",
               "reading": "つかわないで",
               "surface": "使わないで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -17690,16 +17779,19 @@
               "surface": "名前"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "call",
               "reading": "よびます",
               "surface": "呼びます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17716,7 +17808,7 @@
               "surface": "久しぶり"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17733,7 +17825,7 @@
               "surface": "人"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -17745,6 +17837,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17757,6 +17850,7 @@
               "surface": "お元気ですか"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17769,11 +17863,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "ask",
               "reading": "ききます",
               "surface": "聞きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17813,6 +17909,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17825,6 +17922,7 @@
               "surface": "失礼します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17837,11 +17935,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
               "surface": "言います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17881,6 +17981,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17893,12 +17994,14 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
               "surface": "」"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -17909,11 +18012,13 @@
               "surface": "便利"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -17952,6 +18057,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "「",
@@ -17964,6 +18070,7 @@
               "surface": "さようなら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "」",
@@ -17976,11 +18083,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
               "surface": "言います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18001,12 +18110,12 @@
         "jm_kumo": "/audio/91c70b4e2fe1b55f_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.52,
-        "knownTokens": 39,
-        "totalTokens": 75,
-        "uniqueKnownCount": 27,
-        "uniqueUnknownCount": 28,
-        "unknownTokens": 36
+        "coverageRatio": 0.8571,
+        "knownTokens": 54,
+        "totalTokens": 63,
+        "uniqueKnownCount": 37,
+        "uniqueUnknownCount": 9,
+        "unknownTokens": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -18021,6 +18130,7 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18033,17 +18143,19 @@
               "surface": "道"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "迷う|まよう",
               "gloss": "got lost",
               "reading": "まよいました",
               "surface": "迷いました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18079,6 +18191,7 @@
               "surface": "どこ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18090,6 +18203,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18113,16 +18227,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "show (te-form)",
               "reading": "みせて",
               "surface": "見せて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18140,16 +18257,19 @@
               "surface": "地図"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "look up",
               "reading": "しらべます",
               "surface": "調べます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18166,6 +18286,7 @@
               "surface": "まず"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18196,16 +18317,19 @@
               "surface": "まっすぐ"
             },
             {
+              "entry": "進む|すすむ",
               "gloss": "go ahead",
               "reading": "すすんで",
               "surface": "進んで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18217,6 +18341,7 @@
           "text": "二つ目の信号を右に曲がります。",
           "tokens": [
             {
+              "entry": "二|に",
               "gloss": "second",
               "reading": "ふたつめ",
               "surface": "二つ目"
@@ -18246,17 +18371,19 @@
               "surface": "右"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "曲がる|まがる",
               "gloss": "turn",
               "reading": "まがります",
               "surface": "曲がります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18268,6 +18395,7 @@
           "text": "それから橋を渡ると、左に交番があります。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "after that",
               "reading": "それから",
               "surface": "それから"
@@ -18296,6 +18424,7 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18308,7 +18437,7 @@
               "surface": "左"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -18320,16 +18449,19 @@
               "surface": "交番"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18352,6 +18484,7 @@
               "surface": "角"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -18362,11 +18495,13 @@
               "surface": "いったん"
             },
             {
+              "entry": "止まる|とまる",
               "gloss": "stop (te-form)",
               "reading": "とまって",
               "surface": "止まって"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18390,16 +18525,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "cross (te-form)",
               "reading": "わたって",
               "surface": "渡って"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18445,11 +18583,13 @@
               "surface": "建物"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18467,6 +18607,7 @@
               "surface": "遠い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18478,6 +18619,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18495,6 +18637,7 @@
               "surface": "いいえ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18512,11 +18655,13 @@
               "surface": "近く"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18528,21 +18673,25 @@
           "text": "歩いて五分です。",
           "tokens": [
             {
+              "entry": "歩く|あるく",
               "gloss": "on foot",
               "reading": "あるいて",
               "surface": "歩いて"
             },
             {
+              "entry": "五|ご",
               "gloss": "5 minutes",
               "reading": "ごふん",
               "surface": "五分"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18559,11 +18708,13 @@
               "surface": "もし"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "if you can't figure it out",
               "reading": "わからなければ",
               "surface": "わからなければ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18576,27 +18727,31 @@
               "surface": "交番"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "戻る|もどる",
               "gloss": "go back",
               "reading": "もどって",
               "surface": "戻って"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "ask (te-form)",
               "reading": "きいて",
               "surface": "聞いて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18617,12 +18772,12 @@
         "jm_kumo": "/audio/2e2df5cc175ae7da_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7097,
-        "knownTokens": 66,
-        "totalTokens": 93,
-        "uniqueKnownCount": 43,
-        "uniqueUnknownCount": 20,
-        "unknownTokens": 27
+        "coverageRatio": 0.8941,
+        "knownTokens": 76,
+        "totalTokens": 85,
+        "uniqueKnownCount": 47,
+        "uniqueUnknownCount": 9,
+        "unknownTokens": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -18661,12 +18816,13 @@
               "surface": "前"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18685,16 +18841,19 @@
               "surface": "交差点"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18728,11 +18887,13 @@
               "surface": "反対"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18744,6 +18905,7 @@
           "text": "案内所の人に聞きました。",
           "tokens": [
             {
+              "entry": "案内|あんない",
               "gloss": "information desk",
               "reading": "あんないじょ",
               "surface": "案内所"
@@ -18761,17 +18923,19 @@
               "surface": "人"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "asked",
               "reading": "ききました",
               "surface": "聞きました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18801,6 +18965,7 @@
               "surface": "どこ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18812,6 +18977,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18853,11 +19019,13 @@
               "surface": "下"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18886,6 +19054,7 @@
               "surface": "どうぞ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18920,6 +19089,7 @@
               "surface": "一階"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -18956,17 +19126,19 @@
               "surface": "二階"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -18996,6 +19168,7 @@
               "surface": "そちら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19020,11 +19193,13 @@
               "surface": "あちら"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19047,16 +19222,19 @@
               "surface": "へ"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いく",
               "surface": "行く"
             },
             {
+              "entry": "な|な",
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19069,6 +19247,7 @@
               "surface": "南"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -19109,16 +19288,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "use (te-form)",
               "reading": "つかって",
               "surface": "使って"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19166,6 +19348,7 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19202,11 +19385,13 @@
               "surface": "前"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19241,11 +19426,13 @@
               "surface": "な"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19287,6 +19474,7 @@
               "surface": "ほう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -19297,6 +19485,7 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19308,6 +19497,7 @@
               "surface": "よ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19328,12 +19518,12 @@
         "jm_kumo": "/audio/b96e8df27ecc7606_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.679,
-        "knownTokens": 55,
-        "totalTokens": 81,
-        "uniqueKnownCount": 32,
-        "uniqueUnknownCount": 17,
-        "unknownTokens": 26
+        "coverageRatio": 0.8732,
+        "knownTokens": 62,
+        "totalTokens": 71,
+        "uniqueKnownCount": 36,
+        "uniqueUnknownCount": 7,
+        "unknownTokens": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -19383,17 +19573,19 @@
               "surface": "居酒屋"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
               "surface": "行きました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19411,6 +19603,7 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19435,6 +19628,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19464,6 +19658,7 @@
               "surface": "何"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19475,6 +19670,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19504,6 +19700,7 @@
               "surface": "魚"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -19515,6 +19712,7 @@
               "surface": "おいしい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19526,6 +19724,7 @@
               "surface": "よ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19537,11 +19736,13 @@
           "text": "じゃあ、寿司と野菜のてんぷらを注文します。",
           "tokens": [
             {
+              "entry": "て|て",
               "gloss": "well then",
               "reading": "じゃあ",
               "surface": "じゃあ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19589,11 +19790,13 @@
               "surface": "注文"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19622,6 +19825,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "？",
@@ -19651,6 +19855,7 @@
               "surface": "ビール"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19686,6 +19891,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19727,16 +19933,19 @@
               "surface": "アレルギー"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19753,7 +19962,7 @@
               "surface": "これ"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -19771,6 +19980,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is in; am enrolled",
               "reading": "はいっています",
               "surface": "入っています"
@@ -19782,6 +19992,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19798,7 +20009,7 @@
               "surface": "てんぷら"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -19810,11 +20021,13 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is in; am enrolled",
               "reading": "はいっています",
               "surface": "入っています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19837,6 +20050,7 @@
               "surface": "野菜"
             },
             {
+              "entry": "な|な",
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -19848,11 +20062,13 @@
               "surface": "大丈夫"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19864,11 +20080,13 @@
           "text": "では、それにします。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "well then",
               "reading": "では",
               "surface": "では"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -19880,17 +20098,19 @@
               "surface": "それ"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19908,6 +20128,7 @@
               "surface": "いただきます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19925,6 +20146,7 @@
               "surface": "お腹"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -19935,11 +20157,13 @@
               "surface": "いっぱい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19957,11 +20181,13 @@
               "surface": "ごちそうさま"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "was",
               "reading": "でした",
               "surface": "でした"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -19991,6 +20217,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20011,12 +20238,12 @@
         "jm_kumo": "/audio/a917f9e3b21d8376_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6854,
-        "knownTokens": 61,
-        "totalTokens": 89,
-        "uniqueKnownCount": 41,
-        "uniqueUnknownCount": 18,
-        "unknownTokens": 28
+        "coverageRatio": 0.9157,
+        "knownTokens": 76,
+        "totalTokens": 83,
+        "uniqueKnownCount": 47,
+        "uniqueUnknownCount": 7,
+        "unknownTokens": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -20043,6 +20270,7 @@
               "surface": "ホテル"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20072,11 +20300,13 @@
               "surface": "を"
             },
             {
+              "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
               "surface": "食べます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20117,11 +20347,13 @@
               "surface": "紅茶"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20151,11 +20383,13 @@
               "surface": "朝食"
             },
             {
+              "entry": "な|な",
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20180,16 +20414,19 @@
               "surface": "魚"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "comes out; issue",
               "reading": "でます",
               "surface": "出ます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20225,6 +20462,7 @@
               "surface": "レストラン"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20242,11 +20480,13 @@
               "surface": "を"
             },
             {
+              "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
               "surface": "食べます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20287,16 +20527,19 @@
               "surface": "辛い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20314,11 +20557,13 @@
               "surface": "おいしい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20348,6 +20593,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20389,11 +20635,13 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20411,6 +20659,7 @@
               "surface": "箸"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -20432,6 +20681,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20462,11 +20712,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "borrow",
               "reading": "かります",
               "surface": "借ります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20496,6 +20748,7 @@
               "surface": "カフェ"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20536,11 +20789,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "enjoy",
               "reading": "たのしみます",
               "surface": "楽しみます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20564,6 +20819,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20594,6 +20850,7 @@
               "surface": "を"
             },
             {
+              "entry": "買う|かう",
               "gloss": "buy (te-form)",
               "reading": "かって",
               "surface": "買って"
@@ -20605,16 +20862,19 @@
               "surface": "部屋"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
               "surface": "食べます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20638,11 +20898,13 @@
               "surface": "は"
             },
             {
+              "entry": "飲む|のむ",
               "gloss": "without drinking",
               "reading": "のまないで",
               "surface": "飲まないで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20661,11 +20923,13 @@
               "surface": "を"
             },
             {
+              "entry": "飲む|のむ",
               "gloss": "drink",
               "reading": "のみます",
               "surface": "飲みます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20686,12 +20950,12 @@
         "jm_kumo": "/audio/06e5e560b32c7fe7_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5432,
-        "knownTokens": 44,
-        "totalTokens": 81,
-        "uniqueKnownCount": 33,
-        "uniqueUnknownCount": 28,
-        "unknownTokens": 37
+        "coverageRatio": 0.8793,
+        "knownTokens": 51,
+        "totalTokens": 58,
+        "uniqueKnownCount": 36,
+        "uniqueUnknownCount": 7,
+        "unknownTokens": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -20706,6 +20970,7 @@
               "surface": "朝"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -20717,16 +20982,19 @@
               "surface": "体調"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "isn't good",
               "reading": "よくありません",
               "surface": "よくありません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20756,6 +21024,7 @@
               "surface": "のど"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -20767,11 +21036,13 @@
               "surface": "痛い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20795,11 +21066,13 @@
               "surface": "も"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "comes out; issue",
               "reading": "でます",
               "surface": "出ます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20817,6 +21090,7 @@
               "surface": "体温計"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20833,6 +21107,7 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20845,6 +21120,7 @@
               "surface": "熱"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -20855,11 +21131,13 @@
               "surface": "三十八度"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there was",
               "reading": "ありました",
               "surface": "ありました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20877,16 +21155,19 @@
               "surface": "風邪"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "might",
               "reading": "かもしれない",
               "surface": "かもしれない"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -20905,6 +21186,7 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
@@ -20922,11 +21204,13 @@
               "surface": "へ"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
               "surface": "行きました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -20962,11 +21246,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "receive",
               "reading": "うけます",
               "surface": "受けます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21002,6 +21288,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
@@ -21013,6 +21300,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21030,6 +21318,7 @@
               "surface": "いいえ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21041,11 +21330,13 @@
           "text": "でも、お腹が少し痛いです。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "even by",
               "reading": "でも",
               "surface": "でも"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21058,6 +21349,7 @@
               "surface": "お腹"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -21074,11 +21366,13 @@
               "surface": "痛い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21114,6 +21408,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
@@ -21125,6 +21420,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21136,11 +21432,13 @@
           "text": "ありません。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "there isn't",
               "reading": "ありません",
               "surface": "ありません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21152,11 +21450,13 @@
           "text": "では、処方箋を出します。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "well then",
               "reading": "では",
               "surface": "では"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21175,11 +21475,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "will issue",
               "reading": "だします",
               "surface": "出します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21197,6 +21499,7 @@
               "surface": "薬局"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21214,16 +21517,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "get (te-form)",
               "reading": "もらって",
               "surface": "もらって"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21241,22 +21547,25 @@
               "surface": "保険"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "am enrolled",
               "reading": "はいっている",
               "surface": "入っている"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21268,11 +21577,13 @@
               "surface": "安心"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21301,7 +21612,7 @@
               "surface": "すぐ"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21312,11 +21623,13 @@
               "surface": "よく"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "became",
               "reading": "なりました",
               "surface": "なりました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21339,11 +21652,13 @@
               "surface": "大丈夫"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21364,12 +21679,12 @@
         "jm_kumo": "/audio/b94ea5f106f73a35_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.4615,
-        "knownTokens": 18,
-        "totalTokens": 39,
-        "uniqueKnownCount": 15,
-        "uniqueUnknownCount": 16,
-        "unknownTokens": 21
+        "coverageRatio": 0.7857,
+        "knownTokens": 22,
+        "totalTokens": 28,
+        "uniqueKnownCount": 17,
+        "uniqueUnknownCount": 6,
+        "unknownTokens": 6
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -21384,11 +21699,13 @@
               "surface": "助けて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "！",
@@ -21406,11 +21723,13 @@
               "surface": "緊急"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21439,11 +21758,13 @@
               "surface": "事故"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21455,6 +21776,7 @@
               "surface": "友達"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -21472,11 +21794,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "did",
               "reading": "しました",
               "surface": "しました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21493,6 +21817,7 @@
               "surface": "足"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -21504,16 +21829,19 @@
               "surface": "血"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is coming out",
               "reading": "でています",
               "surface": "出ています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21530,7 +21858,7 @@
               "surface": "すぐ"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21542,6 +21870,7 @@
               "surface": "電話"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21559,11 +21888,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "call",
               "reading": "よびます",
               "surface": "呼びます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21575,11 +21906,13 @@
           "text": "それまで、このタオルで傷を押さえてください。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "until then",
               "reading": "それまで",
               "surface": "それまで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21598,6 +21931,7 @@
               "surface": "タオル"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21614,16 +21948,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "press (te-form)",
               "reading": "おさえて",
               "surface": "押さえて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21641,7 +21978,7 @@
               "surface": "警察"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21658,6 +21995,7 @@
               "surface": "連絡"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "did",
               "reading": "しました",
               "surface": "しました"
@@ -21669,6 +22007,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21689,12 +22028,12 @@
         "jm_kumo": "/audio/70ec64a39a572752_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6667,
-        "knownTokens": 28,
-        "totalTokens": 42,
-        "uniqueKnownCount": 22,
-        "uniqueUnknownCount": 12,
-        "unknownTokens": 14
+        "coverageRatio": 0.9091,
+        "knownTokens": 30,
+        "totalTokens": 33,
+        "uniqueKnownCount": 24,
+        "uniqueUnknownCount": 2,
+        "unknownTokens": 3
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -21715,11 +22054,13 @@
               "surface": "怪我"
             },
             {
+              "entry": "な|な",
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21738,11 +22079,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
               "surface": "使います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21789,6 +22132,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21801,6 +22145,7 @@
               "surface": "非常口"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -21812,11 +22157,13 @@
               "surface": "避難"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21834,11 +22181,13 @@
               "surface": "危険"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "なので",
               "surface": "なので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21857,16 +22206,19 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "don't use",
               "reading": "つかわないで",
               "surface": "使わないで"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21913,6 +22265,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21931,11 +22284,13 @@
               "surface": "へ"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
               "surface": "行きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -21953,7 +22308,7 @@
               "surface": "泥棒"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -21971,11 +22326,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "if it is stolen",
               "reading": "とられたら",
               "surface": "とられたら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -21988,7 +22345,7 @@
               "surface": "大使館"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22005,16 +22362,19 @@
               "surface": "連絡"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22035,12 +22395,12 @@
         "jm_kumo": "/audio/d6e3e323510c95a0_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6625,
-        "knownTokens": 53,
-        "totalTokens": 80,
-        "uniqueKnownCount": 32,
-        "uniqueUnknownCount": 22,
-        "unknownTokens": 27
+        "coverageRatio": 0.8955,
+        "knownTokens": 60,
+        "totalTokens": 67,
+        "uniqueKnownCount": 36,
+        "uniqueUnknownCount": 7,
+        "unknownTokens": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -22071,7 +22431,7 @@
               "surface": "旅館"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22083,11 +22443,13 @@
               "surface": "一泊"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22141,17 +22503,19 @@
               "surface": "ホテル"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "泊まる|とまる",
               "gloss": "stay overnight",
               "reading": "とまります",
               "surface": "泊まります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22169,6 +22533,7 @@
               "surface": "フロント"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22180,11 +22545,13 @@
               "surface": "チェックイン"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -22215,11 +22582,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "received",
               "reading": "もらいました",
               "surface": "もらいました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22249,11 +22618,13 @@
               "surface": "二階"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "なので",
               "surface": "なので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -22272,11 +22643,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
               "surface": "使います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22305,7 +22678,7 @@
               "surface": "前"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22317,17 +22690,19 @@
               "surface": "温泉"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "got in",
               "reading": "はいりました",
               "surface": "入りました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22339,12 +22714,13 @@
           "text": "お風呂には石鹸とシャンプーがあります。",
           "tokens": [
             {
+              "entry": "お|お",
               "gloss": "bath",
               "reading": "おふろ",
               "surface": "お風呂"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22374,16 +22750,19 @@
               "surface": "シャンプー"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22436,17 +22815,19 @@
               "surface": "部屋"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22470,11 +22851,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "wear (te-form)",
               "reading": "きて",
               "surface": "着て"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -22486,11 +22869,13 @@
               "surface": "ゆっくり"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22520,16 +22905,19 @@
               "surface": "布団"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "sleep",
               "reading": "ねます",
               "surface": "寝ます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22570,11 +22958,13 @@
               "surface": "気持ちいい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22604,6 +22994,7 @@
               "surface": "一階"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22620,16 +23011,19 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22650,12 +23044,12 @@
         "jm_kumo": "/audio/0701252cf6ae92f4_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6471,
-        "knownTokens": 66,
-        "totalTokens": 102,
-        "uniqueKnownCount": 40,
-        "uniqueUnknownCount": 23,
-        "unknownTokens": 36
+        "coverageRatio": 0.8902,
+        "knownTokens": 73,
+        "totalTokens": 82,
+        "uniqueKnownCount": 42,
+        "uniqueUnknownCount": 9,
+        "unknownTokens": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -22676,16 +23070,19 @@
               "surface": "した"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Smith",
               "reading": "スミス",
               "surface": "スミス"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22727,6 +23124,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22744,6 +23142,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -22780,6 +23179,7 @@
               "surface": "外"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22791,6 +23191,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22808,6 +23209,7 @@
               "surface": "こちら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -22819,11 +23221,13 @@
               "surface": "カードキー"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22841,6 +23245,7 @@
               "surface": "電波"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -22851,22 +23256,26 @@
               "surface": "弱い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Wi-Fi",
               "reading": "ワイファイ",
               "surface": "Wi-Fi"
@@ -22890,6 +23299,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
@@ -22901,6 +23311,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22929,17 +23340,19 @@
               "surface": "裏"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is written",
               "reading": "かいてあります",
               "surface": "書いてあります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -22957,7 +23370,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -22999,16 +23412,19 @@
               "surface": "エアコン"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23055,17 +23471,20 @@
               "surface": "な"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "while lying in bed",
               "reading": "ねながら",
               "surface": "寝ながら"
@@ -23077,11 +23496,13 @@
               "surface": "充電"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "can do",
               "reading": "できます",
               "surface": "できます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23122,11 +23543,13 @@
               "surface": "きれい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23150,6 +23573,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "can do",
               "reading": "できます",
               "surface": "できます"
@@ -23161,6 +23585,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23178,6 +23603,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -23190,7 +23616,7 @@
               "surface": "地下"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -23201,16 +23627,19 @@
               "surface": "洗濯機"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23234,16 +23663,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "use (te-form)",
               "reading": "つかって",
               "surface": "使って"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23278,17 +23710,19 @@
               "surface": "午前中"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23317,6 +23751,7 @@
               "surface": "後"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -23352,6 +23787,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "can do",
               "reading": "できます",
               "surface": "できます"
@@ -23363,6 +23799,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23379,11 +23816,13 @@
               "surface": "もちろん"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23419,6 +23858,7 @@
               "surface": "フロント"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -23430,11 +23870,13 @@
               "surface": "お"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "will look after",
               "reading": "あずかりします",
               "surface": "預かりします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23455,12 +23897,12 @@
         "jm_kumo": "/audio/3095428505f797ae_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5357,
-        "knownTokens": 30,
-        "totalTokens": 56,
-        "uniqueKnownCount": 22,
-        "uniqueUnknownCount": 18,
-        "unknownTokens": 26
+        "coverageRatio": 0.7778,
+        "knownTokens": 35,
+        "totalTokens": 45,
+        "uniqueKnownCount": 25,
+        "uniqueUnknownCount": 6,
+        "unknownTokens": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -23487,6 +23929,7 @@
               "surface": "朝"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -23498,11 +23941,13 @@
               "surface": "早い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23548,11 +23993,13 @@
               "surface": "半"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23593,17 +24040,19 @@
               "surface": "電車"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "乗る|のる",
               "gloss": "ride, take",
               "reading": "のります",
               "surface": "乗ります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23620,21 +24069,25 @@
               "surface": "会社"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
             },
             {
+              "entry": "分|ふん",
               "gloss": "45 minutes",
               "reading": "よんじゅうごふん",
               "surface": "四十五分"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "takes (time)",
               "reading": "かかります",
               "surface": "かかります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23681,16 +24134,19 @@
               "surface": "時間"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "only",
               "reading": "だけ",
               "surface": "だけ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23725,6 +24181,7 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -23735,16 +24192,19 @@
               "surface": "会議"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23784,11 +24244,13 @@
               "surface": "ごろ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "go home",
               "reading": "かえります",
               "surface": "帰ります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23812,6 +24274,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -23823,6 +24286,7 @@
               "surface": "会議"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -23834,6 +24298,7 @@
               "surface": "今週"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "than",
               "reading": "より",
               "surface": "より"
@@ -23851,17 +24316,19 @@
               "surface": "時間"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "start",
               "reading": "はじまります",
               "surface": "始まります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23882,12 +24349,12 @@
         "jm_kumo": "/audio/8b4d78d974aacae1_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6667,
-        "knownTokens": 38,
-        "totalTokens": 57,
-        "uniqueKnownCount": 28,
-        "uniqueUnknownCount": 14,
-        "unknownTokens": 19
+        "coverageRatio": 0.94,
+        "knownTokens": 47,
+        "totalTokens": 50,
+        "uniqueKnownCount": 31,
+        "uniqueUnknownCount": 3,
+        "unknownTokens": 3
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -23902,6 +24369,7 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -23932,6 +24400,7 @@
               "surface": "いくら"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23943,6 +24412,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23972,11 +24442,13 @@
               "surface": "円"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -23988,11 +24460,13 @@
           "text": "じゃあ、三つください。",
           "tokens": [
             {
+              "entry": "て|て",
               "gloss": "well then",
               "reading": "じゃあ",
               "surface": "じゃあ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24005,11 +24479,13 @@
               "surface": "三つ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24027,21 +24503,25 @@
               "surface": "全部"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "entry": "円|えん",
               "gloss": "300 yen",
               "reading": "さんびゃくえん",
               "surface": "三百円"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24083,6 +24563,7 @@
               "surface": "値段"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "was",
               "reading": "でした",
               "surface": "でした"
@@ -24094,6 +24575,7 @@
               "surface": "ね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24111,6 +24593,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24123,7 +24606,7 @@
               "surface": "月"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24141,6 +24624,7 @@
               "surface": "日"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "only",
               "reading": "だけ",
               "surface": "だけ"
@@ -24158,11 +24642,13 @@
               "surface": "セール"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "was",
               "reading": "でした",
               "surface": "でした"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24209,6 +24695,7 @@
               "surface": "曜日"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24220,6 +24707,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24242,11 +24730,13 @@
               "surface": "の"
             },
             {
+              "entry": "八|はち",
               "gloss": "the 8th",
               "reading": "ようか",
               "surface": "八日"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24258,11 +24748,13 @@
               "surface": "土曜日"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24292,16 +24784,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "write (te-form)",
               "reading": "かいて",
               "surface": "書いて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "if you would (for me)",
               "reading": "いただければ",
               "surface": "いただければ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24326,17 +24821,19 @@
               "surface": "日"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "will let you know",
               "reading": "おしらせします",
               "surface": "お知らせします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24357,12 +24854,12 @@
         "jm_kumo": "/audio/0b96adccc78c0b5e_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5405,
-        "knownTokens": 40,
-        "totalTokens": 74,
-        "uniqueKnownCount": 25,
-        "uniqueUnknownCount": 22,
-        "unknownTokens": 34
+        "coverageRatio": 0.7969,
+        "knownTokens": 51,
+        "totalTokens": 64,
+        "uniqueKnownCount": 31,
+        "uniqueUnknownCount": 10,
+        "unknownTokens": 13
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24377,6 +24874,7 @@
               "surface": "昨日"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24400,11 +24898,13 @@
               "surface": "を"
             },
             {
+              "entry": "買う|かう",
               "gloss": "bought",
               "reading": "かいました",
               "surface": "買いました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24428,16 +24928,19 @@
               "surface": "は"
             },
             {
+              "entry": "円|えん",
               "gloss": "12,000 yen",
               "reading": "いちまんにせんえん",
               "surface": "一万二千円"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "was",
               "reading": "でした",
               "surface": "でした"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24473,6 +24976,7 @@
               "surface": "秒"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
@@ -24483,11 +24987,13 @@
               "surface": "正確"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24521,6 +25027,7 @@
               "surface": "電池"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -24532,28 +25039,32 @@
               "surface": "ゼロ"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "become (te-form)",
               "reading": "なって",
               "surface": "なって"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "entry": "止まる|とまる",
               "gloss": "stopped",
               "reading": "とまりました",
               "surface": "止まりました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24600,6 +25111,7 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -24616,11 +25128,13 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24632,6 +25146,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24666,6 +25181,7 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -24682,16 +25198,19 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24726,6 +25245,7 @@
               "surface": "いつ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24737,6 +25257,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24753,11 +25274,13 @@
               "surface": "水曜日"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24810,16 +25333,19 @@
               "surface": "春"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "changed",
               "reading": "かわりました",
               "surface": "変わりました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24831,6 +25357,7 @@
           "text": "一年は早いですね。",
           "tokens": [
             {
+              "entry": "一|いち",
               "gloss": "one year",
               "reading": "いちねん",
               "surface": "一年"
@@ -24848,6 +25375,7 @@
               "surface": "早い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24859,6 +25387,7 @@
               "surface": "ね"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24875,7 +25404,7 @@
               "surface": "帰り"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -24898,11 +25427,13 @@
               "surface": "二つ"
             },
             {
+              "entry": "買う|かう",
               "gloss": "let's buy",
               "reading": "かいましょう",
               "surface": "買いましょう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -24923,12 +25454,12 @@
         "jm_kumo": "/audio/ffac78259bf74175_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5694,
-        "knownTokens": 41,
-        "totalTokens": 72,
-        "uniqueKnownCount": 28,
-        "uniqueUnknownCount": 26,
-        "unknownTokens": 31
+        "coverageRatio": 0.8689,
+        "knownTokens": 53,
+        "totalTokens": 61,
+        "uniqueKnownCount": 34,
+        "uniqueUnknownCount": 8,
+        "unknownTokens": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24942,6 +25473,7 @@
               "surface": "週末"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -24971,22 +25503,25 @@
               "surface": "を"
             },
             {
+              "entry": "買う|かう",
               "gloss": "(in order) to buy",
               "reading": "かい",
               "surface": "買い"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
               "surface": "行きました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25004,6 +25539,7 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25016,6 +25552,7 @@
               "surface": "試着"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
@@ -25032,6 +25569,7 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25043,6 +25581,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25059,6 +25598,7 @@
               "surface": "どうぞ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25082,6 +25622,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "how is it?",
               "reading": "いかがです",
               "surface": "いかがです"
@@ -25093,6 +25634,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25116,11 +25658,13 @@
               "surface": "大きい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25150,6 +25694,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
@@ -25161,6 +25706,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25172,11 +25718,13 @@
           "text": "申し訳ありません、その色は売り切れです。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "I'm very sorry",
               "reading": "もうしわけありません",
               "surface": "申し訳ありません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25205,11 +25753,13 @@
               "surface": "売り切れ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25227,16 +25777,19 @@
               "surface": "青"
             },
             {
+              "entry": "な|な",
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25265,6 +25818,7 @@
               "surface": "同じ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25276,6 +25830,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25293,6 +25848,7 @@
               "surface": "高い"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25304,6 +25860,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25321,6 +25878,7 @@
               "surface": "いいえ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25351,37 +25909,44 @@
               "surface": "な"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "entry": "二|に",
               "gloss": "20 percent off",
               "reading": "にわりびき",
               "surface": "二割引"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "entry": "安い|やすい",
               "gloss": "cheap",
               "reading": "やすく",
               "surface": "安く"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "has become",
               "reading": "なっています",
               "surface": "なっています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25393,11 +25958,13 @@
           "text": "じゃあ、これをください。",
           "tokens": [
             {
+              "entry": "て|て",
               "gloss": "well then",
               "reading": "じゃあ",
               "surface": "じゃあ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25415,11 +25982,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25443,6 +26012,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "can use",
               "reading": "つかえます",
               "surface": "使えます"
@@ -25454,6 +26024,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25471,6 +26042,7 @@
               "surface": "はい"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25500,7 +26072,7 @@
               "surface": "交換"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -25518,16 +26090,19 @@
               "surface": "レシート"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is necessary",
               "reading": "ひつようです",
               "surface": "必要です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25548,12 +26123,12 @@
         "jm_kumo": "/audio/1c3adf22b712ba8c_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5922,
-        "knownTokens": 61,
-        "totalTokens": 103,
-        "uniqueKnownCount": 42,
-        "uniqueUnknownCount": 29,
-        "unknownTokens": 42
+        "coverageRatio": 0.8736,
+        "knownTokens": 76,
+        "totalTokens": 87,
+        "uniqueKnownCount": 46,
+        "uniqueUnknownCount": 11,
+        "unknownTokens": 11
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -25573,12 +26148,13 @@
               "surface": "前"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25597,16 +26173,19 @@
               "surface": "を"
             },
             {
+              "entry": "買う|かう",
               "gloss": "want to buy",
               "reading": "かいたい",
               "surface": "買いたい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25623,6 +26202,7 @@
               "surface": "まず"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25635,6 +26215,7 @@
               "surface": "銀行"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -25658,11 +26239,13 @@
               "surface": "両替"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25696,32 +26279,38 @@
               "surface": "ない"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "entry": "買う|かう",
               "gloss": "not overbuy",
               "reading": "かいすぎない",
               "surface": "買いすぎない"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so as to",
               "reading": "ように",
               "surface": "ように"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25751,11 +26340,13 @@
               "surface": "スーパー"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "than",
               "reading": "より",
               "surface": "より"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25785,6 +26376,7 @@
               "surface": "ほう"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
@@ -25795,11 +26387,13 @@
               "surface": "いろいろ"
             },
             {
+              "entry": "売る|うる",
               "gloss": "sells",
               "reading": "うっています",
               "surface": "売っています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25822,11 +26416,13 @@
               "surface": "営業中"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25861,16 +26457,19 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25899,6 +26498,7 @@
               "surface": "いくら"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25910,6 +26510,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25933,11 +26534,13 @@
               "surface": "円"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -25955,16 +26558,19 @@
               "surface": "パスポート"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "if you have",
               "reading": "あれば",
               "surface": "あれば"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -25989,17 +26595,19 @@
               "surface": "免税"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "becomes",
               "reading": "なります",
               "surface": "なります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26017,6 +26625,7 @@
               "surface": "レジ"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26034,11 +26643,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26056,6 +26667,7 @@
               "surface": "現金"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26073,6 +26685,7 @@
               "surface": "カード"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26089,11 +26702,13 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26147,11 +26762,13 @@
               "surface": "札"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26169,17 +26786,19 @@
               "surface": "財布"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "put in",
               "reading": "いれます",
               "surface": "入れます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26221,6 +26840,7 @@
               "surface": "お願いします"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26256,27 +26876,32 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do (te-form)",
               "reading": "して",
               "surface": "して"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "go home",
               "reading": "かえります",
               "surface": "帰ります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26323,6 +26948,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26335,16 +26961,19 @@
               "surface": "小銭"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "pay",
               "reading": "はらいます",
               "surface": "払います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26365,12 +26994,12 @@
         "jm_kumo": "/audio/61f398a46ad9a212_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5167,
-        "knownTokens": 31,
-        "totalTokens": 60,
-        "uniqueKnownCount": 24,
-        "uniqueUnknownCount": 22,
-        "unknownTokens": 29
+        "coverageRatio": 0.8571,
+        "knownTokens": 42,
+        "totalTokens": 49,
+        "uniqueKnownCount": 29,
+        "uniqueUnknownCount": 7,
+        "unknownTokens": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -26385,6 +27014,7 @@
               "surface": "来週"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26397,11 +27027,13 @@
               "surface": "新幹線"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Kyoto",
               "reading": "きょうと",
               "surface": "京都"
@@ -26413,11 +27045,13 @@
               "surface": "へ"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
               "surface": "行きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26434,16 +27068,19 @@
               "surface": "混む"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "might",
               "reading": "かもしれない",
               "surface": "かもしれない"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26468,11 +27105,13 @@
               "surface": "予約"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "did",
               "reading": "しました",
               "surface": "しました"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26501,11 +27140,13 @@
               "surface": "地下鉄"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "Tokyo",
               "reading": "とうきょう",
               "surface": "東京"
@@ -26517,16 +27158,19 @@
               "surface": "駅"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
               "surface": "行きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26556,6 +27200,7 @@
               "surface": "前"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26578,11 +27223,13 @@
               "surface": "確認"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "do",
               "reading": "します",
               "surface": "します"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26611,11 +27258,13 @@
               "surface": "十四番線"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26650,6 +27299,7 @@
               "surface": "時"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26668,6 +27318,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "11 o'clock",
               "reading": "じゅういちじ",
               "surface": "十一時"
@@ -26678,11 +27329,13 @@
               "surface": "ごろ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26706,11 +27359,13 @@
               "surface": "と"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "unlike",
               "reading": "ちがって",
               "surface": "違って"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26729,6 +27384,7 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "not look for",
               "reading": "さがさなくて",
               "surface": "探さなくて"
@@ -26745,11 +27401,13 @@
               "surface": "いい"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26761,11 +27419,13 @@
           "text": "京都で電車を降りて、バス乗り場へ歩きます。",
           "tokens": [
             {
+              "excludeFromCoverage": true,
               "gloss": "Kyoto",
               "reading": "きょうと",
               "surface": "京都"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26783,11 +27443,13 @@
               "surface": "を"
             },
             {
+              "entry": "降りる|おりる",
               "gloss": "get off (te-form)",
               "reading": "おりて",
               "surface": "降りて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26812,11 +27474,13 @@
               "surface": "へ"
             },
             {
+              "entry": "歩く|あるく",
               "gloss": "walk",
               "reading": "あるきます",
               "surface": "歩きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26837,12 +27501,12 @@
         "jm_kumo": "/audio/53f31877bf96798a_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5882,
-        "knownTokens": 40,
-        "totalTokens": 68,
-        "uniqueKnownCount": 29,
-        "uniqueUnknownCount": 22,
-        "unknownTokens": 28
+        "coverageRatio": 0.9074,
+        "knownTokens": 49,
+        "totalTokens": 54,
+        "uniqueKnownCount": 34,
+        "uniqueUnknownCount": 5,
+        "unknownTokens": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -26857,6 +27521,7 @@
               "surface": "すみません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -26869,12 +27534,13 @@
               "surface": "空港"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いく",
               "surface": "行く"
@@ -26897,6 +27563,7 @@
               "surface": "どれ"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26908,6 +27575,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26960,11 +27628,13 @@
               "surface": "特急"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -26994,21 +27664,25 @@
               "surface": "各駅停車"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "even by",
               "reading": "でも",
               "surface": "でも"
             },
             {
+              "entry": "いけ|いけ",
               "gloss": "can go",
               "reading": "いけます",
               "surface": "行けます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -27021,16 +27695,19 @@
               "surface": "時間"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "subject marker; but",
               "reading": "が",
               "surface": "が"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "takes (time)",
               "reading": "かかります",
               "surface": "かかります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27048,6 +27725,7 @@
               "surface": "事故"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27064,11 +27742,13 @@
               "surface": "遅延"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is doing",
               "reading": "しています",
               "surface": "しています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27103,6 +27783,7 @@
               "surface": "時"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27114,6 +27795,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27131,27 +27813,32 @@
               "surface": "時刻表"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "according to",
               "reading": "だと",
               "surface": "だと"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
               "surface": "、"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "11:30",
               "reading": "じゅういちじはん",
               "surface": "十一時半"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27175,6 +27862,7 @@
               "surface": "は"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
@@ -27186,6 +27874,7 @@
               "surface": "か"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27221,21 +27910,25 @@
               "surface": "駅"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "transfer (te-form)",
               "reading": "のりかえて",
               "surface": "乗り換えて"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "please give me",
               "reading": "ください",
               "surface": "ください"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27252,11 +27945,13 @@
               "surface": "もし"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "if we don't make it",
               "reading": "まにあわなければ",
               "surface": "間に合わなければ"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -27269,17 +27964,19 @@
               "surface": "タクシー"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
             },
             {
+              "entry": "乗る|のる",
               "gloss": "ride, take",
               "reading": "のります",
               "surface": "乗ります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27327,11 +28024,13 @@
               "surface": "な"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -27344,6 +28043,7 @@
               "surface": "始発"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "even by",
               "reading": "でも",
               "surface": "でも"
@@ -27355,11 +28055,13 @@
               "surface": "大丈夫"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "might",
               "reading": "かもしれません",
               "surface": "かもしれません"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27380,12 +28082,12 @@
         "jm_kumo": "/audio/78b8d81b799eac61_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5957,
-        "knownTokens": 28,
-        "totalTokens": 47,
-        "uniqueKnownCount": 20,
-        "uniqueUnknownCount": 17,
-        "unknownTokens": 19
+        "coverageRatio": 0.8684,
+        "knownTokens": 33,
+        "totalTokens": 38,
+        "uniqueKnownCount": 24,
+        "uniqueUnknownCount": 5,
+        "unknownTokens": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -27412,6 +28114,7 @@
               "surface": "定期券"
             },
             {
+              "entry": "て|て",
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27422,11 +28125,13 @@
               "surface": "通勤"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is doing",
               "reading": "しています",
               "surface": "しています"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27444,6 +28149,7 @@
               "surface": "家"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -27455,6 +28161,7 @@
               "surface": "駅"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "until, to",
               "reading": "まで",
               "surface": "まで"
@@ -27478,16 +28185,19 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "10 minutes",
               "reading": "じゅっぷん",
               "surface": "十分"
             },
             {
+              "entry": "歩く|あるく",
               "gloss": "walk",
               "reading": "あるきます",
               "surface": "歩きます"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27516,16 +28226,19 @@
               "surface": "いつも"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "is crowded",
               "reading": "こんでいる",
               "surface": "混んでいる"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "so, because",
               "reading": "ので",
               "surface": "ので"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "、",
@@ -27556,11 +28269,13 @@
               "surface": "を"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
               "surface": "使います"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27613,11 +28328,13 @@
               "surface": "西口"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27646,6 +28363,7 @@
               "surface": "東口"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "from; because",
               "reading": "から",
               "surface": "から"
@@ -27657,7 +28375,7 @@
               "surface": "バス"
             },
             {
-              "entry": "二|に",
+              "entry": "に|に",
               "gloss": "to, at, in",
               "reading": "に",
               "surface": "に"
@@ -27680,11 +28398,13 @@
               "surface": "も"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "there is, have",
               "reading": "あります",
               "surface": "あります"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
@@ -27708,16 +28428,19 @@
               "surface": "は"
             },
             {
+              "entry": "円|えん",
               "gloss": "200 yen",
               "reading": "にひゃくえん",
               "surface": "二百円"
             },
             {
+              "entry": "す|す",
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
             },
             {
+              "excludeFromCoverage": true,
               "gloss": "",
               "isPunctuation": true,
               "reading": "。",
