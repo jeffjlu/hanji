@@ -14,6 +14,7 @@ import Credits from '@/pages/Credits';
 import StatsPage from '@/pages/Stats';
 import SettingsPage from '@/pages/Settings';
 import ReadPage from '@/pages/Read';
+import ReaderPage from '@/pages/Reader';
 
 const queryClient = new QueryClient();
 
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/app/stats" element={<StatsPage />} />
           <Route path="/app/settings" element={<SettingsPage />} />
           <Route path="/app/read" element={<ReadPage />} />
+          <Route path="/app/read/:id" element={<ReaderPage />} />
         </Route>
         <Route path="*" element={<NotFoundPage />} />
       </Routes>

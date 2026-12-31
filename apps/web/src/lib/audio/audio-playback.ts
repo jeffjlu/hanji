@@ -48,7 +48,7 @@ export function resolveAudioUrl(
   return { url: null, voice: null, availableVoices: [] };
 }
 
-export async function playAudioUrl(url: string): Promise<boolean> {
+export async function playAudioUrl(url: string, playbackRate = 1): Promise<boolean> {
   if (!url || typeof Audio === 'undefined') return false;
   try {
     unlockAudio();
@@ -58,6 +58,7 @@ export async function playAudioUrl(url: string): Promise<boolean> {
       currentObjectUrl = blobUrl;
     }
     const audio = new Audio(blobUrl ?? url);
+    audio.playbackRate = playbackRate;
     currentAudio = audio;
     await audio.play();
     return true;
