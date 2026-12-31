@@ -5,10 +5,12 @@ import {
   type FastifyRequest,
 } from 'fastify';
 import { z } from 'zod';
-import { manifestSchema, unitContentSchema } from '@hanji/schemas';
+import { manifestSchema, textDocDtoSchema, unitContentSchema } from '@hanji/schemas';
 import {
+  findTextById,
   findUnitById,
   getCurrentContentVersion,
+  listTexts,
   listUnitCards,
   listUnitsWithCardCounts,
 } from '@hanji/db';
@@ -98,6 +100,32 @@ export function contentRoutes(deps: Deps): FastifyPluginAsync {
           },
         })),
       });
+    });
+    app.get('/texts', async (request, reply) => {
+      const { version, texts } = await deps.db.transaction(
+        async (tx) => ({
+          version: await getCurrentContentVersion(tx),
+          texts: await listTexts(tx),
+        }),
+        { isolationLevel: 'repeatable read', accessMode: 'read only' }
+      );
+      if (notModified(request, reply, version)) return reply;
+      return z.array(textDocDtoSchema).parse(texts);
+    });
+
+    app.get('/texts/:id', async (request, reply) => {
+      const { id } = unitParamsSchema.parse(request.params);
+
+      const { version, found } = await deps.db.transaction(
+        async (tx) => ({
+          version: await getCurrentContentVersion(tx),
+          found: await findTextById(tx, id),
+        }),
+        { isolationLevel: 'repeatable read', accessMode: 'read only' }
+      );
+      if (!found) throw new HttpError(404, 'Text not found');
+      if (notModified(request, reply, version)) return reply;
+      return textDocDtoSchema.parse(found);
     });
   };
 }

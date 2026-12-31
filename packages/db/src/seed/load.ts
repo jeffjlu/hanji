@@ -5,7 +5,7 @@ import { type PgTable, type PgUpdateSetSource } from 'drizzle-orm/pg-core';
 import { type Database } from '../client.js';
 import { getCurrentContentVersion } from '../queries/content-version.js';
 import { type Transaction } from '../queries/executor.js';
-import { card, contentVersion, entry, kanji, unit } from '../schema/content.js';
+import { card, contentVersion, entry, kanji, textDoc, unit } from '../schema/content.js';
 import { contentVersionHash, seedToRows, type SeedRows } from './rows.js';
 import { parseSeed, type Seed, SeedError } from './schema.js';
 
@@ -16,7 +16,7 @@ export const DEFAULT_SEED_FILE = fileURLToPath(new URL('../../seed/seed.json', i
 const SEED_LOCK_KEY = 4_826_170_310;
 
 type ContentTable = keyof SeedRows;
-const TABLES: ContentTable[] = ['units', 'entries', 'kanji', 'cards'];
+const TABLES: ContentTable[] = ['units', 'entries', 'kanji', 'cards', 'texts'];
 
 export type LoadSeedResult = {
   versionHash: string;
@@ -78,6 +78,7 @@ export async function loadSeed(db: Database, seed: Seed): Promise<LoadSeedResult
       entries: await upsert(tx, entry, rows.entries),
       kanji: await upsert(tx, kanji, rows.kanji),
       cards: await upsert(tx, card, rows.cards),
+      texts: await upsert(tx, textDoc, rows.texts),
     };
 
     const versionChanged = (await getCurrentContentVersion(tx)) !== versionHash;
@@ -98,9 +99,13 @@ export async function loadSeed(db: Database, seed: Seed): Promise<LoadSeedResult
 
 async function findOrphans(tx: Transaction, rows: SeedRows): Promise<LoadSeedResult['orphans']> {
   const orphanIds = async (
-    table: typeof unit | typeof entry | typeof kanji | typeof card,
+    table: typeof unit | typeof entry | typeof kanji | typeof card | typeof textDoc,
     seedIds: string[]
   ) => {
+    if (seedIds.length === 0) {
+      const found = await tx.select({ id: table.id }).from(table).orderBy(table.id);
+      return found.map((r) => r.id);
+    }
     const found = await tx
       .select({ id: table.id })
       .from(table)
@@ -114,6 +119,7 @@ async function findOrphans(tx: Transaction, rows: SeedRows): Promise<LoadSeedRes
     entries: await orphanIds(entry, ids('entries')),
     kanji: await orphanIds(kanji, ids('kanji')),
     cards: await orphanIds(card, ids('cards')),
+    texts: await orphanIds(textDoc, ids('texts')),
   };
 }
 
@@ -217,11 +223,9 @@ async function parkMovedPositions(tx: Transaction, rows: SeedRows): Promise<void
  * `ON CONFLICT (id) DO UPDATE` that only touches rows whose values differ, so
  * an unchanged reseed rewrites nothing. Returns how many rows were written.
  */
-async function upsert<T extends typeof unit | typeof entry | typeof kanji | typeof card>(
-  tx: Transaction,
-  table: T,
-  values: T['$inferInsert'][]
-): Promise<number> {
+async function upsert<
+  T extends typeof unit | typeof entry | typeof kanji | typeof card | typeof textDoc,
+>(tx: Transaction, table: T, values: T['$inferInsert'][]): Promise<number> {
   if (values.length === 0) return 0;
   const written = await tx
     .insert(table)

@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { asc, eq } from 'drizzle-orm';
 import { createTestDatabase, resetTables } from '../src/testing/db.js';
-import { card, contentVersion, entry, kanji, unit } from '../src/schema/index.js';
+import { card, contentVersion, entry, kanji, textDoc, unit } from '../src/schema/index.js';
 import { getCurrentContentVersion } from '../src/queries/content-version.js';
 import {
   contentId,
@@ -30,6 +30,7 @@ describe('loadSeed', () => {
     entries: await db.select().from(entry).orderBy(asc(entry.id)),
     kanji: await db.select().from(kanji).orderBy(asc(kanji.id)),
     cards: await db.select().from(card).orderBy(asc(card.id)),
+    texts: await db.select().from(textDoc).orderBy(asc(textDoc.id)),
     versions: await db.select().from(contentVersion).orderBy(asc(contentVersion.versionHash)),
   });
 
@@ -57,6 +58,7 @@ describe('loadSeed', () => {
       entries: seed.entries.length,
       kanji: seed.kanji.length,
       cards: seed.cards.length,
+      texts: (seed.texts ?? []).length,
     };
 
     expect(result.counts).toEqual(expectedCounts);
@@ -87,7 +89,7 @@ describe('loadSeed', () => {
     const second = await loadSeed(db, seed);
 
     expect(second.versionChanged).toBe(false);
-    expect(second.written).toEqual({ units: 0, entries: 0, kanji: 0, cards: 0 });
+    expect(second.written).toEqual({ units: 0, entries: 0, kanji: 0, cards: 0, texts: 0 });
     expect(await snapshot()).toEqual(before); // loaded_at included
   });
 
@@ -99,7 +101,7 @@ describe('loadSeed', () => {
     const result = await loadSeed(db, edited);
 
     expect(result.versionChanged).toBe(true);
-    expect(result.written).toEqual({ units: 0, entries: 1, kanji: 0, cards: 0 });
+    expect(result.written).toEqual({ units: 0, entries: 1, kanji: 0, cards: 0, texts: 0 });
     const after = await snapshot();
     const water = after.entries.find((e) => e.script === '水')!;
     expect(water.gloss).toEqual(['water', 'cold water']);
@@ -153,7 +155,13 @@ describe('loadSeed', () => {
           : contentKeys.entry('ja', ...(removed.entry!.split('|') as [string, string]))
       )
     );
-    expect(result.orphans).toEqual({ units: [], entries: [], kanji: [], cards: [removedId] });
+    expect(result.orphans).toEqual({
+      units: [],
+      entries: [],
+      kanji: [],
+      cards: [removedId],
+      texts: [],
+    });
     expect(await db.select().from(card).where(eq(card.id, removedId))).toHaveLength(1);
     expect((await snapshot()).cards).toHaveLength(seed.cards.length);
   });

@@ -11,9 +11,11 @@ import {
 import { id, resetTables } from '@hanji/db/testing';
 import { createTestApp, type TestApp } from './app.js';
 import { TestClient } from './test-client.js';
-import { manifestSchema, unitContentSchema } from '@hanji/schemas';
+import { manifestSchema, textDocDtoSchema, unitContentSchema } from '@hanji/schemas';
+import { z } from 'zod';
 
 const MANIFEST_URL = '/api/v1/content/manifest';
+const TEXTS_URL = '/api/v1/content/texts';
 
 const TEST_EMAIL = 'a@example.com';
 const TEST_PASSWORD = 'correct horse battery staple';
@@ -306,6 +308,198 @@ describe('GET /api/v1/content/manifest and /api/v1/content/units/:id', () => {
       const body = manifestSchema.parse(res.json());
       expect(body.contentVersion).toBe('');
       expect(body.units).toEqual([]);
+      expect(res.headers['etag']).toBeUndefined();
+    });
+  });
+});
+
+describe('GET /api/v1/content/texts and /api/v1/content/texts/:id', () => {
+  let ctx: TestApp;
+  let client: TestClient;
+
+  beforeAll(async () => {
+    ctx = await createTestApp();
+  });
+
+  afterAll(async () => {
+    await ctx.dispose();
+  });
+
+  beforeEach(async () => {
+    await resetTables(ctx.sql);
+    await loadSeed(ctx.db, readSeedFile(DEFAULT_SEED_FILE));
+
+    client = new TestClient(ctx.app, ctx.config.WEB_ORIGIN);
+    await client.registerAndLogin({
+      email: TEST_EMAIL,
+      password: TEST_PASSWORD,
+      inviteCode: ctx.config.REGISTRATION_CODE,
+    });
+  });
+
+  describe('signed out', () => {
+    it('returns 401 for both routes', async () => {
+      const anonymous = new TestClient(ctx.app, ctx.config.WEB_ORIGIN);
+      const listRes = await anonymous.request({ method: 'GET', url: TEXTS_URL });
+      expect(listRes.statusCode).toBe(401);
+
+      const oneRes = await anonymous.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${id(1)}`,
+      });
+      expect(oneRes.statusCode).toBe(401);
+    });
+
+    it('returns 401 even when If-None-Match matches (auth runs before the 304 check)', async () => {
+      const signedIn = await client.request({ method: 'GET', url: TEXTS_URL });
+      expect(signedIn.statusCode).toBe(200);
+      const etag = signedIn.headers['etag']!;
+
+      const anonymous = new TestClient(ctx.app, ctx.config.WEB_ORIGIN);
+      const res = await anonymous.request({
+        method: 'GET',
+        url: TEXTS_URL,
+        headers: { 'if-none-match': etag },
+      });
+      expect(res.statusCode).toBe(401);
+    });
+  });
+
+  describe('texts list', () => {
+    it('validates against z.array(textDocDtoSchema) and returns all seeded texts ordered by unitSlug then slug', async () => {
+      const res = await client.request({ method: 'GET', url: TEXTS_URL });
+      expect(res.statusCode).toBe(200);
+
+      const body = z.array(textDocDtoSchema).parse(res.json());
+      const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
+      const expected = [...rows.texts].sort((a, b) =>
+        a.unitSlug === b.unitSlug
+          ? a.slug.localeCompare(b.slug)
+          : a.unitSlug.localeCompare(b.unitSlug)
+      );
+      expect(body.map((t) => t.id)).toEqual(expected.map((t) => t.id));
+      expect(body.map((t) => t.slug)).toEqual(expected.map((t) => t.slug));
+    });
+  });
+
+  describe('single text', () => {
+    it('validates against textDocDtoSchema and returns the matching text', async () => {
+      const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
+      const textRow = rows.texts[0]!;
+
+      const res = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${textRow.id}`,
+      });
+      expect(res.statusCode).toBe(200);
+
+      const body = textDocDtoSchema.parse(res.json());
+      expect(body.id).toBe(textRow.id);
+      expect(body.slug).toBe(textRow.slug);
+      expect(body.unitSlug).toBe(textRow.unitSlug);
+    });
+
+    it('returns 304 for a matching If-None-Match', async () => {
+      const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
+      const textRow = rows.texts[0]!;
+
+      const first = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${textRow.id}`,
+      });
+      expect(first.statusCode).toBe(200);
+      const etag = first.headers['etag']!;
+
+      const res = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${textRow.id}`,
+        headers: { 'if-none-match': etag },
+      });
+      expect(res.statusCode).toBe(304);
+      expect(res.body).toBe('');
+      expect(res.headers['etag']).toBe(etag);
+      expect(res.headers['cache-control']).toBe('private, no-cache');
+    });
+
+    it('returns 200 with a new ETag after the seed is reloaded with a change', async () => {
+      const rows = seedToRows(readSeedFile(DEFAULT_SEED_FILE));
+      const textRow = rows.texts[0]!;
+
+      const first = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${textRow.id}`,
+      });
+      const oldEtag = first.headers['etag']!;
+
+      const edited = editGloss(readSeedFile(DEFAULT_SEED_FILE), '水', ['water', 'cold water']);
+      await loadSeed(ctx.db, edited);
+
+      const res = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${textRow.id}`,
+        headers: { 'if-none-match': oldEtag },
+      });
+      expect(res.statusCode).toBe(200);
+      expect(res.headers['etag']).toBe(`"${contentVersionHash(edited)}"`);
+      expect(res.headers['etag']).not.toBe(oldEtag);
+    });
+  });
+
+  describe('headers', () => {
+    it('sets etag and cache-control on both routes', async () => {
+      const listRes = await client.request({ method: 'GET', url: TEXTS_URL });
+      const expectedEtag = `"${contentVersionHash(readSeedFile(DEFAULT_SEED_FILE))}"`;
+      expect(listRes.headers['etag']).toBe(expectedEtag);
+      expect(listRes.headers['cache-control']).toBe('private, no-cache');
+
+      const body = z.array(textDocDtoSchema).parse(listRes.json());
+      const oneRes = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${body[0]!.id}`,
+      });
+      expect(oneRes.headers['etag']).toBe(expectedEtag);
+      expect(oneRes.headers['cache-control']).toBe('private, no-cache');
+    });
+  });
+
+  describe('bad id', () => {
+    it('returns problem+json 400 for a non-UUID id with a field error', async () => {
+      const res = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/not-a-uuid`,
+      });
+      expect(res.statusCode).toBe(400);
+      expect(res.headers['content-type']).toContain('application/problem+json');
+      expect(res.json().errors[0].field).toBe('id');
+    });
+  });
+
+  describe('unknown id', () => {
+    it('returns problem+json 404 for a valid UUID that is not a text', async () => {
+      const res = await client.request({
+        method: 'GET',
+        url: `${TEXTS_URL}/${id(999)}`,
+      });
+      expect(res.statusCode).toBe(404);
+      expect(res.headers['content-type']).toContain('application/problem+json');
+    });
+  });
+
+  describe('with no content loaded', () => {
+    beforeEach(async () => {
+      await resetTables(ctx.sql);
+      client = new TestClient(ctx.app, ctx.config.WEB_ORIGIN);
+      await client.registerAndLogin({
+        email: TEST_EMAIL,
+        password: TEST_PASSWORD,
+        inviteCode: ctx.config.REGISTRATION_CODE,
+      });
+    });
+
+    it('returns an empty array with no etag', async () => {
+      const res = await client.request({ method: 'GET', url: TEXTS_URL });
+      expect(res.statusCode).toBe(200);
+      expect(z.array(textDocDtoSchema).parse(res.json())).toEqual([]);
       expect(res.headers['etag']).toBeUndefined();
     });
   });

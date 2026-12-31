@@ -39,6 +39,7 @@ export const contentKeys = {
     `entry:${language}:${script}|${reading}`,
   kanji: (language: string, glyph: string) => `kanji:${language}:${glyph}`,
   card: (kind: string, targetKey: string) => `card:${kind}:${targetKey}`,
+  text: (slug: string) => `text:${slug}`,
 } as const;
 
 export const contentId = (naturalKey: string): string => uuidV5(naturalKey, CONTENT_ID_NAMESPACE);

@@ -3,14 +3,16 @@ import {
   manifestSchema,
   problemDetailsSchema,
   syncResponseSchema,
+  textDocDtoSchema,
   unitContentSchema,
   type CurrentUserResponse,
   type LoginRequest,
   type RegisterRequest,
   type SyncRequest,
   type SyncResponse,
+  type TextDocDto,
 } from '@hanji/schemas';
-import type { z } from 'zod';
+import { z } from 'zod';
 
 import { ApiError, ApiResponseError, NetworkError, problemToFieldErrors } from './errors';
 
@@ -161,6 +163,20 @@ export function getUnit(unitId: string): Promise<UnitContent> {
     `/content/units/${encodeURIComponent(unitId)}`,
     { method: 'GET' },
     unitContentSchema
+  );
+}
+
+/** GET /content/texts: all graded reader texts. */
+export function getTexts(): Promise<TextDocDto[]> {
+  return requestParsed('/content/texts', { method: 'GET' }, z.array(textDocDtoSchema));
+}
+
+/** GET /content/texts/:id: one graded reader text by id. */
+export function getText(textId: string): Promise<TextDocDto> {
+  return requestParsed(
+    `/content/texts/${encodeURIComponent(textId)}`,
+    { method: 'GET' },
+    textDocDtoSchema
   );
 }
 
