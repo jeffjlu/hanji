@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from content_pipeline.context import PipelineContext
-from content_pipeline.stages.stage6_texts import build_graded_texts
+from content_pipeline.stages.stage6_texts import _lookup_entry, build_graded_texts
 from content_pipeline.stages.stage6_texts import run as run_stage6
 from content_pipeline.stages.stage7_validate import validate_texts
 from content_pipeline.validation import ValidationError
@@ -134,3 +134,27 @@ def test_validate_texts_rejects_external_audio_url() -> None:
     bad["audioUrl"] = "https://example.com/audio.ogg"
     with pytest.raises(ValidationError, match="/audio/"):
         validate_texts([bad], known_unit_slugs={"food-and-drink"})
+
+
+def test_does_not_link_compound_to_its_last_part():
+    index = {
+        "by_surface": {"円": "円|えん"},
+        "by_reading": {},
+        "by_norm_pos": {("円", "名詞"): "円|えん"},
+        "by_norm": {"円": "円|えん"},
+    }
+    parts = [{"normalized": n, "pos": ["名詞", "普通名詞"]} for n in ("二", "百", "円")]
+    assert _lookup_entry("二百円", "にひゃくえん", parts, index) is None
+
+
+def test_does_not_link_particle_or_wrong_reading():
+    index = {
+        "by_surface": {"十分": "十分|じゅうぶん"},
+        "by_reading": {"に": "二|に"},
+        "by_norm_pos": {},
+        "by_norm": {"十分": "十分|じゅうぶん"},
+    }
+    particle = [{"normalized": "に", "pos": ["助詞"]}]
+    word = [{"normalized": "十分", "pos": ["名詞"]}]
+    assert _lookup_entry("に", "に", particle, index) is None
+    assert _lookup_entry("十分", "じゅっぷん", word, index) is None

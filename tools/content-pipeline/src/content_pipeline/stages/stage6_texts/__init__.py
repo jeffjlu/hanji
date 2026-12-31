@@ -33,6 +33,17 @@ _PURE_NUMERIC_UNIT_RE = re.compile(
 
 _TOKENIZER = Dictionary(dict="core").create()
 
+_GRAMMAR = {"助詞", "助動詞"}
+
+
+def _pos(m: dict[str, Any], i: int) -> str:
+    return m["pos"][i] if len(m["pos"]) > i else ""
+
+
+def _is_ending(m: dict[str, Any]) -> bool:
+    helper = _pos(m, 0) in {"動詞", "形容詞"} and _pos(m, 1) == "非自立可能"
+    return _pos(m, 0) in _GRAMMAR or helper
+
 
 def _normalize_morpheme(surface: str) -> tuple[str, str, tuple[str, ...]]:
     morphemes = _TOKENIZER.tokenize(nfc_normalize(surface), SUDACHI_SPLIT_MODE)
@@ -87,33 +98,25 @@ def _lookup_entry(
     overlapping: list[dict[str, Any]],
     entry_index: dict[str, Any],
 ) -> str | None:
-    by_surface = entry_index["by_surface"]
-    by_reading = entry_index["by_reading"]
-    by_norm_pos = entry_index["by_norm_pos"]
-    by_norm = entry_index["by_norm"]
+    key = entry_index["by_surface"].get(surface)
+    if key and key.split("|")[1] == reading:
+        return key
 
-    if surface in by_surface:
-        return by_surface[surface]
-    if reading and reading in by_reading:
-        return by_reading[reading]
+    # Reading-only matches are allowed for words written in kana
+    grammar = bool(overlapping) and _pos(overlapping[0], 0) in _GRAMMAR
+    if not grammar and surface == reading and reading in entry_index["by_reading"]:
+        return entry_index["by_reading"][reading]
 
-    if overlapping:
-        norm = nfc_normalize("".join(m["normalized"] for m in overlapping))
-        pos0 = overlapping[0]["pos"][0] if overlapping[0]["pos"] else ""
-        if (norm, pos0) in by_norm_pos:
-            return by_norm_pos[(norm, pos0)]
-        if norm in by_norm:
-            return by_norm[norm]
-        for m in overlapping:
-            m_pos0 = m["pos"][0] if m["pos"] else ""
-            if m_pos0 in {"補助記号", "助詞", "助動詞"}:
-                continue
-            if (m["normalized"], m_pos0) in by_norm_pos:
-                return by_norm_pos[(m["normalized"], m_pos0)]
-            if m["normalized"] in by_norm:
-                return by_norm[m["normalized"]]
-
-    return None
+    if not overlapping:
+        return None
+    head, *tail = overlapping
+    if grammar or _pos(head, 0) == "補助記号" or not all(map(_is_ending, tail)):
+        return None
+    norm = head["normalized"]
+    key = entry_index["by_norm_pos"].get((norm, _pos(head, 0))) or entry_index["by_norm"].get(norm)
+    if key and key.split("|")[0] == surface and key.split("|")[1] != reading:
+        return None
+    return key
 
 
 def _load_existing_text_audio(seed_path: Path) -> dict[str, dict[str, Any]]:

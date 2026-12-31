@@ -16387,10 +16387,10 @@
         "jm_kumo": "/audio/fee3cd93f4238774_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8864,
-        "knownTokens": 39,
-        "totalTokens": 44,
-        "uniqueKnownCount": 25,
+        "coverageRatio": 0.8611,
+        "knownTokens": 31,
+        "totalTokens": 36,
+        "uniqueKnownCount": 23,
         "uniqueUnknownCount": 4,
         "unknownTokens": 5
       },
@@ -16450,7 +16450,7 @@
               "surface": "たなか"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16511,7 +16511,7 @@
               "surface": "何"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16553,7 +16553,7 @@
               "surface": "エマ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16631,7 +16631,7 @@
               "surface": "早い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16685,7 +16685,7 @@
               "surface": "だけ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16709,7 +16709,7 @@
               "surface": "英語"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -16738,7 +16738,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16820,7 +16820,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -16907,10 +16907,10 @@
         "jm_kumo": "/audio/62edd093981766fd_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7857,
-        "knownTokens": 33,
-        "totalTokens": 42,
-        "uniqueKnownCount": 25,
+        "coverageRatio": 0.775,
+        "knownTokens": 31,
+        "totalTokens": 40,
+        "uniqueKnownCount": 23,
         "uniqueUnknownCount": 8,
         "unknownTokens": 9
       },
@@ -17024,7 +17024,7 @@
               "surface": "元気"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "is (casual)",
               "reading": "だ",
               "surface": "だ"
@@ -17182,7 +17182,7 @@
               "surface": "どこ"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17456,10 +17456,10 @@
         "jm_kumo": "/audio/58fb0e5428849f9b_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7627,
-        "knownTokens": 45,
-        "totalTokens": 59,
-        "uniqueKnownCount": 23,
+        "coverageRatio": 0.7407,
+        "knownTokens": 40,
+        "totalTokens": 54,
+        "uniqueKnownCount": 21,
         "uniqueUnknownCount": 12,
         "unknownTokens": 14
       },
@@ -17543,7 +17543,7 @@
               "surface": "会社"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17575,7 +17575,7 @@
               "surface": "」"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -17717,7 +17717,7 @@
               "surface": "日本語"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -17779,7 +17779,7 @@
               "surface": "名前"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -18012,7 +18012,7 @@
               "surface": "便利"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18110,12 +18110,12 @@
         "jm_kumo": "/audio/91c70b4e2fe1b55f_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8571,
-        "knownTokens": 54,
-        "totalTokens": 63,
-        "uniqueKnownCount": 37,
-        "uniqueUnknownCount": 9,
-        "unknownTokens": 9
+        "coverageRatio": 0.8182,
+        "knownTokens": 45,
+        "totalTokens": 55,
+        "uniqueKnownCount": 33,
+        "uniqueUnknownCount": 10,
+        "unknownTokens": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -18191,7 +18191,7 @@
               "surface": "どこ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18257,7 +18257,7 @@
               "surface": "地図"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -18341,7 +18341,6 @@
           "text": "二つ目の信号を右に曲がります。",
           "tokens": [
             {
-              "entry": "二|に",
               "gloss": "second",
               "reading": "ふたつめ",
               "surface": "二つ目"
@@ -18484,7 +18483,7 @@
               "surface": "角"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -18583,7 +18582,7 @@
               "surface": "建物"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18607,7 +18606,7 @@
               "surface": "遠い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18655,7 +18654,7 @@
               "surface": "近く"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18679,13 +18678,13 @@
               "surface": "歩いて"
             },
             {
-              "entry": "五|ご",
+              "excludeFromCoverage": true,
               "gloss": "5 minutes",
               "reading": "ごふん",
               "surface": "五分"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18772,12 +18771,12 @@
         "jm_kumo": "/audio/2e2df5cc175ae7da_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8941,
-        "knownTokens": 76,
-        "totalTokens": 85,
-        "uniqueKnownCount": 47,
-        "uniqueUnknownCount": 9,
-        "unknownTokens": 9
+        "coverageRatio": 0.8667,
+        "knownTokens": 65,
+        "totalTokens": 75,
+        "uniqueKnownCount": 43,
+        "uniqueUnknownCount": 10,
+        "unknownTokens": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -18887,7 +18886,7 @@
               "surface": "反対"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -18905,7 +18904,6 @@
           "text": "案内所の人に聞きました。",
           "tokens": [
             {
-              "entry": "案内|あんない",
               "gloss": "information desk",
               "reading": "あんないじょ",
               "surface": "案内所"
@@ -18965,7 +18963,7 @@
               "surface": "どこ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19019,7 +19017,7 @@
               "surface": "下"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19043,7 +19041,7 @@
               "surface": "こちら"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -19193,7 +19191,7 @@
               "surface": "あちら"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19216,7 +19214,7 @@
               "surface": "博物館"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -19228,7 +19226,7 @@
               "surface": "行く"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -19247,7 +19245,7 @@
               "surface": "南"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -19385,7 +19383,7 @@
               "surface": "前"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19485,7 +19483,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19518,10 +19516,10 @@
         "jm_kumo": "/audio/b96e8df27ecc7606_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8732,
-        "knownTokens": 62,
-        "totalTokens": 71,
-        "uniqueKnownCount": 36,
+        "coverageRatio": 0.8636,
+        "knownTokens": 57,
+        "totalTokens": 66,
+        "uniqueKnownCount": 34,
         "uniqueUnknownCount": 7,
         "unknownTokens": 9
       },
@@ -19658,7 +19656,7 @@
               "surface": "何"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -19712,7 +19710,7 @@
               "surface": "おいしい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20050,7 +20048,7 @@
               "surface": "野菜"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -20062,7 +20060,7 @@
               "surface": "大丈夫"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20157,7 +20155,7 @@
               "surface": "いっぱい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20238,12 +20236,12 @@
         "jm_kumo": "/audio/a917f9e3b21d8376_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.9157,
-        "knownTokens": 76,
-        "totalTokens": 83,
-        "uniqueKnownCount": 47,
-        "uniqueUnknownCount": 7,
-        "unknownTokens": 7
+        "coverageRatio": 0.8919,
+        "knownTokens": 66,
+        "totalTokens": 74,
+        "uniqueKnownCount": 44,
+        "uniqueUnknownCount": 8,
+        "unknownTokens": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -20270,7 +20268,7 @@
               "surface": "ホテル"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20347,7 +20345,7 @@
               "surface": "紅茶"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20383,7 +20381,7 @@
               "surface": "朝食"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -20462,7 +20460,7 @@
               "surface": "レストラン"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20527,7 +20525,7 @@
               "surface": "辛い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20557,7 +20555,7 @@
               "surface": "おいしい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20575,7 +20573,6 @@
           "text": "暑い日は、冷たいそばやうどんもいいです。",
           "tokens": [
             {
-              "entry": "熱い|あつい",
               "gloss": "hot (weather)",
               "reading": "あつい",
               "surface": "暑い"
@@ -20635,7 +20632,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -20748,7 +20745,7 @@
               "surface": "カフェ"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20862,7 +20859,7 @@
               "surface": "部屋"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -20950,10 +20947,10 @@
         "jm_kumo": "/audio/06e5e560b32c7fe7_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8793,
-        "knownTokens": 51,
-        "totalTokens": 58,
-        "uniqueKnownCount": 36,
+        "coverageRatio": 0.8627,
+        "knownTokens": 44,
+        "totalTokens": 51,
+        "uniqueKnownCount": 33,
         "uniqueUnknownCount": 7,
         "unknownTokens": 7
       },
@@ -21036,7 +21033,7 @@
               "surface": "痛い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -21090,7 +21087,7 @@
               "surface": "体温計"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21198,7 +21195,7 @@
               "surface": "病院"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -21366,7 +21363,7 @@
               "surface": "痛い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -21499,7 +21496,7 @@
               "surface": "薬局"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21577,7 +21574,7 @@
               "surface": "安心"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -21652,7 +21649,7 @@
               "surface": "大丈夫"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -21679,10 +21676,10 @@
         "jm_kumo": "/audio/b94ea5f106f73a35_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7857,
-        "knownTokens": 22,
-        "totalTokens": 28,
-        "uniqueKnownCount": 17,
+        "coverageRatio": 0.75,
+        "knownTokens": 18,
+        "totalTokens": 24,
+        "uniqueKnownCount": 15,
         "uniqueUnknownCount": 6,
         "unknownTokens": 6
       },
@@ -21723,7 +21720,7 @@
               "surface": "緊急"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -21758,7 +21755,7 @@
               "surface": "事故"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21870,7 +21867,7 @@
               "surface": "電話"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -21931,7 +21928,7 @@
               "surface": "タオル"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22028,10 +22025,10 @@
         "jm_kumo": "/audio/70ec64a39a572752_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.9091,
-        "knownTokens": 30,
-        "totalTokens": 33,
-        "uniqueKnownCount": 24,
+        "coverageRatio": 0.9032,
+        "knownTokens": 28,
+        "totalTokens": 31,
+        "uniqueKnownCount": 22,
         "uniqueUnknownCount": 2,
         "unknownTokens": 3
       },
@@ -22054,7 +22051,7 @@
               "surface": "怪我"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -22278,7 +22275,7 @@
               "surface": "交番"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -22395,12 +22392,12 @@
         "jm_kumo": "/audio/d6e3e323510c95a0_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8955,
-        "knownTokens": 60,
-        "totalTokens": 67,
-        "uniqueKnownCount": 36,
-        "uniqueUnknownCount": 7,
-        "unknownTokens": 7
+        "coverageRatio": 0.871,
+        "knownTokens": 54,
+        "totalTokens": 62,
+        "uniqueKnownCount": 33,
+        "uniqueUnknownCount": 8,
+        "unknownTokens": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -22533,7 +22530,7 @@
               "surface": "フロント"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22714,7 +22711,6 @@
           "text": "お風呂には石鹸とシャンプーがあります。",
           "tokens": [
             {
-              "entry": "お|お",
               "gloss": "bath",
               "reading": "おふろ",
               "surface": "お風呂"
@@ -22905,7 +22901,7 @@
               "surface": "布団"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -22958,7 +22954,7 @@
               "surface": "気持ちいい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -22994,7 +22990,7 @@
               "surface": "一階"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -23017,7 +23013,7 @@
               "surface": "から"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23044,10 +23040,10 @@
         "jm_kumo": "/audio/0701252cf6ae92f4_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8902,
-        "knownTokens": 73,
-        "totalTokens": 82,
-        "uniqueKnownCount": 42,
+        "coverageRatio": 0.88,
+        "knownTokens": 66,
+        "totalTokens": 75,
+        "uniqueKnownCount": 40,
         "uniqueUnknownCount": 9,
         "unknownTokens": 9
       },
@@ -23076,7 +23072,7 @@
               "surface": "スミス"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23179,7 +23175,7 @@
               "surface": "外"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -23221,7 +23217,7 @@
               "surface": "カードキー"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23256,7 +23252,7 @@
               "surface": "弱い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23543,7 +23539,7 @@
               "surface": "きれい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23816,7 +23812,7 @@
               "surface": "もちろん"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23858,7 +23854,7 @@
               "surface": "フロント"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -23897,10 +23893,10 @@
         "jm_kumo": "/audio/3095428505f797ae_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7778,
-        "knownTokens": 35,
-        "totalTokens": 45,
-        "uniqueKnownCount": 25,
+        "coverageRatio": 0.7561,
+        "knownTokens": 31,
+        "totalTokens": 41,
+        "uniqueKnownCount": 23,
         "uniqueUnknownCount": 6,
         "unknownTokens": 10
       },
@@ -23941,7 +23937,7 @@
               "surface": "早い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -23993,7 +23989,7 @@
               "surface": "半"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24075,7 +24071,7 @@
               "surface": "まで"
             },
             {
-              "entry": "分|ふん",
+              "excludeFromCoverage": true,
               "gloss": "45 minutes",
               "reading": "よんじゅうごふん",
               "surface": "四十五分"
@@ -24140,7 +24136,7 @@
               "surface": "だけ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24349,12 +24345,12 @@
         "jm_kumo": "/audio/8b4d78d974aacae1_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.94,
-        "knownTokens": 47,
-        "totalTokens": 50,
-        "uniqueKnownCount": 31,
-        "uniqueUnknownCount": 3,
-        "unknownTokens": 3
+        "coverageRatio": 0.907,
+        "knownTokens": 39,
+        "totalTokens": 43,
+        "uniqueKnownCount": 29,
+        "uniqueUnknownCount": 4,
+        "unknownTokens": 4
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24400,7 +24396,7 @@
               "surface": "いくら"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24442,7 +24438,7 @@
               "surface": "円"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24503,19 +24499,19 @@
               "surface": "全部"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
             },
             {
-              "entry": "円|えん",
+              "excludeFromCoverage": true,
               "gloss": "300 yen",
               "reading": "さんびゃくえん",
               "surface": "三百円"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24695,7 +24691,7 @@
               "surface": "曜日"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24730,7 +24726,6 @@
               "surface": "の"
             },
             {
-              "entry": "八|はち",
               "gloss": "the 8th",
               "reading": "ようか",
               "surface": "八日"
@@ -24748,7 +24743,7 @@
               "surface": "土曜日"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -24854,12 +24849,12 @@
         "jm_kumo": "/audio/0b96adccc78c0b5e_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7969,
-        "knownTokens": 51,
-        "totalTokens": 64,
-        "uniqueKnownCount": 31,
-        "uniqueUnknownCount": 10,
-        "unknownTokens": 13
+        "coverageRatio": 0.75,
+        "knownTokens": 42,
+        "totalTokens": 56,
+        "uniqueKnownCount": 27,
+        "uniqueUnknownCount": 11,
+        "unknownTokens": 14
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24928,7 +24923,7 @@
               "surface": "は"
             },
             {
-              "entry": "円|えん",
+              "excludeFromCoverage": true,
               "gloss": "12,000 yen",
               "reading": "いちまんにせんえん",
               "surface": "一万二千円"
@@ -24987,7 +24982,7 @@
               "surface": "正確"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25134,7 +25129,7 @@
               "surface": "まで"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25204,7 +25199,7 @@
               "surface": "まで"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25245,7 +25240,7 @@
               "surface": "いつ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25274,7 +25269,7 @@
               "surface": "水曜日"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25327,7 +25322,6 @@
               "surface": "の"
             },
             {
-              "entry": "はる|はる",
               "gloss": "spring",
               "reading": "はる",
               "surface": "春"
@@ -25357,7 +25351,7 @@
           "text": "一年は早いですね。",
           "tokens": [
             {
-              "entry": "一|いち",
+              "excludeFromCoverage": true,
               "gloss": "one year",
               "reading": "いちねん",
               "surface": "一年"
@@ -25375,7 +25369,7 @@
               "surface": "早い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25454,12 +25448,12 @@
         "jm_kumo": "/audio/ffac78259bf74175_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8689,
-        "knownTokens": 53,
-        "totalTokens": 61,
-        "uniqueKnownCount": 34,
-        "uniqueUnknownCount": 8,
-        "unknownTokens": 8
+        "coverageRatio": 0.8113,
+        "knownTokens": 43,
+        "totalTokens": 53,
+        "uniqueKnownCount": 30,
+        "uniqueUnknownCount": 10,
+        "unknownTokens": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -25486,7 +25480,7 @@
               "surface": "デパート"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -25569,7 +25563,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25658,7 +25652,7 @@
               "surface": "大きい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25753,7 +25747,7 @@
               "surface": "売り切れ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25771,13 +25765,12 @@
           "text": "青ならあります。",
           "tokens": [
             {
-              "entry": "あお|あお",
               "gloss": "blue",
               "reading": "あお",
               "surface": "青"
             },
             {
-              "entry": "な|な",
+              "excludeFromCoverage": true,
               "gloss": "if it's",
               "reading": "なら",
               "surface": "なら"
@@ -25818,7 +25811,7 @@
               "surface": "同じ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25848,7 +25841,7 @@
               "surface": "高い"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -25922,13 +25915,12 @@
               "surface": "、"
             },
             {
-              "entry": "二|に",
               "gloss": "20 percent off",
               "reading": "にわりびき",
               "surface": "二割引"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26123,10 +26115,10 @@
         "jm_kumo": "/audio/1c3adf22b712ba8c_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8736,
-        "knownTokens": 76,
-        "totalTokens": 87,
-        "uniqueKnownCount": 46,
+        "coverageRatio": 0.8533,
+        "knownTokens": 64,
+        "totalTokens": 75,
+        "uniqueKnownCount": 44,
         "uniqueUnknownCount": 11,
         "unknownTokens": 11
       },
@@ -26179,7 +26171,7 @@
               "surface": "買いたい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26215,7 +26207,7 @@
               "surface": "銀行"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26416,7 +26408,7 @@
               "surface": "営業中"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26463,7 +26455,7 @@
               "surface": "まで"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26498,7 +26490,7 @@
               "surface": "いくら"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26534,7 +26526,7 @@
               "surface": "円"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26625,7 +26617,7 @@
               "surface": "レジ"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26667,7 +26659,7 @@
               "surface": "現金"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26685,7 +26677,7 @@
               "surface": "カード"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26702,7 +26694,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26762,7 +26754,7 @@
               "surface": "札"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -26961,7 +26953,7 @@
               "surface": "小銭"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -26994,10 +26986,10 @@
         "jm_kumo": "/audio/61f398a46ad9a212_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8571,
-        "knownTokens": 42,
-        "totalTokens": 49,
-        "uniqueKnownCount": 29,
+        "coverageRatio": 0.825,
+        "knownTokens": 33,
+        "totalTokens": 40,
+        "uniqueKnownCount": 26,
         "uniqueUnknownCount": 7,
         "unknownTokens": 7
       },
@@ -27027,7 +27019,7 @@
               "surface": "新幹線"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27039,7 +27031,7 @@
               "surface": "京都"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -27140,7 +27132,7 @@
               "surface": "地下鉄"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27200,7 +27192,7 @@
               "surface": "前"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27258,7 +27250,7 @@
               "surface": "十四番線"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27329,7 +27321,7 @@
               "surface": "ごろ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27401,7 +27393,7 @@
               "surface": "いい"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27425,7 +27417,7 @@
               "surface": "京都"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27468,7 +27460,7 @@
               "surface": "乗り場"
             },
             {
-              "entry": "へ|へ",
+              "excludeFromCoverage": true,
               "gloss": "to",
               "reading": "え",
               "surface": "へ"
@@ -27501,10 +27493,10 @@
         "jm_kumo": "/audio/53f31877bf96798a_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.9074,
-        "knownTokens": 49,
-        "totalTokens": 54,
-        "uniqueKnownCount": 34,
+        "coverageRatio": 0.8958,
+        "knownTokens": 43,
+        "totalTokens": 48,
+        "uniqueKnownCount": 32,
         "uniqueUnknownCount": 5,
         "unknownTokens": 5
       },
@@ -27563,7 +27555,7 @@
               "surface": "どれ"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27628,7 +27620,7 @@
               "surface": "特急"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27725,7 +27717,7 @@
               "surface": "事故"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -27783,7 +27775,7 @@
               "surface": "時"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27832,7 +27824,7 @@
               "surface": "十一時半"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -27910,7 +27902,7 @@
               "surface": "駅"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -28082,12 +28074,12 @@
         "jm_kumo": "/audio/78b8d81b799eac61_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8684,
-        "knownTokens": 33,
-        "totalTokens": 38,
-        "uniqueKnownCount": 24,
-        "uniqueUnknownCount": 5,
-        "unknownTokens": 5
+        "coverageRatio": 0.8235,
+        "knownTokens": 28,
+        "totalTokens": 34,
+        "uniqueKnownCount": 20,
+        "uniqueUnknownCount": 6,
+        "unknownTokens": 6
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -28114,7 +28106,7 @@
               "surface": "定期券"
             },
             {
-              "entry": "て|て",
+              "excludeFromCoverage": true,
               "gloss": "at, by, with",
               "reading": "で",
               "surface": "で"
@@ -28143,7 +28135,6 @@
           "text": "家から駅までの道を十分歩きます。",
           "tokens": [
             {
-              "entry": "いえ|いえ",
               "gloss": "home",
               "reading": "いえ",
               "surface": "家"
@@ -28328,7 +28319,7 @@
               "surface": "西口"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
@@ -28428,13 +28419,13 @@
               "surface": "は"
             },
             {
-              "entry": "円|えん",
+              "excludeFromCoverage": true,
               "gloss": "200 yen",
               "reading": "にひゃくえん",
               "surface": "二百円"
             },
             {
-              "entry": "す|す",
+              "excludeFromCoverage": true,
               "gloss": "is, am (polite)",
               "reading": "です",
               "surface": "です"
