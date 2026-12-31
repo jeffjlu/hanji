@@ -80,20 +80,27 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
           aria-label="Account and study tools"
           className="flex flex-wrap items-center gap-1 sm:gap-2"
         >
-          {NAV_ITEMS.map(({ to, label }) => (
-            <Link
-              key={to}
-              to={to}
-              aria-current={pathname === to ? 'page' : undefined}
-              className={buttonVariants({
-                variant: 'ghost',
-                className:
-                  'min-h-11 px-3 aria-[current=page]:font-medium aria-[current=page]:text-foreground aria-[current=page]:underline aria-[current=page]:underline-offset-4',
-              })}
-            >
-              {label}
-            </Link>
-          ))}
+          {NAV_ITEMS.map(({ to, label }) => {
+            const isCurrent =
+              to === '/app/read'
+                ? pathname === to || pathname.startsWith(`${to}/`)
+                : pathname === to;
+
+            return (
+              <Link
+                key={to}
+                to={to}
+                aria-current={isCurrent ? 'page' : undefined}
+                className={buttonVariants({
+                  variant: 'ghost',
+                  className:
+                    'min-h-11 px-3 aria-[current=page]:font-medium aria-[current=page]:text-foreground aria-[current=page]:underline aria-[current=page]:underline-offset-4',
+                })}
+              >
+                {label}
+              </Link>
+            );
+          })}
 
           <div ref={menuContainerRef} className="relative">
             <Button
