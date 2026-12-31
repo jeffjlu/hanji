@@ -323,7 +323,7 @@ export default function ReaderPage() {
 
           <article className={`mt-8 space-y-6 ${selected ? 'pb-40' : ''}`}>
             {doc.sentences.map((sentence) => (
-              <div key={sentence.id} className="space-y-1.5">
+              <div key={sentence.id}>
                 <p lang="ja" className="text-2xl leading-[2.6] tracking-wide">
                   {sentence.tokens.map((token, idx) => {
                     const entry = token.entryId ? (entriesById.get(token.entryId) ?? null) : null;
@@ -368,7 +368,7 @@ export default function ReaderPage() {
                             entry,
                           })
                         }
-                        className={`inline rounded px-1 py-0.5 align-baseline outline-none transition-colors hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring ${
+                        className={`inline-block rounded px-1 py-0.5 align-baseline leading-snug outline-none transition-colors hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring ${
                           isSelected
                             ? 'bg-muted ring-1 ring-foreground/40'
                             : isUnknown
@@ -383,7 +383,7 @@ export default function ReaderPage() {
                 </p>
 
                 {showTranslation && sentence.translation && (
-                  <p className="text-sm text-muted-foreground">{sentence.translation}</p>
+                  <p className="-mt-2 text-sm text-muted-foreground">{sentence.translation}</p>
                 )}
               </div>
             ))}

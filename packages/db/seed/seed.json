@@ -16413,7 +16413,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Hello."
         },
         {
           "text": "はじめまして、私はたなかです。",
@@ -16463,7 +16464,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Nice to meet you. I'm Tanaka."
         },
         {
           "text": "失礼ですが、お名前は何ですか。",
@@ -16531,7 +16533,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, what is your name?"
         },
         {
           "text": "私はエマです。",
@@ -16568,7 +16571,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm Emma."
         },
         {
           "text": "よろしくお願いします。",
@@ -16592,7 +16596,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm pleased to meet you."
         },
         {
           "text": "エマさんは理解が早いですね。",
@@ -16653,7 +16658,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "You pick things up quickly, Emma."
         },
         {
           "text": "いいえ、まだちょっとだけです。",
@@ -16701,7 +16707,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No, I still only know a little."
         },
         {
           "text": "英語で質問してもいいですか。",
@@ -16760,7 +16767,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "May I ask a question in English?"
         },
         {
           "text": "はい、どうぞ。",
@@ -16790,7 +16798,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yes, go ahead."
         },
         {
           "text": "返事はゆっくりでもいいですか。",
@@ -16843,7 +16852,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Is it all right if I take my time replying?"
         },
         {
           "text": "はい。",
@@ -16861,7 +16871,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yes."
         },
         {
           "text": "ありがとうございます。",
@@ -16879,7 +16890,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Thank you very much."
         },
         {
           "text": "どういたしまして。",
@@ -16897,7 +16909,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "You're welcome."
         }
       ],
       "slug": "basics-and-greetings-story-1",
@@ -16951,7 +16964,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "Hello, Ken?"
         },
         {
           "text": "こんばんは。",
@@ -16969,7 +16983,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Good evening."
         },
         {
           "text": "こんばんは。",
@@ -16987,7 +17002,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Good evening."
         },
         {
           "text": "元気？",
@@ -17005,7 +17021,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "How are you?"
         },
         {
           "text": "うん、元気だよ。",
@@ -17047,7 +17064,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yeah, I'm good."
         },
         {
           "text": "昨日はありがとう。",
@@ -17078,7 +17096,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Thanks for yesterday."
         },
         {
           "text": "返事が遅くて、ごめんなさい。",
@@ -17121,7 +17140,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Sorry for the late reply."
         },
         {
           "text": "ううん、大丈夫。",
@@ -17151,7 +17171,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No, it's fine."
         },
         {
           "text": "ところで、明日はどこで会う？",
@@ -17206,7 +17227,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "By the way, where should we meet tomorrow?"
         },
         {
           "text": "駅の前はどう？",
@@ -17248,7 +17270,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "How about in front of the station?"
         },
         {
           "text": "いいね。",
@@ -17271,7 +17294,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Sounds good."
         },
         {
           "text": "いつがいい？",
@@ -17300,7 +17324,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "What time works?"
         },
         {
           "text": "今日はまだわからないから、明日の朝、また電話するね。",
@@ -17396,7 +17421,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I don't know yet today, so I'll call again tomorrow morning."
         },
         {
           "text": "わかった。",
@@ -17414,7 +17440,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Got it."
         },
         {
           "text": "おやすみなさい。",
@@ -17432,7 +17459,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Good night."
         },
         {
           "text": "またね。",
@@ -17450,7 +17478,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "See you."
         }
       ],
       "slug": "basics-and-greetings-story-2",
@@ -17541,7 +17570,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "In the morning, you say \"ohayō\" to your family."
         },
         {
           "text": "会社では「おはようございます」です。",
@@ -17597,7 +17627,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "At work, it's \"ohayō gozaimasu.\""
         },
         {
           "text": "昼ご飯の前には「いただきます」、後には「ごちそうさま」と言います。",
@@ -17717,7 +17748,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "You say \"itadakimasu\" before lunch and \"gochisōsama\" after it."
         },
         {
           "text": "日本語では「あなた」をあまり使わないで、名前で呼びます。",
@@ -17811,7 +17843,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "In Japanese, people don't use \"anata\" (you) much; they use names instead."
         },
         {
           "text": "久しぶりに会う人には「お元気ですか」と聞きます。",
@@ -17890,7 +17923,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "To someone you haven't seen in a while, you ask \"o-genki desu ka?\" (how are you?)."
         },
         {
           "text": "部屋を出るときは「失礼します」と言います。",
@@ -17964,7 +17998,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "When leaving a room, you say \"shitsurei shimasu.\""
         },
         {
           "text": "人を呼ぶときは「すみません」が便利です。",
@@ -18043,7 +18078,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "\"Sumimasen\" is handy for getting someone's attention."
         },
         {
           "text": "長い別れのときは「さようなら」と言います。",
@@ -18115,7 +18151,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For a long parting, you say \"sayōnara.\""
         }
       ],
       "slug": "basics-and-greetings-story-3",
@@ -18181,7 +18218,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, I'm lost."
         },
         {
           "text": "この場所はどこですか。",
@@ -18230,7 +18268,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Where is this place?"
         },
         {
           "text": "住所を見せてください。",
@@ -18267,7 +18306,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Please show me the address."
         },
         {
           "text": "地図で調べます。",
@@ -18297,7 +18337,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll look it up on a map."
         },
         {
           "text": "まず、この通りをまっすぐ進んでください。",
@@ -18358,7 +18399,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "First, go straight along this street."
         },
         {
           "text": "二つ目の信号を右に曲がります。",
@@ -18412,7 +18454,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Turn right at the second traffic light."
         },
         {
           "text": "それから橋を渡ると、左に交番があります。",
@@ -18491,7 +18534,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Then, when you cross the bridge, there's a police box on the left."
         },
         {
           "text": "その角でいったん止まって、横断歩道を渡ってください。",
@@ -18568,7 +18612,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Stop for a moment at that corner, then use the crosswalk."
         },
         {
           "text": "銀行の隣の白い建物です。",
@@ -18620,7 +18665,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's the white building next to the bank."
         },
         {
           "text": "遠いですか。",
@@ -18650,7 +18696,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Is it far?"
         },
         {
           "text": "いいえ、すぐ近くです。",
@@ -18692,7 +18739,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No, it's very close."
         },
         {
           "text": "歩いて五分です。",
@@ -18722,7 +18770,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's five minutes on foot."
         },
         {
           "text": "もしわからなければ、交番に戻って聞いてください。",
@@ -18782,7 +18831,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "If you can't find it, go back to the police box and ask."
         }
       ],
       "slug": "directions-story-1",
@@ -18884,7 +18934,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "There's a big intersection in front of the station's north exit."
         },
         {
           "text": "南口はその反対です。",
@@ -18925,7 +18976,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The south exit is on the opposite side."
         },
         {
           "text": "案内所の人に聞きました。",
@@ -18966,7 +19018,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I asked someone at the information desk."
         },
         {
           "text": "トイレはどこですか。",
@@ -19009,7 +19062,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Where is the toilet?"
         },
         {
           "text": "あそこの階段の下です。",
@@ -19057,7 +19111,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's under the stairs over there."
         },
         {
           "text": "こちらへどうぞ。",
@@ -19087,7 +19142,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "This way, please."
         },
         {
           "text": "ロッカーは地下一階、レストランは上の二階にあります。",
@@ -19173,7 +19229,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The lockers are on the first basement level, and the restaurants are upstairs on the second floor."
         },
         {
           "text": "東口はそちら、西口はあちらです。",
@@ -19236,7 +19293,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The east exit is that way, and the west exit is over there."
         },
         {
           "text": "博物館へ行くなら、南ではなく北の出口を使ってください。",
@@ -19340,7 +19398,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "If you're going to the museum, use the north exit, not the south one."
         },
         {
           "text": "非常口はここの後ろと、そこの店の前です。",
@@ -19432,7 +19491,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The emergency exits are behind here and in front of that shop."
         },
         {
           "text": "外は雨なので、中の道を歩くほうがいいですよ。",
@@ -19540,7 +19600,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's raining outside, so it's better to walk the indoor route."
         }
       ],
       "slug": "directions-story-2",
@@ -19628,7 +19689,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I went to an izakaya near the station with a friend."
         },
         {
           "text": "すみません、メニューをお願いします。",
@@ -19672,7 +19734,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, could we have a menu, please?"
         },
         {
           "text": "おすすめは何ですか。",
@@ -19715,7 +19778,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "What do you recommend?"
         },
         {
           "text": "今日は魚がおいしいですよ。",
@@ -19770,7 +19834,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The fish is good today."
         },
         {
           "text": "じゃあ、寿司と野菜のてんぷらを注文します。",
@@ -19843,7 +19908,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Then we'll order sushi and vegetable tempura."
         },
         {
           "text": "お飲み物は？",
@@ -19873,7 +19939,8 @@
               "reading": "？",
               "surface": "？"
             }
-          ]
+          ],
+          "translation": "And to drink?"
         },
         {
           "text": "私はビール、友達はお茶をお願いします。",
@@ -19942,7 +20009,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "A beer for me and tea for my friend, please."
         },
         {
           "text": "私は卵のアレルギーがあります。",
@@ -19997,7 +20065,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I have an egg allergy."
         },
         {
           "text": "これに卵は入っていますか。",
@@ -20045,7 +20114,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Is there egg in this?"
         },
         {
           "text": "てんぷらには入っています。",
@@ -20081,7 +20151,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "There is in the tempura."
         },
         {
           "text": "焼き野菜なら大丈夫です。",
@@ -20122,7 +20193,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The grilled vegetables are fine."
         },
         {
           "text": "では、それにします。",
@@ -20164,7 +20236,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll have that, then."
         },
         {
           "text": "いただきます。",
@@ -20182,7 +20255,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Let's eat. (said before a meal)"
         },
         {
           "text": "お腹がいっぱいです。",
@@ -20217,7 +20291,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm full."
         },
         {
           "text": "ごちそうさまでした。",
@@ -20241,7 +20316,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Thank you for the meal."
         },
         {
           "text": "お会計をお願いします。",
@@ -20272,7 +20348,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The bill, please."
         }
       ],
       "slug": "food-and-ordering-story-1",
@@ -20363,7 +20440,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For breakfast, I eat bread and fruit at the hotel."
         },
         {
           "text": "飲み物はコーヒーか紅茶です。",
@@ -20411,7 +20489,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The drink is coffee or black tea."
         },
         {
           "text": "旅館の朝食なら、ご飯と魚が出ます。",
@@ -20484,7 +20563,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "A ryokan breakfast comes with rice and fish."
         },
         {
           "text": "昼ご飯は小さいレストランでラーメンを食べます。",
@@ -20546,7 +20626,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For lunch, I eat ramen at a small restaurant."
         },
         {
           "text": "熱いラーメンは少し辛いですが、とてもおいしいです。",
@@ -20624,7 +20705,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The hot ramen is a little spicy, but very good."
         },
         {
           "text": "暑い日は、冷たいそばやうどんもいいです。",
@@ -20702,7 +20784,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "On hot days, cold soba or udon is nice too."
         },
         {
           "text": "箸が難しいときは、フォークやスプーンを借ります。",
@@ -20781,7 +20864,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "When chopsticks are hard to use, I borrow a fork or spoon."
         },
         {
           "text": "午後はカフェで甘いケーキと冷たいジュースを楽しみます。",
@@ -20860,7 +20944,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "In the afternoon, I enjoy sweet cake and cold juice at a cafe."
         },
         {
           "text": "晩ごはんは、肉の弁当を買って部屋で食べます。",
@@ -20941,7 +21026,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For dinner, I buy a meat bento and eat it in my room."
         },
         {
           "text": "お酒は飲まないで、水を飲みます。",
@@ -20998,7 +21084,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I drink water instead of alcohol."
         }
       ],
       "slug": "food-and-ordering-story-2",
@@ -21063,7 +21150,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I haven't felt well since this morning."
         },
         {
           "text": "頭とのどが痛いです。",
@@ -21111,7 +21199,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I have a headache and a sore throat."
         },
         {
           "text": "咳も出ます。",
@@ -21141,7 +21230,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I have a cough too."
         },
         {
           "text": "体温計で測ると、熱が三十八度ありました。",
@@ -21206,7 +21296,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I took my temperature, and it was 38 degrees."
         },
         {
           "text": "風邪かもしれないので、マスクをして病院へ行きました。",
@@ -21281,7 +21372,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It might be a cold, so I put on a mask and went to the hospital."
         },
         {
           "text": "医者の診察を受けます。",
@@ -21324,7 +21416,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I see a doctor."
         },
         {
           "text": "吐き気やめまいはありますか。",
@@ -21373,7 +21466,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Do you have any nausea or dizziness?"
         },
         {
           "text": "いいえ。",
@@ -21391,7 +21485,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No."
         },
         {
           "text": "でも、お腹が少し痛いです。",
@@ -21445,7 +21540,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "But my stomach hurts a little."
         },
         {
           "text": "薬のアレルギーはありますか。",
@@ -21494,7 +21590,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Are you allergic to any medicine?"
         },
         {
           "text": "ありません。",
@@ -21512,7 +21609,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No, I'm not."
         },
         {
           "text": "では、処方箋を出します。",
@@ -21556,7 +21654,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Then I'll write you a prescription."
         },
         {
           "text": "薬局で薬をもらってください。",
@@ -21605,7 +21704,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Please pick up the medicine at a pharmacy."
         },
         {
           "text": "保険に入っているので、安心です。",
@@ -21659,7 +21759,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I have insurance, so I'm not worried."
         },
         {
           "text": "痛みはすぐによくなりました。",
@@ -21706,7 +21807,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The pain soon got better."
         },
         {
           "text": "もう大丈夫です。",
@@ -21735,7 +21837,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm fine now."
         }
       ],
       "slug": "health-and-emergencies-story-1",
@@ -21782,7 +21885,8 @@
               "reading": "！",
               "surface": "！"
             }
-          ]
+          ],
+          "translation": "Please help!"
         },
         {
           "text": "緊急です。",
@@ -21806,7 +21910,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's an emergency."
         },
         {
           "text": "自転車の事故で、友達が怪我をしました。",
@@ -21878,7 +21983,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "My friend was injured in a bicycle accident."
         },
         {
           "text": "足から血が出ています。",
@@ -21919,7 +22025,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Their leg is bleeding."
         },
         {
           "text": "すぐに電話で救急車を呼びます。",
@@ -21973,7 +22080,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll phone for an ambulance right away."
         },
         {
           "text": "それまで、このタオルで傷を押さえてください。",
@@ -22040,7 +22148,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Until then, press this towel on the wound."
         },
         {
           "text": "警察にも連絡しましたか。",
@@ -22087,7 +22196,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Did you contact the police too?"
         }
       ],
       "slug": "health-and-emergencies-story-2",
@@ -22166,7 +22276,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For a small injury, use an adhesive bandage."
         },
         {
           "text": "地震や火事のときは、非常口から避難します。",
@@ -22245,7 +22356,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "In an earthquake or fire, evacuate through the emergency exit."
         },
         {
           "text": "危険なので、エレベーターは使わないでください。",
@@ -22301,7 +22413,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's dangerous, so please don't use the elevator."
         },
         {
           "text": "落し物や盗難のときは、交番へ行きます。",
@@ -22375,7 +22488,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "For lost property or theft, go to a police box."
         },
         {
           "text": "泥棒にパスポートをとられたら、大使館にも連絡してください。",
@@ -22460,7 +22574,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "If a thief takes your passport, contact your embassy too."
         }
       ],
       "slug": "health-and-emergencies-story-3",
@@ -22536,7 +22651,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Tonight I'm staying one night at an old ryokan."
         },
         {
           "text": "明日は駅の近くのホテルに泊まります。",
@@ -22603,7 +22719,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Tomorrow I'll stay at a hotel near the station."
         },
         {
           "text": "フロントでチェックインして、部屋の鍵をもらいました。",
@@ -22677,7 +22794,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I checked in at the front desk and got my room key."
         },
         {
           "text": "部屋は二階なので、階段を使います。",
@@ -22740,7 +22858,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "My room is on the second floor, so I use the stairs."
         },
         {
           "text": "夕食の前に温泉に入りました。",
@@ -22793,7 +22912,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I bathed in the hot spring before dinner."
         },
         {
           "text": "お風呂には石鹸とシャンプーがあります。",
@@ -22853,7 +22973,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "There's soap and shampoo in the bath."
         },
         {
           "text": "タオルと歯磨きのセットは部屋にあります。",
@@ -22919,7 +23040,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The towel and toothbrush set are in the room."
         },
         {
           "text": "浴衣を着て、ゆっくりします。",
@@ -22968,7 +23090,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I put on a yukata and relax."
         },
         {
           "text": "夜は布団で寝ます。",
@@ -23011,7 +23134,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "At night, I sleep on a futon."
         },
         {
           "text": "枕も毛布も気持ちいいです。",
@@ -23058,7 +23182,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Both the pillow and the blanket are comfortable."
         },
         {
           "text": "朝食は一階で七時からです。",
@@ -23118,7 +23243,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Breakfast is on the first floor from seven o'clock."
         }
       ],
       "slug": "lodging-story-1",
@@ -23177,7 +23303,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm Smith. I have a reservation."
         },
         {
           "text": "禁煙の部屋をお願いします。",
@@ -23220,7 +23347,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "A non-smoking room, please."
         },
         {
           "text": "はい、喫煙はロビーの外でお願いします。",
@@ -23288,7 +23416,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Certainly. Please smoke outside the lobby."
         },
         {
           "text": "こちらがカードキーです。",
@@ -23324,7 +23453,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Here is your key card."
         },
         {
           "text": "電波が弱いですが、Wi-Fiのパスワードはありますか。",
@@ -23409,7 +23539,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The signal is weak. Is there a Wi-Fi password?"
         },
         {
           "text": "カードの裏に書いてあります。",
@@ -23450,7 +23581,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's written on the back of the card."
         },
         {
           "text": "部屋にはベッドとテレビとエアコンがあります。",
@@ -23523,7 +23655,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The room has a bed, a TV and an air conditioner."
         },
         {
           "text": "コンセントはベッドの横なので、寝ながら充電できます。",
@@ -23602,7 +23735,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The outlet is beside the bed, so you can charge things while lying down."
         },
         {
           "text": "シャワーとトイレもきれいです。",
@@ -23649,7 +23783,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The shower and toilet are clean too."
         },
         {
           "text": "洗濯はできますか。",
@@ -23686,7 +23821,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Can I do laundry?"
         },
         {
           "text": "はい、地下に洗濯機があります。",
@@ -23740,7 +23876,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yes, there's a washing machine in the basement."
         },
         {
           "text": "エレベーターを使ってください。",
@@ -23777,7 +23914,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Please use the elevator."
         },
         {
           "text": "掃除は毎日午前中にします。",
@@ -23825,7 +23963,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Cleaning is done every morning."
         },
         {
           "text": "チェックアウトの後、スーツケースを預けることはできますか。",
@@ -23904,7 +24043,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Can I leave my suitcase here after checkout?"
         },
         {
           "text": "もちろんです。",
@@ -23927,7 +24067,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Of course."
         },
         {
           "text": "お荷物はフロントでお預かりします。",
@@ -23982,7 +24123,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "We'll look after your luggage at the front desk."
         }
       ],
       "slug": "lodging-story-2",
@@ -24054,7 +24196,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I have an early morning today."
         },
         {
           "text": "今は午前六時半です。",
@@ -24107,7 +24250,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's 6:30 a.m. now."
         },
         {
           "text": "毎日七時の電車に乗ります。",
@@ -24160,7 +24304,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I take the seven o'clock train every day."
         },
         {
           "text": "会社まで四十五分かかります。",
@@ -24195,7 +24340,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It takes 45 minutes to get to the office."
         },
         {
           "text": "昼の休みは一時間だけです。",
@@ -24255,7 +24401,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The lunch break is only one hour."
         },
         {
           "text": "午後は三時から会議があります。",
@@ -24314,7 +24461,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "In the afternoon, there's a meeting from three o'clock."
         },
         {
           "text": "夜は九時ごろ帰ります。",
@@ -24361,7 +24509,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "At night, I get home around nine."
         },
         {
           "text": "来週は、会議が今週より遅い時間に始まります。",
@@ -24440,7 +24589,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Next week, the meeting starts later than it does this week."
         }
       ],
       "slug": "numbers-prices-time-story-1",
@@ -24525,7 +24675,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, how much is this bread?"
         },
         {
           "text": "一つ百円です。",
@@ -24561,7 +24712,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's 100 yen each."
         },
         {
           "text": "じゃあ、三つください。",
@@ -24598,7 +24750,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll take three, then."
         },
         {
           "text": "全部で三百円です。",
@@ -24634,7 +24787,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "That's 300 yen altogether."
         },
         {
           "text": "先週は半分の値段でしたね。",
@@ -24689,7 +24843,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It was half price last week, wasn't it?"
         },
         {
           "text": "はい、月に一日だけのセールでした。",
@@ -24761,7 +24916,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yes, it was a sale held only one day a month."
         },
         {
           "text": "次のセールは何曜日ですか。",
@@ -24821,7 +24977,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "What day of the week is the next sale?"
         },
         {
           "text": "来月の八日、土曜日です。",
@@ -24867,7 +25024,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's Saturday the 8th of next month."
         },
         {
           "text": "電話番号を書いていただければ、前の日にお知らせします。",
@@ -24947,7 +25105,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "If you write down your phone number, we'll let you know the day before."
         }
       ],
       "slug": "numbers-prices-time-story-2",
@@ -25019,7 +25178,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I bought a new watch yesterday."
         },
         {
           "text": "値段は一万二千円でした。",
@@ -25056,7 +25216,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It cost 12,000 yen."
         },
         {
           "text": "この時計は秒まで正確です。",
@@ -25110,7 +25271,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "This watch is accurate to the second."
         },
         {
           "text": "古い時計は電池がゼロになって、止まりました。",
@@ -25182,7 +25344,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "My old watch's battery died, and it stopped."
         },
         {
           "text": "店の営業時間は何時から何時までですか。",
@@ -25265,7 +25428,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "What are the shop's opening hours?"
         },
         {
           "text": "明日は十時から二時までです。",
@@ -25330,7 +25494,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Tomorrow it's from ten to two."
         },
         {
           "text": "お休みはいつですか。",
@@ -25378,7 +25543,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "When are you closed?"
         },
         {
           "text": "水曜日です。",
@@ -25401,7 +25567,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "On Wednesdays."
         },
         {
           "text": "バスの時刻表も今年の春から変わりました。",
@@ -25465,7 +25632,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The bus timetable also changed this spring."
         },
         {
           "text": "一年は早いですね。",
@@ -25508,7 +25676,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "A year goes by fast, doesn't it?"
         },
         {
           "text": "帰りにケーキを二つ買いましょう。",
@@ -25555,7 +25724,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Let's buy two cakes on the way home."
         }
       ],
       "slug": "numbers-prices-time-story-3",
@@ -25645,7 +25815,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "At the weekend, I went to a department store to buy a shirt."
         },
         {
           "text": "すみません、試着してもいいですか。",
@@ -25705,7 +25876,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, may I try this on?"
         },
         {
           "text": "どうぞ。",
@@ -25722,7 +25894,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Go ahead."
         },
         {
           "text": "サイズはいかがですか。",
@@ -25759,7 +25932,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "How is the size?"
         },
         {
           "text": "ちょっと大きいです。",
@@ -25789,7 +25963,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's a little big."
         },
         {
           "text": "小さいのはありますか。",
@@ -25832,7 +26007,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Do you have a smaller one?"
         },
         {
           "text": "申し訳ありません、その色は売り切れです。",
@@ -25886,7 +26062,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'm very sorry, that color is sold out."
         },
         {
           "text": "青ならあります。",
@@ -25915,7 +26092,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "We do have it in blue."
         },
         {
           "text": "値段は同じですか。",
@@ -25957,7 +26135,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Is the price the same?"
         },
         {
           "text": "高いですか。",
@@ -25987,7 +26166,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Is it expensive?"
         },
         {
           "text": "いいえ、今はセールなので、二割引で安くなっています。",
@@ -26073,7 +26253,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "No, there's a sale on now, so it's 20% off."
         },
         {
           "text": "じゃあ、これをください。",
@@ -26116,7 +26297,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll take this one, then."
         },
         {
           "text": "クレジットカードは使えますか。",
@@ -26153,7 +26335,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Can I use a credit card?"
         },
         {
           "text": "はい。",
@@ -26171,7 +26354,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Yes."
         },
         {
           "text": "返品や交換にはレシートが必要です。",
@@ -26232,7 +26416,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "You need the receipt for returns or exchanges."
         }
       ],
       "slug": "shopping-and-money-story-1",
@@ -26316,7 +26501,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I want to buy souvenirs before I go home."
         },
         {
           "text": "まず、銀行でお金を両替します。",
@@ -26377,7 +26563,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "First, I'll exchange money at the bank."
         },
         {
           "text": "預金はあまりないので、買いすぎないようにします。",
@@ -26443,7 +26630,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I don't have much in savings, so I'll try not to buy too much."
         },
         {
           "text": "コンビニやスーパーより、この店のほうがいろいろ売っています。",
@@ -26526,7 +26714,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "This shop sells more kinds of things than convenience stores or supermarkets."
         },
         {
           "text": "まだ営業中です。",
@@ -26555,7 +26744,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's still open."
         },
         {
           "text": "営業時間は八時までです。",
@@ -26603,7 +26793,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's open until eight."
         },
         {
           "text": "これはいくらですか。",
@@ -26645,7 +26836,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "How much is this?"
         },
         {
           "text": "千円です。",
@@ -26675,7 +26867,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It's 1,000 yen."
         },
         {
           "text": "パスポートがあれば、消費税は免税になります。",
@@ -26743,7 +26936,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "With a passport, you don't have to pay consumption tax."
         },
         {
           "text": "レジで支払いをします。",
@@ -26786,7 +26980,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I pay at the register."
         },
         {
           "text": "現金でもカードでもいいです。",
@@ -26845,7 +27040,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Cash or card is fine."
         },
         {
           "text": "お釣りは小銭と千円札です。",
@@ -26906,7 +27102,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The change is coins and a 1,000-yen bill."
         },
         {
           "text": "財布に入れます。",
@@ -26936,7 +27133,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I put it in my wallet."
         },
         {
           "text": "袋と領収書をお願いします。",
@@ -26979,7 +27177,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "A bag and a receipt, please."
         },
         {
           "text": "カフェのお会計をしてから、帰ります。",
@@ -27041,7 +27240,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll pay the bill at the cafe and then go home."
         },
         {
           "text": "帰りの電車の運賃は、小銭で払います。",
@@ -27114,7 +27314,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll pay the train fare home with coins."
         }
       ],
       "slug": "shopping-and-money-story-2",
@@ -27193,7 +27394,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Next week, I'm going to Kyoto by shinkansen."
         },
         {
           "text": "混むかもしれないので、指定席を予約しました。",
@@ -27254,7 +27456,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "It might be crowded, so I booked a reserved seat."
         },
         {
           "text": "当日は地下鉄で東京駅まで行きます。",
@@ -27314,7 +27517,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "On the day, I'll take the subway to Tokyo Station."
         },
         {
           "text": "改札の前で切符を確認します。",
@@ -27374,7 +27578,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll check my ticket in front of the ticket gate."
         },
         {
           "text": "ホームは十四番線です。",
@@ -27410,7 +27615,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The platform is track 14."
         },
         {
           "text": "出発は九時、到着は十一時ごろです。",
@@ -27483,7 +27689,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Departure is at nine, and arrival is around eleven."
         },
         {
           "text": "自由席と違って、席を探さなくてもいいです。",
@@ -27556,7 +27763,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Unlike with unreserved seating, I don't have to look for a seat."
         },
         {
           "text": "京都で電車を降りて、バス乗り場へ歩きます。",
@@ -27631,7 +27839,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I'll get off the train in Kyoto and walk to the bus stop."
         }
       ],
       "slug": "transit-story-1",
@@ -27727,7 +27936,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Excuse me, which train goes to the airport?"
         },
         {
           "text": "二番ホームの急行か特急です。",
@@ -27786,7 +27996,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The express or limited express on platform 2."
         },
         {
           "text": "普通の各駅停車でも行けますが、時間がかかります。",
@@ -27859,7 +28070,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "You can also take the local all-stops train, but it takes longer."
         },
         {
           "text": "事故で少し遅延しています。",
@@ -27900,7 +28112,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "There's a slight delay because of an accident."
         },
         {
           "text": "終電は何時ですか。",
@@ -27948,7 +28161,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "What time is the last train?"
         },
         {
           "text": "時刻表だと、十一時半です。",
@@ -27991,7 +28205,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "According to the timetable, it's 11:30."
         },
         {
           "text": "乗り換えはありますか。",
@@ -28028,7 +28243,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Do I need to change trains?"
         },
         {
           "text": "路線図のこの駅で乗り換えてください。",
@@ -28082,7 +28298,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "Please change at this station on the route map."
         },
         {
           "text": "もし間に合わなければ、タクシーに乗ります。",
@@ -28130,7 +28347,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "If we don't make it, we'll take a taxi."
         },
         {
           "text": "飛行機は明日の朝なので、始発でも大丈夫かもしれません。",
@@ -28216,7 +28434,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The flight is tomorrow morning, so the first train might be fine."
         }
       ],
       "slug": "transit-story-2",
@@ -28287,7 +28506,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I commute with a commuter pass."
         },
         {
           "text": "家から駅までの道を十分歩きます。",
@@ -28353,7 +28573,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "I walk ten minutes from home to the station."
         },
         {
           "text": "北口はいつも混んでいるので、南口の入り口を使います。",
@@ -28433,7 +28654,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The north exit is always crowded, so I use the entrance at the south exit."
         },
         {
           "text": "会社の近くの出口は西口です。",
@@ -28493,7 +28715,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The exit near my office is the west exit."
         },
         {
           "text": "帰りは東口からバスに乗ることもあります。",
@@ -28564,7 +28787,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "On the way home, I sometimes take a bus from the east exit."
         },
         {
           "text": "運賃は二百円です。",
@@ -28601,7 +28825,8 @@
               "reading": "。",
               "surface": "。"
             }
-          ]
+          ],
+          "translation": "The fare is 200 yen."
         }
       ],
       "slug": "transit-story-3",
