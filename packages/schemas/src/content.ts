@@ -57,6 +57,7 @@ export const manifestSchema = z.object({
 export const textTokenDtoSchema = z.object({
   surface: z.string().min(1),
   reading: z.string().min(1).optional(),
+  pronunciation: z.string().min(1).optional(),
   gloss: z.string().min(1).optional(),
   entryId: z.uuid().nullable().optional(),
   excludeFromCoverage: z.boolean().optional(),

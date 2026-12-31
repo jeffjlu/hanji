@@ -387,11 +387,14 @@ export default function ReaderPage() {
 
           {selected &&
             (() => {
-              const rawReading = selected.token.reading ?? selected.entry?.reading;
+              const rawReading =
+                selected.token.pronunciation ?? selected.token.reading ?? selected.entry?.reading;
               const normalizedReading = rawReading ? stripOkuriganaDot(rawReading) : null;
               const displayRomaji = normalizedReading ? readingToRomaji(normalizedReading) : null;
               const showKanaReading =
-                Boolean(normalizedReading) && normalizedReading !== selected.token.surface;
+                Boolean(normalizedReading) &&
+                normalizedReading !== selected.token.surface &&
+                !selected.token.pronunciation;
               const gloss =
                 selected.token.gloss ?? selected.entry?.gloss.join(', ') ?? 'No gloss available.';
 

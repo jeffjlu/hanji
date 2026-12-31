@@ -121,6 +121,7 @@ const cardSchema = z.strictObject({
 const textTokenSchema = z.strictObject({
   surface: text,
   reading: text.optional(),
+  pronunciation: text.optional(),
   gloss: z.string().optional(),
   entry: z.string().optional(),
   isPunctuation: z.boolean().optional(),

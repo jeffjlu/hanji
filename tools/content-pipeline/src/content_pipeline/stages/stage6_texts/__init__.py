@@ -34,6 +34,11 @@ _PURE_NUMERIC_UNIT_RE = re.compile(
 _TOKENIZER = Dictionary(dict="core").create()
 
 _GRAMMAR = {"助詞", "助動詞"}
+_PARTICLE_PRONUNCIATION: dict[str, str] = {
+    "は": "わ",
+    "へ": "え",
+    "を": "お",
+}
 
 
 def _pos(m: dict[str, Any], i: int) -> str:
@@ -200,6 +205,13 @@ def _compute_text_coverage(
                 item["excludeFromCoverage"] = True
                 linked_tokens.append(item)
                 continue
+
+            if (
+                surface in _PARTICLE_PRONUNCIATION
+                and overlapping
+                and _pos(overlapping[0], 0) == "助詞"
+            ):
+                item.setdefault("pronunciation", _PARTICLE_PRONUNCIATION[surface])
 
             entry_key = item.get("entry") or _lookup_entry(
                 surface, reading, overlapping, entry_index
