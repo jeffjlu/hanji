@@ -9,6 +9,7 @@
       "sentences": [
         {
           "text": "こんにちは。",
+          "translation": "Hello.",
           "tokens": [
             {
               "surface": "こんにちは",
@@ -25,6 +26,7 @@
         },
         {
           "text": "はじめまして、私はたなかです。",
+          "translation": "Nice to meet you. I'm Tanaka.",
           "tokens": [
             {
               "surface": "はじめまして",
@@ -67,6 +69,7 @@
         },
         {
           "text": "失礼ですが、お名前は何ですか。",
+          "translation": "Excuse me, what is your name?",
           "tokens": [
             {
               "surface": "失礼です",
@@ -124,6 +127,7 @@
         },
         {
           "text": "私はエマです。",
+          "translation": "I'm Emma.",
           "tokens": [
             {
               "surface": "私",
@@ -155,6 +159,7 @@
         },
         {
           "text": "よろしくお願いします。",
+          "translation": "I'm pleased to meet you.",
           "tokens": [
             {
               "surface": "よろしく",
@@ -176,6 +181,7 @@
         },
         {
           "text": "エマさんは理解が早いですね。",
+          "translation": "You pick things up quickly, Emma.",
           "tokens": [
             {
               "surface": "エマ",
@@ -227,6 +233,7 @@
         },
         {
           "text": "いいえ、まだちょっとだけです。",
+          "translation": "No, I still only know a little.",
           "tokens": [
             {
               "surface": "いいえ",
@@ -269,6 +276,7 @@
         },
         {
           "text": "英語で質問してもいいですか。",
+          "translation": "May I ask a question in English?",
           "tokens": [
             {
               "surface": "英語",
@@ -320,6 +328,7 @@
         },
         {
           "text": "はい、どうぞ。",
+          "translation": "Yes, go ahead.",
           "tokens": [
             {
               "surface": "はい",
@@ -347,6 +356,7 @@
         },
         {
           "text": "返事はゆっくりでもいいですか。",
+          "translation": "Is it all right if I take my time replying?",
           "tokens": [
             {
               "surface": "返事",
@@ -393,6 +403,7 @@
         },
         {
           "text": "はい。",
+          "translation": "Yes.",
           "tokens": [
             {
               "surface": "はい",
@@ -409,6 +420,7 @@
         },
         {
           "text": "ありがとうございます。",
+          "translation": "Thank you very much.",
           "tokens": [
             {
               "surface": "ありがとうございます",
@@ -425,6 +437,7 @@
         },
         {
           "text": "どういたしまして。",
+          "translation": "You're welcome.",
           "tokens": [
             {
               "surface": "どういたしまして",
@@ -450,6 +463,7 @@
       "sentences": [
         {
           "text": "もしもし、けん？",
+          "translation": "Hello, Ken?",
           "tokens": [
             {
               "surface": "もしもし",
@@ -477,6 +491,7 @@
         },
         {
           "text": "こんばんは。",
+          "translation": "Good evening.",
           "tokens": [
             {
               "surface": "こんばんは",
@@ -493,6 +508,7 @@
         },
         {
           "text": "こんばんは。",
+          "translation": "Good evening.",
           "tokens": [
             {
               "surface": "こんばんは",
@@ -509,6 +525,7 @@
         },
         {
           "text": "元気？",
+          "translation": "How are you?",
           "tokens": [
             {
               "surface": "元気",
@@ -525,6 +542,7 @@
         },
         {
           "text": "うん、元気だよ。",
+          "translation": "Yeah, I'm good.",
           "tokens": [
             {
               "surface": "うん",
@@ -562,6 +580,7 @@
         },
         {
           "text": "昨日はありがとう。",
+          "translation": "Thanks for yesterday.",
           "tokens": [
             {
               "surface": "昨日",
@@ -588,6 +607,7 @@
         },
         {
           "text": "返事が遅くて、ごめんなさい。",
+          "translation": "Sorry for the late reply.",
           "tokens": [
             {
               "surface": "返事",
@@ -625,6 +645,7 @@
         },
         {
           "text": "ううん、大丈夫。",
+          "translation": "No, it's fine.",
           "tokens": [
             {
               "surface": "ううん",
@@ -652,6 +673,7 @@
         },
         {
           "text": "ところで、明日はどこで会う？",
+          "translation": "By the way, where should we meet tomorrow?",
           "tokens": [
             {
               "surface": "ところで",
@@ -699,6 +721,7 @@
         },
         {
           "text": "駅の前はどう？",
+          "translation": "How about in front of the station?",
           "tokens": [
             {
               "surface": "駅",
@@ -735,6 +758,7 @@
         },
         {
           "text": "いいね。",
+          "translation": "Sounds good.",
           "tokens": [
             {
               "surface": "いい",
@@ -756,6 +780,7 @@
         },
         {
           "text": "いつがいい？",
+          "translation": "What time works?",
           "tokens": [
             {
               "surface": "いつ",
@@ -782,6 +807,7 @@
         },
         {
           "text": "今日はまだわからないから、明日の朝、また電話するね。",
+          "translation": "I don't know yet today, so I'll call again tomorrow morning.",
           "tokens": [
             {
               "surface": "今日",
@@ -865,6 +891,7 @@
         },
         {
           "text": "わかった。",
+          "translation": "Got it.",
           "tokens": [
             {
               "surface": "わかった",
@@ -881,6 +908,7 @@
         },
         {
           "text": "おやすみなさい。",
+          "translation": "Good night.",
           "tokens": [
             {
               "surface": "おやすみなさい",
@@ -897,6 +925,7 @@
         },
         {
           "text": "またね。",
+          "translation": "See you.",
           "tokens": [
             {
               "surface": "またね",
@@ -922,6 +951,7 @@
       "sentences": [
         {
           "text": "朝、家族に「おはよう」と言います。",
+          "translation": "In the morning, you say \"ohayō\" to your family.",
           "tokens": [
             {
               "surface": "朝",
@@ -981,6 +1011,7 @@
         },
         {
           "text": "会社では「おはようございます」です。",
+          "translation": "At work, it's \"ohayō gozaimasu.\"",
           "tokens": [
             {
               "surface": "会社",
@@ -1029,6 +1060,7 @@
         },
         {
           "text": "昼ご飯の前には「いただきます」、後には「ごちそうさま」と言います。",
+          "translation": "You say \"itadakimasu\" before lunch and \"gochisōsama\" after it.",
           "tokens": [
             {
               "surface": "昼ご飯",
@@ -1130,6 +1162,7 @@
         },
         {
           "text": "日本語では「あなた」をあまり使わないで、名前で呼びます。",
+          "translation": "In Japanese, people don't use \"anata\" (you) much; they use names instead.",
           "tokens": [
             {
               "surface": "日本語",
@@ -1209,6 +1242,7 @@
         },
         {
           "text": "久しぶりに会う人には「お元気ですか」と聞きます。",
+          "translation": "To someone you haven't seen in a while, you ask \"o-genki desu ka?\" (how are you?).",
           "tokens": [
             {
               "surface": "久しぶり",
@@ -1277,6 +1311,7 @@
         },
         {
           "text": "部屋を出るときは「失礼します」と言います。",
+          "translation": "When leaving a room, you say \"shitsurei shimasu.\"",
           "tokens": [
             {
               "surface": "部屋",
@@ -1340,6 +1375,7 @@
         },
         {
           "text": "人を呼ぶときは「すみません」が便利です。",
+          "translation": "\"Sumimasen\" is handy for getting someone's attention.",
           "tokens": [
             {
               "surface": "人",
@@ -1408,6 +1444,7 @@
         },
         {
           "text": "長い別れのときは「さようなら」と言います。",
+          "translation": "For a long parting, you say \"sayōnara.\"",
           "tokens": [
             {
               "surface": "長い",
@@ -1480,6 +1517,7 @@
       "sentences": [
         {
           "text": "今日は朝が早いです。",
+          "translation": "I have an early morning today.",
           "tokens": [
             {
               "surface": "今日",
@@ -1521,6 +1559,7 @@
         },
         {
           "text": "今は午前六時半です。",
+          "translation": "It's 6:30 a.m. now.",
           "tokens": [
             {
               "surface": "今",
@@ -1567,6 +1606,7 @@
         },
         {
           "text": "毎日七時の電車に乗ります。",
+          "translation": "I take the seven o'clock train every day.",
           "tokens": [
             {
               "surface": "毎日",
@@ -1613,6 +1653,7 @@
         },
         {
           "text": "会社まで四十五分かかります。",
+          "translation": "It takes 45 minutes to get to the office.",
           "tokens": [
             {
               "surface": "会社",
@@ -1644,6 +1685,7 @@
         },
         {
           "text": "昼の休みは一時間だけです。",
+          "translation": "The lunch break is only one hour.",
           "tokens": [
             {
               "surface": "昼",
@@ -1695,6 +1737,7 @@
         },
         {
           "text": "午後は三時から会議があります。",
+          "translation": "In the afternoon, there's a meeting from three o'clock.",
           "tokens": [
             {
               "surface": "午後",
@@ -1746,6 +1789,7 @@
         },
         {
           "text": "夜は九時ごろ帰ります。",
+          "translation": "At night, I get home around nine.",
           "tokens": [
             {
               "surface": "夜",
@@ -1787,6 +1831,7 @@
         },
         {
           "text": "来週は、会議が今週より遅い時間に始まります。",
+          "translation": "Next week, the meeting starts later than it does this week.",
           "tokens": [
             {
               "surface": "来週",
@@ -1863,6 +1908,7 @@
       "sentences": [
         {
           "text": "すみません、このパンはいくらですか。",
+          "translation": "Excuse me, how much is this bread?",
           "tokens": [
             {
               "surface": "すみません",
@@ -1915,6 +1961,7 @@
         },
         {
           "text": "一つ百円です。",
+          "translation": "It's 100 yen each.",
           "tokens": [
             {
               "surface": "一つ",
@@ -1946,6 +1993,7 @@
         },
         {
           "text": "じゃあ、三つください。",
+          "translation": "I'll take three, then.",
           "tokens": [
             {
               "surface": "じゃあ",
@@ -1978,6 +2026,7 @@
         },
         {
           "text": "全部で三百円です。",
+          "translation": "That's 300 yen altogether.",
           "tokens": [
             {
               "surface": "全部",
@@ -2009,6 +2058,7 @@
         },
         {
           "text": "先週は半分の値段でしたね。",
+          "translation": "It was half price last week, wasn't it?",
           "tokens": [
             {
               "surface": "先週",
@@ -2055,6 +2105,7 @@
         },
         {
           "text": "はい、月に一日だけのセールでした。",
+          "translation": "Yes, it was a sale held only one day a month.",
           "tokens": [
             {
               "surface": "はい",
@@ -2117,6 +2168,7 @@
         },
         {
           "text": "次のセールは何曜日ですか。",
+          "translation": "What day of the week is the next sale?",
           "tokens": [
             {
               "surface": "次",
@@ -2168,6 +2220,7 @@
         },
         {
           "text": "来月の八日、土曜日です。",
+          "translation": "It's Saturday the 8th of next month.",
           "tokens": [
             {
               "surface": "来月",
@@ -2210,6 +2263,7 @@
         },
         {
           "text": "電話番号を書いていただければ、前の日にお知らせします。",
+          "translation": "If you write down your phone number, we'll let you know the day before.",
           "tokens": [
             {
               "surface": "電話",
@@ -2286,6 +2340,7 @@
       "sentences": [
         {
           "text": "昨日、新しい時計を買いました。",
+          "translation": "I bought a new watch yesterday.",
           "tokens": [
             {
               "surface": "昨日",
@@ -2328,6 +2383,7 @@
         },
         {
           "text": "値段は一万二千円でした。",
+          "translation": "It cost 12,000 yen.",
           "tokens": [
             {
               "surface": "値段",
@@ -2359,6 +2415,7 @@
         },
         {
           "text": "この時計は秒まで正確です。",
+          "translation": "This watch is accurate to the second.",
           "tokens": [
             {
               "surface": "この",
@@ -2405,6 +2462,7 @@
         },
         {
           "text": "古い時計は電池がゼロになって、止まりました。",
+          "translation": "My old watch's battery died, and it stopped.",
           "tokens": [
             {
               "surface": "古い",
@@ -2467,6 +2525,7 @@
         },
         {
           "text": "店の営業時間は何時から何時までですか。",
+          "translation": "What are the shop's opening hours?",
           "tokens": [
             {
               "surface": "店",
@@ -2538,6 +2597,7 @@
         },
         {
           "text": "明日は十時から二時までです。",
+          "translation": "Tomorrow it's from ten to two.",
           "tokens": [
             {
               "surface": "明日",
@@ -2594,6 +2654,7 @@
         },
         {
           "text": "お休みはいつですか。",
+          "translation": "When are you closed?",
           "tokens": [
             {
               "surface": "お",
@@ -2635,6 +2696,7 @@
         },
         {
           "text": "水曜日です。",
+          "translation": "On Wednesdays.",
           "tokens": [
             {
               "surface": "水曜日",
@@ -2656,6 +2718,7 @@
         },
         {
           "text": "バスの時刻表も今年の春から変わりました。",
+          "translation": "The bus timetable also changed this spring.",
           "tokens": [
             {
               "surface": "バス",
@@ -2712,6 +2775,7 @@
         },
         {
           "text": "一年は早いですね。",
+          "translation": "A year goes by fast, doesn't it?",
           "tokens": [
             {
               "surface": "一年",
@@ -2748,6 +2812,7 @@
         },
         {
           "text": "帰りにケーキを二つ買いましょう。",
+          "translation": "Let's buy two cakes on the way home.",
           "tokens": [
             {
               "surface": "帰り",
@@ -2798,6 +2863,7 @@
       "sentences": [
         {
           "text": "友達と駅の近くの居酒屋に行きました。",
+          "translation": "I went to an izakaya near the station with a friend.",
           "tokens": [
             {
               "surface": "友達",
@@ -2854,6 +2920,7 @@
         },
         {
           "text": "すみません、メニューをお願いします。",
+          "translation": "Excuse me, could we have a menu, please?",
           "tokens": [
             {
               "surface": "すみません",
@@ -2891,6 +2958,7 @@
         },
         {
           "text": "おすすめは何ですか。",
+          "translation": "What do you recommend?",
           "tokens": [
             {
               "surface": "おすすめ",
@@ -2927,6 +2995,7 @@
         },
         {
           "text": "今日は魚がおいしいですよ。",
+          "translation": "The fish is good today.",
           "tokens": [
             {
               "surface": "今日",
@@ -2973,6 +3042,7 @@
         },
         {
           "text": "じゃあ、寿司と野菜のてんぷらを注文します。",
+          "translation": "Then we'll order sushi and vegetable tempura.",
           "tokens": [
             {
               "surface": "じゃあ",
@@ -3035,6 +3105,7 @@
         },
         {
           "text": "お飲み物は？",
+          "translation": "And to drink?",
           "tokens": [
             {
               "surface": "お",
@@ -3061,6 +3132,7 @@
         },
         {
           "text": "私はビール、友達はお茶をお願いします。",
+          "translation": "A beer for me and tea for my friend, please.",
           "tokens": [
             {
               "surface": "私",
@@ -3118,6 +3190,7 @@
         },
         {
           "text": "私は卵のアレルギーがあります。",
+          "translation": "I have an egg allergy.",
           "tokens": [
             {
               "surface": "私",
@@ -3164,6 +3237,7 @@
         },
         {
           "text": "これに卵は入っていますか。",
+          "translation": "Is there egg in this?",
           "tokens": [
             {
               "surface": "これ",
@@ -3205,6 +3279,7 @@
         },
         {
           "text": "てんぷらには入っています。",
+          "translation": "There is in the tempura.",
           "tokens": [
             {
               "surface": "てんぷら",
@@ -3236,6 +3311,7 @@
         },
         {
           "text": "焼き野菜なら大丈夫です。",
+          "translation": "The grilled vegetables are fine.",
           "tokens": [
             {
               "surface": "焼き",
@@ -3272,6 +3348,7 @@
         },
         {
           "text": "では、それにします。",
+          "translation": "I'll have that, then.",
           "tokens": [
             {
               "surface": "では",
@@ -3309,6 +3386,7 @@
         },
         {
           "text": "いただきます。",
+          "translation": "Let's eat. (said before a meal)",
           "tokens": [
             {
               "surface": "いただきます",
@@ -3325,6 +3403,7 @@
         },
         {
           "text": "お腹がいっぱいです。",
+          "translation": "I'm full.",
           "tokens": [
             {
               "surface": "お腹",
@@ -3356,6 +3435,7 @@
         },
         {
           "text": "ごちそうさまでした。",
+          "translation": "Thank you for the meal.",
           "tokens": [
             {
               "surface": "ごちそうさま",
@@ -3377,6 +3457,7 @@
         },
         {
           "text": "お会計をお願いします。",
+          "translation": "The bill, please.",
           "tokens": [
             {
               "surface": "お会計",
@@ -3412,6 +3493,7 @@
       "sentences": [
         {
           "text": "朝ごはんはホテルでパンと果物を食べます。",
+          "translation": "For breakfast, I eat bread and fruit at the hotel.",
           "tokens": [
             {
               "surface": "朝ごはん",
@@ -3468,6 +3550,7 @@
         },
         {
           "text": "飲み物はコーヒーか紅茶です。",
+          "translation": "The drink is coffee or black tea.",
           "tokens": [
             {
               "surface": "飲み物",
@@ -3509,6 +3592,7 @@
         },
         {
           "text": "旅館の朝食なら、ご飯と魚が出ます。",
+          "translation": "A ryokan breakfast comes with rice and fish.",
           "tokens": [
             {
               "surface": "旅館",
@@ -3571,6 +3655,7 @@
         },
         {
           "text": "昼ご飯は小さいレストランでラーメンを食べます。",
+          "translation": "For lunch, I eat ramen at a small restaurant.",
           "tokens": [
             {
               "surface": "昼ご飯",
@@ -3622,6 +3707,7 @@
         },
         {
           "text": "熱いラーメンは少し辛いですが、とてもおいしいです。",
+          "translation": "The hot ramen is a little spicy, but very good.",
           "tokens": [
             {
               "surface": "熱い",
@@ -3689,6 +3775,7 @@
         },
         {
           "text": "暑い日は、冷たいそばやうどんもいいです。",
+          "translation": "On hot days, cold soba or udon is nice too.",
           "tokens": [
             {
               "surface": "暑い",
@@ -3756,6 +3843,7 @@
         },
         {
           "text": "箸が難しいときは、フォークやスプーンを借ります。",
+          "translation": "When chopsticks are hard to use, I borrow a fork or spoon.",
           "tokens": [
             {
               "surface": "箸",
@@ -3823,6 +3911,7 @@
         },
         {
           "text": "午後はカフェで甘いケーキと冷たいジュースを楽しみます。",
+          "translation": "In the afternoon, I enjoy sweet cake and cold juice at a cafe.",
           "tokens": [
             {
               "surface": "午後",
@@ -3889,6 +3978,7 @@
         },
         {
           "text": "晩ごはんは、肉の弁当を買って部屋で食べます。",
+          "translation": "For dinner, I buy a meat bento and eat it in my room.",
           "tokens": [
             {
               "surface": "晩ごはん",
@@ -3956,6 +4046,7 @@
         },
         {
           "text": "お酒は飲まないで、水を飲みます。",
+          "translation": "I drink water instead of alcohol.",
           "tokens": [
             {
               "surface": "お酒",
@@ -4012,6 +4103,7 @@
       "sentences": [
         {
           "text": "来週、新幹線で京都へ行きます。",
+          "translation": "Next week, I'm going to Kyoto by shinkansen.",
           "tokens": [
             {
               "surface": "来週",
@@ -4059,6 +4151,7 @@
         },
         {
           "text": "混むかもしれないので、指定席を予約しました。",
+          "translation": "It might be crowded, so I booked a reserved seat.",
           "tokens": [
             {
               "surface": "混む",
@@ -4111,6 +4204,7 @@
         },
         {
           "text": "当日は地下鉄で東京駅まで行きます。",
+          "translation": "On the day, I'll take the subway to Tokyo Station.",
           "tokens": [
             {
               "surface": "当日",
@@ -4162,6 +4256,7 @@
         },
         {
           "text": "改札の前で切符を確認します。",
+          "translation": "I'll check my ticket in front of the ticket gate.",
           "tokens": [
             {
               "surface": "改札",
@@ -4213,6 +4308,7 @@
         },
         {
           "text": "ホームは十四番線です。",
+          "translation": "The platform is track 14.",
           "tokens": [
             {
               "surface": "ホーム",
@@ -4244,6 +4340,7 @@
         },
         {
           "text": "出発は九時、到着は十一時ごろです。",
+          "translation": "Departure is at nine, and arrival is around eleven.",
           "tokens": [
             {
               "surface": "出発",
@@ -4306,6 +4403,7 @@
         },
         {
           "text": "自由席と違って、席を探さなくてもいいです。",
+          "translation": "Unlike with unreserved seating, I don't have to look for a seat.",
           "tokens": [
             {
               "surface": "自由席",
@@ -4368,6 +4466,7 @@
         },
         {
           "text": "京都で電車を降りて、バス乗り場へ歩きます。",
+          "translation": "I'll get off the train in Kyoto and walk to the bus stop.",
           "tokens": [
             {
               "surface": "京都",
@@ -4439,6 +4538,7 @@
       "sentences": [
         {
           "text": "すみません、空港に行く電車はどれですか。",
+          "translation": "Excuse me, which train goes to the airport?",
           "tokens": [
             {
               "surface": "すみません",
@@ -4501,6 +4601,7 @@
         },
         {
           "text": "二番ホームの急行か特急です。",
+          "translation": "The express or limited express on platform 2.",
           "tokens": [
             {
               "surface": "二",
@@ -4552,6 +4653,7 @@
         },
         {
           "text": "普通の各駅停車でも行けますが、時間がかかります。",
+          "translation": "You can also take the local all-stops train, but it takes longer.",
           "tokens": [
             {
               "surface": "普通",
@@ -4614,6 +4716,7 @@
         },
         {
           "text": "事故で少し遅延しています。",
+          "translation": "There's a slight delay because of an accident.",
           "tokens": [
             {
               "surface": "事故",
@@ -4650,6 +4753,7 @@
         },
         {
           "text": "終電は何時ですか。",
+          "translation": "What time is the last train?",
           "tokens": [
             {
               "surface": "終電",
@@ -4691,6 +4795,7 @@
         },
         {
           "text": "時刻表だと、十一時半です。",
+          "translation": "According to the timetable, it's 11:30.",
           "tokens": [
             {
               "surface": "時刻表",
@@ -4728,6 +4833,7 @@
         },
         {
           "text": "乗り換えはありますか。",
+          "translation": "Do I need to change trains?",
           "tokens": [
             {
               "surface": "乗り換え",
@@ -4759,6 +4865,7 @@
         },
         {
           "text": "路線図のこの駅で乗り換えてください。",
+          "translation": "Please change at this station on the route map.",
           "tokens": [
             {
               "surface": "路線図",
@@ -4805,6 +4912,7 @@
         },
         {
           "text": "もし間に合わなければ、タクシーに乗ります。",
+          "translation": "If we don't make it, we'll take a taxi.",
           "tokens": [
             {
               "surface": "もし",
@@ -4847,6 +4955,7 @@
         },
         {
           "text": "飛行機は明日の朝なので、始発でも大丈夫かもしれません。",
+          "translation": "The flight is tomorrow morning, so the first train might be fine.",
           "tokens": [
             {
               "surface": "飛行機",
@@ -4928,6 +5037,7 @@
       "sentences": [
         {
           "text": "私は定期券で通勤しています。",
+          "translation": "I commute with a commuter pass.",
           "tokens": [
             {
               "surface": "私",
@@ -4969,6 +5079,7 @@
         },
         {
           "text": "家から駅までの道を十分歩きます。",
+          "translation": "I walk ten minutes from home to the station.",
           "tokens": [
             {
               "surface": "家",
@@ -5025,6 +5136,7 @@
         },
         {
           "text": "北口はいつも混んでいるので、南口の入り口を使います。",
+          "translation": "The north exit is always crowded, so I use the entrance at the south exit.",
           "tokens": [
             {
               "surface": "北口",
@@ -5092,6 +5204,7 @@
         },
         {
           "text": "会社の近くの出口は西口です。",
+          "translation": "The exit near my office is the west exit.",
           "tokens": [
             {
               "surface": "会社",
@@ -5143,6 +5256,7 @@
         },
         {
           "text": "帰りは東口からバスに乗ることもあります。",
+          "translation": "On the way home, I sometimes take a bus from the east exit.",
           "tokens": [
             {
               "surface": "帰り",
@@ -5204,6 +5318,7 @@
         },
         {
           "text": "運賃は二百円です。",
+          "translation": "The fare is 200 yen.",
           "tokens": [
             {
               "surface": "運賃",
@@ -5244,6 +5359,7 @@
       "sentences": [
         {
           "text": "今夜は古い旅館に一泊します。",
+          "translation": "Tonight I'm staying one night at an old ryokan.",
           "tokens": [
             {
               "surface": "今夜",
@@ -5290,6 +5406,7 @@
         },
         {
           "text": "明日は駅の近くのホテルに泊まります。",
+          "translation": "Tomorrow I'll stay at a hotel near the station.",
           "tokens": [
             {
               "surface": "明日",
@@ -5346,6 +5463,7 @@
         },
         {
           "text": "フロントでチェックインして、部屋の鍵をもらいました。",
+          "translation": "I checked in at the front desk and got my room key.",
           "tokens": [
             {
               "surface": "フロント",
@@ -5408,6 +5526,7 @@
         },
         {
           "text": "部屋は二階なので、階段を使います。",
+          "translation": "My room is on the second floor, so I use the stairs.",
           "tokens": [
             {
               "surface": "部屋",
@@ -5460,6 +5579,7 @@
         },
         {
           "text": "夕食の前に温泉に入りました。",
+          "translation": "I bathed in the hot spring before dinner.",
           "tokens": [
             {
               "surface": "夕食",
@@ -5506,6 +5626,7 @@
         },
         {
           "text": "お風呂には石鹸とシャンプーがあります。",
+          "translation": "There's soap and shampoo in the bath.",
           "tokens": [
             {
               "surface": "お風呂",
@@ -5557,6 +5678,7 @@
         },
         {
           "text": "タオルと歯磨きのセットは部屋にあります。",
+          "translation": "The towel and toothbrush set are in the room.",
           "tokens": [
             {
               "surface": "タオル",
@@ -5613,6 +5735,7 @@
         },
         {
           "text": "浴衣を着て、ゆっくりします。",
+          "translation": "I put on a yukata and relax.",
           "tokens": [
             {
               "surface": "浴衣",
@@ -5655,6 +5778,7 @@
         },
         {
           "text": "夜は布団で寝ます。",
+          "translation": "At night, I sleep on a futon.",
           "tokens": [
             {
               "surface": "夜",
@@ -5691,6 +5815,7 @@
         },
         {
           "text": "枕も毛布も気持ちいいです。",
+          "translation": "Both the pillow and the blanket are comfortable.",
           "tokens": [
             {
               "surface": "枕",
@@ -5732,6 +5857,7 @@
         },
         {
           "text": "朝食は一階で七時からです。",
+          "translation": "Breakfast is on the first floor from seven o'clock.",
           "tokens": [
             {
               "surface": "朝食",
@@ -5792,6 +5918,7 @@
       "sentences": [
         {
           "text": "予約したスミスです。",
+          "translation": "I'm Smith. I have a reservation.",
           "tokens": [
             {
               "surface": "予約",
@@ -5823,6 +5950,7 @@
         },
         {
           "text": "禁煙の部屋をお願いします。",
+          "translation": "A non-smoking room, please.",
           "tokens": [
             {
               "surface": "禁煙",
@@ -5859,6 +5987,7 @@
         },
         {
           "text": "はい、喫煙はロビーの外でお願いします。",
+          "translation": "Certainly. Please smoke outside the lobby.",
           "tokens": [
             {
               "surface": "はい",
@@ -5916,6 +6045,7 @@
         },
         {
           "text": "こちらがカードキーです。",
+          "translation": "Here is your key card.",
           "tokens": [
             {
               "surface": "こちら",
@@ -5947,6 +6077,7 @@
         },
         {
           "text": "電波が弱いですが、Wi-Fiのパスワードはありますか。",
+          "translation": "The signal is weak. Is there a Wi-Fi password?",
           "tokens": [
             {
               "surface": "電波",
@@ -6019,6 +6150,7 @@
         },
         {
           "text": "カードの裏に書いてあります。",
+          "translation": "It's written on the back of the card.",
           "tokens": [
             {
               "surface": "カード",
@@ -6055,6 +6187,7 @@
         },
         {
           "text": "部屋にはベッドとテレビとエアコンがあります。",
+          "translation": "The room has a bed, a TV and an air conditioner.",
           "tokens": [
             {
               "surface": "部屋",
@@ -6116,6 +6249,7 @@
         },
         {
           "text": "コンセントはベッドの横なので、寝ながら充電できます。",
+          "translation": "The outlet is beside the bed, so you can charge things while lying down.",
           "tokens": [
             {
               "surface": "コンセント",
@@ -6183,6 +6317,7 @@
         },
         {
           "text": "シャワーとトイレもきれいです。",
+          "translation": "The shower and toilet are clean too.",
           "tokens": [
             {
               "surface": "シャワー",
@@ -6224,6 +6359,7 @@
         },
         {
           "text": "洗濯はできますか。",
+          "translation": "Can I do laundry?",
           "tokens": [
             {
               "surface": "洗濯",
@@ -6255,6 +6391,7 @@
         },
         {
           "text": "はい、地下に洗濯機があります。",
+          "translation": "Yes, there's a washing machine in the basement.",
           "tokens": [
             {
               "surface": "はい",
@@ -6302,6 +6439,7 @@
         },
         {
           "text": "エレベーターを使ってください。",
+          "translation": "Please use the elevator.",
           "tokens": [
             {
               "surface": "エレベーター",
@@ -6333,6 +6471,7 @@
         },
         {
           "text": "掃除は毎日午前中にします。",
+          "translation": "Cleaning is done every morning.",
           "tokens": [
             {
               "surface": "掃除",
@@ -6374,6 +6513,7 @@
         },
         {
           "text": "チェックアウトの後、スーツケースを預けることはできますか。",
+          "translation": "Can I leave my suitcase here after checkout?",
           "tokens": [
             {
               "surface": "チェックアウト",
@@ -6441,6 +6581,7 @@
         },
         {
           "text": "もちろんです。",
+          "translation": "Of course.",
           "tokens": [
             {
               "surface": "もちろん",
@@ -6462,6 +6603,7 @@
         },
         {
           "text": "お荷物はフロントでお預かりします。",
+          "translation": "We'll look after your luggage at the front desk.",
           "tokens": [
             {
               "surface": "お",
@@ -6517,6 +6659,7 @@
       "sentences": [
         {
           "text": "週末、デパートへシャツを買いに行きました。",
+          "translation": "At the weekend, I went to a department store to buy a shirt.",
           "tokens": [
             {
               "surface": "週末",
@@ -6574,6 +6717,7 @@
         },
         {
           "text": "すみません、試着してもいいですか。",
+          "translation": "Excuse me, may I try this on?",
           "tokens": [
             {
               "surface": "すみません",
@@ -6626,6 +6770,7 @@
         },
         {
           "text": "どうぞ。",
+          "translation": "Go ahead.",
           "tokens": [
             {
               "surface": "どうぞ",
@@ -6642,6 +6787,7 @@
         },
         {
           "text": "サイズはいかがですか。",
+          "translation": "How is the size?",
           "tokens": [
             {
               "surface": "サイズ",
@@ -6673,6 +6819,7 @@
         },
         {
           "text": "ちょっと大きいです。",
+          "translation": "It's a little big.",
           "tokens": [
             {
               "surface": "ちょっと",
@@ -6699,6 +6846,7 @@
         },
         {
           "text": "小さいのはありますか。",
+          "translation": "Do you have a smaller one?",
           "tokens": [
             {
               "surface": "小さい",
@@ -6735,6 +6883,7 @@
         },
         {
           "text": "申し訳ありません、その色は売り切れです。",
+          "translation": "I'm very sorry, that color is sold out.",
           "tokens": [
             {
               "surface": "申し訳ありません",
@@ -6782,6 +6931,7 @@
         },
         {
           "text": "青ならあります。",
+          "translation": "We do have it in blue.",
           "tokens": [
             {
               "surface": "青",
@@ -6808,6 +6958,7 @@
         },
         {
           "text": "値段は同じですか。",
+          "translation": "Is the price the same?",
           "tokens": [
             {
               "surface": "値段",
@@ -6844,6 +6995,7 @@
         },
         {
           "text": "高いですか。",
+          "translation": "Is it expensive?",
           "tokens": [
             {
               "surface": "高い",
@@ -6870,6 +7022,7 @@
         },
         {
           "text": "いいえ、今はセールなので、二割引で安くなっています。",
+          "translation": "No, there's a sale on now, so it's 20% off.",
           "tokens": [
             {
               "surface": "いいえ",
@@ -6943,6 +7096,7 @@
         },
         {
           "text": "じゃあ、これをください。",
+          "translation": "I'll take this one, then.",
           "tokens": [
             {
               "surface": "じゃあ",
@@ -6980,6 +7134,7 @@
         },
         {
           "text": "クレジットカードは使えますか。",
+          "translation": "Can I use a credit card?",
           "tokens": [
             {
               "surface": "クレジットカード",
@@ -7011,6 +7166,7 @@
         },
         {
           "text": "はい。",
+          "translation": "Yes.",
           "tokens": [
             {
               "surface": "はい",
@@ -7027,6 +7183,7 @@
         },
         {
           "text": "返品や交換にはレシートが必要です。",
+          "translation": "You need the receipt for returns or exchanges.",
           "tokens": [
             {
               "surface": "返品",
@@ -7087,6 +7244,7 @@
       "sentences": [
         {
           "text": "帰る前に、お土産を買いたいです。",
+          "translation": "I want to buy souvenirs before I go home.",
           "tokens": [
             {
               "surface": "帰る",
@@ -7139,6 +7297,7 @@
         },
         {
           "text": "まず、銀行でお金を両替します。",
+          "translation": "First, I'll exchange money at the bank.",
           "tokens": [
             {
               "surface": "まず",
@@ -7191,6 +7350,7 @@
         },
         {
           "text": "預金はあまりないので、買いすぎないようにします。",
+          "translation": "I don't have much in savings, so I'll try not to buy too much.",
           "tokens": [
             {
               "surface": "預金",
@@ -7248,6 +7408,7 @@
         },
         {
           "text": "コンビニやスーパーより、この店のほうがいろいろ売っています。",
+          "translation": "This shop sells more kinds of things than convenience stores or supermarkets.",
           "tokens": [
             {
               "surface": "コンビニ",
@@ -7320,6 +7481,7 @@
         },
         {
           "text": "まだ営業中です。",
+          "translation": "It's still open.",
           "tokens": [
             {
               "surface": "まだ",
@@ -7346,6 +7508,7 @@
         },
         {
           "text": "営業時間は八時までです。",
+          "translation": "It's open until eight.",
           "tokens": [
             {
               "surface": "営業時間",
@@ -7387,6 +7550,7 @@
         },
         {
           "text": "これはいくらですか。",
+          "translation": "How much is this?",
           "tokens": [
             {
               "surface": "これ",
@@ -7423,6 +7587,7 @@
         },
         {
           "text": "千円です。",
+          "translation": "It's 1,000 yen.",
           "tokens": [
             {
               "surface": "千",
@@ -7449,6 +7614,7 @@
         },
         {
           "text": "パスポートがあれば、消費税は免税になります。",
+          "translation": "With a passport, you don't have to pay consumption tax.",
           "tokens": [
             {
               "surface": "パスポート",
@@ -7506,6 +7672,7 @@
         },
         {
           "text": "レジで支払いをします。",
+          "translation": "I pay at the register.",
           "tokens": [
             {
               "surface": "レジ",
@@ -7542,6 +7709,7 @@
         },
         {
           "text": "現金でもカードでもいいです。",
+          "translation": "Cash or card is fine.",
           "tokens": [
             {
               "surface": "現金",
@@ -7593,6 +7761,7 @@
         },
         {
           "text": "お釣りは小銭と千円札です。",
+          "translation": "The change is coins and a 1,000-yen bill.",
           "tokens": [
             {
               "surface": "お釣り",
@@ -7644,6 +7813,7 @@
         },
         {
           "text": "財布に入れます。",
+          "translation": "I put it in my wallet.",
           "tokens": [
             {
               "surface": "財布",
@@ -7670,6 +7840,7 @@
         },
         {
           "text": "袋と領収書をお願いします。",
+          "translation": "A bag and a receipt, please.",
           "tokens": [
             {
               "surface": "袋",
@@ -7706,6 +7877,7 @@
         },
         {
           "text": "カフェのお会計をしてから、帰ります。",
+          "translation": "I'll pay the bill at the cafe and then go home.",
           "tokens": [
             {
               "surface": "カフェ",
@@ -7758,6 +7930,7 @@
         },
         {
           "text": "帰りの電車の運賃は、小銭で払います。",
+          "translation": "I'll pay the train fare home with coins.",
           "tokens": [
             {
               "surface": "帰り",
@@ -7829,6 +8002,7 @@
       "sentences": [
         {
           "text": "すみません、道に迷いました。",
+          "translation": "Excuse me, I'm lost.",
           "tokens": [
             {
               "surface": "すみません",
@@ -7866,6 +8040,7 @@
         },
         {
           "text": "この場所はどこですか。",
+          "translation": "Where is this place?",
           "tokens": [
             {
               "surface": "この",
@@ -7907,6 +8082,7 @@
         },
         {
           "text": "住所を見せてください。",
+          "translation": "Please show me the address.",
           "tokens": [
             {
               "surface": "住所",
@@ -7938,6 +8114,7 @@
         },
         {
           "text": "地図で調べます。",
+          "translation": "I'll look it up on a map.",
           "tokens": [
             {
               "surface": "地図",
@@ -7964,6 +8141,7 @@
         },
         {
           "text": "まず、この通りをまっすぐ進んでください。",
+          "translation": "First, go straight along this street.",
           "tokens": [
             {
               "surface": "まず",
@@ -8016,6 +8194,7 @@
         },
         {
           "text": "二つ目の信号を右に曲がります。",
+          "translation": "Turn right at the second traffic light.",
           "tokens": [
             {
               "surface": "二つ目",
@@ -8062,6 +8241,7 @@
         },
         {
           "text": "それから橋を渡ると、左に交番があります。",
+          "translation": "Then, when you cross the bridge, there's a police box on the left.",
           "tokens": [
             {
               "surface": "それから",
@@ -8129,6 +8309,7 @@
         },
         {
           "text": "その角でいったん止まって、横断歩道を渡ってください。",
+          "translation": "Stop for a moment at that corner, then use the crosswalk.",
           "tokens": [
             {
               "surface": "その",
@@ -8196,6 +8377,7 @@
         },
         {
           "text": "銀行の隣の白い建物です。",
+          "translation": "It's the white building next to the bank.",
           "tokens": [
             {
               "surface": "銀行",
@@ -8242,6 +8424,7 @@
         },
         {
           "text": "遠いですか。",
+          "translation": "Is it far?",
           "tokens": [
             {
               "surface": "遠い",
@@ -8268,6 +8451,7 @@
         },
         {
           "text": "いいえ、すぐ近くです。",
+          "translation": "No, it's very close.",
           "tokens": [
             {
               "surface": "いいえ",
@@ -8305,6 +8489,7 @@
         },
         {
           "text": "歩いて五分です。",
+          "translation": "It's five minutes on foot.",
           "tokens": [
             {
               "surface": "歩いて",
@@ -8331,6 +8516,7 @@
         },
         {
           "text": "もしわからなければ、交番に戻って聞いてください。",
+          "translation": "If you can't find it, go back to the police box and ask.",
           "tokens": [
             {
               "surface": "もし",
@@ -8392,6 +8578,7 @@
       "sentences": [
         {
           "text": "駅の北口の前に、大きい交差点があります。",
+          "translation": "There's a big intersection in front of the station's north exit.",
           "tokens": [
             {
               "surface": "駅",
@@ -8459,6 +8646,7 @@
         },
         {
           "text": "南口はその反対です。",
+          "translation": "The south exit is on the opposite side.",
           "tokens": [
             {
               "surface": "南口",
@@ -8495,6 +8683,7 @@
         },
         {
           "text": "案内所の人に聞きました。",
+          "translation": "I asked someone at the information desk.",
           "tokens": [
             {
               "surface": "案内所",
@@ -8531,6 +8720,7 @@
         },
         {
           "text": "トイレはどこですか。",
+          "translation": "Where is the toilet?",
           "tokens": [
             {
               "surface": "トイレ",
@@ -8567,6 +8757,7 @@
         },
         {
           "text": "あそこの階段の下です。",
+          "translation": "It's under the stairs over there.",
           "tokens": [
             {
               "surface": "あそこ",
@@ -8608,6 +8799,7 @@
         },
         {
           "text": "こちらへどうぞ。",
+          "translation": "This way, please.",
           "tokens": [
             {
               "surface": "こちら",
@@ -8634,6 +8826,7 @@
         },
         {
           "text": "ロッカーは地下一階、レストランは上の二階にあります。",
+          "translation": "The lockers are on the first basement level, and the restaurants are upstairs on the second floor.",
           "tokens": [
             {
               "surface": "ロッカー",
@@ -8706,6 +8899,7 @@
         },
         {
           "text": "東口はそちら、西口はあちらです。",
+          "translation": "The east exit is that way, and the west exit is over there.",
           "tokens": [
             {
               "surface": "東口",
@@ -8758,6 +8952,7 @@
         },
         {
           "text": "博物館へ行くなら、南ではなく北の出口を使ってください。",
+          "translation": "If you're going to the museum, use the north exit, not the south one.",
           "tokens": [
             {
               "surface": "博物館",
@@ -8845,6 +9040,7 @@
         },
         {
           "text": "非常口はここの後ろと、そこの店の前です。",
+          "translation": "The emergency exits are behind here and in front of that shop.",
           "tokens": [
             {
               "surface": "非常口",
@@ -8922,6 +9118,7 @@
         },
         {
           "text": "外は雨なので、中の道を歩くほうがいいですよ。",
+          "translation": "It's raining outside, so it's better to walk the indoor route.",
           "tokens": [
             {
               "surface": "外",
@@ -9023,6 +9220,7 @@
       "sentences": [
         {
           "text": "朝から体調がよくありません。",
+          "translation": "I haven't felt well since this morning.",
           "tokens": [
             {
               "surface": "朝",
@@ -9059,6 +9257,7 @@
         },
         {
           "text": "頭とのどが痛いです。",
+          "translation": "I have a headache and a sore throat.",
           "tokens": [
             {
               "surface": "頭",
@@ -9100,6 +9299,7 @@
         },
         {
           "text": "咳も出ます。",
+          "translation": "I have a cough too.",
           "tokens": [
             {
               "surface": "咳",
@@ -9126,6 +9326,7 @@
         },
         {
           "text": "体温計で測ると、熱が三十八度ありました。",
+          "translation": "I took my temperature, and it was 38 degrees.",
           "tokens": [
             {
               "surface": "体温計",
@@ -9183,6 +9384,7 @@
         },
         {
           "text": "風邪かもしれないので、マスクをして病院へ行きました。",
+          "translation": "It might be a cold, so I put on a mask and went to the hospital.",
           "tokens": [
             {
               "surface": "風邪",
@@ -9245,6 +9447,7 @@
         },
         {
           "text": "医者の診察を受けます。",
+          "translation": "I see a doctor.",
           "tokens": [
             {
               "surface": "医者",
@@ -9281,6 +9484,7 @@
         },
         {
           "text": "吐き気やめまいはありますか。",
+          "translation": "Do you have any nausea or dizziness?",
           "tokens": [
             {
               "surface": "吐き気",
@@ -9322,6 +9526,7 @@
         },
         {
           "text": "いいえ。",
+          "translation": "No.",
           "tokens": [
             {
               "surface": "いいえ",
@@ -9338,6 +9543,7 @@
         },
         {
           "text": "でも、お腹が少し痛いです。",
+          "translation": "But my stomach hurts a little.",
           "tokens": [
             {
               "surface": "でも",
@@ -9385,6 +9591,7 @@
         },
         {
           "text": "薬のアレルギーはありますか。",
+          "translation": "Are you allergic to any medicine?",
           "tokens": [
             {
               "surface": "薬",
@@ -9426,6 +9633,7 @@
         },
         {
           "text": "ありません。",
+          "translation": "No, I'm not.",
           "tokens": [
             {
               "surface": "ありません",
@@ -9442,6 +9650,7 @@
         },
         {
           "text": "では、処方箋を出します。",
+          "translation": "Then I'll write you a prescription.",
           "tokens": [
             {
               "surface": "では",
@@ -9479,6 +9688,7 @@
         },
         {
           "text": "薬局で薬をもらってください。",
+          "translation": "Please pick up the medicine at a pharmacy.",
           "tokens": [
             {
               "surface": "薬局",
@@ -9520,6 +9730,7 @@
         },
         {
           "text": "保険に入っているので、安心です。",
+          "translation": "I have insurance, so I'm not worried.",
           "tokens": [
             {
               "surface": "保険",
@@ -9567,6 +9778,7 @@
         },
         {
           "text": "痛みはすぐによくなりました。",
+          "translation": "The pain soon got better.",
           "tokens": [
             {
               "surface": "痛み",
@@ -9608,6 +9820,7 @@
         },
         {
           "text": "もう大丈夫です。",
+          "translation": "I'm fine now.",
           "tokens": [
             {
               "surface": "もう",
@@ -9643,6 +9856,7 @@
       "sentences": [
         {
           "text": "助けてください！",
+          "translation": "Please help!",
           "tokens": [
             {
               "surface": "助けて",
@@ -9664,6 +9878,7 @@
         },
         {
           "text": "緊急です。",
+          "translation": "It's an emergency.",
           "tokens": [
             {
               "surface": "緊急",
@@ -9685,6 +9900,7 @@
         },
         {
           "text": "自転車の事故で、友達が怪我をしました。",
+          "translation": "My friend was injured in a bicycle accident.",
           "tokens": [
             {
               "surface": "自転車",
@@ -9747,6 +9963,7 @@
         },
         {
           "text": "足から血が出ています。",
+          "translation": "Their leg is bleeding.",
           "tokens": [
             {
               "surface": "足",
@@ -9783,6 +10000,7 @@
         },
         {
           "text": "すぐに電話で救急車を呼びます。",
+          "translation": "I'll phone for an ambulance right away.",
           "tokens": [
             {
               "surface": "すぐ",
@@ -9829,6 +10047,7 @@
         },
         {
           "text": "それまで、このタオルで傷を押さえてください。",
+          "translation": "Until then, press this towel on the wound.",
           "tokens": [
             {
               "surface": "それまで",
@@ -9886,6 +10105,7 @@
         },
         {
           "text": "警察にも連絡しましたか。",
+          "translation": "Did you contact the police too?",
           "tokens": [
             {
               "surface": "警察",
@@ -9936,6 +10156,7 @@
       "sentences": [
         {
           "text": "小さい怪我なら、絆創膏を使います。",
+          "translation": "For a small injury, use an adhesive bandage.",
           "tokens": [
             {
               "surface": "小さい",
@@ -9983,6 +10204,7 @@
         },
         {
           "text": "地震や火事のときは、非常口から避難します。",
+          "translation": "In an earthquake or fire, evacuate through the emergency exit.",
           "tokens": [
             {
               "surface": "地震",
@@ -10050,6 +10272,7 @@
         },
         {
           "text": "危険なので、エレベーターは使わないでください。",
+          "translation": "It's dangerous, so please don't use the elevator.",
           "tokens": [
             {
               "surface": "危険",
@@ -10097,6 +10320,7 @@
         },
         {
           "text": "落し物や盗難のときは、交番へ行きます。",
+          "translation": "For lost property or theft, go to a police box.",
           "tokens": [
             {
               "surface": "落し物",
@@ -10159,6 +10383,7 @@
         },
         {
           "text": "泥棒にパスポートをとられたら、大使館にも連絡してください。",
+          "translation": "If a thief takes your passport, contact your embassy too.",
           "tokens": [
             {
               "surface": "泥棒",

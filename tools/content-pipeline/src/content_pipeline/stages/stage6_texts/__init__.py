@@ -2,6 +2,9 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -32,6 +35,29 @@ _PURE_NUMERIC_UNIT_RE = re.compile(
 )
 
 _TOKENIZER = Dictionary(dict="core").create()
+
+_SENTENCE_PAUSE_SECONDS = 0.4
+_GRAMMAR = {"助詞", "助動詞"}
+KANJI = r"[一-龯々]+"
+_KANJI_RE = re.compile(KANJI)
+_PART_RE = re.compile(rf"{KANJI}|(?:(?!{KANJI}).)+")
+_PARTICLE_PRONUNCIATION: dict[str, str] = {
+    "は": "わ",
+    "へ": "え",
+    "を": "お",
+}
+_SPOKEN_SURFACE_OVERRIDES: dict[str, str] = {
+    "私": "わたし",
+}
+
+
+def _pos(m: dict[str, Any], i: int) -> str:
+    return m["pos"][i] if len(m["pos"]) > i else ""
+
+
+def _is_ending(m: dict[str, Any]) -> bool:
+    helper = _pos(m, 0) in {"動詞", "形容詞"} and _pos(m, 1) == "非自立可能"
+    return _pos(m, 0) in _GRAMMAR or helper
 
 
 def _normalize_morpheme(surface: str) -> tuple[str, str, tuple[str, ...]]:
@@ -87,33 +113,79 @@ def _lookup_entry(
     overlapping: list[dict[str, Any]],
     entry_index: dict[str, Any],
 ) -> str | None:
-    by_surface = entry_index["by_surface"]
-    by_reading = entry_index["by_reading"]
-    by_norm_pos = entry_index["by_norm_pos"]
-    by_norm = entry_index["by_norm"]
+    if overlapping and _pos(overlapping[0], 0) in _GRAMMAR:
+        return None
+    key = entry_index["by_surface"].get(surface)
+    if key and key.split("|")[1] == reading:
+        return key
 
-    if surface in by_surface:
-        return by_surface[surface]
-    if reading and reading in by_reading:
-        return by_reading[reading]
+    # Reading-only matches are allowed for words written in kana
+    grammar = bool(overlapping) and _pos(overlapping[0], 0) in _GRAMMAR
+    if not grammar and surface == reading and reading in entry_index["by_reading"]:
+        return entry_index["by_reading"][reading]
 
-    if overlapping:
-        norm = nfc_normalize("".join(m["normalized"] for m in overlapping))
-        pos0 = overlapping[0]["pos"][0] if overlapping[0]["pos"] else ""
-        if (norm, pos0) in by_norm_pos:
-            return by_norm_pos[(norm, pos0)]
-        if norm in by_norm:
-            return by_norm[norm]
-        for m in overlapping:
-            m_pos0 = m["pos"][0] if m["pos"] else ""
-            if m_pos0 in {"補助記号", "助詞", "助動詞"}:
-                continue
-            if (m["normalized"], m_pos0) in by_norm_pos:
-                return by_norm_pos[(m["normalized"], m_pos0)]
-            if m["normalized"] in by_norm:
-                return by_norm[m["normalized"]]
+    if not overlapping:
+        return None
+    head, *tail = overlapping
+    if grammar or _pos(head, 0) == "補助記号" or not all(map(_is_ending, tail)):
+        return None
+    norm = head["normalized"]
+    key = entry_index["by_norm_pos"].get((norm, _pos(head, 0))) or entry_index["by_norm"].get(norm)
+    if key and key.split("|")[0] == surface and key.split("|")[1] != reading:
+        return None
+    return key
 
-    return None
+
+def ruby_segments(surface: str, reading: str) -> list[dict[str, str]] | None:
+    parts = _PART_RE.findall(surface)
+    is_kanji = [bool(_KANJI_RE.fullmatch(p)) for p in parts]
+    if all(is_kanji) or not any(is_kanji):
+        return None
+    pattern = "".join("(.+?)" if k else re.escape(p) for p, k in zip(parts, is_kanji, strict=False))
+    match = re.fullmatch(pattern, reading)
+    if not match:
+        return None
+    readings = iter(match.groups())
+    return [
+        {"text": p, "reading": next(readings)} if k else {"text": p}
+        for p, k in zip(parts, is_kanji, strict=False)
+    ]
+
+
+def validate_ruby_segments(
+    surface: str,
+    reading: str,
+    segments: list[dict[str, Any]],
+) -> None:
+    if not isinstance(segments, list) or not segments:
+        raise ValueError(f"Token '{surface}': rubySegments must be a non-empty list")
+
+    joined_text = ""
+    joined_reading = ""
+    for seg in segments:
+        if not isinstance(seg, dict) or not isinstance(seg.get("text"), str) or not seg["text"]:
+            raise ValueError(f"Token '{surface}': each rubySegment must have non-empty 'text'")
+        seg_text = nfc_normalize(seg["text"])
+        seg_reading = seg.get("reading")
+        has_kanji = bool(_KANJI_RE.search(seg_text))
+        if has_kanji and (not isinstance(seg_reading, str) or not seg_reading):
+            raise ValueError(f"Token '{surface}': kanji segment '{seg_text}' is missing a reading")
+        if not has_kanji and seg_reading is not None:
+            raise ValueError(
+                f"Token '{surface}': kana-only segment '{seg_text}' must not have a reading"
+            )
+        joined_text += seg_text
+        joined_reading += nfc_normalize(seg_reading) if seg_reading is not None else seg_text
+
+    if joined_text != surface:
+        raise ValueError(
+            f"Token '{surface}': rubySegments text '{joined_text}' does not match surface"
+        )
+    if joined_reading != reading:
+        raise ValueError(
+            f"Token '{surface}': rubySegments reading '{joined_reading}' "
+            f"does not match reading '{reading}'"
+        )
 
 
 def _load_existing_text_audio(seed_path: Path) -> dict[str, dict[str, Any]]:
@@ -196,6 +268,28 @@ def _compute_text_coverage(
                 linked_tokens.append(item)
                 continue
 
+            if surface and reading:
+                parts = _PART_RE.findall(surface)
+                is_kanji = [bool(_KANJI_RE.fullmatch(p)) for p in parts]
+                is_mixed = any(is_kanji) and not all(is_kanji)
+                if "rubySegments" in item and item["rubySegments"] is not None:
+                    validate_ruby_segments(surface, reading, item["rubySegments"])
+                elif is_mixed:
+                    generated = ruby_segments(surface, reading)
+                    if generated is None:
+                        raise ValueError(
+                            f"Token '{surface}' ({reading}): could not derive rubySegments"
+                        )
+                    validate_ruby_segments(surface, reading, generated)
+                    item["rubySegments"] = generated
+
+            if (
+                surface in _PARTICLE_PRONUNCIATION
+                and overlapping
+                and _pos(overlapping[0], 0) == "助詞"
+            ):
+                item.setdefault("pronunciation", _PARTICLE_PRONUNCIATION[surface])
+
             entry_key = item.get("entry") or _lookup_entry(
                 surface, reading, overlapping, entry_index
             )
@@ -227,6 +321,83 @@ def _compute_text_coverage(
     return linked_sentences, coverage
 
 
+def _concat_with_silence(
+    segment_paths: list[Path],
+    out_path: Path,
+    *,
+    pause_seconds: float = _SENTENCE_PAUSE_SECONDS,
+) -> None:
+    if len(segment_paths) == 1:
+        shutil.copy2(segment_paths[0], out_path)
+        return
+
+    ffmpeg = shutil.which("ffmpeg")
+    if ffmpeg is None:
+        raise RuntimeError("ffmpeg is required to concatenate story audio segments.")
+
+    inputs: list[str] = []
+    filter_parts: list[str] = []
+    concat_labels: list[str] = []
+    input_idx = 0
+
+    for idx, seg_path in enumerate(segment_paths):
+        inputs.extend(["-i", str(seg_path)])
+        filter_parts.append(
+            f"[{input_idx}:a]aformat=sample_rates=24000:channel_layouts=mono[s{idx}]"
+        )
+        concat_labels.append(f"[s{idx}]")
+        input_idx += 1
+
+        if idx < len(segment_paths) - 1:
+            inputs.extend(
+                [
+                    "-f",
+                    "lavfi",
+                    "-t",
+                    str(pause_seconds),
+                    "-i",
+                    "anullsrc=r=24000:cl=mono",
+                ]
+            )
+            filter_parts.append(
+                f"[{input_idx}:a]aformat=sample_rates=24000:channel_layouts=mono[p{idx}]"
+            )
+            concat_labels.append(f"[p{idx}]")
+            input_idx += 1
+
+    total_inputs = len(concat_labels)
+    filter_complex = (
+        ";".join(filter_parts) + f";{''.join(concat_labels)}concat=n={total_inputs}:v=0:a=1[out]"
+    )
+    codec = "libopus" if out_path.suffix.lower() in {".ogg", ".opus"} else "libmp3lame"
+
+    subprocess.run(
+        [
+            ffmpeg,
+            "-y",
+            *inputs,
+            "-filter_complex",
+            filter_complex,
+            "-map",
+            "[out]",
+            "-c:a",
+            codec,
+            "-b:a",
+            "48k",
+            str(out_path),
+        ],
+        check=True,
+        capture_output=True,
+    )
+
+
+def _spoken_text(sentence: dict[str, Any]) -> str:
+    return "".join(
+        str(t["reading"] if t["surface"] in _SPOKEN_SURFACE_OVERRIDES else t["surface"])
+        for t in sentence["tokens"]
+    )
+
+
 def generate_text_audio(
     text_doc: dict[str, Any],
     *,
@@ -239,9 +410,10 @@ def generate_text_audio(
 ) -> dict[str, Any]:
     updated = dict(text_doc)
     slug = nfc_normalize(str(text_doc.get("slug", "")))
-    full_text = "".join(
-        nfc_normalize(str(s.get("text", ""))) for s in text_doc.get("sentences", [])
-    )
+    sentence_texts = [
+        text for s in text_doc.get("sentences", []) if (text := nfc_normalize(_spoken_text(s)))
+    ]
+    full_text = "".join(sentence_texts)
 
     if not full_text:
         updated["audioUrl"] = None
@@ -251,7 +423,7 @@ def generate_text_audio(
 
     found_urls: dict[str, str] = {}
     for voice in voices:
-        filename = audio_filename(f"text:{slug}", full_text, voice, ext=ext)
+        filename = audio_filename(f"text-v2:{slug}", full_text, voice, ext=ext)
         if (audio_dir / filename).exists():
             found_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
 
@@ -262,12 +434,21 @@ def generate_text_audio(
     for voice in voices:
         if voice in audio_urls:
             continue
-        filename = audio_filename(f"text:{slug}", full_text, voice, ext=ext)
+        filename = audio_filename(f"text-v2:{slug}", full_text, voice, ext=ext)
         out_path = audio_dir / filename
         if synthesizer is None:
             missing_voices.append(voice)
             continue
-        synthesizer(full_text, voice, out_path)
+        if len(sentence_texts) == 1:
+            synthesizer(sentence_texts[0], voice, out_path)
+        else:
+            with tempfile.TemporaryDirectory() as tmp_dir:
+                segment_paths: list[Path] = []
+                for idx, sentence_text in enumerate(sentence_texts):
+                    seg_path = Path(tmp_dir) / f"seg_{idx}.wav"
+                    synthesizer(sentence_text, voice, seg_path)
+                    segment_paths.append(seg_path)
+                _concat_with_silence(segment_paths, out_path)
         audio_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
 
     if missing_voices:

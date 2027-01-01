@@ -54,9 +54,16 @@ export const manifestSchema = z.object({
   units: unitDtoSchema.extend({ cardCount: z.int().nonnegative() }).array(),
 });
 
+export const rubySegmentSchema = z.object({
+  text: z.string().min(1),
+  reading: z.string().min(1).optional(),
+});
+
 export const textTokenDtoSchema = z.object({
   surface: z.string().min(1),
   reading: z.string().min(1).optional(),
+  pronunciation: z.string().min(1).optional(),
+  rubySegments: rubySegmentSchema.array().min(1).optional(),
   gloss: z.string().min(1).optional(),
   entryId: z.uuid().nullable().optional(),
   excludeFromCoverage: z.boolean().optional(),
@@ -87,6 +94,7 @@ export type EntryDto = z.infer<typeof entryDtoSchema>;
 export type KanjiDto = z.infer<typeof kanjiDtoSchema>;
 export type CardDto = z.infer<typeof cardDtoSchema>;
 export type UnitDto = z.infer<typeof unitDtoSchema>;
+export type RubySegmentDto = z.infer<typeof rubySegmentSchema>;
 export type TextTokenDto = z.infer<typeof textTokenDtoSchema>;
 export type TextSentenceDto = z.infer<typeof textSentenceDtoSchema>;
 export type TextDocDto = z.infer<typeof textDocDtoSchema>;

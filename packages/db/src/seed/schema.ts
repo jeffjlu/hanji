@@ -118,9 +118,16 @@ const cardSchema = z.strictObject({
   position,
 });
 
+const rubySegmentSchema = z.strictObject({
+  text,
+  reading: text.optional(),
+});
+
 const textTokenSchema = z.strictObject({
   surface: text,
   reading: text.optional(),
+  pronunciation: text.optional(),
+  rubySegments: z.array(rubySegmentSchema).min(1).optional(),
   gloss: z.string().optional(),
   entry: z.string().optional(),
   isPunctuation: z.boolean().optional(),

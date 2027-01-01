@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from content_pipeline.context import PipelineContext
-from content_pipeline.stages.stage6_texts import build_graded_texts
+from content_pipeline.stages.stage6_texts import _lookup_entry, build_graded_texts
 from content_pipeline.stages.stage6_texts import run as run_stage6
 from content_pipeline.stages.stage7_validate import validate_texts
 from content_pipeline.validation import ValidationError
@@ -134,3 +134,181 @@ def test_validate_texts_rejects_external_audio_url() -> None:
     bad["audioUrl"] = "https://example.com/audio.ogg"
     with pytest.raises(ValidationError, match="/audio/"):
         validate_texts([bad], known_unit_slugs={"food-and-drink"})
+
+
+def test_does_not_link_compound_to_its_last_part():
+    index = {
+        "by_surface": {"円": "円|えん"},
+        "by_reading": {},
+        "by_norm_pos": {("円", "名詞"): "円|えん"},
+        "by_norm": {"円": "円|えん"},
+    }
+    parts = [{"normalized": n, "pos": ["名詞", "普通名詞"]} for n in ("二", "百", "円")]
+    assert _lookup_entry("二百円", "にひゃくえん", parts, index) is None
+
+
+def test_does_not_link_particle_or_wrong_reading():
+    index = {
+        "by_surface": {"十分": "十分|じゅうぶん"},
+        "by_reading": {"に": "二|に"},
+        "by_norm_pos": {},
+        "by_norm": {"十分": "十分|じゅうぶん"},
+    }
+    particle = [{"normalized": "に", "pos": ["助詞"]}]
+    word = [{"normalized": "十分", "pos": ["名詞"]}]
+    assert _lookup_entry("に", "に", particle, index) is None
+    assert _lookup_entry("十分", "じゅっぷん", word, index) is None
+
+
+def test_ruby_segments_for_mixed_words() -> None:
+    from content_pipeline.stages.stage6_texts import ruby_segments, validate_ruby_segments
+
+    cases = [
+        (
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "ある"}, {"text": "きます"}],
+        ),
+        (
+            "入り口",
+            "いりぐち",
+            [
+                {"text": "入", "reading": "い"},
+                {"text": "り"},
+                {"text": "口", "reading": "ぐち"},
+            ],
+        ),
+        (
+            "お願いします",
+            "おねがいします",
+            [
+                {"text": "お"},
+                {"text": "願", "reading": "ねが"},
+                {"text": "いします"},
+            ],
+        ),
+    ]
+    for surface, reading, expected in cases:
+        actual = ruby_segments(surface, reading)
+        assert actual == expected
+        validate_ruby_segments(surface, reading, actual)
+
+
+def test_ruby_segments_returns_none_for_all_kanji_or_kana() -> None:
+    from content_pipeline.stages.stage6_texts import ruby_segments
+
+    assert ruby_segments("駅", "えき") is None
+    assert ruby_segments("友達", "ともだち") is None
+    assert ruby_segments("定期券", "ていきけん") is None
+    assert ruby_segments("すみません", "すみません") is None
+
+
+def test_validate_ruby_segments_rejects_invalid_splits() -> None:
+    import pytest
+
+    from content_pipeline.stages.stage6_texts import validate_ruby_segments
+
+    with pytest.raises(ValueError, match="missing a reading"):
+        validate_ruby_segments("歩きます", "あるきます", [{"text": "歩"}, {"text": "きます"}])
+
+    with pytest.raises(ValueError, match="must not have a reading"):
+        validate_ruby_segments(
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "ある"}, {"text": "きます", "reading": "きます"}],
+        )
+
+    with pytest.raises(ValueError, match="does not match reading"):
+        validate_ruby_segments(
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "い"}, {"text": "きます"}],
+        )
+
+
+def test_build_graded_texts_preserves_handwritten_ruby_segments(tmp_path: Path) -> None:
+    text = {
+        "slug": "override-story",
+        "titleJa": "テスト",
+        "titleEn": "Test",
+        "unitSlug": "food-and-drink",
+        "machineDrafted": True,
+        "sentences": [
+            {
+                "text": "歩きます。",
+                "tokens": [
+                    {
+                        "surface": "歩きます",
+                        "reading": "あるきます",
+                        "gloss": "walk",
+                        "rubySegments": [
+                            {"text": "歩", "reading": "ある"},
+                            {"text": "きます"},
+                        ],
+                    },
+                    {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+                ],
+            }
+        ],
+    }
+
+    doc = build_graded_texts([text], _sample_entries(), audio_dir=tmp_path / "audio")[0]
+    assert doc["sentences"][0]["tokens"][0]["rubySegments"] == [
+        {"text": "歩", "reading": "ある"},
+        {"text": "きます"},
+    ]
+
+
+def test_stage6_run_concatenates_multiple_sentences(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    seen_texts: list[str] = []
+    concat_calls: list[tuple[list[Path], Path]] = []
+
+    def fake_synth(text: str, voice: str, out_path: Path) -> None:
+        seen_texts.append(text)
+        out_path.write_bytes(b"ogg")
+
+    def fake_concat(
+        segment_paths: list[Path], out_path: Path, *, pause_seconds: float = 0.6
+    ) -> None:
+        concat_calls.append((list(segment_paths), out_path))
+        out_path.write_bytes(b"joined-ogg")
+
+    monkeypatch.setattr(
+        "content_pipeline.stages.stage6_texts._concat_with_silence",
+        fake_concat,
+    )
+
+    multi = _sample_text()
+    multi["sentences"] = [
+        {
+            "text": "水を飲む。",
+            "tokens": [
+                {"surface": "水", "reading": "みず", "gloss": "water"},
+                {"surface": "を", "reading": "を", "gloss": "object marker"},
+                {"surface": "飲む", "reading": "のむ", "gloss": "to drink"},
+                {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+            ],
+        },
+        {
+            "text": "茶を飲む。",
+            "tokens": [
+                {"surface": "茶", "reading": "ちゃ", "gloss": "tea"},
+                {"surface": "を", "reading": "を", "gloss": "object marker"},
+                {"surface": "飲む", "reading": "のむ", "gloss": "to drink"},
+                {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+            ],
+        },
+    ]
+
+    ctx = PipelineContext(input_dir=tmp_path, output_path=tmp_path / "seed.json")
+    ctx.data["entries"] = _sample_entries()
+    ctx.data["texts"] = [multi]
+
+    run_stage6(ctx, audio_dir=tmp_path / "audio", synthesizer=fake_synth)
+
+    assert "水を飲む。" in seen_texts
+    assert "茶を飲む。" in seen_texts
+    assert len(concat_calls) == 2
+    assert all(len(segs) == 2 for segs, _ in concat_calls)
