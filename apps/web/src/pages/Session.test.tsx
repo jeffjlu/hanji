@@ -197,6 +197,54 @@ describe('review session screen', () => {
       expect(btn.disabled).toBe(true);
     });
 
+    it('shows the dictionary pitch contour in feedback when present and omits it when null', async () => {
+      const withPitch: CardDto = {
+        id: '00000000-0000-4000-8000-000000000101',
+        kind: 'recognition',
+        position: 0,
+        entry: {
+          id: '00000000-0000-4000-8000-000000000201',
+          script: '卵',
+          reading: 'たまご',
+          gloss: ['egg'],
+          pos: 'noun',
+          freqRank: 1,
+          pitchAccent: 2,
+          pitchPattern: 'nakadaka',
+        },
+        kanji: null,
+      };
+      const withoutPitch: CardDto = {
+        id: '00000000-0000-4000-8000-000000000102',
+        kind: 'recognition',
+        position: 1,
+        entry: {
+          id: '00000000-0000-4000-8000-000000000202',
+          script: '水',
+          reading: 'みず',
+          gloss: ['water'],
+          pos: 'noun',
+          freqRank: 2,
+          pitchAccent: null,
+          pitchPattern: null,
+        },
+        kanji: null,
+      };
+
+      renderSession({ cards: [withPitch, withoutPitch] });
+      await waitForCard();
+      clickOption('egg');
+      await screen.findByRole('button', { name: 'Continue' });
+      expect(screen.getByLabelText(/Dictionary pitch accent: middle-high \(2\)/)).toBeTruthy();
+      expect(screen.getByText(/dictionary pitch, audio may vary/)).toBeTruthy();
+
+      await continueToNext();
+      await waitForCard();
+      clickOption('water');
+      await screen.findByRole('button', { name: 'Continue' });
+      expect(screen.queryByLabelText(/Dictionary pitch accent/)).toBeNull();
+    });
+
     describe('production', () => {
       const words = [0, 1, 2, 3, 4].map(wordCards);
       // Recognition cards already answered correctly, so only production cards are new.

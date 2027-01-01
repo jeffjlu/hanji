@@ -382,7 +382,7 @@ function ActiveSession({
                 ) : undefined
               }
             />
-            {runner.state === 'feedback' && (
+            {runner.state === 'feedback' && !runner.event.correct && (
               <div className="mt-4">
                 <InlineHint
                   userId={store.userId}

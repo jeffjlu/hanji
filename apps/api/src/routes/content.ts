@@ -89,6 +89,8 @@ export function contentRoutes(deps: Deps): FastifyPluginAsync {
             audioUrl: entry.audioUrl,
             audioUrls: entry.audioUrls,
             noAudioReason: entry.noAudioReason,
+            pitchAccent: entry.pitchAccent,
+            pitchPattern: entry.pitchPattern,
           },
           kanji: kanji && {
             id: kanji.id,

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { CardDto } from '@hanji/schemas';
 import { AudioButton } from './AudioButton';
 import { formatReadings, readingToRomaji, stripOkuriganaDot } from '@/lib/romaji';
+import { PitchContour } from './PitchContour';
 
 type CardIntroProps = {
   card: CardDto;
@@ -39,18 +40,22 @@ export function CardIntro({ card, onContinue }: CardIntroProps) {
       </div>
 
       <div className="flex flex-col items-center gap-3 py-4 text-center">
-        <div lang="ja" className="text-5xl font-semibold leading-tight tracking-wide">
+        <div lang="ja" className="text-5xl font-normal leading-tight tracking-wide">
           {mainText}
         </div>
 
         {entry && (wordReading || wordRomaji) && (
-          <div className="flex flex-col items-center gap-0.5">
-            {wordReading && !isKanaOnly && (
-              <div lang="ja" className="text-xl text-muted-foreground">
-                {wordReading}
-              </div>
+          <div className="flex flex-col items-center gap-1.5">
+            {wordReading && !isKanaOnly ? (
+              <PitchContour
+                reading={wordReading}
+                romaji={wordRomaji ?? undefined}
+                pitchAccent={entry.pitchAccent}
+                pitchPattern={entry.pitchPattern}
+              />
+            ) : (
+              wordRomaji && <div className="text-sm text-muted-foreground">{wordRomaji}</div>
             )}
-            {wordRomaji && <div className="text-sm text-muted-foreground/80">{wordRomaji}</div>}
           </div>
         )}
 
