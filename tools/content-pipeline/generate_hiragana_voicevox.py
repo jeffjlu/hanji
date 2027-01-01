@@ -17,6 +17,12 @@ VOICE_MAP: dict[str, int] = {
     "jm_kumo": 10002,
 }
 
+SYNTH_TEXT_OVERRIDES: dict[str, str] = {
+    "は": "ハ",
+    "へ": "ヘ",
+    "を": "ヲ",
+}
+
 HIRAGANA: list[str] = [
     "あ",
     "い",
@@ -142,7 +148,7 @@ def main() -> None:
             filename = audio_filename(kana, kana, voice_key)
             wav_path = TMP_DIR / f"{speaker_id}_{kana}.wav"
             ogg_path = AUDIO_DIR / filename
-            synthesize_wav(kana, speaker_id, wav_path)
+            synthesize_wav(SYNTH_TEXT_OVERRIDES.get(kana, kana), speaker_id, wav_path)
             encode_normalized_ogg(wav_path, ogg_path)
             urls[voice_key] = f"/audio/{filename}"
         generated[kana] = urls
