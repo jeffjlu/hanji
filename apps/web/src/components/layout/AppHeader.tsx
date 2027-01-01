@@ -131,7 +131,7 @@ export function AppHeader({ showSyncStatus = true, showNav = true }: AppHeaderPr
                 id="account-menu"
                 role="menu"
                 aria-label="Account menu"
-                className="absolute right-0 top-full z-20 w-48 overflow-hidden rounded-lg border bg-background p-1 shadow-xs"
+                className="absolute left-0 top-full z-20 w-48 overflow-hidden rounded-lg border bg-background p-1 shadow-xs sm:left-auto sm:right-0"
               >
                 {email && (
                   <div className="border-b px-3 py-2">
