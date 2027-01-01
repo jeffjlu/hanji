@@ -14,6 +14,8 @@ class FakeAudio {
   }
   play = () => playMock(this.src);
   pause = () => pauseMock(this.src);
+  addEventListener = vi.fn();
+  removeEventListener = vi.fn();
 }
 
 beforeEach(() => {
