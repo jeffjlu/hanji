@@ -2,6 +2,9 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -33,6 +36,7 @@ _PURE_NUMERIC_UNIT_RE = re.compile(
 
 _TOKENIZER = Dictionary(dict="core").create()
 
+_SENTENCE_PAUSE_SECONDS = 0.4
 _GRAMMAR = {"助詞", "助動詞"}
 KANJI = r"[一-龯々]+"
 _KANJI_RE = re.compile(KANJI)
@@ -41,6 +45,9 @@ _PARTICLE_PRONUNCIATION: dict[str, str] = {
     "は": "わ",
     "へ": "え",
     "を": "お",
+}
+_SPOKEN_SURFACE_OVERRIDES: dict[str, str] = {
+    "私": "わたし",
 }
 
 
@@ -314,6 +321,83 @@ def _compute_text_coverage(
     return linked_sentences, coverage
 
 
+def _concat_with_silence(
+    segment_paths: list[Path],
+    out_path: Path,
+    *,
+    pause_seconds: float = _SENTENCE_PAUSE_SECONDS,
+) -> None:
+    if len(segment_paths) == 1:
+        shutil.copy2(segment_paths[0], out_path)
+        return
+
+    ffmpeg = shutil.which("ffmpeg")
+    if ffmpeg is None:
+        raise RuntimeError("ffmpeg is required to concatenate story audio segments.")
+
+    inputs: list[str] = []
+    filter_parts: list[str] = []
+    concat_labels: list[str] = []
+    input_idx = 0
+
+    for idx, seg_path in enumerate(segment_paths):
+        inputs.extend(["-i", str(seg_path)])
+        filter_parts.append(
+            f"[{input_idx}:a]aformat=sample_rates=24000:channel_layouts=mono[s{idx}]"
+        )
+        concat_labels.append(f"[s{idx}]")
+        input_idx += 1
+
+        if idx < len(segment_paths) - 1:
+            inputs.extend(
+                [
+                    "-f",
+                    "lavfi",
+                    "-t",
+                    str(pause_seconds),
+                    "-i",
+                    "anullsrc=r=24000:cl=mono",
+                ]
+            )
+            filter_parts.append(
+                f"[{input_idx}:a]aformat=sample_rates=24000:channel_layouts=mono[p{idx}]"
+            )
+            concat_labels.append(f"[p{idx}]")
+            input_idx += 1
+
+    total_inputs = len(concat_labels)
+    filter_complex = (
+        ";".join(filter_parts) + f";{''.join(concat_labels)}concat=n={total_inputs}:v=0:a=1[out]"
+    )
+    codec = "libopus" if out_path.suffix.lower() in {".ogg", ".opus"} else "libmp3lame"
+
+    subprocess.run(
+        [
+            ffmpeg,
+            "-y",
+            *inputs,
+            "-filter_complex",
+            filter_complex,
+            "-map",
+            "[out]",
+            "-c:a",
+            codec,
+            "-b:a",
+            "48k",
+            str(out_path),
+        ],
+        check=True,
+        capture_output=True,
+    )
+
+
+def _spoken_text(sentence: dict[str, Any]) -> str:
+    return "".join(
+        str(t["reading"] if t["surface"] in _SPOKEN_SURFACE_OVERRIDES else t["surface"])
+        for t in sentence["tokens"]
+    )
+
+
 def generate_text_audio(
     text_doc: dict[str, Any],
     *,
@@ -326,9 +410,10 @@ def generate_text_audio(
 ) -> dict[str, Any]:
     updated = dict(text_doc)
     slug = nfc_normalize(str(text_doc.get("slug", "")))
-    full_text = "".join(
-        nfc_normalize(str(s.get("text", ""))) for s in text_doc.get("sentences", [])
-    )
+    sentence_texts = [
+        text for s in text_doc.get("sentences", []) if (text := nfc_normalize(_spoken_text(s)))
+    ]
+    full_text = "".join(sentence_texts)
 
     if not full_text:
         updated["audioUrl"] = None
@@ -338,7 +423,7 @@ def generate_text_audio(
 
     found_urls: dict[str, str] = {}
     for voice in voices:
-        filename = audio_filename(f"text:{slug}", full_text, voice, ext=ext)
+        filename = audio_filename(f"text-v2:{slug}", full_text, voice, ext=ext)
         if (audio_dir / filename).exists():
             found_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
 
@@ -349,12 +434,21 @@ def generate_text_audio(
     for voice in voices:
         if voice in audio_urls:
             continue
-        filename = audio_filename(f"text:{slug}", full_text, voice, ext=ext)
+        filename = audio_filename(f"text-v2:{slug}", full_text, voice, ext=ext)
         out_path = audio_dir / filename
         if synthesizer is None:
             missing_voices.append(voice)
             continue
-        synthesizer(full_text, voice, out_path)
+        if len(sentence_texts) == 1:
+            synthesizer(sentence_texts[0], voice, out_path)
+        else:
+            with tempfile.TemporaryDirectory() as tmp_dir:
+                segment_paths: list[Path] = []
+                for idx, sentence_text in enumerate(sentence_texts):
+                    seg_path = Path(tmp_dir) / f"seg_{idx}.wav"
+                    synthesizer(sentence_text, voice, seg_path)
+                    segment_paths.append(seg_path)
+                _concat_with_silence(segment_paths, out_path)
         audio_urls[voice] = f"{url_prefix.rstrip('/')}/{filename}"
 
     if missing_voices:

@@ -16381,18 +16381,18 @@
   ],
   "texts": [
     {
-      "audioUrl": "/audio/f69d9e3e066af727_jf_alpha.ogg",
+      "audioUrl": "/audio/ba2891f6dda3f064_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/f69d9e3e066af727_jf_alpha.ogg",
-        "jm_kumo": "/audio/fee3cd93f4238774_jm_kumo.ogg"
+        "jf_alpha": "/audio/ba2891f6dda3f064_jf_alpha.ogg",
+        "jm_kumo": "/audio/ece54a10730d9bf0_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8077,
-        "knownTokens": 21,
         "totalTokens": 26,
+        "knownTokens": 21,
+        "unknownTokens": 5,
+        "coverageRatio": 0.8077,
         "uniqueKnownCount": 19,
-        "uniqueUnknownCount": 4,
-        "unknownTokens": 5
+        "uniqueUnknownCount": 4
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -16949,18 +16949,18 @@
       "unitSlug": "basics-and-greetings"
     },
     {
-      "audioUrl": "/audio/0149b1d99f4a86f3_jf_alpha.ogg",
+      "audioUrl": "/audio/4b12e7cf10d8e96d_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/0149b1d99f4a86f3_jf_alpha.ogg",
-        "jm_kumo": "/audio/62edd093981766fd_jm_kumo.ogg"
+        "jf_alpha": "/audio/4b12e7cf10d8e96d_jf_alpha.ogg",
+        "jm_kumo": "/audio/5b7d8042950377dd_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7097,
-        "knownTokens": 22,
         "totalTokens": 31,
+        "knownTokens": 22,
+        "unknownTokens": 9,
+        "coverageRatio": 0.7097,
         "uniqueKnownCount": 19,
-        "uniqueUnknownCount": 8,
-        "unknownTokens": 9
+        "uniqueUnknownCount": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -17536,18 +17536,18 @@
       "unitSlug": "basics-and-greetings"
     },
     {
-      "audioUrl": "/audio/f2dbff4042402ae4_jf_alpha.ogg",
+      "audioUrl": "/audio/5cf969df3ed3c4ec_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/f2dbff4042402ae4_jf_alpha.ogg",
-        "jm_kumo": "/audio/58fb0e5428849f9b_jm_kumo.ogg"
+        "jf_alpha": "/audio/5cf969df3ed3c4ec_jf_alpha.ogg",
+        "jm_kumo": "/audio/d7323b9b63049556_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.5484,
-        "knownTokens": 17,
         "totalTokens": 31,
+        "knownTokens": 17,
+        "unknownTokens": 14,
+        "coverageRatio": 0.5484,
         "uniqueKnownCount": 16,
-        "uniqueUnknownCount": 12,
-        "unknownTokens": 14
+        "uniqueUnknownCount": 12
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -18360,18 +18360,18 @@
       "unitSlug": "basics-and-greetings"
     },
     {
-      "audioUrl": "/audio/ddf1fc695204992c_jf_alpha.ogg",
+      "audioUrl": "/audio/5aeaa6846c023258_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/ddf1fc695204992c_jf_alpha.ogg",
-        "jm_kumo": "/audio/91c70b4e2fe1b55f_jm_kumo.ogg"
+        "jf_alpha": "/audio/5aeaa6846c023258_jf_alpha.ogg",
+        "jm_kumo": "/audio/c4c51eb227d6c558_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7436,
-        "knownTokens": 29,
         "totalTokens": 39,
+        "knownTokens": 29,
+        "unknownTokens": 10,
+        "coverageRatio": 0.7436,
         "uniqueKnownCount": 27,
-        "uniqueUnknownCount": 10,
-        "unknownTokens": 10
+        "uniqueUnknownCount": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -19188,18 +19188,18 @@
       "unitSlug": "directions"
     },
     {
-      "audioUrl": "/audio/4981e9aaf6a2ae22_jf_alpha.ogg",
+      "audioUrl": "/audio/9f21935fa6fd66e5_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/4981e9aaf6a2ae22_jf_alpha.ogg",
-        "jm_kumo": "/audio/2e2df5cc175ae7da_jm_kumo.ogg"
+        "jf_alpha": "/audio/9f21935fa6fd66e5_jf_alpha.ogg",
+        "jm_kumo": "/audio/d89614d7cecead3c_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7826,
-        "knownTokens": 36,
         "totalTokens": 46,
+        "knownTokens": 36,
+        "unknownTokens": 10,
+        "coverageRatio": 0.7826,
         "uniqueKnownCount": 35,
-        "uniqueUnknownCount": 10,
-        "unknownTokens": 10
+        "uniqueUnknownCount": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -20011,18 +20011,18 @@
       "unitSlug": "directions"
     },
     {
-      "audioUrl": "/audio/3b24028334235bcc_jf_alpha.ogg",
+      "audioUrl": "/audio/c5fb78a55f975d76_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/3b24028334235bcc_jf_alpha.ogg",
-        "jm_kumo": "/audio/b96e8df27ecc7606_jm_kumo.ogg"
+        "jf_alpha": "/audio/c5fb78a55f975d76_jf_alpha.ogg",
+        "jm_kumo": "/audio/040f503e5591f35e_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7805,
-        "knownTokens": 32,
         "totalTokens": 41,
+        "knownTokens": 32,
+        "unknownTokens": 9,
+        "coverageRatio": 0.7805,
         "uniqueKnownCount": 27,
-        "uniqueUnknownCount": 7,
-        "unknownTokens": 9
+        "uniqueUnknownCount": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -20880,18 +20880,18 @@
       "unitSlug": "food-and-ordering"
     },
     {
-      "audioUrl": "/audio/889d6d5419b277f9_jf_alpha.ogg",
+      "audioUrl": "/audio/3f83cbb6cd81dab7_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/889d6d5419b277f9_jf_alpha.ogg",
-        "jm_kumo": "/audio/a917f9e3b21d8376_jm_kumo.ogg"
+        "jf_alpha": "/audio/3f83cbb6cd81dab7_jf_alpha.ogg",
+        "jm_kumo": "/audio/f3dc04efc05e8bae_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.84,
-        "knownTokens": 42,
         "totalTokens": 50,
+        "knownTokens": 42,
+        "unknownTokens": 8,
+        "coverageRatio": 0.84,
         "uniqueKnownCount": 37,
-        "uniqueUnknownCount": 8,
-        "unknownTokens": 8
+        "uniqueUnknownCount": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -21840,18 +21840,18 @@
       "unitSlug": "food-and-ordering"
     },
     {
-      "audioUrl": "/audio/3e7f46ce88468eb0_jf_alpha.ogg",
+      "audioUrl": "/audio/7d704e0c0a3fe611_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/3e7f46ce88468eb0_jf_alpha.ogg",
-        "jm_kumo": "/audio/06e5e560b32c7fe7_jm_kumo.ogg"
+        "jf_alpha": "/audio/7d704e0c0a3fe611_jf_alpha.ogg",
+        "jm_kumo": "/audio/892dfac209ce959a_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7941,
-        "knownTokens": 27,
         "totalTokens": 34,
+        "knownTokens": 27,
+        "unknownTokens": 7,
+        "coverageRatio": 0.7941,
         "uniqueKnownCount": 25,
-        "uniqueUnknownCount": 7,
-        "unknownTokens": 7
+        "uniqueUnknownCount": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -22705,18 +22705,18 @@
       "unitSlug": "health-and-emergencies"
     },
     {
-      "audioUrl": "/audio/4ee042f82059dea9_jf_alpha.ogg",
+      "audioUrl": "/audio/f3a2bdc498260141_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/4ee042f82059dea9_jf_alpha.ogg",
-        "jm_kumo": "/audio/b94ea5f106f73a35_jm_kumo.ogg"
+        "jf_alpha": "/audio/f3a2bdc498260141_jf_alpha.ogg",
+        "jm_kumo": "/audio/5f66de4e96037b3b_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.625,
-        "knownTokens": 10,
         "totalTokens": 16,
+        "knownTokens": 10,
+        "unknownTokens": 6,
+        "coverageRatio": 0.625,
         "uniqueKnownCount": 10,
-        "uniqueUnknownCount": 6,
-        "unknownTokens": 6
+        "uniqueUnknownCount": 6
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -23100,18 +23100,18 @@
       "unitSlug": "health-and-emergencies"
     },
     {
-      "audioUrl": "/audio/e2ddab6cdbeb35f4_jf_alpha.ogg",
+      "audioUrl": "/audio/d76423e4f5b13d7a_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/e2ddab6cdbeb35f4_jf_alpha.ogg",
-        "jm_kumo": "/audio/70ec64a39a572752_jm_kumo.ogg"
+        "jf_alpha": "/audio/d76423e4f5b13d7a_jf_alpha.ogg",
+        "jm_kumo": "/audio/4fc1a4f19bc0838d_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8421,
-        "knownTokens": 16,
         "totalTokens": 19,
+        "knownTokens": 16,
+        "unknownTokens": 3,
+        "coverageRatio": 0.8421,
         "uniqueKnownCount": 16,
-        "uniqueUnknownCount": 2,
-        "unknownTokens": 3
+        "uniqueUnknownCount": 2
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -23527,18 +23527,18 @@
       "unitSlug": "health-and-emergencies"
     },
     {
-      "audioUrl": "/audio/28db697a3593af64_jf_alpha.ogg",
+      "audioUrl": "/audio/2765ff7a1938ff67_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/28db697a3593af64_jf_alpha.ogg",
-        "jm_kumo": "/audio/d6e3e323510c95a0_jm_kumo.ogg"
+        "jf_alpha": "/audio/2765ff7a1938ff67_jf_alpha.ogg",
+        "jm_kumo": "/audio/7de1694baf352972_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7778,
-        "knownTokens": 28,
         "totalTokens": 36,
+        "knownTokens": 28,
+        "unknownTokens": 8,
+        "coverageRatio": 0.7778,
         "uniqueKnownCount": 26,
-        "uniqueUnknownCount": 8,
-        "unknownTokens": 8
+        "uniqueUnknownCount": 8
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -24286,18 +24286,18 @@
       "unitSlug": "lodging"
     },
     {
-      "audioUrl": "/audio/3279d906a26f6bd6_jf_alpha.ogg",
+      "audioUrl": "/audio/e1e4922a3d383bc6_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/3279d906a26f6bd6_jf_alpha.ogg",
-        "jm_kumo": "/audio/0701252cf6ae92f4_jm_kumo.ogg"
+        "jf_alpha": "/audio/e1e4922a3d383bc6_jf_alpha.ogg",
+        "jm_kumo": "/audio/e57ade746c8b73ec_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8043,
-        "knownTokens": 37,
         "totalTokens": 46,
+        "knownTokens": 37,
+        "unknownTokens": 9,
+        "coverageRatio": 0.8043,
         "uniqueKnownCount": 32,
-        "uniqueUnknownCount": 9,
-        "unknownTokens": 9
+        "uniqueUnknownCount": 9
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -25244,18 +25244,18 @@
       "unitSlug": "lodging"
     },
     {
-      "audioUrl": "/audio/fddb377c9c0a77cf_jf_alpha.ogg",
+      "audioUrl": "/audio/d0446d60d48cf334_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/fddb377c9c0a77cf_jf_alpha.ogg",
-        "jm_kumo": "/audio/3095428505f797ae_jm_kumo.ogg"
+        "jf_alpha": "/audio/d0446d60d48cf334_jf_alpha.ogg",
+        "jm_kumo": "/audio/e6b95eafa984e33a_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6552,
-        "knownTokens": 19,
         "totalTokens": 29,
+        "knownTokens": 19,
+        "unknownTokens": 10,
+        "coverageRatio": 0.6552,
         "uniqueKnownCount": 18,
-        "uniqueUnknownCount": 6,
-        "unknownTokens": 10
+        "uniqueUnknownCount": 6
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -25764,18 +25764,18 @@
       "unitSlug": "numbers-prices-time"
     },
     {
-      "audioUrl": "/audio/3abf409e2cc6b797_jf_alpha.ogg",
+      "audioUrl": "/audio/c4d2e3fc8e2df687_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/3abf409e2cc6b797_jf_alpha.ogg",
-        "jm_kumo": "/audio/8b4d78d974aacae1_jm_kumo.ogg"
+        "jf_alpha": "/audio/c4d2e3fc8e2df687_jf_alpha.ogg",
+        "jm_kumo": "/audio/85c2d5dde479c71b_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8333,
-        "knownTokens": 25,
         "totalTokens": 30,
+        "knownTokens": 25,
+        "unknownTokens": 5,
+        "coverageRatio": 0.8333,
         "uniqueKnownCount": 24,
-        "uniqueUnknownCount": 5,
-        "unknownTokens": 5
+        "uniqueUnknownCount": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -26319,18 +26319,18 @@
       "unitSlug": "numbers-prices-time"
     },
     {
-      "audioUrl": "/audio/3a75d70684cd430b_jf_alpha.ogg",
+      "audioUrl": "/audio/1ec5162daaed6974_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/3a75d70684cd430b_jf_alpha.ogg",
-        "jm_kumo": "/audio/0b96adccc78c0b5e_jm_kumo.ogg"
+        "jf_alpha": "/audio/1ec5162daaed6974_jf_alpha.ogg",
+        "jm_kumo": "/audio/e6c215c3ded671f4_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6316,
-        "knownTokens": 24,
         "totalTokens": 38,
+        "knownTokens": 24,
+        "unknownTokens": 14,
+        "coverageRatio": 0.6316,
         "uniqueKnownCount": 20,
-        "uniqueUnknownCount": 11,
-        "unknownTokens": 14
+        "uniqueUnknownCount": 11
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -27028,18 +27028,18 @@
       "unitSlug": "numbers-prices-time"
     },
     {
-      "audioUrl": "/audio/5b1b8871868e36bb_jf_alpha.ogg",
+      "audioUrl": "/audio/c70656ba42733e05_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/5b1b8871868e36bb_jf_alpha.ogg",
-        "jm_kumo": "/audio/ffac78259bf74175_jm_kumo.ogg"
+        "jf_alpha": "/audio/c70656ba42733e05_jf_alpha.ogg",
+        "jm_kumo": "/audio/64d0737eb1c77c19_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.6875,
-        "knownTokens": 22,
         "totalTokens": 32,
+        "knownTokens": 22,
+        "unknownTokens": 10,
+        "coverageRatio": 0.6875,
         "uniqueKnownCount": 22,
-        "uniqueUnknownCount": 10,
-        "unknownTokens": 10
+        "uniqueUnknownCount": 10
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -27833,18 +27833,18 @@
       "unitSlug": "shopping-and-money"
     },
     {
-      "audioUrl": "/audio/6feb61a1d99edcc6_jf_alpha.ogg",
+      "audioUrl": "/audio/66c79f54c8b3155b_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/6feb61a1d99edcc6_jf_alpha.ogg",
-        "jm_kumo": "/audio/1c3adf22b712ba8c_jm_kumo.ogg"
+        "jf_alpha": "/audio/66c79f54c8b3155b_jf_alpha.ogg",
+        "jm_kumo": "/audio/ec0f8a41b1008171_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7843,
-        "knownTokens": 40,
         "totalTokens": 51,
+        "knownTokens": 40,
+        "unknownTokens": 11,
+        "coverageRatio": 0.7843,
         "uniqueKnownCount": 36,
-        "uniqueUnknownCount": 11,
-        "unknownTokens": 11
+        "uniqueUnknownCount": 11
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -28863,18 +28863,18 @@
       "unitSlug": "shopping-and-money"
     },
     {
-      "audioUrl": "/audio/083f2a65586c721a_jf_alpha.ogg",
+      "audioUrl": "/audio/746557cfae487b7d_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/083f2a65586c721a_jf_alpha.ogg",
-        "jm_kumo": "/audio/61f398a46ad9a212_jm_kumo.ogg"
+        "jf_alpha": "/audio/746557cfae487b7d_jf_alpha.ogg",
+        "jm_kumo": "/audio/52c6fcd2517bddec_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.75,
-        "knownTokens": 21,
         "totalTokens": 28,
+        "knownTokens": 21,
+        "unknownTokens": 7,
+        "coverageRatio": 0.75,
         "uniqueKnownCount": 20,
-        "uniqueUnknownCount": 7,
-        "unknownTokens": 7
+        "uniqueUnknownCount": 7
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -29464,18 +29464,18 @@
       "unitSlug": "transit"
     },
     {
-      "audioUrl": "/audio/20b12944e647c2a7_jf_alpha.ogg",
+      "audioUrl": "/audio/e2ba89d9238d6554_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/20b12944e647c2a7_jf_alpha.ogg",
-        "jm_kumo": "/audio/53f31877bf96798a_jm_kumo.ogg"
+        "jf_alpha": "/audio/e2ba89d9238d6554_jf_alpha.ogg",
+        "jm_kumo": "/audio/84e3a2f449cd2d08_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.8485,
-        "knownTokens": 28,
         "totalTokens": 33,
+        "knownTokens": 28,
+        "unknownTokens": 5,
+        "coverageRatio": 0.8485,
         "uniqueKnownCount": 27,
-        "uniqueUnknownCount": 5,
-        "unknownTokens": 5
+        "uniqueUnknownCount": 5
       },
       "machineDrafted": true,
       "noAudioReason": null,
@@ -30143,18 +30143,18 @@
       "unitSlug": "transit"
     },
     {
-      "audioUrl": "/audio/278458d947c4d901_jf_alpha.ogg",
+      "audioUrl": "/audio/884da4cba69e01df_jf_alpha.ogg",
       "audioUrls": {
-        "jf_alpha": "/audio/278458d947c4d901_jf_alpha.ogg",
-        "jm_kumo": "/audio/78b8d81b799eac61_jm_kumo.ogg"
+        "jf_alpha": "/audio/884da4cba69e01df_jf_alpha.ogg",
+        "jm_kumo": "/audio/28ad9c6efc0e6e8c_jm_kumo.ogg"
       },
       "coverage": {
-        "coverageRatio": 0.7143,
-        "knownTokens": 15,
         "totalTokens": 21,
+        "knownTokens": 15,
+        "unknownTokens": 6,
+        "coverageRatio": 0.7143,
         "uniqueKnownCount": 15,
-        "uniqueUnknownCount": 6,
-        "unknownTokens": 6
+        "uniqueUnknownCount": 6
       },
       "machineDrafted": true,
       "noAudioReason": null,

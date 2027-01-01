@@ -224,3 +224,91 @@ def test_validate_ruby_segments_rejects_invalid_splits() -> None:
             "あるきます",
             [{"text": "歩", "reading": "い"}, {"text": "きます"}],
         )
+
+
+def test_build_graded_texts_preserves_handwritten_ruby_segments(tmp_path: Path) -> None:
+    text = {
+        "slug": "override-story",
+        "titleJa": "テスト",
+        "titleEn": "Test",
+        "unitSlug": "food-and-drink",
+        "machineDrafted": True,
+        "sentences": [
+            {
+                "text": "歩きます。",
+                "tokens": [
+                    {
+                        "surface": "歩きます",
+                        "reading": "あるきます",
+                        "gloss": "walk",
+                        "rubySegments": [
+                            {"text": "歩", "reading": "ある"},
+                            {"text": "きます"},
+                        ],
+                    },
+                    {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+                ],
+            }
+        ],
+    }
+
+    doc = build_graded_texts([text], _sample_entries(), audio_dir=tmp_path / "audio")[0]
+    assert doc["sentences"][0]["tokens"][0]["rubySegments"] == [
+        {"text": "歩", "reading": "ある"},
+        {"text": "きます"},
+    ]
+
+
+def test_stage6_run_concatenates_multiple_sentences(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    seen_texts: list[str] = []
+    concat_calls: list[tuple[list[Path], Path]] = []
+
+    def fake_synth(text: str, voice: str, out_path: Path) -> None:
+        seen_texts.append(text)
+        out_path.write_bytes(b"ogg")
+
+    def fake_concat(
+        segment_paths: list[Path], out_path: Path, *, pause_seconds: float = 0.6
+    ) -> None:
+        concat_calls.append((list(segment_paths), out_path))
+        out_path.write_bytes(b"joined-ogg")
+
+    monkeypatch.setattr(
+        "content_pipeline.stages.stage6_texts._concat_with_silence",
+        fake_concat,
+    )
+
+    multi = _sample_text()
+    multi["sentences"] = [
+        {
+            "text": "水を飲む。",
+            "tokens": [
+                {"surface": "水", "reading": "みず", "gloss": "water"},
+                {"surface": "を", "reading": "を", "gloss": "object marker"},
+                {"surface": "飲む", "reading": "のむ", "gloss": "to drink"},
+                {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+            ],
+        },
+        {
+            "text": "茶を飲む。",
+            "tokens": [
+                {"surface": "茶", "reading": "ちゃ", "gloss": "tea"},
+                {"surface": "を", "reading": "を", "gloss": "object marker"},
+                {"surface": "飲む", "reading": "のむ", "gloss": "to drink"},
+                {"surface": "。", "reading": "。", "gloss": "", "isPunctuation": True},
+            ],
+        },
+    ]
+
+    ctx = PipelineContext(input_dir=tmp_path, output_path=tmp_path / "seed.json")
+    ctx.data["entries"] = _sample_entries()
+    ctx.data["texts"] = [multi]
+
+    run_stage6(ctx, audio_dir=tmp_path / "audio", synthesizer=fake_synth)
+
+    assert "水を飲む。" in seen_texts
+    assert "茶を飲む。" in seen_texts
+    assert len(concat_calls) == 2
+    assert all(len(segs) == 2 for segs, _ in concat_calls)
