@@ -16474,6 +16474,15 @@
               "excludeFromCoverage": true,
               "gloss": "excuse me for asking",
               "reading": "しつれいです",
+              "rubySegments": [
+                {
+                  "reading": "しつれい",
+                  "text": "失礼"
+                },
+                {
+                  "text": "です"
+                }
+              ],
               "surface": "失礼です"
             },
             {
@@ -16587,6 +16596,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -16637,6 +16658,15 @@
               "entry": "早い|はやい",
               "gloss": "fast, early",
               "reading": "はやい",
+              "rubySegments": [
+                {
+                  "reading": "はや",
+                  "text": "早"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "早い"
             },
             {
@@ -17118,6 +17148,15 @@
               "entry": "遅い|おそい",
               "gloss": "late, and",
               "reading": "おそくて",
+              "rubySegments": [
+                {
+                  "reading": "おそ",
+                  "text": "遅"
+                },
+                {
+                  "text": "くて"
+                }
+              ],
               "surface": "遅くて"
             },
             {
@@ -17218,6 +17257,15 @@
             {
               "gloss": "meet",
               "reading": "あう",
+              "rubySegments": [
+                {
+                  "reading": "あ",
+                  "text": "会"
+                },
+                {
+                  "text": "う"
+                }
+              ],
               "surface": "会う"
             },
             {
@@ -17561,6 +17609,15 @@
               "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "言"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "言います"
             },
             {
@@ -17637,6 +17694,19 @@
               "entry": "昼ご飯|ひるごはん",
               "gloss": "lunch",
               "reading": "ひるごはん",
+              "rubySegments": [
+                {
+                  "reading": "ひる",
+                  "text": "昼"
+                },
+                {
+                  "text": "ご"
+                },
+                {
+                  "reading": "はん",
+                  "text": "飯"
+                }
+              ],
               "surface": "昼ご飯"
             },
             {
@@ -17739,6 +17809,15 @@
               "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "言"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "言います"
             },
             {
@@ -17809,6 +17888,15 @@
               "excludeFromCoverage": true,
               "gloss": "don't use",
               "reading": "つかわないで",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "わないで"
+                }
+              ],
               "surface": "使わないで"
             },
             {
@@ -17834,6 +17922,15 @@
               "excludeFromCoverage": true,
               "gloss": "call",
               "reading": "よびます",
+              "rubySegments": [
+                {
+                  "reading": "よ",
+                  "text": "呼"
+                },
+                {
+                  "text": "びます"
+                }
+              ],
               "surface": "呼びます"
             },
             {
@@ -17852,6 +17949,15 @@
             {
               "gloss": "after a long time",
               "reading": "ひさしぶり",
+              "rubySegments": [
+                {
+                  "reading": "ひさ",
+                  "text": "久"
+                },
+                {
+                  "text": "しぶり"
+                }
+              ],
               "surface": "久しぶり"
             },
             {
@@ -17863,6 +17969,15 @@
             {
               "gloss": "meet",
               "reading": "あう",
+              "rubySegments": [
+                {
+                  "reading": "あ",
+                  "text": "会"
+                },
+                {
+                  "text": "う"
+                }
+              ],
               "surface": "会う"
             },
             {
@@ -17895,6 +18010,18 @@
               "entry": "お元気ですか|おげんきですか",
               "gloss": "how are you?",
               "reading": "おげんきですか",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "げんき",
+                  "text": "元気"
+                },
+                {
+                  "text": "ですか"
+                }
+              ],
               "surface": "お元気ですか"
             },
             {
@@ -17914,6 +18041,15 @@
               "excludeFromCoverage": true,
               "gloss": "ask",
               "reading": "ききます",
+              "rubySegments": [
+                {
+                  "reading": "き",
+                  "text": "聞"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "聞きます"
             },
             {
@@ -17945,6 +18081,15 @@
             {
               "gloss": "leave",
               "reading": "でる",
+              "rubySegments": [
+                {
+                  "reading": "で",
+                  "text": "出"
+                },
+                {
+                  "text": "る"
+                }
+              ],
               "surface": "出る"
             },
             {
@@ -17970,6 +18115,15 @@
               "entry": "失礼します|しつれいします",
               "gloss": "excuse me",
               "reading": "しつれいします",
+              "rubySegments": [
+                {
+                  "reading": "しつれい",
+                  "text": "失礼"
+                },
+                {
+                  "text": "します"
+                }
+              ],
               "surface": "失礼します"
             },
             {
@@ -17989,6 +18143,15 @@
               "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "言"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "言います"
             },
             {
@@ -18020,6 +18183,15 @@
             {
               "gloss": "call out to",
               "reading": "よぶ",
+              "rubySegments": [
+                {
+                  "reading": "よ",
+                  "text": "呼"
+                },
+                {
+                  "text": "ぶ"
+                }
+              ],
               "surface": "呼ぶ"
             },
             {
@@ -18087,11 +18259,29 @@
             {
               "gloss": "long",
               "reading": "ながい",
+              "rubySegments": [
+                {
+                  "reading": "なが",
+                  "text": "長"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "長い"
             },
             {
               "gloss": "parting",
               "reading": "わかれ",
+              "rubySegments": [
+                {
+                  "reading": "わか",
+                  "text": "別"
+                },
+                {
+                  "text": "れ"
+                }
+              ],
               "surface": "別れ"
             },
             {
@@ -18142,6 +18332,15 @@
               "excludeFromCoverage": true,
               "gloss": "say",
               "reading": "いいます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "言"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "言います"
             },
             {
@@ -18209,6 +18408,15 @@
               "entry": "迷う|まよう",
               "gloss": "got lost",
               "reading": "まよいました",
+              "rubySegments": [
+                {
+                  "reading": "まよ",
+                  "text": "迷"
+                },
+                {
+                  "text": "いました"
+                }
+              ],
               "surface": "迷いました"
             },
             {
@@ -18291,6 +18499,15 @@
               "excludeFromCoverage": true,
               "gloss": "show (te-form)",
               "reading": "みせて",
+              "rubySegments": [
+                {
+                  "reading": "み",
+                  "text": "見"
+                },
+                {
+                  "text": "せて"
+                }
+              ],
               "surface": "見せて"
             },
             {
@@ -18328,6 +18545,15 @@
               "excludeFromCoverage": true,
               "gloss": "look up",
               "reading": "しらべます",
+              "rubySegments": [
+                {
+                  "reading": "しら",
+                  "text": "調"
+                },
+                {
+                  "text": "べます"
+                }
+              ],
               "surface": "調べます"
             },
             {
@@ -18365,6 +18591,15 @@
               "entry": "通り|とおり",
               "gloss": "street",
               "reading": "とおり",
+              "rubySegments": [
+                {
+                  "reading": "とお",
+                  "text": "通"
+                },
+                {
+                  "text": "り"
+                }
+              ],
               "surface": "通り"
             },
             {
@@ -18384,6 +18619,15 @@
               "entry": "進む|すすむ",
               "gloss": "go ahead",
               "reading": "すすんで",
+              "rubySegments": [
+                {
+                  "reading": "すす",
+                  "text": "進"
+                },
+                {
+                  "text": "んで"
+                }
+              ],
               "surface": "進んで"
             },
             {
@@ -18408,6 +18652,19 @@
             {
               "gloss": "second",
               "reading": "ふたつめ",
+              "rubySegments": [
+                {
+                  "reading": "ふた",
+                  "text": "二"
+                },
+                {
+                  "text": "つ"
+                },
+                {
+                  "reading": "め",
+                  "text": "目"
+                }
+              ],
               "surface": "二つ目"
             },
             {
@@ -18445,6 +18702,15 @@
               "entry": "曲がる|まがる",
               "gloss": "turn",
               "reading": "まがります",
+              "rubySegments": [
+                {
+                  "reading": "ま",
+                  "text": "曲"
+                },
+                {
+                  "text": "がります"
+                }
+              ],
               "surface": "曲がります"
             },
             {
@@ -18482,6 +18748,15 @@
             {
               "gloss": "cross",
               "reading": "わたる",
+              "rubySegments": [
+                {
+                  "reading": "わた",
+                  "text": "渡"
+                },
+                {
+                  "text": "る"
+                }
+              ],
               "surface": "渡る"
             },
             {
@@ -18566,6 +18841,15 @@
               "entry": "止まる|とまる",
               "gloss": "stop (te-form)",
               "reading": "とまって",
+              "rubySegments": [
+                {
+                  "reading": "と",
+                  "text": "止"
+                },
+                {
+                  "text": "まって"
+                }
+              ],
               "surface": "止まって"
             },
             {
@@ -18597,6 +18881,15 @@
               "excludeFromCoverage": true,
               "gloss": "cross (te-form)",
               "reading": "わたって",
+              "rubySegments": [
+                {
+                  "reading": "わた",
+                  "text": "渡"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "渡って"
             },
             {
@@ -18645,6 +18938,15 @@
             {
               "gloss": "white",
               "reading": "しろい",
+              "rubySegments": [
+                {
+                  "reading": "しろ",
+                  "text": "白"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "白い"
             },
             {
@@ -18675,6 +18977,15 @@
               "entry": "遠い|とおい",
               "gloss": "far",
               "reading": "とおい",
+              "rubySegments": [
+                {
+                  "reading": "とお",
+                  "text": "遠"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "遠い"
             },
             {
@@ -18724,6 +19035,15 @@
               "entry": "近く|ちかく",
               "gloss": "nearby",
               "reading": "ちかく",
+              "rubySegments": [
+                {
+                  "reading": "ちか",
+                  "text": "近"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "近く"
             },
             {
@@ -18749,6 +19069,15 @@
               "entry": "歩く|あるく",
               "gloss": "on foot",
               "reading": "あるいて",
+              "rubySegments": [
+                {
+                  "reading": "ある",
+                  "text": "歩"
+                },
+                {
+                  "text": "いて"
+                }
+              ],
               "surface": "歩いて"
             },
             {
@@ -18810,12 +19139,30 @@
               "entry": "戻る|もどる",
               "gloss": "go back",
               "reading": "もどって",
+              "rubySegments": [
+                {
+                  "reading": "もど",
+                  "text": "戻"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "戻って"
             },
             {
               "excludeFromCoverage": true,
               "gloss": "ask (te-form)",
               "reading": "きいて",
+              "rubySegments": [
+                {
+                  "reading": "き",
+                  "text": "聞"
+                },
+                {
+                  "text": "いて"
+                }
+              ],
               "surface": "聞いて"
             },
             {
@@ -18907,6 +19254,15 @@
               "entry": "大きい|おおきい",
               "gloss": "big",
               "reading": "おおきい",
+              "rubySegments": [
+                {
+                  "reading": "おお",
+                  "text": "大"
+                },
+                {
+                  "text": "きい"
+                }
+              ],
               "surface": "大きい"
             },
             {
@@ -19009,6 +19365,15 @@
               "excludeFromCoverage": true,
               "gloss": "asked",
               "reading": "ききました",
+              "rubySegments": [
+                {
+                  "reading": "き",
+                  "text": "聞"
+                },
+                {
+                  "text": "きました"
+                }
+              ],
               "surface": "聞きました"
             },
             {
@@ -19315,6 +19680,15 @@
               "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いく",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "行く"
             },
             {
@@ -19383,6 +19757,15 @@
               "excludeFromCoverage": true,
               "gloss": "use (te-form)",
               "reading": "つかって",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "使って"
             },
             {
@@ -19433,6 +19816,15 @@
               "entry": "後ろ|うしろ",
               "gloss": "behind",
               "reading": "うしろ",
+              "rubySegments": [
+                {
+                  "reading": "うし",
+                  "text": "後"
+                },
+                {
+                  "text": "ろ"
+                }
+              ],
               "surface": "後ろ"
             },
             {
@@ -19563,6 +19955,15 @@
               "entry": "歩く|あるく",
               "gloss": "walk",
               "reading": "あるく",
+              "rubySegments": [
+                {
+                  "reading": "ある",
+                  "text": "歩"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "歩く"
             },
             {
@@ -19656,6 +20057,15 @@
               "entry": "近く|ちかく",
               "gloss": "nearby",
               "reading": "ちかく",
+              "rubySegments": [
+                {
+                  "reading": "ちか",
+                  "text": "近"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "近く"
             },
             {
@@ -19680,6 +20090,15 @@
               "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きました"
+                }
+              ],
               "surface": "行きました"
             },
             {
@@ -19725,6 +20144,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -19923,6 +20354,19 @@
             {
               "gloss": "drink",
               "reading": "のみもの",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "飲"
+                },
+                {
+                  "text": "み"
+                },
+                {
+                  "reading": "もの",
+                  "text": "物"
+                }
+              ],
               "surface": "飲み物"
             },
             {
@@ -19987,6 +20431,15 @@
               "entry": "お茶|おちゃ",
               "gloss": "tea",
               "reading": "おちゃ",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ちゃ",
+                  "text": "茶"
+                }
+              ],
               "surface": "お茶"
             },
             {
@@ -20000,6 +20453,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -20099,6 +20564,15 @@
               "excludeFromCoverage": true,
               "gloss": "is in; am enrolled",
               "reading": "はいっています",
+              "rubySegments": [
+                {
+                  "reading": "はい",
+                  "text": "入"
+                },
+                {
+                  "text": "っています"
+                }
+              ],
               "surface": "入っています"
             },
             {
@@ -20142,6 +20616,15 @@
               "excludeFromCoverage": true,
               "gloss": "is in; am enrolled",
               "reading": "はいっています",
+              "rubySegments": [
+                {
+                  "reading": "はい",
+                  "text": "入"
+                },
+                {
+                  "text": "っています"
+                }
+              ],
               "surface": "入っています"
             },
             {
@@ -20160,6 +20643,15 @@
             {
               "gloss": "grilled",
               "reading": "やき",
+              "rubySegments": [
+                {
+                  "reading": "や",
+                  "text": "焼"
+                },
+                {
+                  "text": "き"
+                }
+              ],
               "surface": "焼き"
             },
             {
@@ -20265,6 +20757,15 @@
               "entry": "お腹|おなか",
               "gloss": "stomach",
               "reading": "おなか",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "なか",
+                  "text": "腹"
+                }
+              ],
               "surface": "お腹"
             },
             {
@@ -20326,6 +20827,15 @@
               "entry": "お会計|おかいけい",
               "gloss": "the bill",
               "reading": "おかいけい",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "かいけい",
+                  "text": "会計"
+                }
+              ],
               "surface": "お会計"
             },
             {
@@ -20339,6 +20849,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -20381,6 +20903,15 @@
               "entry": "朝ごはん|あさごはん",
               "gloss": "breakfast",
               "reading": "あさごはん",
+              "rubySegments": [
+                {
+                  "reading": "あさ",
+                  "text": "朝"
+                },
+                {
+                  "text": "ごはん"
+                }
+              ],
               "surface": "朝ごはん"
             },
             {
@@ -20431,6 +20962,15 @@
               "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
+              "rubySegments": [
+                {
+                  "reading": "た",
+                  "text": "食"
+                },
+                {
+                  "text": "べます"
+                }
+              ],
               "surface": "食べます"
             },
             {
@@ -20449,6 +20989,19 @@
             {
               "gloss": "drink",
               "reading": "のみもの",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "飲"
+                },
+                {
+                  "text": "み"
+                },
+                {
+                  "reading": "もの",
+                  "text": "物"
+                }
+              ],
               "surface": "飲み物"
             },
             {
@@ -20530,6 +21083,15 @@
               "entry": "ご飯|ごはん",
               "gloss": "rice",
               "reading": "ごはん",
+              "rubySegments": [
+                {
+                  "text": "ご"
+                },
+                {
+                  "reading": "はん",
+                  "text": "飯"
+                }
+              ],
               "surface": "ご飯"
             },
             {
@@ -20554,6 +21116,15 @@
               "excludeFromCoverage": true,
               "gloss": "comes out; issue",
               "reading": "でます",
+              "rubySegments": [
+                {
+                  "reading": "で",
+                  "text": "出"
+                },
+                {
+                  "text": "ます"
+                }
+              ],
               "surface": "出ます"
             },
             {
@@ -20573,6 +21144,19 @@
               "entry": "昼ご飯|ひるごはん",
               "gloss": "lunch",
               "reading": "ひるごはん",
+              "rubySegments": [
+                {
+                  "reading": "ひる",
+                  "text": "昼"
+                },
+                {
+                  "text": "ご"
+                },
+                {
+                  "reading": "はん",
+                  "text": "飯"
+                }
+              ],
               "surface": "昼ご飯"
             },
             {
@@ -20586,6 +21170,15 @@
               "entry": "小さい|ちいさい",
               "gloss": "small",
               "reading": "ちいさい",
+              "rubySegments": [
+                {
+                  "reading": "ちい",
+                  "text": "小"
+                },
+                {
+                  "text": "さい"
+                }
+              ],
               "surface": "小さい"
             },
             {
@@ -20617,6 +21210,15 @@
               "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
+              "rubySegments": [
+                {
+                  "reading": "た",
+                  "text": "食"
+                },
+                {
+                  "text": "べます"
+                }
+              ],
               "surface": "食べます"
             },
             {
@@ -20636,6 +21238,15 @@
               "entry": "熱い|あつい",
               "gloss": "hot",
               "reading": "あつい",
+              "rubySegments": [
+                {
+                  "reading": "あつ",
+                  "text": "熱"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "熱い"
             },
             {
@@ -20654,12 +21265,30 @@
             {
               "gloss": "a little",
               "reading": "すこし",
+              "rubySegments": [
+                {
+                  "reading": "すこ",
+                  "text": "少"
+                },
+                {
+                  "text": "し"
+                }
+              ],
               "surface": "少し"
             },
             {
               "entry": "辛い|からい",
               "gloss": "spicy",
               "reading": "からい",
+              "rubySegments": [
+                {
+                  "reading": "から",
+                  "text": "辛"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "辛い"
             },
             {
@@ -20714,6 +21343,15 @@
             {
               "gloss": "hot (weather)",
               "reading": "あつい",
+              "rubySegments": [
+                {
+                  "reading": "あつ",
+                  "text": "暑"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "暑い"
             },
             {
@@ -20740,6 +21378,15 @@
               "entry": "冷たい|つめたい",
               "gloss": "cold",
               "reading": "つめたい",
+              "rubySegments": [
+                {
+                  "reading": "つめ",
+                  "text": "冷"
+                },
+                {
+                  "text": "たい"
+                }
+              ],
               "surface": "冷たい"
             },
             {
@@ -20805,6 +21452,15 @@
             {
               "gloss": "difficult",
               "reading": "むずかしい",
+              "rubySegments": [
+                {
+                  "reading": "むずか",
+                  "text": "難"
+                },
+                {
+                  "text": "しい"
+                }
+              ],
               "surface": "難しい"
             },
             {
@@ -20855,6 +21511,15 @@
               "excludeFromCoverage": true,
               "gloss": "borrow",
               "reading": "かります",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "借"
+                },
+                {
+                  "text": "ります"
+                }
+              ],
               "surface": "借ります"
             },
             {
@@ -20899,6 +21564,15 @@
               "entry": "甘い|あまい",
               "gloss": "sweet",
               "reading": "あまい",
+              "rubySegments": [
+                {
+                  "reading": "あま",
+                  "text": "甘"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "甘い"
             },
             {
@@ -20916,6 +21590,15 @@
               "entry": "冷たい|つめたい",
               "gloss": "cold",
               "reading": "つめたい",
+              "rubySegments": [
+                {
+                  "reading": "つめ",
+                  "text": "冷"
+                },
+                {
+                  "text": "たい"
+                }
+              ],
               "surface": "冷たい"
             },
             {
@@ -20935,6 +21618,15 @@
               "excludeFromCoverage": true,
               "gloss": "enjoy",
               "reading": "たのしみます",
+              "rubySegments": [
+                {
+                  "reading": "たの",
+                  "text": "楽"
+                },
+                {
+                  "text": "しみます"
+                }
+              ],
               "surface": "楽しみます"
             },
             {
@@ -20954,6 +21646,15 @@
               "entry": "晩ごはん|ばんごはん",
               "gloss": "dinner",
               "reading": "ばんごはん",
+              "rubySegments": [
+                {
+                  "reading": "ばん",
+                  "text": "晩"
+                },
+                {
+                  "text": "ごはん"
+                }
+              ],
               "surface": "晩ごはん"
             },
             {
@@ -20999,6 +21700,15 @@
               "entry": "買う|かう",
               "gloss": "buy (te-form)",
               "reading": "かって",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "買って"
             },
             {
@@ -21017,6 +21727,15 @@
               "entry": "食べる|たべる",
               "gloss": "eat",
               "reading": "たべます",
+              "rubySegments": [
+                {
+                  "reading": "た",
+                  "text": "食"
+                },
+                {
+                  "text": "べます"
+                }
+              ],
               "surface": "食べます"
             },
             {
@@ -21036,6 +21755,15 @@
               "entry": "お酒|おさけ",
               "gloss": "alcohol",
               "reading": "おさけ",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "さけ",
+                  "text": "酒"
+                }
+              ],
               "surface": "お酒"
             },
             {
@@ -21049,6 +21777,15 @@
               "entry": "飲む|のむ",
               "gloss": "without drinking",
               "reading": "のまないで",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "飲"
+                },
+                {
+                  "text": "まないで"
+                }
+              ],
               "surface": "飲まないで"
             },
             {
@@ -21075,6 +21812,15 @@
               "entry": "飲む|のむ",
               "gloss": "drink",
               "reading": "のみます",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "飲"
+                },
+                {
+                  "text": "みます"
+                }
+              ],
               "surface": "飲みます"
             },
             {
@@ -21184,6 +21930,15 @@
               "entry": "痛い|いたい",
               "gloss": "painful",
               "reading": "いたい",
+              "rubySegments": [
+                {
+                  "reading": "いた",
+                  "text": "痛"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "痛い"
             },
             {
@@ -21221,6 +21976,15 @@
               "excludeFromCoverage": true,
               "gloss": "comes out; issue",
               "reading": "でます",
+              "rubySegments": [
+                {
+                  "reading": "で",
+                  "text": "出"
+                },
+                {
+                  "text": "ます"
+                }
+              ],
               "surface": "出ます"
             },
             {
@@ -21251,6 +22015,15 @@
             {
               "gloss": "measure",
               "reading": "はかる",
+              "rubySegments": [
+                {
+                  "reading": "はか",
+                  "text": "測"
+                },
+                {
+                  "text": "る"
+                }
+              ],
               "surface": "測る"
             },
             {
@@ -21363,6 +22136,15 @@
               "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きました"
+                }
+              ],
               "surface": "行きました"
             },
             {
@@ -21407,6 +22189,15 @@
               "excludeFromCoverage": true,
               "gloss": "receive",
               "reading": "うけます",
+              "rubySegments": [
+                {
+                  "reading": "う",
+                  "text": "受"
+                },
+                {
+                  "text": "けます"
+                }
+              ],
               "surface": "受けます"
             },
             {
@@ -21426,6 +22217,19 @@
               "entry": "吐き気|はきけ",
               "gloss": "nausea",
               "reading": "はきけ",
+              "rubySegments": [
+                {
+                  "reading": "は",
+                  "text": "吐"
+                },
+                {
+                  "text": "き"
+                },
+                {
+                  "reading": "け",
+                  "text": "気"
+                }
+              ],
               "surface": "吐き気"
             },
             {
@@ -21508,6 +22312,15 @@
               "entry": "お腹|おなか",
               "gloss": "stomach",
               "reading": "おなか",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "なか",
+                  "text": "腹"
+                }
+              ],
               "surface": "お腹"
             },
             {
@@ -21519,12 +22332,30 @@
             {
               "gloss": "a little",
               "reading": "すこし",
+              "rubySegments": [
+                {
+                  "reading": "すこ",
+                  "text": "少"
+                },
+                {
+                  "text": "し"
+                }
+              ],
               "surface": "少し"
             },
             {
               "entry": "痛い|いたい",
               "gloss": "painful",
               "reading": "いたい",
+              "rubySegments": [
+                {
+                  "reading": "いた",
+                  "text": "痛"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "痛い"
             },
             {
@@ -21645,6 +22476,15 @@
               "excludeFromCoverage": true,
               "gloss": "will issue",
               "reading": "だします",
+              "rubySegments": [
+                {
+                  "reading": "だ",
+                  "text": "出"
+                },
+                {
+                  "text": "します"
+                }
+              ],
               "surface": "出します"
             },
             {
@@ -21726,6 +22566,15 @@
               "excludeFromCoverage": true,
               "gloss": "am enrolled",
               "reading": "はいっている",
+              "rubySegments": [
+                {
+                  "reading": "はい",
+                  "text": "入"
+                },
+                {
+                  "text": "っている"
+                }
+              ],
               "surface": "入っている"
             },
             {
@@ -21769,6 +22618,15 @@
               "entry": "痛み|いたみ",
               "gloss": "pain",
               "reading": "いたみ",
+              "rubySegments": [
+                {
+                  "reading": "いた",
+                  "text": "痛"
+                },
+                {
+                  "text": "み"
+                }
+              ],
               "surface": "痛み"
             },
             {
@@ -21870,6 +22728,15 @@
               "entry": "助けて|たすけて",
               "gloss": "help",
               "reading": "たすけて",
+              "rubySegments": [
+                {
+                  "reading": "たす",
+                  "text": "助"
+                },
+                {
+                  "text": "けて"
+                }
+              ],
               "surface": "助けて"
             },
             {
@@ -22016,6 +22883,15 @@
               "excludeFromCoverage": true,
               "gloss": "is coming out",
               "reading": "でています",
+              "rubySegments": [
+                {
+                  "reading": "で",
+                  "text": "出"
+                },
+                {
+                  "text": "ています"
+                }
+              ],
               "surface": "出ています"
             },
             {
@@ -22071,6 +22947,15 @@
               "excludeFromCoverage": true,
               "gloss": "call",
               "reading": "よびます",
+              "rubySegments": [
+                {
+                  "reading": "よ",
+                  "text": "呼"
+                },
+                {
+                  "text": "びます"
+                }
+              ],
               "surface": "呼びます"
             },
             {
@@ -22133,6 +23018,15 @@
               "excludeFromCoverage": true,
               "gloss": "press (te-form)",
               "reading": "おさえて",
+              "rubySegments": [
+                {
+                  "reading": "お",
+                  "text": "押"
+                },
+                {
+                  "text": "さえて"
+                }
+              ],
               "surface": "押さえて"
             },
             {
@@ -22229,6 +23123,15 @@
               "entry": "小さい|ちいさい",
               "gloss": "small",
               "reading": "ちいさい",
+              "rubySegments": [
+                {
+                  "reading": "ちい",
+                  "text": "小"
+                },
+                {
+                  "text": "さい"
+                }
+              ],
               "surface": "小さい"
             },
             {
@@ -22267,6 +23170,15 @@
               "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "使います"
             },
             {
@@ -22398,6 +23310,15 @@
               "excludeFromCoverage": true,
               "gloss": "don't use",
               "reading": "つかわないで",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "わないで"
+                }
+              ],
               "surface": "使わないで"
             },
             {
@@ -22423,6 +23344,19 @@
               "entry": "落し物|おとしもの",
               "gloss": "lost item",
               "reading": "おとしもの",
+              "rubySegments": [
+                {
+                  "reading": "おと",
+                  "text": "落"
+                },
+                {
+                  "text": "し"
+                },
+                {
+                  "reading": "もの",
+                  "text": "物"
+                }
+              ],
               "surface": "落し物"
             },
             {
@@ -22479,6 +23413,15 @@
               "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "行きます"
             },
             {
@@ -22618,6 +23561,15 @@
             {
               "gloss": "old",
               "reading": "ふるい",
+              "rubySegments": [
+                {
+                  "reading": "ふる",
+                  "text": "古"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "古い"
             },
             {
@@ -22686,6 +23638,15 @@
               "entry": "近く|ちかく",
               "gloss": "nearby",
               "reading": "ちかく",
+              "rubySegments": [
+                {
+                  "reading": "ちか",
+                  "text": "近"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "近く"
             },
             {
@@ -22710,6 +23671,15 @@
               "entry": "泊まる|とまる",
               "gloss": "stay overnight",
               "reading": "とまります",
+              "rubySegments": [
+                {
+                  "reading": "と",
+                  "text": "泊"
+                },
+                {
+                  "text": "まります"
+                }
+              ],
               "surface": "泊まります"
             },
             {
@@ -22849,6 +23819,15 @@
               "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "使います"
             },
             {
@@ -22903,6 +23882,15 @@
               "excludeFromCoverage": true,
               "gloss": "got in",
               "reading": "はいりました",
+              "rubySegments": [
+                {
+                  "reading": "はい",
+                  "text": "入"
+                },
+                {
+                  "text": "りました"
+                }
+              ],
               "surface": "入りました"
             },
             {
@@ -22921,6 +23909,15 @@
             {
               "gloss": "bath",
               "reading": "おふろ",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ふろ",
+                  "text": "風呂"
+                }
+              ],
               "surface": "お風呂"
             },
             {
@@ -22995,6 +23992,15 @@
               "entry": "歯磨き|はみがき",
               "gloss": "toothbrushing",
               "reading": "はみがき",
+              "rubySegments": [
+                {
+                  "reading": "はみが",
+                  "text": "歯磨"
+                },
+                {
+                  "text": "き"
+                }
+              ],
               "surface": "歯磨き"
             },
             {
@@ -23063,6 +24069,15 @@
               "excludeFromCoverage": true,
               "gloss": "wear (te-form)",
               "reading": "きて",
+              "rubySegments": [
+                {
+                  "reading": "き",
+                  "text": "着"
+                },
+                {
+                  "text": "て"
+                }
+              ],
               "surface": "着て"
             },
             {
@@ -23125,6 +24140,15 @@
               "excludeFromCoverage": true,
               "gloss": "sleep",
               "reading": "ねます",
+              "rubySegments": [
+                {
+                  "reading": "ね",
+                  "text": "寝"
+                },
+                {
+                  "text": "ます"
+                }
+              ],
               "surface": "寝ます"
             },
             {
@@ -23167,6 +24191,15 @@
             {
               "gloss": "comfortable",
               "reading": "きもちいい",
+              "rubySegments": [
+                {
+                  "reading": "きも",
+                  "text": "気持"
+                },
+                {
+                  "text": "ちいい"
+                }
+              ],
               "surface": "気持ちいい"
             },
             {
@@ -23338,6 +24371,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -23407,6 +24452,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -23474,6 +24531,15 @@
             {
               "gloss": "weak",
               "reading": "よわい",
+              "rubySegments": [
+                {
+                  "reading": "よわ",
+                  "text": "弱"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "弱い"
             },
             {
@@ -23572,6 +24638,15 @@
               "excludeFromCoverage": true,
               "gloss": "is written",
               "reading": "かいてあります",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "書"
+                },
+                {
+                  "text": "いてあります"
+                }
+              ],
               "surface": "書いてあります"
             },
             {
@@ -23714,6 +24789,15 @@
               "excludeFromCoverage": true,
               "gloss": "while lying in bed",
               "reading": "ねながら",
+              "rubySegments": [
+                {
+                  "reading": "ね",
+                  "text": "寝"
+                },
+                {
+                  "text": "ながら"
+                }
+              ],
               "surface": "寝ながら"
             },
             {
@@ -23899,6 +24983,15 @@
               "excludeFromCoverage": true,
               "gloss": "use (te-form)",
               "reading": "つかって",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "使って"
             },
             {
@@ -24010,6 +25103,15 @@
               "entry": "預ける|あずける",
               "gloss": "leave, deposit",
               "reading": "あずける",
+              "rubySegments": [
+                {
+                  "reading": "あず",
+                  "text": "預"
+                },
+                {
+                  "text": "ける"
+                }
+              ],
               "surface": "預ける"
             },
             {
@@ -24114,6 +25216,15 @@
               "excludeFromCoverage": true,
               "gloss": "will look after",
               "reading": "あずかりします",
+              "rubySegments": [
+                {
+                  "reading": "あず",
+                  "text": "預"
+                },
+                {
+                  "text": "かりします"
+                }
+              ],
               "surface": "預かりします"
             },
             {
@@ -24181,6 +25292,15 @@
               "entry": "早い|はやい",
               "gloss": "fast, early",
               "reading": "はやい",
+              "rubySegments": [
+                {
+                  "reading": "はや",
+                  "text": "早"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "早い"
             },
             {
@@ -24295,6 +25415,15 @@
               "entry": "乗る|のる",
               "gloss": "ride, take",
               "reading": "のります",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "ります"
+                }
+              ],
               "surface": "乗ります"
             },
             {
@@ -24361,6 +25490,15 @@
             {
               "gloss": "break",
               "reading": "やすみ",
+              "rubySegments": [
+                {
+                  "reading": "やす",
+                  "text": "休"
+                },
+                {
+                  "text": "み"
+                }
+              ],
               "surface": "休み"
             },
             {
@@ -24500,6 +25638,15 @@
               "excludeFromCoverage": true,
               "gloss": "go home",
               "reading": "かえります",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "ります"
+                }
+              ],
               "surface": "帰ります"
             },
             {
@@ -24562,6 +25709,15 @@
               "entry": "遅い|おそい",
               "gloss": "late",
               "reading": "おそい",
+              "rubySegments": [
+                {
+                  "reading": "おそ",
+                  "text": "遅"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "遅い"
             },
             {
@@ -24580,6 +25736,15 @@
               "excludeFromCoverage": true,
               "gloss": "start",
               "reading": "はじまります",
+              "rubySegments": [
+                {
+                  "reading": "はじ",
+                  "text": "始"
+                },
+                {
+                  "text": "まります"
+                }
+              ],
               "surface": "始まります"
             },
             {
@@ -24685,6 +25850,15 @@
               "entry": "一つ|ひとつ",
               "gloss": "one (item)",
               "reading": "ひとつ",
+              "rubySegments": [
+                {
+                  "reading": "ひと",
+                  "text": "一"
+                },
+                {
+                  "text": "つ"
+                }
+              ],
               "surface": "一つ"
             },
             {
@@ -24735,6 +25909,15 @@
               "entry": "三つ|みっつ",
               "gloss": "three (items)",
               "reading": "みっつ",
+              "rubySegments": [
+                {
+                  "reading": "みっ",
+                  "text": "三"
+                },
+                {
+                  "text": "つ"
+                }
+              ],
               "surface": "三つ"
             },
             {
@@ -25053,6 +26236,15 @@
               "excludeFromCoverage": true,
               "gloss": "write (te-form)",
               "reading": "かいて",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "書"
+                },
+                {
+                  "text": "いて"
+                }
+              ],
               "surface": "書いて"
             },
             {
@@ -25096,6 +26288,18 @@
               "excludeFromCoverage": true,
               "gloss": "will let you know",
               "reading": "おしらせします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "し",
+                  "text": "知"
+                },
+                {
+                  "text": "らせします"
+                }
+              ],
               "surface": "お知らせします"
             },
             {
@@ -25150,6 +26354,15 @@
             {
               "gloss": "new",
               "reading": "あたらしい",
+              "rubySegments": [
+                {
+                  "reading": "あたら",
+                  "text": "新"
+                },
+                {
+                  "text": "しい"
+                }
+              ],
               "surface": "新しい"
             },
             {
@@ -25169,6 +26382,15 @@
               "entry": "買う|かう",
               "gloss": "bought",
               "reading": "かいました",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "いました"
+                }
+              ],
               "surface": "買いました"
             },
             {
@@ -25280,6 +26502,15 @@
             {
               "gloss": "old",
               "reading": "ふるい",
+              "rubySegments": [
+                {
+                  "reading": "ふる",
+                  "text": "古"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "古い"
             },
             {
@@ -25335,6 +26566,15 @@
               "entry": "止まる|とまる",
               "gloss": "stopped",
               "reading": "とまりました",
+              "rubySegments": [
+                {
+                  "reading": "と",
+                  "text": "止"
+                },
+                {
+                  "text": "まりました"
+                }
+              ],
               "surface": "止まりました"
             },
             {
@@ -25509,6 +26749,15 @@
             {
               "gloss": "break",
               "reading": "やすみ",
+              "rubySegments": [
+                {
+                  "reading": "やす",
+                  "text": "休"
+                },
+                {
+                  "text": "み"
+                }
+              ],
               "surface": "休み"
             },
             {
@@ -25623,6 +26872,15 @@
               "excludeFromCoverage": true,
               "gloss": "changed",
               "reading": "かわりました",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "変"
+                },
+                {
+                  "text": "わりました"
+                }
+              ],
               "surface": "変わりました"
             },
             {
@@ -25655,6 +26913,15 @@
               "entry": "早い|はやい",
               "gloss": "fast, early",
               "reading": "はやい",
+              "rubySegments": [
+                {
+                  "reading": "はや",
+                  "text": "早"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "早い"
             },
             {
@@ -25685,6 +26952,15 @@
             {
               "gloss": "way home",
               "reading": "かえり",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "り"
+                }
+              ],
               "surface": "帰り"
             },
             {
@@ -25709,12 +26985,30 @@
               "entry": "二つ|ふたつ",
               "gloss": "two (items)",
               "reading": "ふたつ",
+              "rubySegments": [
+                {
+                  "reading": "ふた",
+                  "text": "二"
+                },
+                {
+                  "text": "つ"
+                }
+              ],
               "surface": "二つ"
             },
             {
               "entry": "買う|かう",
               "gloss": "let's buy",
               "reading": "かいましょう",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "いましょう"
+                }
+              ],
               "surface": "買いましょう"
             },
             {
@@ -25794,6 +27088,15 @@
               "entry": "買う|かう",
               "gloss": "(in order) to buy",
               "reading": "かい",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "買い"
             },
             {
@@ -25806,6 +27109,15 @@
               "entry": "いけ|いけ",
               "gloss": "went",
               "reading": "いきました",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きました"
+                }
+              ],
               "surface": "行きました"
             },
             {
@@ -25948,6 +27260,15 @@
               "entry": "大きい|おおきい",
               "gloss": "big",
               "reading": "おおきい",
+              "rubySegments": [
+                {
+                  "reading": "おお",
+                  "text": "大"
+                },
+                {
+                  "text": "きい"
+                }
+              ],
               "surface": "大きい"
             },
             {
@@ -25973,6 +27294,15 @@
               "entry": "小さい|ちいさい",
               "gloss": "small",
               "reading": "ちいさい",
+              "rubySegments": [
+                {
+                  "reading": "ちい",
+                  "text": "小"
+                },
+                {
+                  "text": "さい"
+                }
+              ],
               "surface": "小さい"
             },
             {
@@ -26017,6 +27347,22 @@
               "excludeFromCoverage": true,
               "gloss": "I'm very sorry",
               "reading": "もうしわけありません",
+              "rubySegments": [
+                {
+                  "reading": "もう",
+                  "text": "申"
+                },
+                {
+                  "text": "し"
+                },
+                {
+                  "reading": "わけ",
+                  "text": "訳"
+                },
+                {
+                  "text": "ありません"
+                }
+              ],
               "surface": "申し訳ありません"
             },
             {
@@ -26047,6 +27393,22 @@
               "entry": "売り切れ|うりきれ",
               "gloss": "sold out",
               "reading": "うりきれ",
+              "rubySegments": [
+                {
+                  "reading": "う",
+                  "text": "売"
+                },
+                {
+                  "text": "り"
+                },
+                {
+                  "reading": "き",
+                  "text": "切"
+                },
+                {
+                  "text": "れ"
+                }
+              ],
               "surface": "売り切れ"
             },
             {
@@ -26114,6 +27476,15 @@
             {
               "gloss": "same",
               "reading": "おなじ",
+              "rubySegments": [
+                {
+                  "reading": "おな",
+                  "text": "同"
+                },
+                {
+                  "text": "じ"
+                }
+              ],
               "surface": "同じ"
             },
             {
@@ -26145,6 +27516,15 @@
               "entry": "高い|たかい",
               "gloss": "expensive",
               "reading": "たかい",
+              "rubySegments": [
+                {
+                  "reading": "たか",
+                  "text": "高"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "高い"
             },
             {
@@ -26238,6 +27618,15 @@
               "entry": "安い|やすい",
               "gloss": "cheap",
               "reading": "やすく",
+              "rubySegments": [
+                {
+                  "reading": "やす",
+                  "text": "安"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "安く"
             },
             {
@@ -26320,6 +27709,15 @@
               "excludeFromCoverage": true,
               "gloss": "can use",
               "reading": "つかえます",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "えます"
+                }
+              ],
               "surface": "使えます"
             },
             {
@@ -26407,6 +27805,15 @@
               "excludeFromCoverage": true,
               "gloss": "is necessary",
               "reading": "ひつようです",
+              "rubySegments": [
+                {
+                  "reading": "ひつよう",
+                  "text": "必要"
+                },
+                {
+                  "text": "です"
+                }
+              ],
               "surface": "必要です"
             },
             {
@@ -26448,6 +27855,15 @@
             {
               "gloss": "go home",
               "reading": "かえる",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "る"
+                }
+              ],
               "surface": "帰る"
             },
             {
@@ -26473,6 +27889,15 @@
               "entry": "お土産|おみやげ",
               "gloss": "souvenir",
               "reading": "おみやげ",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "みやげ",
+                  "text": "土産"
+                }
+              ],
               "surface": "お土産"
             },
             {
@@ -26486,6 +27911,15 @@
               "entry": "買う|かう",
               "gloss": "want to buy",
               "reading": "かいたい",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "いたい"
+                }
+              ],
               "surface": "買いたい"
             },
             {
@@ -26535,6 +27969,15 @@
               "entry": "お金|おかね",
               "gloss": "money",
               "reading": "おかね",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "かね",
+                  "text": "金"
+                }
+              ],
               "surface": "お金"
             },
             {
@@ -26609,6 +28052,15 @@
               "entry": "買う|かう",
               "gloss": "not overbuy",
               "reading": "かいすぎない",
+              "rubySegments": [
+                {
+                  "reading": "か",
+                  "text": "買"
+                },
+                {
+                  "text": "いすぎない"
+                }
+              ],
               "surface": "買いすぎない"
             },
             {
@@ -26705,6 +28157,15 @@
               "entry": "売る|うる",
               "gloss": "sells",
               "reading": "うっています",
+              "rubySegments": [
+                {
+                  "reading": "う",
+                  "text": "売"
+                },
+                {
+                  "text": "っています"
+                }
+              ],
               "surface": "売っています"
             },
             {
@@ -26958,6 +28419,15 @@
               "entry": "支払い|しはらい",
               "gloss": "payment",
               "reading": "しはらい",
+              "rubySegments": [
+                {
+                  "reading": "しはら",
+                  "text": "支払"
+                },
+                {
+                  "text": "い"
+                }
+              ],
               "surface": "支払い"
             },
             {
@@ -27050,6 +28520,18 @@
               "entry": "お釣り|おつり",
               "gloss": "change",
               "reading": "おつり",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "つ",
+                  "text": "釣"
+                },
+                {
+                  "text": "り"
+                }
+              ],
               "surface": "お釣り"
             },
             {
@@ -27124,6 +28606,15 @@
               "excludeFromCoverage": true,
               "gloss": "put in",
               "reading": "いれます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "入"
+                },
+                {
+                  "text": "れます"
+                }
+              ],
               "surface": "入れます"
             },
             {
@@ -27168,6 +28659,18 @@
               "entry": "お願いします|おねがいします",
               "gloss": "please",
               "reading": "おねがいします",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "ねが",
+                  "text": "願"
+                },
+                {
+                  "text": "いします"
+                }
+              ],
               "surface": "お願いします"
             },
             {
@@ -27199,6 +28702,15 @@
               "entry": "お会計|おかいけい",
               "gloss": "the bill",
               "reading": "おかいけい",
+              "rubySegments": [
+                {
+                  "text": "お"
+                },
+                {
+                  "reading": "かいけい",
+                  "text": "会計"
+                }
+              ],
               "surface": "お会計"
             },
             {
@@ -27231,6 +28743,15 @@
               "excludeFromCoverage": true,
               "gloss": "go home",
               "reading": "かえります",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "ります"
+                }
+              ],
               "surface": "帰ります"
             },
             {
@@ -27249,6 +28770,15 @@
             {
               "gloss": "way home",
               "reading": "かえり",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "り"
+                }
+              ],
               "surface": "帰り"
             },
             {
@@ -27305,6 +28835,15 @@
               "excludeFromCoverage": true,
               "gloss": "pay",
               "reading": "はらいます",
+              "rubySegments": [
+                {
+                  "reading": "はら",
+                  "text": "払"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "払います"
             },
             {
@@ -27385,6 +28924,15 @@
               "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "行きます"
             },
             {
@@ -27403,6 +28951,15 @@
             {
               "gloss": "get crowded",
               "reading": "こむ",
+              "rubySegments": [
+                {
+                  "reading": "こ",
+                  "text": "混"
+                },
+                {
+                  "text": "む"
+                }
+              ],
               "surface": "混む"
             },
             {
@@ -27508,6 +29065,15 @@
               "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いきます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "行きます"
             },
             {
@@ -27711,6 +29277,15 @@
               "excludeFromCoverage": true,
               "gloss": "unlike",
               "reading": "ちがって",
+              "rubySegments": [
+                {
+                  "reading": "ちが",
+                  "text": "違"
+                },
+                {
+                  "text": "って"
+                }
+              ],
               "surface": "違って"
             },
             {
@@ -27737,6 +29312,15 @@
               "excludeFromCoverage": true,
               "gloss": "not look for",
               "reading": "さがさなくて",
+              "rubySegments": [
+                {
+                  "reading": "さが",
+                  "text": "探"
+                },
+                {
+                  "text": "さなくて"
+                }
+              ],
               "surface": "探さなくて"
             },
             {
@@ -27798,6 +29382,15 @@
               "entry": "降りる|おりる",
               "gloss": "get off (te-form)",
               "reading": "おりて",
+              "rubySegments": [
+                {
+                  "reading": "お",
+                  "text": "降"
+                },
+                {
+                  "text": "りて"
+                }
+              ],
               "surface": "降りて"
             },
             {
@@ -27817,6 +29410,19 @@
               "entry": "乗り場|のりば",
               "gloss": "boarding area",
               "reading": "のりば",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "り"
+                },
+                {
+                  "reading": "ば",
+                  "text": "場"
+                }
+              ],
               "surface": "乗り場"
             },
             {
@@ -27830,6 +29436,15 @@
               "entry": "歩く|あるく",
               "gloss": "walk",
               "reading": "あるきます",
+              "rubySegments": [
+                {
+                  "reading": "ある",
+                  "text": "歩"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "歩きます"
             },
             {
@@ -27897,6 +29512,15 @@
               "entry": "いけ|いけ",
               "gloss": "go",
               "reading": "いく",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "行く"
             },
             {
@@ -28030,6 +29654,15 @@
               "entry": "いけ|いけ",
               "gloss": "can go",
               "reading": "いけます",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "行"
+                },
+                {
+                  "text": "けます"
+                }
+              ],
               "surface": "行けます"
             },
             {
@@ -28091,6 +29724,15 @@
             {
               "gloss": "a little",
               "reading": "すこし",
+              "rubySegments": [
+                {
+                  "reading": "すこ",
+                  "text": "少"
+                },
+                {
+                  "text": "し"
+                }
+              ],
               "surface": "少し"
             },
             {
@@ -28215,6 +29857,22 @@
               "entry": "乗り換え|のりかえ",
               "gloss": "transfer",
               "reading": "のりかえ",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "り"
+                },
+                {
+                  "reading": "か",
+                  "text": "換"
+                },
+                {
+                  "text": "え"
+                }
+              ],
               "surface": "乗り換え"
             },
             {
@@ -28283,6 +29941,22 @@
               "excludeFromCoverage": true,
               "gloss": "transfer (te-form)",
               "reading": "のりかえて",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "り"
+                },
+                {
+                  "reading": "か",
+                  "text": "換"
+                },
+                {
+                  "text": "えて"
+                }
+              ],
               "surface": "乗り換えて"
             },
             {
@@ -28313,6 +29987,22 @@
               "excludeFromCoverage": true,
               "gloss": "if we don't make it",
               "reading": "まにあわなければ",
+              "rubySegments": [
+                {
+                  "reading": "ま",
+                  "text": "間"
+                },
+                {
+                  "text": "に"
+                },
+                {
+                  "reading": "あ",
+                  "text": "合"
+                },
+                {
+                  "text": "わなければ"
+                }
+              ],
               "surface": "間に合わなければ"
             },
             {
@@ -28338,6 +30028,15 @@
               "entry": "乗る|のる",
               "gloss": "ride, take",
               "reading": "のります",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "ります"
+                }
+              ],
               "surface": "乗ります"
             },
             {
@@ -28564,6 +30263,15 @@
               "entry": "歩く|あるく",
               "gloss": "walk",
               "reading": "あるきます",
+              "rubySegments": [
+                {
+                  "reading": "ある",
+                  "text": "歩"
+                },
+                {
+                  "text": "きます"
+                }
+              ],
               "surface": "歩きます"
             },
             {
@@ -28601,6 +30309,15 @@
               "excludeFromCoverage": true,
               "gloss": "is crowded",
               "reading": "こんでいる",
+              "rubySegments": [
+                {
+                  "reading": "こ",
+                  "text": "混"
+                },
+                {
+                  "text": "んでいる"
+                }
+              ],
               "surface": "混んでいる"
             },
             {
@@ -28632,6 +30349,19 @@
               "entry": "入り口|いりぐち",
               "gloss": "entrance",
               "reading": "いりぐち",
+              "rubySegments": [
+                {
+                  "reading": "い",
+                  "text": "入"
+                },
+                {
+                  "text": "り"
+                },
+                {
+                  "reading": "ぐち",
+                  "text": "口"
+                }
+              ],
               "surface": "入り口"
             },
             {
@@ -28645,6 +30375,15 @@
               "excludeFromCoverage": true,
               "gloss": "use",
               "reading": "つかいます",
+              "rubySegments": [
+                {
+                  "reading": "つか",
+                  "text": "使"
+                },
+                {
+                  "text": "います"
+                }
+              ],
               "surface": "使います"
             },
             {
@@ -28675,6 +30414,15 @@
               "entry": "近く|ちかく",
               "gloss": "nearby",
               "reading": "ちかく",
+              "rubySegments": [
+                {
+                  "reading": "ちか",
+                  "text": "近"
+                },
+                {
+                  "text": "く"
+                }
+              ],
               "surface": "近く"
             },
             {
@@ -28724,6 +30472,15 @@
             {
               "gloss": "way home",
               "reading": "かえり",
+              "rubySegments": [
+                {
+                  "reading": "かえ",
+                  "text": "帰"
+                },
+                {
+                  "text": "り"
+                }
+              ],
               "surface": "帰り"
             },
             {
@@ -28761,6 +30518,15 @@
               "entry": "乗る|のる",
               "gloss": "ride",
               "reading": "のる",
+              "rubySegments": [
+                {
+                  "reading": "の",
+                  "text": "乗"
+                },
+                {
+                  "text": "る"
+                }
+              ],
               "surface": "乗る"
             },
             {

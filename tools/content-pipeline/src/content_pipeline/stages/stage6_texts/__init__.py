@@ -34,6 +34,9 @@ _PURE_NUMERIC_UNIT_RE = re.compile(
 _TOKENIZER = Dictionary(dict="core").create()
 
 _GRAMMAR = {"助詞", "助動詞"}
+KANJI = r"[一-龯々]+"
+_KANJI_RE = re.compile(KANJI)
+_PART_RE = re.compile(rf"{KANJI}|(?:(?!{KANJI}).)+")
 _PARTICLE_PRONUNCIATION: dict[str, str] = {
     "は": "わ",
     "へ": "え",
@@ -126,6 +129,58 @@ def _lookup_entry(
     return key
 
 
+def ruby_segments(surface: str, reading: str) -> list[dict[str, str]] | None:
+    parts = _PART_RE.findall(surface)
+    is_kanji = [bool(_KANJI_RE.fullmatch(p)) for p in parts]
+    if all(is_kanji) or not any(is_kanji):
+        return None
+    pattern = "".join("(.+?)" if k else re.escape(p) for p, k in zip(parts, is_kanji, strict=False))
+    match = re.fullmatch(pattern, reading)
+    if not match:
+        return None
+    readings = iter(match.groups())
+    return [
+        {"text": p, "reading": next(readings)} if k else {"text": p}
+        for p, k in zip(parts, is_kanji, strict=False)
+    ]
+
+
+def validate_ruby_segments(
+    surface: str,
+    reading: str,
+    segments: list[dict[str, Any]],
+) -> None:
+    if not isinstance(segments, list) or not segments:
+        raise ValueError(f"Token '{surface}': rubySegments must be a non-empty list")
+
+    joined_text = ""
+    joined_reading = ""
+    for seg in segments:
+        if not isinstance(seg, dict) or not isinstance(seg.get("text"), str) or not seg["text"]:
+            raise ValueError(f"Token '{surface}': each rubySegment must have non-empty 'text'")
+        seg_text = nfc_normalize(seg["text"])
+        seg_reading = seg.get("reading")
+        has_kanji = bool(_KANJI_RE.search(seg_text))
+        if has_kanji and (not isinstance(seg_reading, str) or not seg_reading):
+            raise ValueError(f"Token '{surface}': kanji segment '{seg_text}' is missing a reading")
+        if not has_kanji and seg_reading is not None:
+            raise ValueError(
+                f"Token '{surface}': kana-only segment '{seg_text}' must not have a reading"
+            )
+        joined_text += seg_text
+        joined_reading += nfc_normalize(seg_reading) if seg_reading is not None else seg_text
+
+    if joined_text != surface:
+        raise ValueError(
+            f"Token '{surface}': rubySegments text '{joined_text}' does not match surface"
+        )
+    if joined_reading != reading:
+        raise ValueError(
+            f"Token '{surface}': rubySegments reading '{joined_reading}' "
+            f"does not match reading '{reading}'"
+        )
+
+
 def _load_existing_text_audio(seed_path: Path) -> dict[str, dict[str, Any]]:
     if not seed_path.is_file():
         return {}
@@ -205,6 +260,21 @@ def _compute_text_coverage(
                 item["excludeFromCoverage"] = True
                 linked_tokens.append(item)
                 continue
+
+            if surface and reading:
+                parts = _PART_RE.findall(surface)
+                is_kanji = [bool(_KANJI_RE.fullmatch(p)) for p in parts]
+                is_mixed = any(is_kanji) and not all(is_kanji)
+                if "rubySegments" in item and item["rubySegments"] is not None:
+                    validate_ruby_segments(surface, reading, item["rubySegments"])
+                elif is_mixed:
+                    generated = ruby_segments(surface, reading)
+                    if generated is None:
+                        raise ValueError(
+                            f"Token '{surface}' ({reading}): could not derive rubySegments"
+                        )
+                    validate_ruby_segments(surface, reading, generated)
+                    item["rubySegments"] = generated
 
             if (
                 surface in _PARTICLE_PRONUNCIATION

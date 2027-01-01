@@ -158,3 +158,69 @@ def test_does_not_link_particle_or_wrong_reading():
     word = [{"normalized": "十分", "pos": ["名詞"]}]
     assert _lookup_entry("に", "に", particle, index) is None
     assert _lookup_entry("十分", "じゅっぷん", word, index) is None
+
+
+def test_ruby_segments_for_mixed_words() -> None:
+    from content_pipeline.stages.stage6_texts import ruby_segments, validate_ruby_segments
+
+    cases = [
+        (
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "ある"}, {"text": "きます"}],
+        ),
+        (
+            "入り口",
+            "いりぐち",
+            [
+                {"text": "入", "reading": "い"},
+                {"text": "り"},
+                {"text": "口", "reading": "ぐち"},
+            ],
+        ),
+        (
+            "お願いします",
+            "おねがいします",
+            [
+                {"text": "お"},
+                {"text": "願", "reading": "ねが"},
+                {"text": "いします"},
+            ],
+        ),
+    ]
+    for surface, reading, expected in cases:
+        actual = ruby_segments(surface, reading)
+        assert actual == expected
+        validate_ruby_segments(surface, reading, actual)
+
+
+def test_ruby_segments_returns_none_for_all_kanji_or_kana() -> None:
+    from content_pipeline.stages.stage6_texts import ruby_segments
+
+    assert ruby_segments("駅", "えき") is None
+    assert ruby_segments("友達", "ともだち") is None
+    assert ruby_segments("定期券", "ていきけん") is None
+    assert ruby_segments("すみません", "すみません") is None
+
+
+def test_validate_ruby_segments_rejects_invalid_splits() -> None:
+    import pytest
+
+    from content_pipeline.stages.stage6_texts import validate_ruby_segments
+
+    with pytest.raises(ValueError, match="missing a reading"):
+        validate_ruby_segments("歩きます", "あるきます", [{"text": "歩"}, {"text": "きます"}])
+
+    with pytest.raises(ValueError, match="must not have a reading"):
+        validate_ruby_segments(
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "ある"}, {"text": "きます", "reading": "きます"}],
+        )
+
+    with pytest.raises(ValueError, match="does not match reading"):
+        validate_ruby_segments(
+            "歩きます",
+            "あるきます",
+            [{"text": "歩", "reading": "い"}, {"text": "きます"}],
+        )

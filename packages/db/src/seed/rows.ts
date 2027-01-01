@@ -73,6 +73,7 @@ export function seedToRows(seed: Seed): SeedRows {
           surface: tok.surface,
           ...(tok.reading !== undefined ? { reading: tok.reading } : {}),
           ...(tok.pronunciation !== undefined ? { pronunciation: tok.pronunciation } : {}),
+          ...(tok.rubySegments !== undefined ? { rubySegments: tok.rubySegments } : {}),
           ...(tok.gloss !== undefined && tok.gloss.length > 0 ? { gloss: tok.gloss } : {}),
           entryId: tok.entry !== undefined ? contentId(entryKey(tok.entry)) : null,
           ...(tok.excludeFromCoverage !== undefined

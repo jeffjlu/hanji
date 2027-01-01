@@ -336,7 +336,27 @@ export default function ReaderPage() {
                       selected?.sentenceId === sentence.id && selected.tokenIndex === idx;
                     const hasRuby = Boolean(token.reading) && token.reading !== token.surface;
 
-                    const inner = hasRuby ? (
+                    const inner = token.rubySegments?.length ? (
+                      <>
+                        {token.rubySegments.map((seg, segIdx) =>
+                          seg.reading ? (
+                            <ruby key={`${sentence.id}-${idx}-${segIdx}`}>
+                              {seg.text}
+                              <rt
+                                aria-hidden={!showFurigana}
+                                className={`text-xs font-normal text-muted-foreground ${
+                                  showFurigana ? '' : 'invisible'
+                                }`}
+                              >
+                                {seg.reading}
+                              </rt>
+                            </ruby>
+                          ) : (
+                            <span key={`${sentence.id}-${idx}-${segIdx}`}>{seg.text}</span>
+                          )
+                        )}
+                      </>
+                    ) : hasRuby ? (
                       <ruby>
                         {token.surface}
                         <rt
