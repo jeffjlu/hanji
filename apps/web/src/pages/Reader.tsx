@@ -402,8 +402,15 @@ export default function ReaderPage() {
                   })}
                 </p>
 
-                {showTranslation && sentence.translation && (
-                  <p className="-mt-2 text-sm text-muted-foreground">{sentence.translation}</p>
+                {sentence.translation && (
+                  <p
+                    aria-hidden={!showTranslation}
+                    className={`-mt-2 text-sm text-muted-foreground ${
+                      showTranslation ? '' : 'invisible'
+                    }`}
+                  >
+                    {sentence.translation}
+                  </p>
                 )}
               </div>
             ))}
