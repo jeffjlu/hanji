@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
-import { Volume2, VolumeX } from 'lucide-react';
+import { Square, Volume2, VolumeX } from 'lucide-react';
 import { classifyReadingDifficulty, computeTextCoverage } from '@hanji/core';
 import type { EntryDto, TextDocDto, TextTokenDto } from '@hanji/schemas';
 import { PageShell } from '@/components/layout/PageShell';
@@ -255,7 +255,11 @@ export default function ReaderPage() {
                 aria-busy={playingStory}
                 onClick={() => void handlePlayStory()}
               >
-                <Volume2 aria-hidden="true" className="size-4" />
+                {playingStory ? (
+                  <Square aria-hidden="true" className="size-3.5 fill-current" />
+                ) : (
+                  <Volume2 aria-hidden="true" className="size-4" />
+                )}
                 <span>{playingStory ? 'Stop' : 'Play story'}</span>
               </Button>
             ) : (
