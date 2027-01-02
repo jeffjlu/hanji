@@ -39,7 +39,7 @@ export function PitchContour({
       <span className={`inline-flex items-baseline ${className ?? 'text-base'}`}>
         <span
           lang="ja"
-          className="inline-flex items-end leading-none text-foreground"
+          className="inline-flex items-end leading-none"
           aria-hidden={hasPitch ? 'true' : undefined}
         >
           {hasPitch
@@ -54,8 +54,8 @@ export function PitchContour({
                   <span
                     key={`${mora}-${index}`}
                     className={`relative px-0.5 leading-snug ${
-                      isHigh ? 'border-t-2 border-foreground' : 'border-t-2 border-transparent'
-                    } ${dropsAfter || showTrailingDrop ? 'border-r-2 border-foreground pr-1' : ''}`}
+                      isHigh ? 'border-t-2 border-current' : 'border-t-2 border-transparent'
+                    } ${dropsAfter || showTrailingDrop ? 'border-r-2 border-current pr-1' : ''}`}
                   >
                     {mora}
                   </span>

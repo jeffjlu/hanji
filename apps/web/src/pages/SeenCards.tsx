@@ -165,14 +165,20 @@ export default function SeenCardsPage() {
                             pitchAccent={entry.pitchAccent}
                             pitchPattern={entry.pitchPattern}
                             variant="inline"
-                            className={kanaOnly ? 'text-2xl font-normal' : 'text-base'}
+                            className={
+                              kanaOnly
+                                ? 'text-2xl font-normal text-foreground'
+                                : 'text-sm font-normal text-muted-foreground'
+                            }
                           />
                         ) : (
                           cleanReading && (
                             <span
                               lang="ja"
                               className={
-                                kanaOnly ? 'text-2xl font-normal' : 'text-sm text-muted-foreground'
+                                kanaOnly
+                                  ? 'text-2xl font-normal text-foreground'
+                                  : 'text-sm font-normal text-muted-foreground'
                               }
                             >
                               {cleanReading}
