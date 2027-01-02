@@ -12,7 +12,8 @@ export type PitchContourProps = {
   pitchAccent: number | null | undefined;
   pitchPattern?: PitchAccentPattern | null;
   className?: string;
-  align?: 'center' | 'end';
+  align?: 'start' | 'center' | 'end';
+  variant?: 'default' | 'inline';
 };
 
 export function PitchContour({
@@ -22,6 +23,7 @@ export function PitchContour({
   pitchPattern,
   className,
   align = 'center',
+  variant = 'default',
 }: PitchContourProps) {
   const moras = splitMoras(reading);
   if (moras.length === 0) return null;
@@ -32,7 +34,51 @@ export function PitchContour({
   const description = hasPitch ? describePitchContour(reading, pitchAccent) : '';
   const hasTrailingDrop = hasPitch && pitchAccent > 0 && pitchAccent === moras.length;
 
-  const alignClass = align === 'end' ? 'items-end text-right' : 'items-center text-center';
+  if (variant === 'inline') {
+    return (
+      <span className={`inline-flex items-baseline ${className ?? 'text-base'}`}>
+        <span
+          lang="ja"
+          className="inline-flex items-end leading-none text-foreground"
+          aria-hidden={hasPitch ? 'true' : undefined}
+        >
+          {hasPitch
+            ? moras.map((mora, index) => {
+                const isHigh = highs[index] ?? false;
+                const nextIsHigh = highs[index + 1];
+                const dropsAfter = isHigh && nextIsHigh === false;
+                const isLast = index === moras.length - 1;
+                const showTrailingDrop = isLast && hasTrailingDrop;
+
+                return (
+                  <span
+                    key={`${mora}-${index}`}
+                    className={`relative px-0.5 leading-snug ${
+                      isHigh ? 'border-t-2 border-foreground' : 'border-t-2 border-transparent'
+                    } ${dropsAfter || showTrailingDrop ? 'border-r-2 border-foreground pr-1' : ''}`}
+                  >
+                    {mora}
+                  </span>
+                );
+              })
+            : reading}
+        </span>
+        {hasPitch && (
+          <span className="sr-only">
+            {reading}
+            {label ? `: ${label}` : ''}. {description}.
+          </span>
+        )}
+      </span>
+    );
+  }
+
+  const alignClass =
+    align === 'end'
+      ? 'items-end text-right'
+      : align === 'start'
+        ? 'items-start text-left'
+        : 'items-center text-center';
 
   return (
     <div className={`inline-flex flex-col gap-0.5 ${alignClass} ${className ?? ''}`}>

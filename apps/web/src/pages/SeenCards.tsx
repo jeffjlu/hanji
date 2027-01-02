@@ -9,6 +9,7 @@ import { useStudyData } from '@/lib/queries/study-data';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
 import { readingToRomaji } from '@/lib/romaji';
 import { PageShell } from '@/components/layout/PageShell';
+import { PitchContour } from '@/components/session/PitchContour';
 
 export default function SeenCardsPage() {
   useDocumentTitle('Seen cards | Hanji');
@@ -122,9 +123,12 @@ export default function SeenCardsPage() {
           </div>
 
           <div className="flex items-center justify-between gap-4">
-            <p className="text-xs text-muted-foreground tabular-nums">
-              Showing {filtered.length} of {items.length} cards
-            </p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
+              <p className="tabular-nums">
+                Showing {filtered.length} of {items.length} cards
+              </p>
+              <p>Line = higher pitch. Audio may differ.</p>
+            </div>
             <button
               type="button"
               onClick={() => setVoice((v) => (v === 'jf_alpha' ? 'jm_kumo' : 'jf_alpha'))}
@@ -139,35 +143,58 @@ export default function SeenCardsPage() {
             <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
           ) : (
             <ul className="divide-y rounded-xl border bg-card">
-              {filtered.map(({ key, entry, kinds, script, reading, romaji, gloss, pos }) => (
-                <li key={key} className="flex items-center justify-between gap-4 px-4 py-3">
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-baseline gap-x-2.5">
-                      <span lang="ja" className="text-xl font-medium">
-                        {script}
-                      </span>
-                      {reading && (
-                        <span lang="ja" className="text-sm text-muted-foreground">
-                          {reading.replaceAll('.', '')}
-                        </span>
-                      )}
-                      {romaji && (
-                        <span className="text-sm text-muted-foreground/80">({romaji})</span>
+              {filtered.map(({ key, entry, kinds, script, reading, romaji, gloss, pos }) => {
+                const cleanReading = reading.replaceAll('.', '');
+                const kanaOnly = Boolean(entry && script === cleanReading);
+                const hasPitch = Boolean(entry && entry.pitchAccent != null);
+                return (
+                  <li
+                    key={key}
+                    className="grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2 px-5 py-3 sm:grid-cols-[1fr_auto_14rem]"
+                  >
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-baseline gap-x-3">
+                        {!kanaOnly && (
+                          <span lang="ja" className="text-2xl font-normal">
+                            {script}
+                          </span>
+                        )}
+                        {hasPitch && entry ? (
+                          <PitchContour
+                            reading={cleanReading}
+                            pitchAccent={entry.pitchAccent}
+                            pitchPattern={entry.pitchPattern}
+                            variant="inline"
+                            className={kanaOnly ? 'text-2xl font-normal' : 'text-base'}
+                          />
+                        ) : (
+                          cleanReading && (
+                            <span
+                              lang="ja"
+                              className={
+                                kanaOnly ? 'text-2xl font-normal' : 'text-sm text-muted-foreground'
+                              }
+                            >
+                              {cleanReading}
+                            </span>
+                          )
+                        )}
+                        {romaji && <span className="text-sm text-muted-foreground">{romaji}</span>}
+                      </div>
+                      <p className="mt-1 text-sm text-foreground/90">{gloss.join(', ')}</p>
+                    </div>
+                    <div className="shrink-0">
+                      {entry && (
+                        <AudioButton
+                          entry={entry}
+                          variant="icon"
+                          voice={voice}
+                          enableShortcut={false}
+                        />
                       )}
                     </div>
-                    <p className="mt-0.5 text-sm text-foreground/90">{gloss.join(', ')}</p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-4">
-                    {entry && (
-                      <AudioButton
-                        entry={entry}
-                        variant="icon"
-                        voice={voice}
-                        enableShortcut={false}
-                      />
-                    )}
-                    <div className="flex shrink-0 flex-col items-end gap-1 text-right text-xs text-muted-foreground">
-                      <div className="flex flex-wrap justify-end gap-1">
+                    <div className="col-span-2 flex flex-col items-start gap-1 text-xs text-muted-foreground sm:col-span-1 sm:items-end sm:text-right">
+                      <div className="flex flex-wrap gap-1 sm:flex-nowrap sm:justify-end">
                         {kinds.map((kind) => (
                           <span
                             key={kind}
@@ -179,9 +206,9 @@ export default function SeenCardsPage() {
                       </div>
                       {pos && <span className="capitalize">{pos}</span>}
                     </div>
-                  </div>
-                </li>
-              ))}
+                  </li>
+                );
+              })}
             </ul>
           )}
         </div>
