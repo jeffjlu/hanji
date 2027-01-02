@@ -11,6 +11,43 @@ import { readingToRomaji } from '@/lib/romaji';
 import { PageShell } from '@/components/layout/PageShell';
 import { PitchContour } from '@/components/session/PitchContour';
 
+const DEFAULT_VISIBLE_READINGS = 3;
+
+function formatKanjiReading(reading: string): string {
+  return reading.replace(/^-/, '〜').replace(/-$/, '〜');
+}
+
+function ReadingList({ label, readings }: { label: string; readings: string[] }) {
+  const [expanded, setExpanded] = useState(false);
+  if (readings.length === 0) return null;
+
+  const hiddenCount = Math.max(0, readings.length - DEFAULT_VISIBLE_READINGS);
+  const visible = expanded ? readings : readings.slice(0, DEFAULT_VISIBLE_READINGS);
+
+  return (
+    <div className="flex items-baseline gap-x-3 text-sm">
+      <span className="w-8 shrink-0 text-xs font-medium text-muted-foreground">{label}</span>
+      <div className="flex flex-wrap items-baseline gap-x-1 gap-y-0.5 text-muted-foreground">
+        {visible.map((reading, index) => (
+          <span key={`${reading}-${index}`} lang="ja" className="whitespace-nowrap">
+            {formatKanjiReading(reading)}
+            {index < visible.length - 1 ? '、' : ''}
+          </span>
+        ))}
+        {hiddenCount > 0 && (
+          <button
+            type="button"
+            onClick={() => setExpanded((prev) => !prev)}
+            className="ml-2 whitespace-nowrap text-xs font-medium text-muted-foreground underline underline-offset-2 transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            {expanded ? 'Show less' : `+${hiddenCount} more`}
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function SeenCardsPage() {
   useDocumentTitle('Seen cards | Hanji');
   const study = useStudyData();
@@ -25,6 +62,7 @@ export default function SeenCardsPage() {
       {
         key: string;
         entry: (typeof study.content.cards)[number]['entry'];
+        kanji: (typeof study.content.cards)[number]['kanji'];
         kinds: string[];
         script: string;
         reading: string;
@@ -54,6 +92,7 @@ export default function SeenCardsPage() {
       grouped.set(key, {
         key,
         entry: card.entry,
+        kanji: card.kanji,
         kinds: [card.kind],
         script,
         reading,
@@ -143,7 +182,7 @@ export default function SeenCardsPage() {
             <p className="text-sm text-muted-foreground">No seen cards match “{query}”.</p>
           ) : (
             <ul className="divide-y rounded-xl border bg-card">
-              {filtered.map(({ key, entry, kinds, script, reading, romaji, gloss, pos }) => {
+              {filtered.map(({ key, entry, kanji, kinds, script, reading, romaji, gloss, pos }) => {
                 const cleanReading = reading.replaceAll('.', '');
                 const kanaOnly = Boolean(entry && script === cleanReading);
                 const hasPitch = Boolean(entry && entry.pitchAccent != null);
@@ -153,40 +192,54 @@ export default function SeenCardsPage() {
                     className="grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2 px-5 py-3 sm:grid-cols-[1fr_auto_14rem]"
                   >
                     <div className="min-w-0">
-                      <div className="flex flex-wrap items-baseline gap-x-3">
-                        {!kanaOnly && (
+                      {kanji ? (
+                        <div className="flex flex-col gap-1">
                           <span lang="ja" className="text-2xl font-normal">
                             {script}
                           </span>
-                        )}
-                        {hasPitch && entry ? (
-                          <PitchContour
-                            reading={cleanReading}
-                            pitchAccent={entry.pitchAccent}
-                            pitchPattern={entry.pitchPattern}
-                            variant="inline"
-                            className={
-                              kanaOnly
-                                ? 'text-2xl font-normal text-foreground'
-                                : 'text-sm font-normal text-muted-foreground'
-                            }
-                          />
-                        ) : (
-                          cleanReading && (
-                            <span
-                              lang="ja"
+                          <div className="flex flex-col gap-0.5">
+                            <ReadingList label="On" readings={kanji.onReadings} />
+                            <ReadingList label="Kun" readings={kanji.kunReadings} />
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap items-baseline gap-x-3">
+                          {!kanaOnly && (
+                            <span lang="ja" className="text-2xl font-normal">
+                              {script}
+                            </span>
+                          )}
+                          {hasPitch && entry ? (
+                            <PitchContour
+                              reading={cleanReading}
+                              pitchAccent={entry.pitchAccent}
+                              pitchPattern={entry.pitchPattern}
+                              variant="inline"
                               className={
                                 kanaOnly
                                   ? 'text-2xl font-normal text-foreground'
                                   : 'text-sm font-normal text-muted-foreground'
                               }
-                            >
-                              {cleanReading}
-                            </span>
-                          )
-                        )}
-                        {romaji && <span className="text-sm text-muted-foreground">{romaji}</span>}
-                      </div>
+                            />
+                          ) : (
+                            cleanReading && (
+                              <span
+                                lang="ja"
+                                className={
+                                  kanaOnly
+                                    ? 'text-2xl font-normal text-foreground'
+                                    : 'text-sm font-normal text-muted-foreground'
+                                }
+                              >
+                                {cleanReading}
+                              </span>
+                            )
+                          )}
+                          {romaji && (
+                            <span className="text-sm text-muted-foreground">{romaji}</span>
+                          )}
+                        </div>
+                      )}
                       <p className="mt-1 text-sm text-foreground/90">{gloss.join(', ')}</p>
                     </div>
                     <div className="shrink-0">

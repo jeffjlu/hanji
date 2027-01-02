@@ -122,12 +122,45 @@ describe('SeenCardsPage', () => {
     // Seen kanji card
     const kanjiGlyph = screen.getByText('火');
     expect(kanjiGlyph.getAttribute('lang')).toBe('ja');
-    const kanjiReading = screen.getByText('カ · ひ、び');
-    expect(kanjiReading.getAttribute('lang')).toBe('ja');
+    expect(screen.getByText('On')).toBeTruthy();
+    expect(screen.getByText('Kun')).toBeTruthy();
+    expect(screen.getByText('カ').getAttribute('lang')).toBe('ja');
+    expect(screen.getByText('ひ、').getAttribute('lang')).toBe('ja');
+    expect(screen.getByText('び').getAttribute('lang')).toBe('ja');
     expect(screen.getByText('fire')).toBeTruthy();
 
     // Unseen card is excluded
     expect(screen.queryByText(unseenWord.entry!.script)).toBeNull();
+  });
+
+  it('truncates long kanji readings, converts hyphens to 〜, and expands on click', () => {
+    const [kanji0] = kanjiCards(1);
+    const longKanji = {
+      ...kanji0!,
+      kanji: {
+        ...kanji0!.kanji!,
+        glyph: '明',
+        onReadings: ['メイ', 'ミョウ', 'ミン'],
+        kunReadings: ['あかり', 'あかるい', 'あける', '-あけ', 'あか.るむ'],
+        gloss: ['bright', 'light'],
+      },
+    };
+
+    mockUseStudyData.mockReturnValue({
+      status: 'ready',
+      content: { cards: [longKanji] },
+      userCards: [userCardState(longKanji, NOW)],
+    } as unknown as ReturnType<typeof useStudyData>);
+
+    renderSeenCards();
+
+    expect(screen.queryByText('〜あけ')).toBeNull();
+    const expandButton = screen.getByRole('button', { name: '+2 more' });
+    fireEvent.click(expandButton);
+
+    const suffixReading = screen.getByText(/〜あけ/);
+    expect(suffixReading.className).toContain('whitespace-nowrap');
+    expect(screen.getByRole('button', { name: 'Show less' })).toBeTruthy();
   });
 
   it('renders the pitch contour for seen word entries with pitchAccent', () => {
@@ -161,7 +194,7 @@ describe('SeenCardsPage', () => {
     } as unknown as ReturnType<typeof useStudyData>);
 
     renderSeenCards();
-    
+
     expect(screen.getByText('みず')).toBeTruthy();
   });
 
