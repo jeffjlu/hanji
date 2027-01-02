@@ -235,14 +235,14 @@ describe('review session screen', () => {
       await waitForCard();
       clickOption('egg');
       await screen.findByRole('button', { name: 'Continue' });
-      expect(screen.getByLabelText(/Dictionary pitch accent: middle-high \(2\)/)).toBeTruthy();
-      expect(screen.getByText(/dictionary pitch, audio may vary/)).toBeTruthy();
+      expect(screen.getByText(/Middle-high pitch · audio may differ/)).toBeTruthy();
+      expect(screen.getByText(/pitch rises after た and drops after ま/)).toBeTruthy();
 
       await continueToNext();
       await waitForCard();
       clickOption('water');
       await screen.findByRole('button', { name: 'Continue' });
-      expect(screen.queryByLabelText(/Dictionary pitch accent/)).toBeNull();
+      expect(screen.queryByText(/audio may differ/)).toBeNull();
     });
 
     describe('production', () => {
@@ -310,7 +310,10 @@ describe('review session screen', () => {
         fireEvent.click(check);
 
         expect(await screen.findByText('Not quite')).toBeTruthy();
-        expect(screen.getByText('Reading').nextSibling!.firstChild!.textContent).toBe(reading);
+        expect(
+          (screen.getByText('Reading').nextSibling as HTMLElement).querySelector('[lang="ja"]')
+            ?.textContent
+        ).toBe(reading);
         expect(screen.getByText(/You typed/).textContent).toContain('xyz');
       });
 
