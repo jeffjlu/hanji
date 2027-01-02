@@ -458,7 +458,13 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
     }
   }
 
-  if (rows.length === 0) return null;
+  const showStandalonePitch =
+    card.kind !== 'recognition' &&
+    card.entry != null &&
+    card.entry.pitchAccent != null &&
+    !rows.some(([term]) => term === 'Reading');
+
+  if (rows.length === 0 && !showStandalonePitch) return null;
 
   return (
     <dl className="mt-4 border-t">
@@ -466,14 +472,26 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
         <div key={term} className="flex items-baseline justify-between gap-4 border-b py-3">
           <dt className="text-sm text-muted-foreground">{term}</dt>
           <dd className="text-right">
-            <div lang={japanese ? 'ja' : undefined} className="text-base">
-              {value}
-            </div>
-            {romaji && <div className="text-sm text-muted-foreground">{romaji}</div>}
+            {term === 'Reading' && card.entry ? (
+              <PitchContour
+                reading={value}
+                romaji={romaji}
+                pitchAccent={card.entry.pitchAccent}
+                pitchPattern={card.entry.pitchPattern}
+                align="end"
+              />
+            ) : (
+              <>
+                <div lang={japanese ? 'ja' : undefined} className="text-base">
+                  {value}
+                </div>
+                {romaji && <div className="text-sm text-muted-foreground">{romaji}</div>}
+              </>
+            )}
           </dd>
         </div>
       ))}
-      {card.kind !== 'recognition' && card.entry && card.entry.pitchAccent != null && (
+      {showStandalonePitch && card.entry && (
         <div className="flex items-baseline justify-between gap-4 border-b py-3">
           <dt className="text-sm text-muted-foreground">Pitch</dt>
           <dd className="text-right">
