@@ -197,6 +197,54 @@ describe('review session screen', () => {
       expect(btn.disabled).toBe(true);
     });
 
+    it('shows the dictionary pitch contour in feedback when present and omits it when null', async () => {
+      const withPitch: CardDto = {
+        id: '00000000-0000-4000-8000-000000000101',
+        kind: 'recognition',
+        position: 0,
+        entry: {
+          id: '00000000-0000-4000-8000-000000000201',
+          script: '卵',
+          reading: 'たまご',
+          gloss: ['egg'],
+          pos: 'noun',
+          freqRank: 1,
+          pitchAccent: 2,
+          pitchPattern: 'nakadaka',
+        },
+        kanji: null,
+      };
+      const withoutPitch: CardDto = {
+        id: '00000000-0000-4000-8000-000000000102',
+        kind: 'recognition',
+        position: 1,
+        entry: {
+          id: '00000000-0000-4000-8000-000000000202',
+          script: '水',
+          reading: 'みず',
+          gloss: ['water'],
+          pos: 'noun',
+          freqRank: 2,
+          pitchAccent: null,
+          pitchPattern: null,
+        },
+        kanji: null,
+      };
+
+      renderSession({ cards: [withPitch, withoutPitch] });
+      await waitForCard();
+      clickOption('egg');
+      await screen.findByRole('button', { name: 'Continue' });
+      expect(screen.getByText(/Middle-high pitch · audio may differ/)).toBeTruthy();
+      expect(screen.getByText(/pitch rises after た and drops after ま/)).toBeTruthy();
+
+      await continueToNext();
+      await waitForCard();
+      clickOption('water');
+      await screen.findByRole('button', { name: 'Continue' });
+      expect(screen.queryByText(/audio may differ/)).toBeNull();
+    });
+
     describe('production', () => {
       const words = [0, 1, 2, 3, 4].map(wordCards);
       // Recognition cards already answered correctly, so only production cards are new.
@@ -262,7 +310,10 @@ describe('review session screen', () => {
         fireEvent.click(check);
 
         expect(await screen.findByText('Not quite')).toBeTruthy();
-        expect(screen.getByText('Reading').nextSibling!.firstChild!.textContent).toBe(reading);
+        expect(
+          (screen.getByText('Reading').nextSibling as HTMLElement).querySelector('[lang="ja"]')
+            ?.textContent
+        ).toBe(reading);
         expect(screen.getByText(/You typed/).textContent).toContain('xyz');
       });
 

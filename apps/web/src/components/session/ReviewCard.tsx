@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { hintEliminated, type ChoiceSet } from '@/lib/session/choices';
 import { readingToRomaji, formatReadings } from '@/lib/romaji';
+import { PitchContour } from './PitchContour';
 
 type Runner = Extract<RunnerState, { state: 'answering' | 'feedback' }>;
 
@@ -109,19 +110,22 @@ export function ReviewCard({
           {questionFor(card, choices !== null)}
         </p>
         <Prompt card={card} feedback={feedback} audioControl={audioControl} />
-        {feedback && card.kind === 'recognition' && card.entry && (
-          <p className="mt-2 text-sm text-muted-foreground">
-            {isKanaOnlyRecognition ? (
-              readingToRomaji(card.entry.reading)
-            ) : (
-              <>
-                <span lang="ja" className="text-foreground">
-                  {card.entry.reading}
-                </span>{' '}
-                ({readingToRomaji(card.entry.reading)})
-              </>
-            )}
-          </p>
+        {card.kind === 'recognition' && card.entry && (
+          <div className="mt-2 flex min-h-[4.5rem] flex-col items-center justify-start">
+            {feedback &&
+              (isKanaOnlyRecognition ? (
+                <span className="text-sm text-muted-foreground">
+                  {readingToRomaji(card.entry.reading)}
+                </span>
+              ) : (
+                <PitchContour
+                  reading={card.entry.reading}
+                  romaji={readingToRomaji(card.entry.reading)}
+                  pitchAccent={card.entry.pitchAccent}
+                  pitchPattern={card.entry.pitchPattern}
+                />
+              ))}
+          </div>
         )}
       </section>
 
@@ -359,7 +363,7 @@ function Prompt({
     );
   }
   return (
-    <p lang="ja" className="mt-4 text-5xl leading-tight font-light">
+    <p lang="ja" className="mt-4 text-5xl leading-tight font-normal">
       {card.entry?.script}
     </p>
   );
@@ -454,7 +458,13 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
     }
   }
 
-  if (rows.length === 0) return null;
+  const showStandalonePitch =
+    card.kind !== 'recognition' &&
+    card.entry != null &&
+    card.entry.pitchAccent != null &&
+    !rows.some(([term]) => term === 'Reading');
+
+  if (rows.length === 0 && !showStandalonePitch) return null;
 
   return (
     <dl className="mt-4 border-t">
@@ -462,13 +472,38 @@ function Answer({ card, hasChoices }: { card: CardDto; hasChoices: boolean }) {
         <div key={term} className="flex items-baseline justify-between gap-4 border-b py-3">
           <dt className="text-sm text-muted-foreground">{term}</dt>
           <dd className="text-right">
-            <div lang={japanese ? 'ja' : undefined} className="text-base">
-              {value}
-            </div>
-            {romaji && <div className="text-sm text-muted-foreground">{romaji}</div>}
+            {term === 'Reading' && card.entry ? (
+              <PitchContour
+                reading={value}
+                romaji={romaji}
+                pitchAccent={card.entry.pitchAccent}
+                pitchPattern={card.entry.pitchPattern}
+                align="end"
+              />
+            ) : (
+              <>
+                <div lang={japanese ? 'ja' : undefined} className="text-base">
+                  {value}
+                </div>
+                {romaji && <div className="text-sm text-muted-foreground">{romaji}</div>}
+              </>
+            )}
           </dd>
         </div>
       ))}
+      {showStandalonePitch && card.entry && (
+        <div className="flex items-baseline justify-between gap-4 border-b py-3">
+          <dt className="text-sm text-muted-foreground">Pitch</dt>
+          <dd className="text-right">
+            <PitchContour
+              reading={card.entry.reading}
+              pitchAccent={card.entry.pitchAccent}
+              pitchPattern={card.entry.pitchPattern}
+              align="end"
+            />
+          </dd>
+        </div>
+      )}
     </dl>
   );
 }
